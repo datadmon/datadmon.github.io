@@ -1,6 +1,6 @@
 # Daemon Data
 
-> Daemon Data publishes 41 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-03. Historical measurements retain their stated dates.
+> Daemon Data publishes 42 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-04. Historical measurements retain their stated dates.
 
 ## Data APIs
 
@@ -39,6 +39,7 @@
 - [Instagram Reels Transcript – TikTok & Facebook Video to Text](https://datadmon.github.io/actors/reels-transcript-api/): Batch-transcribe public Instagram Reels, TikTok and Facebook videos. Get text, timestamps, SRT and opening hooks from links or an Apify scraper dataset. Fast transcription costs $0.004 per audio minute plus a per-run start fee.. $4.00 per 1,000 audio minute (fast model)s. Apify listing: https://apify.com/data_daemon/reels-transcript-api (plain text: https://apify.com/data_daemon/reels-transcript-api.md). MCP: https://mcp.apify.com/?tools=data_daemon/reels-transcript-api
 - [Saudi government tenders (Etimad)](https://datadmon.github.io/actors/saudi-etimad-tenders/): Saudi government tenders from the Etimad procurement portal: agency, type, activity, region, Gregorian and Hijri deadlines, document fee and status, plus award results (bidders, winning supplier, amount). $3.00 per 1,000 tender records. Apify listing: https://apify.com/data_daemon/saudi-etimad-tenders (plain text: https://apify.com/data_daemon/saudi-etimad-tenders.md). MCP: https://mcp.apify.com/?tools=data_daemon/saudi-etimad-tenders
 - [Shine jobs](https://datadmon.github.io/actors/shine-jobs-scraper/): Shine.com India jobs by keyword and city with full descriptions, salary range, experience, skills and industry. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/shine-jobs-scraper (plain text: https://apify.com/data_daemon/shine-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/shine-jobs-scraper
+- [SpyFu Scraper – Domain SEO & PPC Stats, Ad Budget, History](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/): SpyFu data for a list of domains: organic keywords, clicks and value, Google Ads keywords, paid clicks and estimated monthly ad budget, domain strength, top competitors, countries, monthly history back to 2006. Bulk, no login or API key. From $3 per 1,000 domains; domains without data are free.. $3.00 per 1,000 domain overviews. Apify listing: https://apify.com/data_daemon/spyfu-seo-ppc-scraper (plain text: https://apify.com/data_daemon/spyfu-seo-ppc-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/spyfu-seo-ppc-scraper
 - [NSE/BSE stocks (Tickertape)](https://datadmon.github.io/actors/tickertape-stocks-scraper/): NSE/BSE index constituents, ratio screener, full stock profiles. $20.00 per 1,000 stock profiles. Apify listing: https://apify.com/data_daemon/tickertape-stocks-scraper (plain text: https://apify.com/data_daemon/tickertape-stocks-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/tickertape-stocks-scraper
 - [UK insolvency notices](https://datadmon.github.io/actors/uk-gazette-insolvency-notices/): winding-up petitions, administrations, liquidations from The Gazette. $2.00 per 1,000 notices. Apify listing: https://apify.com/data_daemon/uk-gazette-insolvency-notices (plain text: https://apify.com/data_daemon/uk-gazette-insolvency-notices.md). MCP: https://mcp.apify.com/?tools=data_daemon/uk-gazette-insolvency-notices
 - [Unstop jobs, internships and hackathons](https://datadmon.github.io/actors/unstop-scraper/): Unstop jobs, internships, hackathons and competitions with salary or stipend, prizes, deadlines and eligibility. $1.50 per 1,000 opportunitys. Apify listing: https://apify.com/data_daemon/unstop-scraper (plain text: https://apify.com/data_daemon/unstop-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/unstop-scraper
@@ -115,7 +116,7 @@ plotAreaSqmnumber49853.68
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "daysBack": 7,
@@ -171,7 +172,7 @@ ADREC market-data page (DARI)The official table with filters and an Excel export
 Property portalsAsking prices and listingsNot registered prices; no off-plan primary sales by project
 Paid market reports and data platformsAnalysis, indices and cleaned dataSubscriptions or quarterly PDFs, not row-level sales you can query
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -219,7 +220,7 @@ locationTextstring"Bengaluru/Bangalore"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "cities": [
@@ -290,7 +291,7 @@ Apna website and appSearch and apply as a candidateNo export or API; one job at 
 Other Apna Actors on Apify StoreSame boardCompare full-board coverage, salary and locality fields, only-new mode and price per 1,000
 Build your own scraperFull controlYou handle the 500-result keyword cap, deep-page repeats, city ids and de-duplication
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -336,7 +337,7 @@ attachmentSizestring"3.36 MB"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "reports": [
@@ -390,7 +391,7 @@ BSE website (corporate announcements pages)Official tables of announcements, act
 BSE licensed data productsOfficial licensed market-data productsCommercial licence and contract
 Broker and market-data APIsPrices, holdings and some corporate actionsFiling text, PDF links and bulk deals are usually missing
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -426,7 +427,7 @@ teamstring"Backend"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "careerSiteUrls": [
@@ -485,7 +486,7 @@ Saved inputs you can run with one click on Apify (Examples tab); each has its ow
 Workday jobs: software engineer jobs posted in the last 7 days: Software engineer jobs posted in the last 7 days on company career sites that run on Workday (myworkdayjobs.com), searched across the built-in list of Workday employers, with location, posting date, apply URL and full de {"platforms": ["workday"], "keywords": ["software engineer"], "postedWithinDays": 7, "maxJobs": 50, "includeDescription": true}
 Greenhouse, Lever and Ashby jobs: data engineer, last 7 days: Data engineer jobs posted in the last 7 days across thousands of company job boards on Greenhouse, Lever and Ashby, in one schema: company, title, locations, workplace type, salary range where the employer publishes it,  {"platforms": ["greenhouse", "lever", "ashby"], "keywords": ["data engineer"], "postedWithinDays": 7, "maxJobs": 100, "includeDescription": true}
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -524,7 +525,7 @@ conditionstring"new"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "merchantFeedUrls": [
@@ -596,7 +597,7 @@ OpenAI Shopify connectionSyncs a Shopify catalogue to ChatGPTShopify stores only
 Feed management platformsHosted multi-channel product feed toolsMonthly subscription; set-up per channel
 Writing the file by handFine for a handful of productsNo checks; variants, price format and GTINs are easy to get wrong
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -640,7 +641,7 @@ facebookUrlstring"https://www.facebook.com/emaar"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "companyNames": [
@@ -702,7 +703,7 @@ No. It returns company-level data only.
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID and the name that went wrong. More data tools from the same maker: Daemon Data on Apify.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -738,7 +739,7 @@ experienceTextstring"4 - 8 years"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "categories": [
@@ -797,7 +798,7 @@ Cutshort websiteSearch and apply as a candidate; recruiter plans for employersNo
 Instahyre or Hirist APIs (same publisher)Other India tech boardsDifferent coverage; Cutshort is strongest for funded startups and shows salary ranges on most jobs
 Other Cutshort Actors on Apify StoreSame boardCompare price per 1,000, company-profile fields, salary range and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -848,7 +849,7 @@ parkingstring"B2-7328,B2-7328T"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "transactionGroup": "sales",
@@ -909,7 +910,7 @@ Dubai Pulse open-data portalOfficial downloads by handManual extracts, cleaning 
 DXB Interact dashboardOfficial charts and lookupsNot a data feed
 Paid DLD data productsCleaned data with supportSubscriptions; the register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -958,7 +959,7 @@ inspectionDatestring"2026-09-24"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "status": "active",
@@ -1012,7 +1013,7 @@ DLD open-data projects pageOfficial search by date type, status and areaFour par
 Property portals' project pagesMarketing content, renders, launch pricesOnly advertised projects; no escrow account, declared value or regulator status
 Paid off-plan data platformsCleaned project databases with supportSubscriptions; the DLD register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1060,7 +1061,7 @@ propertyTypestring"Unit"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "daysBack": 7,
@@ -1123,7 +1124,7 @@ DLD open-data rents pageOfficial search and CSV download by handManual extracts;
 DXB Interact / rental indexOfficial charts and the RERA rental indexAverages, not contract-level rows; not a data feed
 Paid property data platformsCleaned market data with supportSubscriptions; the Ejari register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1171,7 +1172,7 @@ salaryMaxLpanullnull
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1255,7 +1256,7 @@ foundit.in websiteSearch for a visitorNo export; syndicated apply links are one 
 Naukri, LinkedIn or Indeed ActorsLarger boardsDifferent coverage; this API reads foundit only
 Other foundit Actors on Apify StoreSame boardCompare salary-band handling, apply-URL resolution and price per 1,000
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1299,7 +1300,7 @@ descriptionHtmlstring"<h2>Requirements</h2><p>Python experience</p>"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "categories": [
@@ -1366,7 +1367,7 @@ OptionWhat it gives youWhere it falls short for this job
 Get on Board public APIPublic category job data and company expansionYou maintain pagination, local filters, exports and persistent delivered-ID memory
 Other Get on Board ActorsStructured jobs from the same sourceCompare description inclusion, country eligibility, only-new memory and total price
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1414,7 +1415,7 @@ acceptsPwdbooleantrue
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "searchTerms": [
@@ -1493,7 +1494,7 @@ Gupy job portal (portal.gupy.io)Search and apply as a candidateNo export; one jo
 Other Gupy Actors on Apify StoreSame sourceCompare description coverage, only-new memory and price per 1,000
 Build your own scraperFull controlThe portal's build ID changes; you maintain pagination, de-duplication and scheduling
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1541,7 +1542,7 @@ mandatorySkillsarray["Python", "Data Structure", "Algorithm", "System Design", "
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1627,7 +1628,7 @@ Hirist.tech websiteSearch and alerts for a logged-in userNo bulk export or API
 Other Hirist Actors on Apify StoreSame boardCompare full-description coverage, AmbitionBox fields, only-new mode, price
 Build your own scraperFull controlMaintenance of endpoints, pagination and de-duplication is on you
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1674,7 +1675,7 @@ fileSizeKbnumber207
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "reports": [
@@ -1734,7 +1735,7 @@ HKEXnews and the disclosure-of-interests searchThe official pages: title search,
 Market-data terminals and vendor feedsFilings next to prices, news and analyticsAnnual contracts; far more than a filings feed needs
 Stock-information websitesAnnouncement lists and top CCASS holders per stockPages for reading, not an API; no whole-market feed and no change history you control
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1779,7 +1780,7 @@ mandatorySkillsarray["IT Product Management"]
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1866,7 +1867,7 @@ IIMJobs website and recruiter dashboardSearch and email alerts for a logged-in u
 Other IIMJobs Actors on Apify StoreSimilar scraping of the same boardCompare fields (salary, AmbitionBox profile, only-new mode) and price per 1,000
 Build your own scraperFull controlThe board's JSON endpoints change; you maintain pagination, de-duplication and scheduling
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1901,7 +1902,7 @@ estimatedShippingCostUsdnumber8714.26
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "companies": [
@@ -1955,7 +1956,7 @@ ImportYeti's official API (data.importyeti.com)REST endpoints for company profil
 Paid trade-data platforms (Panjiva, ImportGenius and similar)Global customs data, contacts, analyticsTeam subscriptions; more than a per-company shipment watch needs
 Other ImportYeti Actors on Apify StoreSame sourceCompare shipment vs profile output, price per 1,000 and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1994,7 +1995,7 @@ companyClassstring"Public Company"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "cins": [
@@ -2068,7 +2069,7 @@ MCA portalThe official register, one company at a timeSign-in and manual look-up
 Company-information subscriptionsDashboards with financials and reportsPriced per report or per seat
 Our India New Company Registrations ActorCompanies by incorporation dateA date feed, not a lookup; no emails or directors
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2114,7 +2115,7 @@ listingGainPercentnullnull
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "reports": [
@@ -2172,7 +2173,7 @@ BSE and NSE websitesOfficial bid data while an issue is openNo GMP; bot protecti
 Free IPO GMP accuracy explorer
 Compare 2026 IPO GMP with actual listing gain: filter mainboard/SME, issue size and GMP bands, inspect the methodology and download CSV or JSON.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2210,7 +2211,7 @@ Is it legal to scrape job listings?
 The feed reads publicly visible job listings, the same information any visitor sees, without logging in; it does not collect recruiter contact details. Check that your use complies with the laws that apply to you.
 Something is wrong or missing?
 Open an issue on the Issues tab with your input and the run link, and it will be looked at. Custom fields or another Indian board can be discussed there too.
-Public status, schema and absence of an own pricing record checked 2026-12-03. See the public listing for the complete input and latest terms.
+Public status, schema and absence of an own pricing record checked 2026-12-04. See the public listing for the complete input and latest terms.
 
 
 ---
@@ -2230,7 +2231,7 @@ https://data-daemon--india-jobs-mcp.apify.actor/mcp
 Authorization: Bearer YOUR_APIFY_TOKEN
 Tools: search_jobs, search_all_boards, new_jobs_since, get_results, list_boards. Start with list_boards to read coverage and live board prices. Searches can return pending run IDs; collect them with get_results.
 Questions and limits
-Public status, schema and absence of an own pricing record checked 2026-12-03. See the public listing for the complete input and latest terms.
+Public status, schema and absence of an own pricing record checked 2026-12-04. See the public listing for the complete input and latest terms.
 
 
 ---
@@ -2272,7 +2273,7 @@ companyClassstring"Private"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "recentDates": 3,
@@ -2333,7 +2334,7 @@ MCA portal (mca.gov.in) master dataOfficial lookup of one company by CIN or name
 Paid company-data platforms (Tofler, Probe42 and similar)Financials, directors and filingsSubscriptions priced per seat or per report; overkill for a daily new-incorporations list
 Other MCA Actors on Apify StoreNew-company lists from the same registerCompare price per 1,000, CIN decoding, filters before charging and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2381,7 +2382,7 @@ postedAtstring"2026-10-09T00:00:00.000Z"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "queries": [
@@ -2464,7 +2465,7 @@ Instahyre websiteCandidate and employer accountsNo export or API; salary and app
 Hirist or IIMJobs APIs (same publisher)Applicant counts and salary bandsDifferent boards; Instahyre is the one with company headcount and size filters
 Other Instahyre Actors on Apify StoreSame boardCompare price per 1,000, company-profile fields and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2503,7 +2504,7 @@ remoteTypestring"Full Remote"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "keywords": [
@@ -2564,7 +2565,7 @@ Jobgether's websiteSearch by title, country, experience and salary in the browse
 Jobgether's public jobs endpointA documented JSON list of jobs for agents25 jobs a page and 250 per search, without skills or the employer's apply link
 General job aggregator APIsMany boards behind one subscriptionMonthly plans; remote-only fields such as the countries a job is open to are often missing
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2612,7 +2613,7 @@ countrystring"United States"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "cities": [
@@ -2691,7 +2692,7 @@ Luma website and iCal feedsBrowse; subscribe to one calendarNo cross-city export
 Eventbrite or Meetup ActorsOther event platformsDifferent events; this API reads Luma only
 Other Luma Actors on Apify StoreSame sourceCompare detail fields (hosts, tickets, GPS) and price per 1,000
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2727,7 +2728,7 @@ developerstring"Kolte Patil Developers Ltd."
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "cities": [
@@ -2778,7 +2779,7 @@ Magicbricks website and appSearch and alerts for a personNo export or API
 Other Magicbricks Actors on Apify StoreSame portalCompare price per sq ft, carpet area, possession fields, only-new mode and price per 1,000
 Build your own scraperFull controlThe site needs an unblocking proxy; you pay for and maintain it
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2805,7 +2806,7 @@ Top-level fields of each record: id, dedupKey, url, title, company, experienceMi
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "queries": [
@@ -2864,7 +2865,7 @@ Naukri.com website and employer integrationsCandidate search/apply and employer 
 Other Naukri Actors on Apify StoreSame boardCompare price per 1,000 with details included, salary in LPA, whole-board export past the 15,000-result limit and only-new mode
 Build your own scraperFull controlYou keep up with Naukri's API, paging limit and job-page format yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2910,7 +2911,7 @@ disseminatedAtstring"2026-11-10T15:27:53+05:30"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "reports": [
@@ -2974,7 +2975,7 @@ NSE website (corporate filings pages)Official tables of announcements, actions, 
 NSE Data & Analytics licensed feedsOfficial licensed market-data productsCommercial licence and contract
 Broker and market-data APIsPrices, holdings and some corporate actionsFilings text, PDF links, bulk deals and ratings are usually missing
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3010,7 +3011,7 @@ salaryInferredbooleanfalse
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "keywords": [
@@ -3063,7 +3064,7 @@ OnlineJobs.ph websiteSearch and apply as a Filipino job seeker; employer plans t
 Other OnlineJobs.ph Actors on Apify StoreSame boardCompare price per 1,000 (from $0.80 to $4.90), parsed wage min/max/period, hours per week and only-new mode
 Build your own scraperFull controlEach search lists at most 285 jobs; you split by keyword, parse free-text wages and skip deleted jobs yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3110,7 +3111,7 @@ remotebooleanfalse
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "careerSiteUrls": [
@@ -3192,7 +3193,7 @@ The employer's own career siteBrowse and applyOne employer at a time, no export
 Multi-ATS job APIs (Workday, Greenhouse, Lever and others)Several ATS platforms in one productUsually higher price per 1,000; check whether Oracle Recruiting Cloud is actually covered
 Open-source ATS crawlersFreeYou host, schedule and maintain them
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3236,7 +3237,7 @@ languageProbabilitynumber0.994
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "podcasts": [
@@ -3307,7 +3308,7 @@ Yes: the Apify API, the Python and JavaScript clients, and Apify's MCP server al
 Something is wrong or missing
 Open an issue on the Actor's Issues tab with the run ID or the link that failed.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3337,7 +3338,7 @@ totalnumber646.0
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "code": "import pandas as pd\n\n\ndef main(rows, ctx):\n    df = pd.DataFrame(rows)\n    df[\"total\"] = df[\"price\"] * df[\"qty\"]\n    return df.groupby(\"category\", as_index=False)[\"total\"].sum().sort_values(\"total\", ascending=False)\n",
@@ -3420,7 +3421,7 @@ Any Dataset works as input. Some from the same maker whose rows are often filter
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID. More data tools from the same maker: Daemon Data on Apify.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3456,7 +3457,7 @@ languageProbabilitynumber0.998
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "urls": [
@@ -3524,7 +3525,7 @@ Turn on onlyNew and use one stateName per feed. Later runs with the same name sk
 Is my data sent to a third party?
 No. The audio is downloaded into the run, transcribed there and deleted when the video is done. The transcript is stored in your run's dataset.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3571,7 +3572,7 @@ publishedDatestring"2026-11-05"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "publishedWithin": "2d",
@@ -3624,7 +3625,7 @@ Etimad portal (tenders.etimad.sa)Official tender search and tender pagesOne sear
 Etimad Contracts Plus / paid tender alertsOfficial and commercial alert servicesPer-query or subscription pricing
 Tender aggregator subscriptionsMulti-country tender databases with supportSubscriptions; the Etimad listings themselves are public
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3671,7 +3672,7 @@ skillsarray["accounts payable", "accounts receivable", "accountants"]
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "searchTerms": [
@@ -3743,7 +3744,111 @@ Shine.com websiteSearch and alerts for a logged-in userNo bulk export or API
 Other Shine Actors on Apify StoreSame boardCompare description and salary-range coverage, only-new mode and price per 1,000
 Build your own scraperFull controlYou parse the app's page data, follow job pages and maintain de-duplication
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
+
+
+---
+
+# SpyFu Scraper – Domain SEO & PPC Stats, Ad Budget, History data API | Daemon Data
+
+Source: https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/
+
+SpyFu Scraper – Domain SEO & PPC Stats, Ad Budget, History data API
+
+SpyFu Scraper is a pay-per-record Apify Actor by Daemon Data that returns SpyFu data for a list of domains: organic keywords, clicks and value, Google Ads keywords, paid clicks and estimated monthly ad budget, domain strength, top competitors, countries, monthly history back to 2006. Bulk, no login or API key. From $3 per 1,000 domains; domains without data are free. as JSON, CSV or Excel. It costs $0.003 per domain overview with the default options ($3.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
+
+Daemon Data SpyFu Scraper on Apify   Listing as plain text
+
+Why teams use it
+Qualify a lead list by ad spend: runsGoogleAds and monthlyAdBudgetUsd tell you which companies on a list buy Google Ads and roughly how much, in one flat row per domain.
+Competitor and client audits for agencies: organic keywords, clicks, value and strength for every client and competitor in one run, the same figures every month.
+Who competes with whom: up to five organic and five paid competitors of each domain, with the number of shared keywords.
+Growth and decline: the full report carries the monthly history and the same month a year earlier (adBudgetUsdYearAgo, organicClicksYearAgo), so "is their ad spend growing" is one comparison.
+Enrich a CRM or a dataset that has domains: join by domain.
+Give an AI agent the numbers for "how big is this site's search traffic" instead of a guess.
+
+Output fields
+The most useful top-level fields with values from a real record; the full list is query, domain, countryCode, hasData, dataMonth, domainStrength, organicKeywords, monthlyOrganicClicks, monthlyOrganicValueUsd, averageOrganicRank, paidKeywords, monthlyPaidClicks, monthlyAdBudgetUsd, averageAdRank, runsGoogleAds, organicCompetitors, paidCompetitors, topOrganicCompetitor, topPaidCompetitor, primaryCountry, countries, spyfuUrl, history, firstMonth, monthsOfData, adBudgetUsdYearAgo, organicClicksYearAgo, organicClicksChange, topOrganicKeywords, topPaidKeywords, missingSections, chargedAs, sameAs, note, checkedAt. Per-field notes and the OpenAPI definition are on the Apify API page.
+FieldTypeExample
+querystring"hubspot.com"
+domainstring"hubspot.com"
+countryCodestring"US"
+hasDatabooleantrue
+dataMonthstring"2026-11"
+domainStrengthnumber71
+organicKeywordsnumber669200
+monthlyOrganicClicksnumber909700
+monthlyOrganicValueUsdnumber12790000
+averageOrganicRanknumber39.0
+paidKeywordsnumber68260
+monthlyPaidClicksnumber463700
+monthlyAdBudgetUsdnumber1784000
+averageAdRanknumber2.4
+runsGoogleAdsbooleantrue
+
+Input and how to call it
+
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
+
+{
+  "domains": [
+    "shopify.com",
+    "hubspot.com",
+    "apify.com"
+  ],
+  "mode": "overview",
+  "countryCode": "US"
+}
+
+One HTTP call starts a run, waits for it and returns the records (token from console.apify.com):
+
+curl -X POST "https://api.apify.com/v2/acts/data_daemon~spyfu-seo-ppc-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"domains": ["shopify.com", "hubspot.com", "apify.com"], "mode": "overview", "countryCode": "US"}'
+
+Python: ApifyClient(token).actor("data_daemon/spyfu-seo-ppc-scraper").call(run_input=...). Python, Node.js and n8n calling instructions.
+AI assistant (MCP): add the remote server https://mcp.apify.com/?tools=data_daemon/spyfu-seo-ppc-scraper with header Authorization: Bearer YOUR_APIFY_TOKEN in Claude, ChatGPT, Cursor or VS Code and ask for the data in plain words.
+
+All input fields
+FieldTypeMeaning
+domainsarrayOne domain per line, up to 10,000 per run, for example shopify.com. Full URLs are accepted and cut down to the domain (https://www.shopify.com/pricing becomes shopify.com). SpyFu reports a subdomain under its main domain. Duplicates are looked up once. A domain SpyFu has no figures for comes back with hasData false and is not charged. Leave the list empty to run three sample domains.
+modestringOverview is one flat row per domain for scoring a list: organic keywords, clicks and value, paid keywords, paid clicks and estimated monthly Google Ads budget, domain strength, up to five organic and five paid competitors, countries. Full report adds the monthly history of those figures (see History months), the same month a year earlier, and up to five organic and five paid keywords, which is what SpyFu shows without a login.
+countryCodestringThe Google market the figures are for. SpyFu reports 32 markets and writes UK for the United Kingdom. The countries field of each row shows where else the domain ranks.
+historyMonthsintegerHow many months of history a full report carries, newest last. 24 is two years; 0 returns everything SpyFu has, back to 2006 for old domains (about 230 months). The price is the same.
+
+Price
+$0.003 per domain overview ($3.00 per 1,000); $0.006 per domain report ($6.00 per 1,000); $0.001 per run. List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
+EventPricePer 1,000Charged when
+Domain overview$0.003$3.00One domain SpyFu has figures for, in overview mode: latest month, up to five organic and five paid competitors, countries. Also the price of a full report whose history SpyFu did not answer. A part SpyFu does not answer is named in the row. Domains without figures are not charged.
+Domain report$0.006$6.00One domain SpyFu has figures for, in full mode: the overview plus the monthly history and up to five organic and five paid keywords. Charged when the history is delivered; another part SpyFu does not answer (competitors, countries, a keyword list) is named in the row. Domains without figures are not charged.
+Actor Start$0.001Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).
+Cost example: 50 domain overviews with default options cost $0.151, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 1,666 domain overviews before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
+
+Questions buyers ask
+Is there a SpyFu API?
+SpyFu sells an official API with its subscription plans. This Actor reads the figures SpyFu's own domain overview page shows to a visitor who is not logged in, and returns them as rows. It needs no SpyFu account.
+How accurate are the numbers?
+They are SpyFu's estimates, modelled from the search results it collects: not Google Ads billing data and not Search Console data. They are useful for comparing domains and for seeing direction over time; a single figure for a small site can be far off. The Actor does not change SpyFu's numbers except to round them: counts, clicks and dollar amounts to whole numbers, average positions to one decimal, cost per click to two.
+Why only five keywords and five competitors?
+That is what SpyFu shows without a login, and the Actor returns at most five per list. The totals (organicKeywords, paidKeywords) are complete. The keyword lists are requested with SpyFu's adult-keyword filter on, which removes most such keywords, not all.
+Why does a domain have no data?
+SpyFu covers domains that appear in Google's results for the keywords it tracks in that market. New sites and very small sites are not covered. Try another countryCode if the company is not US-based.
+What happens when a run is interrupted?
+Rows are saved and billed together, in the order of your list, in batches of up to 25 domains.
+Does it return people or contact details?
+No. Company-level search figures only.
+Related Actors
+
+Company Domain Finder: turn company names into domains first, then feed the domains here.
+
+Python Code Runner: filter or rank this Actor's rows with pandas or SQL without downloading them (for example every domain with a monthly ad budget above $10,000).
+
+ImportYeti Scraper: US import records and suppliers of a company.
+
+Something is wrong or missing
+Open an issue on the Issues tab with the run ID and the domain that went wrong. More data tools from the same maker: Daemon Data on Apify.
+
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3790,7 +3895,7 @@ scorecardarray[{"name": "Performance", "tag": "Low", "colour": "red", "descripti
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "mode": "index",
@@ -3852,7 +3957,7 @@ Exchange data feeds (NSE, BSE)Official, real timeLicence fees and bot protection
 Tickertape website and ProThe same pages for a personNo bulk export or API
 Python libraries that read exchange sitesFreeBreak when the exchange changes; fundamentals and shareholding history are thin
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3899,7 +4004,7 @@ caseNumberstring"CR-2026-007272"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "noticeTypes": [
@@ -3968,7 +4073,7 @@ The Gazette website and its paid data serviceOfficial notices; a subscription da
 Companies House APIOfficial company status, freeChanges appear weeks after the petition is advertised
 Other Gazette Actors on Apify StoreSame noticesCompare linked-data fields (company number, addresses) and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4016,7 +4121,7 @@ salaryMaxnumber40000
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "opportunityTypes": [
@@ -4095,7 +4200,7 @@ Unstop website and appBrowse and register as a student or professionalNo export;
 Other Unstop Actors on Apify StoreSame sourceCompare listing types covered (jobs, internships, hackathons, competitions), prize and eligibility fields and price per 1,000
 Build your own clientFull controlYou map filters, paging and the listing types yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4135,7 +4240,7 @@ querystring"python"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "queries": [
@@ -4205,7 +4310,7 @@ Public WTTJ company job pagesBrowse and apply to public vacanciesManual reading;
 Other WTTJ Actors on Apify StoreStructured data from the same sourceCompare coverage, description inclusion, only-new memory and price
 Build your own API clientControl over public search and detail requestsYou maintain source configuration, filters, pagination and persistent job IDs
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4241,7 +4346,7 @@ workArrangementstring"Work From Office"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "cities": [
@@ -4292,7 +4397,7 @@ WorkIndia website and appSearch and apply as a candidateNo export or API; one jo
 Apna or Shine APIs (same publisher)Other India boards with salariesDifferent coverage; WorkIndia is strongest for delivery, telecaller, office and field jobs
 Build your own scraperFull controlYou maintain sitemap paging, job-page parsing, expired-page handling and de-duplication
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4328,7 +4433,7 @@ citystring"São Paulo"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-03; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-04; this build does not run paid example searches.
 
 {
   "locations": [
@@ -4392,7 +4497,7 @@ Zap Imóveis and VivaReal websitesSearch and alerts for a personNo export; listi
 Other Zap or VivaReal Actors on Apify StoreSame portalsCompare price per 1,000, condo fee and IPTU fields, both portals in one run and only-new mode
 Build your own clientFull controlEach search returns at most about 1,000 listings; you split by price and zone and remove duplicates yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-03; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-04; the listing is the canonical description of the Actor.
 
 
 ---
