@@ -382,10 +382,6 @@ Cost example: 50 filing rows with default options cost $0.15, including any star
 What it is not for
 Credit ratings, shareholding or insider trading (the NSE Actor has them). The data belongs to its publisher; the Actor reads public pages and endpoints and leaves out personal contact details.
 
-Ready-made example pages
-Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
-BSE corporate announcements, latest 200 filings (JSON API): The 200 newest corporate announcements filed with BSE India, as JSON: scrip code, symbol, company, ISIN where BSE lists one, category and subcategory (results, board meeting, corporate action, insider trading), the headl {"reports": ["announcements"], "daysBack": 1, "maxItems": 200}
-
 Alternatives, honestly
 OptionWhat it gives youWhere it falls short for this job
 BSE website (corporate announcements pages)Official tables of announcements, actions, board meetings and dealsBrowser tables, 50 rows a page, the whole market one day at a time; no feed of only-new filings
@@ -1215,6 +1211,11 @@ EventPricePer 1,000Charged when
 Voice listed$0.0005$0.50One voice from the ElevenLabs Voice Library search (or your own voices) in the dataset, charged before the rows are saved. A preview link is included only when ElevenLabs provides one. The search uses no ElevenLabs credits.
 Actor Start$0.001Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).
 Cost example: 50 1,000 characters spokens with default options cost $0.101, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 2,500 1,000 characters spokens before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
+
+Ready-made example pages
+Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
+ElevenLabs Narrator Voices: Voice IDs and Previews as JSON: Searches the ElevenLabs Voice Library for "narrator": 20 voices with voice ID, name, gender, age, accent, language, use case and a preview link. Returned 20 rows on 7 Dec 2026, each with a playable preview: 10 English, 4 {"voiceSearch": "narrator", "maxVoices": 20}
+ElevenLabs Voice ID List: 20 Trending Voice Library Voices: Lists the 20 trending ElevenLabs Voice Library voices with voice ID, name, gender, age, accent, language, use case and a preview link. Returned 20 rows on 7 Dec 2026, each with a playable preview: 9 English, 5 Hindi, 2 I {"voiceSort": "trending", "maxVoices": 20}
 
 Questions buyers ask
 Why my own key?
@@ -2667,7 +2668,6 @@ Hybrid or on-site jobs; recruiter contact details. The data belongs to its publi
 Ready-made example pages
 Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
 Remote jobs with salary: newest 300 with a USD range (JSON): The newest remote jobs on Jobgether that show a salary range in US dollars: title, company, where the candidate may live, employment type, seniority, salary minimum and maximum, skills and the employer's apply link. Meas {"postedWithinDays": 1, "salaryCurrency": "USD", "maxResults": 300}
-Jobgether API: remote Python jobs, new in the last 7 days: Remote Python jobs that Jobgether added in the last 7 days, newest first: title, company, countries where the candidate may live, employment type, seniority, salary range when shown, skills and the employer's apply link. {"keywords": ["python"], "postedWithinDays": 7, "maxResults": 200}
 
 Alternatives, honestly
 OptionWhat it gives youWhere it falls short for this job
@@ -3266,7 +3266,6 @@ Ready-made example pages
 Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
 All open jobs on Oracle's career site: Every open requisition on Oracle's own Oracle Cloud HCM career site with full descriptions, locations, job function and posting dates. {"careerSiteUrls": ["https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/requisitions"], "includeDetails": true, "maxJobsPerSite": 3
 JPMorgan Chase jobs in India posted this week (Oracle HCM): New JPMorgan Chase requisitions located in India (Bengaluru, Mumbai, Hyderabad) posted in the last 7 days, pulled from JPMC's Oracle Cloud HCM career site with job family, business unit, full description and apply link. {"careerSiteUrls": ["https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions"], "location": "India", "postedWithinDays": 7, "inc
-JPMorgan Chase software engineer jobs this week (Oracle HCM): Software engineer requisitions posted in the last 7 days on JPMorgan Chase's Oracle Cloud HCM career site, worldwide, with location, job family, business unit, full description and apply link. {"careerSiteUrls": ["https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions"], "keyword": "software engineer", "postedWithinDay
 Weekly hiring tracker: JPMorgan, Kotak, DTCC (Oracle HCM): One run, three employers: the 50 newest requisitions from the last 7 days on each of the Oracle Cloud HCM career sites of JPMorgan Chase, Kotak Mahindra Bank and DTCC, in one dataset. Swap in any Oracle career-site URLs  {"careerSiteUrls": ["https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions", "https://hcbt.fa.em2.oraclecloud.com/hcmUI/Candid
 Jobs from several Oracle Recruiting Cloud career sites (API): One run reads two Oracle Recruiting Cloud (Oracle HCM) career sites, Oracle's own and Marriott's, and returns every job posted in the last 7 days as JSON with the full description. Add any *.oraclecloud.com/hcmUI/Candida {"careerSiteUrls": ["https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/requisitions", "https://ejwl.fa.us2.oraclecloud.com/hcmUI/C
 
@@ -3508,6 +3507,10 @@ Cost example: 50 code runs with default options cost $0.101, including any start
 What it is not for
 Jobs over 15 minutes, GPU work, code that needs the run's Apify token (withheld on purpose). The data belongs to its publisher; the Actor reads public pages and endpoints and leaves out personal contact details.
 
+Ready-made example pages
+Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
+DuckDB SQL on JSON Rows: GROUP BY Through One API Call: Runs one DuckDB SQL query over a JSON array and returns the result as dataset rows: 7 order lines grouped by category into 4 rows with item count and total (monitors 697.0, keyboards 224.9, adapters 119.88, cables 82.0). {"rows": [{"sku": "A-1", "category": "cables", "price": 12.5, "qty": 4}, {"sku": "B-2", "category": "cables", "price": 3.2, "qty": 10}, {"sku": "C-3", "category
+
 Questions buyers ask
 Can I run pandas in n8n Cloud?
 n8n Cloud's Code node does not allow importing pandas. Call this Actor from an HTTP Request node with the body above; pandas, numpy and DuckDB are available and the response holds the rows.
@@ -3705,6 +3708,7 @@ regionsarrayExecution region: Riyadh, Makkah, Madinah, Qassim, Eastern Province,
 documentFeestringPrice of the tender documents (booklet), a proxy for contract size. The portal answers this filter slowly (10-30 s per page).
 includeDetailsbooleanAlso read each tender's public detail page: purpose, contract duration, insurance and guarantee requirements, submission method, contractor classification, execution region and city, activities, expected award and work-start dates, and the published award results (bidders with offer amounts, awarded supplier and award value). Adds one tender-details event per tender (4 requests each, about 1-2 s per tender).
 maxItemsintegerMaximum tenders to save, newest first (0 = everything that matches). Each saved tender is one charged event; the default of 50 keeps a first try at about $0.15 ($0.50 with details).
+estimateOnlybooleanFree quote. Asks Etimad how many tenders this job matches (page 1 of each listing query the run would send, in the publication window the run would read) and prices them at your plan's price, then stops: 0 tenders are saved to the dataset and no tender or detail page is charged. In JSON the field name is case-sensitive, estimateOnly, and the value must be the boolean true: a misspelt name is ignored and the run is a normal, charged export. The figure is an upper bound ("at most") with several keywords or other multi-value filters (a tender found by two queries is counted twice), a date range, an agency name with many matches, a stage or filter (the portal lists unified-procurement tenders under every stage and keyword, and the run leaves out those that do not fit) and Only new or changed (the quote does not read the memory). With Include details the price is the tender plus its detail page, also an upper bound (tenders without a public detail page are not charged for one). When Etimad gives no total for a query the quote says so and gives no number. Costs are rounded up to the cent, and the quote gives the maximum cost per run to set (the cost plus a small margin). The quote is in the run's status message, in the ESTIMATE record of the run's key-value store and in the Daily feed and back-fill tab of Output, with the same input ready to run. Etimad publishes new tenders every day, so a run made later can return a different number. Turn it off to run the job.
 onlyNewbooleanFor scheduled runs: deliver (and charge) a tender only when it is new to this State name or when its status, submission deadline, enquiry deadline, opening date or name changed since the last delivery. Each row then carries changeType (new or updated). Memory lasts 400 days.
 stateNamestringName of the only-new memory. Use a different name for each independent feed.
 
@@ -5134,7 +5138,9 @@ Three steps, and only the third one costs more than a few cents:
 2. **Ask for a free quote for one calendar month.** Add `"estimateOnly": true` to the input. The run asks the DLD gateway for its row count, prices it at your plan's rate and stops: 0 rows are saved and nothing is charged. Sales: `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "transactionGroup": "sales", "maxItems": 0, "estimateOnly": true}` on [Dubai DLD Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input). Rents: `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "dateType": "registrationDate", "oneRowPerContract": true, "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input). The field name is case-sensitive; a misspelt `estimateOnly` is ignored and the run is a normal, charged export.
 3. **Export that month with a cap.** Run the same input without `estimateOnly` and set **Maximum cost per run** in the run options to the figure the quote names. The cap is a ceiling, not a price: you pay for the rows saved. Without a cap, Apify stops a run at what is left of your account's monthly usage limit (Billing > Usage limits).
 
-What the quote counts: the rows of your date range and filters at the gateway. With `oneRowPerContract` or `propertySubTypes` on the rent Actor the count is an upper bound ("at most"), because the gateway counts unit rows before contracts are merged and other sub-types are dropped. A run that stops at its cap has saved part of the month, not all of it: compare the saved rows with the quote before you treat a file as complete.
+What the quote counts: the rows of your date range and filters at the gateway. With `oneRowPerContract` or `propertySubTypes` on the rent Actor the count is an upper bound ("at most"), because the gateway counts unit rows before contracts are merged and other sub-types are dropped. A run that stops at its cap has saved part of the month, not all of it: check the run's status and its `OUTCOME` record, and compare the saved rows with the quote, before you treat a file as complete.
+
+For a whole year of transactions, the [2026 archive script](https://dev.to/datadaemon/dubais-2026-property-transactions-leave-dlds-open-data-on-31-december-how-to-keep-a-full-copy-in-13gd) orders one run per month and records each run in a manifest. If a download is interrupted, the same command fetches the recorded run's dataset and does not start, or charge, a second one (run on 7 December 2026: killed while waiting, rerun, same run, 737 rows).
 
 **Registration date or lease start.** The rent Actor selects contracts by their Ejari registration date unless you choose another `dateType`, so a month's export is what was registered in that month. That is a different set from the leases that start in the month: of the 5,511 unit rows registered for Business Bay in October 2026, 1,496 have a lease start outside October (our count on the October export). Use `"dateType": "startDate"` or `"endDate"` when the lease period is what you report on.
 
