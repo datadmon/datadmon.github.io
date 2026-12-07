@@ -10,7 +10,7 @@ Captured **9 November 2026** (Dubai time, afternoon). Product page with the cost
 | `ejari-rent-contracts-sample-500.csv` / `.json` | 500 | the 500 newest registered **Ejari rent contracts** of 2 to 9 November 2026, one row per contract (multi-unit contracts merged) | `{"sort": "newestFirst", "maxItems": 500, "daysBack": 7, "oneRowPerContract": true}` | `hyCxAUYhR4wduBUDX` (build 0.1.6) |
 | `dld-projects-active.csv` / `.json` | 601 | **every active project** in the DLD register (approved and in progress) | `{"status": "active", "maxItems": 0}` | `sXF3x5xXjCJYMy1N6` (build 0.1.1) |
 
-The CSV files are UTF-8 with a header row; nested values, if any, are JSON strings. Each full register costs $0.002 per sales row (since 29 November 2026), $0.001 per rent row ($0.002 from 7 December 2026) and $0.005 per project record on Apify; see the product page for what a month, a year or a daily feed costs.
+The CSV files are UTF-8 with a header row; nested values, if any, are JSON strings. Each full register costs $0.002 per sales row (since 29 November 2026), $0.002 per rent row (since 7 December 2026) and $0.005 per project record on Apify; see the product page for what a month, a year or a daily feed costs.
 
 ## Field meanings
 

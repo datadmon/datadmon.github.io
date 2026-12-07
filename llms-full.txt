@@ -1,6 +1,6 @@
 # Daemon Data
 
-> Daemon Data publishes 42 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-06. Historical measurements retain their stated dates.
+> Daemon Data publishes 43 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-07. Historical measurements retain their stated dates.
 
 ## Data APIs
 
@@ -13,7 +13,8 @@
 - [Cutshort startup jobs](https://datadmon.github.io/actors/cutshort-jobs-scraper/): Cutshort (cutshort.io) India startup and tech jobs with salary range, experience, skills, remote policy, company profile and full description. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/cutshort-jobs-scraper (plain text: https://apify.com/data_daemon/cutshort-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/cutshort-jobs-scraper
 - [Dubai DLD transactions](https://datadmon.github.io/actors/dubai-property-transactions/): Dubai Land Department sales, mortgages and gifts with AED value and price/sqm. $2.00 per 1,000 transactions. Apify listing: https://apify.com/data_daemon/dubai-property-transactions (plain text: https://apify.com/data_daemon/dubai-property-transactions.md). MCP: https://mcp.apify.com/?tools=data_daemon/dubai-property-transactions
 - [Dubai real estate projects (DLD register)](https://datadmon.github.io/actors/dubai-real-estate-projects/): registered Dubai real estate projects from the official Dubai Land Department register: developer, status, project value, escrow account, % completed, units, area and dates, plus the DLD registered-developers list with licence dates. $5.00 per 1,000 project records. Apify listing: https://apify.com/data_daemon/dubai-real-estate-projects (plain text: https://apify.com/data_daemon/dubai-real-estate-projects.md). MCP: https://mcp.apify.com/?tools=data_daemon/dubai-real-estate-projects
-- [Dubai rent contracts (Ejari)](https://datadmon.github.io/actors/dubai-rent-contracts/): registered Dubai rent contracts (Ejari) from the official Dubai Land Department register: annual rent, contract value, size, rent per sqm, area, project, property type, new vs renewed and lease dates (signed leases, not asking rents). $1.00 per 1,000 rent contract rows. Apify listing: https://apify.com/data_daemon/dubai-rent-contracts (plain text: https://apify.com/data_daemon/dubai-rent-contracts.md). MCP: https://mcp.apify.com/?tools=data_daemon/dubai-rent-contracts
+- [Dubai rent contracts (Ejari)](https://datadmon.github.io/actors/dubai-rent-contracts/): registered Dubai rent contracts (Ejari) from the official Dubai Land Department register: annual rent, contract value, size, rent per sqm, area, project, property type, new vs renewed and lease dates (signed leases, not asking rents). $2.00 per 1,000 rent contract rows. Apify listing: https://apify.com/data_daemon/dubai-rent-contracts (plain text: https://apify.com/data_daemon/dubai-rent-contracts.md). MCP: https://mcp.apify.com/?tools=data_daemon/dubai-rent-contracts
+- [ElevenLabs Text to Speech – v3, v4, Multilingual v2 (BYOK)](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/): ElevenLabs text to speech on Apify: text, batches or dataset rows to MP3 with your own ElevenLabs API key (BYOK). v3, v4, Multilingual v2, Flash v2.5; a long text comes back as one MP3; any voice your account can use. Empty input lists 20 Voice Library voices. ElevenLabs bills its own credits.. $2.00 per 1,000 1,000 characters spokens. Apify listing: https://apify.com/data_daemon/elevenlabs-text-to-speech-api (plain text: https://apify.com/data_daemon/elevenlabs-text-to-speech-api.md). MCP: https://mcp.apify.com/?tools=data_daemon/elevenlabs-text-to-speech-api
 - [Foundit jobs](https://datadmon.github.io/actors/foundit-jobs-scraper/): foundit.in jobs by keyword, city, experience and freshness, full descriptions included. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/foundit-jobs-scraper (plain text: https://apify.com/data_daemon/foundit-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/foundit-jobs-scraper
 - [Get on Board jobs (LATAM)](https://datadmon.github.io/actors/getonbrd-jobs-scraper/): LATAM tech jobs with monthly USD salary, full descriptions, country eligibility and persistent only-new feeds. $0.80 per 1,000 job with full descriptions. Apify listing: https://apify.com/data_daemon/getonbrd-jobs-scraper (plain text: https://apify.com/data_daemon/getonbrd-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/getonbrd-jobs-scraper
 - [Gupy jobs (Brazil)](https://datadmon.github.io/actors/gupy-jobs-scraper/): Brazil jobs from the Gupy portal with full descriptions, city, state, workplace type and contract type. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/gupy-jobs-scraper (plain text: https://apify.com/data_daemon/gupy-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/gupy-jobs-scraper
@@ -22,7 +23,7 @@
 - [IIMJobs jobs](https://datadmon.github.io/actors/iimjobs-jobs-scraper/): India MBA, finance, consulting and management jobs with full descriptions. $5.00 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/iimjobs-jobs-scraper (plain text: https://apify.com/data_daemon/iimjobs-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/iimjobs-jobs-scraper
 - [ImportYeti US import records](https://datadmon.github.io/actors/importyeti-scraper/): US import records from ImportYeti: latest bills of lading per importer or supplier, or a company profile with top suppliers. $2.00 per 1,000 shipments. Apify listing: https://apify.com/data_daemon/importyeti-scraper (plain text: https://apify.com/data_daemon/importyeti-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/importyeti-scraper
 - [India company data (MCA)](https://datadmon.github.io/actors/india-company-data/): Indian company records from the MCA register by CIN or name: status, incorporation date, capital, registered office, company email, compliance flags and the board of directors with DIN. $3.00 per 1,000 companys. Apify listing: https://apify.com/data_daemon/india-company-data (plain text: https://apify.com/data_daemon/india-company-data.md). MCP: https://mcp.apify.com/?tools=data_daemon/india-company-data
-- [India IPO GMP](https://datadmon.github.io/actors/india-ipo-tracker/): live IPO GMP, QIB/NII/retail subscription, calendar, listing data. $3.00 per 1,000 ipo report rows. Apify listing: https://apify.com/data_daemon/india-ipo-tracker (plain text: https://apify.com/data_daemon/india-ipo-tracker.md). MCP: https://mcp.apify.com/?tools=data_daemon/india-ipo-tracker
+- [India IPO GMP](https://datadmon.github.io/actors/india-ipo-tracker/): live IPO GMP, QIB/NII/retail subscription, calendar, listing data. $5.00 per 1,000 ipo report rows. Apify listing: https://apify.com/data_daemon/india-ipo-tracker (plain text: https://apify.com/data_daemon/india-ipo-tracker.md). MCP: https://mcp.apify.com/?tools=data_daemon/india-ipo-tracker
 - [India Jobs Feed (10 boards in one)](https://datadmon.github.io/actors/india-jobs-feed/): One search across Naukri, IIMJobs, Hirist, foundit, Instahyre, Shine, Cutshort, Apna, WorkIndia and Unstop. One schema: company, city, remote/onsite, experience, salary in LPA, skills, posting date. Cross-board duplicates folded. Only-new mode for daily feeds. No login.. No own fee; board Actor charges apply. Apify listing: https://apify.com/data_daemon/india-jobs-feed (plain text: https://apify.com/data_daemon/india-jobs-feed.md). MCP: https://mcp.apify.com/?tools=data_daemon/india-jobs-feed
 - [India Jobs MCP (10 boards for agents)](https://datadmon.github.io/actors/india-jobs-mcp/): MCP server for Claude, Cursor and other AI agents: search Naukri, IIMJobs, Hirist, foundit, Instahyre, Shine, Cutshort, Apna, WorkIndia and Unstop. Tools: search_jobs, search_all_boards, new_jobs_since, list_boards. Salary in LPA, experience, skills. Pay only each board's per-job price.. No own fee; board Actor charges apply. Apify listing: https://apify.com/data_daemon/india-jobs-mcp (plain text: https://apify.com/data_daemon/india-jobs-mcp.md). MCP: https://mcp.apify.com/?tools=data_daemon/india-jobs-mcp
 - [New Indian companies (MCA)](https://datadmon.github.io/actors/india-new-company-registrations/): newly incorporated Indian companies from the MCA register: CIN, type, RoC, state, NIC activity, capital, registered office. $3.00 per 1,000 companys. Apify listing: https://apify.com/data_daemon/india-new-company-registrations (plain text: https://apify.com/data_daemon/india-new-company-registrations.md). MCP: https://mcp.apify.com/?tools=data_daemon/india-new-company-registrations
@@ -31,8 +32,8 @@
 - [Luma events](https://datadmon.github.io/actors/luma-events-scraper/): lu.ma events by city, category, keyword or calendar: dates, venue, tickets, hosts. $1.50 per 1,000 events. Apify listing: https://apify.com/data_daemon/luma-events-scraper (plain text: https://apify.com/data_daemon/luma-events-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/luma-events-scraper
 - [Magicbricks listings (India)](https://datadmon.github.io/actors/magicbricks-property-scraper/): Magicbricks India property listings: price, price per sq ft, carpet area, BHK, furnishing, locality, project, coordinates. $1.00 per 1,000 listings. Apify listing: https://apify.com/data_daemon/magicbricks-property-scraper (plain text: https://apify.com/data_daemon/magicbricks-property-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/magicbricks-property-scraper
 - [Naukri.com jobs (India)](https://datadmon.github.io/actors/naukri-jobs-scraper/): Naukri.com jobs with salary in LPA, experience, skills, applicants, views, AmbitionBox rating and full description; whole-board daily export and only-new mode. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/naukri-jobs-scraper (plain text: https://apify.com/data_daemon/naukri-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/naukri-jobs-scraper
-- [NSE announcements and filings](https://datadmon.github.io/actors/nse-corporate-announcements/): NSE India corporate filings: announcements with category, summary and PDF link, corporate actions with ex-dates, board meetings, bulk and block deals, credit ratings, shareholding patterns and IPO offer documents. $3.00 per 1,000 filing rows. Apify listing: https://apify.com/data_daemon/nse-corporate-announcements (plain text: https://apify.com/data_daemon/nse-corporate-announcements.md). MCP: https://mcp.apify.com/?tools=data_daemon/nse-corporate-announcements
-- [OnlineJobs.ph remote VA jobs](https://datadmon.github.io/actors/onlinejobs-ph-scraper/): OnlineJobs.ph Philippine remote and virtual-assistant jobs with wage parsed to min/max/currency/period, hours per week, skills and full description. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/onlinejobs-ph-scraper (plain text: https://apify.com/data_daemon/onlinejobs-ph-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/onlinejobs-ph-scraper
+- [NSE announcements and filings](https://datadmon.github.io/actors/nse-corporate-announcements/): NSE India corporate filings: announcements with category, summary and PDF link, corporate actions with ex-dates, board meetings, bulk and block deals, credit ratings, shareholding patterns and IPO offer documents. $5.00 per 1,000 filing rows. Apify listing: https://apify.com/data_daemon/nse-corporate-announcements (plain text: https://apify.com/data_daemon/nse-corporate-announcements.md). MCP: https://mcp.apify.com/?tools=data_daemon/nse-corporate-announcements
+- [OnlineJobs.ph remote VA jobs](https://datadmon.github.io/actors/onlinejobs-ph-scraper/): OnlineJobs.ph Philippine remote and virtual-assistant jobs with wage parsed to min/max/currency/period, hours per week, skills and full description. $2.00 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/onlinejobs-ph-scraper (plain text: https://apify.com/data_daemon/onlinejobs-ph-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/onlinejobs-ph-scraper
 - [Oracle HCM career sites](https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/): every requisition on any Oracle Recruiting Cloud career site. $5.00 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/oracle-hcm-jobs-scraper (plain text: https://apify.com/data_daemon/oracle-hcm-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/oracle-hcm-jobs-scraper
 - [Podcast Transcript API – Audio Transcription, Speech to Text](https://datadmon.github.io/actors/podcast-transcript-api/): Podcast transcripts from a show name, an Apple Podcasts or Spotify link, an RSS feed or any audio/video file link: full text, timestamps, SRT and episode details as JSON. Whisper runs inside the Actor, no API key. $0.0025 per audio minute; failed links and silent files are free.. $2.50 per 1,000 audio minute (fast model)s. Apify listing: https://apify.com/data_daemon/podcast-transcript-api (plain text: https://apify.com/data_daemon/podcast-transcript-api.md). MCP: https://mcp.apify.com/?tools=data_daemon/podcast-transcript-api
 - [Python Code Runner – pandas, DuckDB & SQL on Apify Datasets](https://datadmon.github.io/actors/python-code-runner/): Run your own Python or DuckDB SQL on rows from an Apify Dataset or a JSON array in one API call. pandas, DuckDB, pyarrow and openpyxl preinstalled, extra pip packages on request. Rows back in the Dataset; errors come back as data. About $3 per 1,000 runs.. $2.00 per 1,000 code runs. Apify listing: https://apify.com/data_daemon/python-code-runner (plain text: https://apify.com/data_daemon/python-code-runner.md). MCP: https://mcp.apify.com/?tools=data_daemon/python-code-runner
@@ -49,7 +50,7 @@
 
 ## Product lines
 
-- [Dubai Property Data API](https://datadmon.github.io/dubai-property-data/): Registered Dubai property sales (DLD), Ejari rent contracts and the DLD project register as JSON or CSV, billed per row from $0.001. Free 500-row sample files, monthly backfills, daily feeds, no seat licence. Free sample files: https://datadmon.github.io/data/dubai/README.md
+- [Dubai Property Data API](https://datadmon.github.io/dubai-property-data/): Registered Dubai property sales (DLD), Ejari rent contracts and the DLD project register as JSON or CSV, billed per row from $0.002. Free 500-row sample files, monthly backfills, daily feeds, no seat licence. Free sample files: https://datadmon.github.io/data/dubai/README.md
 
 ## Free research tools
 
@@ -60,7 +61,7 @@
 - [Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them](https://datadmon.github.io/guides/dubai-land-department-transactions-json/): What the Dubai Land Department transaction register contains (sales, off-plan, mortgages, gifts), how many transactions it records a week in October 2026, what the free portals give you, and how to get the register as JSON or CSV for $2 per 1,000 transactions.
 - [How to export every IIMJobs and Hirist job as a daily feed](https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/): A full-board export of IIMJobs.com (management, finance, consulting) and Hirist.tech (tech) jobs for job aggregators and hiring trackers: every listing in a date window, only-new mode for daily runs, full descriptions and stable job IDs.
 - [How to get new IIMJobs postings in Google Sheets every morning](https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/): A daily feed of new IIMJobs.com jobs (MBA, finance, consulting, product) in Google Sheets and Slack, without duplicates: the only-new mode of the IIMJobs Jobs Scraper on Apify plus a ready n8n workflow.
-- [India IPO GMP and subscription data as JSON: what the numbers mean and how to get them](https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/): Grey market premium, QIB/NII/retail subscription, the IPO calendar and listing performance for Indian mainboard and SME IPOs: what each figure means, how often it changes, and how to pull all of it as JSON for $3 per 1,000 rows.
+- [India IPO GMP and subscription data as JSON: what the numbers mean and how to get them](https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/): Grey market premium, QIB/NII/retail subscription, the IPO calendar and listing performance for Indian mainboard and SME IPOs: what each figure means, how often it changes, and how to pull all of it as JSON for $5 per 1,000 rows.
 - [India job board data compared: IIMJobs, Hirist, Foundit and Instahyre as APIs](https://datadmon.github.io/guides/india-job-boards-data-compared/): Which Indian job board to pull data from for recruiters, aggregators and hiring-signal research: coverage, fields (salary, applicants, company profile), freshness and price per 1,000 jobs, measured in October 2026.
 - [Oracle Recruiting Cloud career sites: how to export every job of an employer as JSON](https://datadmon.github.io/guides/oracle-recruiting-cloud-career-sites-export/): How to recognise an Oracle Recruiting Cloud (Oracle HCM) career site, how many jobs large employers list on them (Kotak 16,521, Marriott 13,286, JPMorgan 7,262 in October 2026), and how to export all of them, or only the new ones each day, as JSON for $5 per 1,000.
 - [UK winding-up petitions and insolvency notices as a daily JSON feed from The Gazette](https://datadmon.github.io/guides/uk-winding-up-petitions-daily-feed/): How many winding-up petitions and administrations The Gazette publishes each week (October 2026), which notice-type codes to use, what the linked-data record adds (company number, registered office), and how to run a daily feed for about $3 a month.
@@ -116,7 +117,7 @@ plotAreaSqmnumber49853.68
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "daysBack": 7,
@@ -172,7 +173,7 @@ ADREC market-data page (DARI)The official table with filters and an Excel export
 Property portalsAsking prices and listingsNot registered prices; no off-plan primary sales by project
 Paid market reports and data platformsAnalysis, indices and cleaned dataSubscriptions or quarterly PDFs, not row-level sales you can query
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -220,7 +221,7 @@ locationTextstring"Bengaluru/Bangalore"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "cities": [
@@ -291,7 +292,7 @@ Apna website and appSearch and apply as a candidateNo export or API; one job at 
 Other Apna Actors on Apify StoreSame boardCompare full-board coverage, salary and locality fields, only-new mode and price per 1,000
 Build your own scraperFull controlYou handle the 500-result keyword cap, deep-page repeats, city ids and de-duplication
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -337,7 +338,7 @@ attachmentSizestring"3.36 MB"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "reports": [
@@ -391,7 +392,7 @@ BSE website (corporate announcements pages)Official tables of announcements, act
 BSE licensed data productsOfficial licensed market-data productsCommercial licence and contract
 Broker and market-data APIsPrices, holdings and some corporate actionsFiling text, PDF links and bulk deals are usually missing
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -427,7 +428,7 @@ teamstring"Backend"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "careerSiteUrls": [
@@ -486,7 +487,7 @@ Saved inputs you can run with one click on Apify (Examples tab); each has its ow
 Workday jobs: software engineer jobs posted in the last 7 days: Software engineer jobs posted in the last 7 days on company career sites that run on Workday (myworkdayjobs.com), searched across the built-in list of Workday employers, with location, posting date, apply URL and full de {"platforms": ["workday"], "keywords": ["software engineer"], "postedWithinDays": 7, "maxJobs": 50, "includeDescription": true}
 Greenhouse, Lever and Ashby jobs: data engineer, last 7 days: Data engineer jobs posted in the last 7 days across thousands of company job boards on Greenhouse, Lever and Ashby, in one schema: company, title, locations, workplace type, salary range where the employer publishes it,  {"platforms": ["greenhouse", "lever", "ashby"], "keywords": ["data engineer"], "postedWithinDays": 7, "maxJobs": 100, "includeDescription": true}
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -525,7 +526,7 @@ conditionstring"new"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "merchantFeedUrls": [
@@ -597,7 +598,7 @@ OpenAI Shopify connectionSyncs a Shopify catalogue to ChatGPTShopify stores only
 Feed management platformsHosted multi-channel product feed toolsMonthly subscription; set-up per channel
 Writing the file by handFine for a handful of productsNo checks; variants, price format and GTINs are easy to get wrong
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -641,7 +642,7 @@ facebookUrlstring"https://www.facebook.com/emaar"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "companyNames": [
@@ -708,7 +709,7 @@ No. It returns company-level data only.
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID and the name that went wrong. More data tools from the same maker: Daemon Data on Apify.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -744,7 +745,7 @@ experienceTextstring"4 - 8 years"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "categories": [
@@ -803,7 +804,7 @@ Cutshort websiteSearch and apply as a candidate; recruiter plans for employersNo
 Instahyre or Hirist APIs (same publisher)Other India tech boardsDifferent coverage; Cutshort is strongest for funded startups and shows salary ranges on most jobs
 Other Cutshort Actors on Apify StoreSame boardCompare price per 1,000, company-profile fields, salary range and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -854,7 +855,7 @@ parkingstring"B2-7328,B2-7328T"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "transactionGroup": "sales",
@@ -914,7 +915,7 @@ Dubai Pulse open-data portalOfficial downloads by handManual extracts, cleaning 
 DXB Interact dashboardOfficial charts and lookupsNot a data feed
 Paid DLD data productsCleaned data with supportSubscriptions; the register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -963,7 +964,7 @@ inspectionDatestring"2026-09-24"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "status": "active",
@@ -1017,7 +1018,7 @@ DLD open-data projects pageOfficial search by date type, status and areaFour par
 Property portals' project pagesMarketing content, renders, launch pricesOnly advertised projects; no escrow account, declared value or regulator status
 Paid off-plan data platformsCleaned project databases with supportSubscriptions; the DLD register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1028,7 +1029,7 @@ Source: https://datadmon.github.io/actors/dubai-rent-contracts/
 
 Dubai Ejari rent contracts (DLD) as JSON API
 
-Dubai Rent Contracts API is a pay-per-record Apify Actor by Daemon Data that returns registered Dubai rent contracts (Ejari) from the official Dubai Land Department register: annual rent, contract value, size, rent per sqm, area, project, property type, new vs renewed and lease dates (signed leases, not asking rents) as JSON, CSV or Excel. It costs $0.001 per rent contract row with the default options ($1.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
+Dubai Rent Contracts API is a pay-per-record Apify Actor by Daemon Data that returns registered Dubai rent contracts (Ejari) from the official Dubai Land Department register: annual rent, contract value, size, rent per sqm, area, project, property type, new vs renewed and lease dates (signed leases, not asking rents) as JSON, CSV or Excel. It costs $0.002 per rent contract row with the default options ($2.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
 
 Daemon Data Dubai Rent Contracts API on Apify   Listing as plain text
 
@@ -1065,7 +1066,7 @@ propertyTypestring"Unit"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "daysBack": 7,
@@ -1102,17 +1103,16 @@ propertySubTypesarrayKeep only these sub-types, e.g. Flat, Villa, Office, Shop, 
 oneRowPerContractbooleanDLD lists a contract that covers several units (a building, a labour camp) as one row per unit, and every row repeats the whole contract's amount. On: such contracts are merged into one row with unitsInContract, the total sizeSqm and the sub-types, so rent totals are not inflated and you pay per contract (Nov 1-6 2026: 24,631 rows = 19,436 contracts). Off (default): one row per unit, as DLD publishes it.
 sortstringOrder by registration time. With Max items set, newestFirst returns the latest contracts.
 includeArabicbooleanAdd an arabic object with the Arabic area, project, property type and landmark names.
-maxItemsintegerMaximum rows to save (0 = everything in range). Each saved row is one charged event; the default of 200 keeps a first try cheap.
+maxItemsintegerMaximum rows to save (0 = everything in range). Each saved row is one charged event; 200 is used when the field is left out, which keeps a first try cheap. For a large pull set Maximum cost per run in the run options: without it, Apify stops a run at what is left of your account's monthly usage limit (Billing > Usage limits), and the run then holds fewer rows than the range. Free quote only below counts the rows and their cost first, for free.
+estimateOnlybooleanFree quote. Counts the rows of this job at the DLD gateway and their cost at your plan's price, then stops: 0 rows are saved to the dataset and $0 is charged. In JSON the field name is case-sensitive, estimateOnly, and the value must be the boolean true: a misspelt name is ignored and the run is a normal, charged export. With One row per contract or Property sub-types set, the figure is an upper bound ("at most"): the gateway counts unit rows before contracts are merged and before other sub-types are dropped, so the run saves and charges at most that many. Costs are rounded up to the cent, and the quote gives the maximum cost per run to set (the cost plus a small margin). Registration dates before 1 January of the current year are not available and are left out. A range of more than 31 days is counted one calendar month at a time, with a ready input per month, because the gateway does not answer year-wide ranges. The quote is in the run's status message, in the ESTIMATE record of the run's key-value store and in the Daily feed and back-fill tab of Output, with the same input ready to run. The counts are the gateway's at that moment, so a run made later can return a different number of rows. Turn it off to run the job.
 onlyNewbooleanFor scheduled runs: skip (and do not charge) rows that an earlier only-new run with the same State name and filters already delivered. Memory lasts 120 days.
 stateNamestringName of the only-new memory. Use a different name for each independent feed.
 
 Price
-$0.001 per rent contract row ($1.00 per 1,000). List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
+$0.002 per rent contract row ($2.00 per 1,000). List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
 EventPricePer 1,000Charged when
-Rent contract row$0.001$1.00One registered Dubai rent contract row (or one merged contract with One row per contract) saved to the dataset. Rows left out by filters or already delivered in only-new mode are never charged.
-Cost example: 200 rent contract rows with default options cost $0.2, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 5,000 rent contract rows before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
-
-Scheduled change from 2026-12-07: rent contract row $0.002 ($2.00 per 1,000).
+Rent contract row$0.002$2.00One registered Dubai rent contract row (or one merged contract with One row per contract) saved to the dataset. Rows left out by filters or already delivered in only-new mode are never charged.
+Cost example: 200 rent contract rows with default options cost $0.4, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 2,500 rent contract rows before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
 
 What it is not for
 Tenant or landlord names; asking rents. The data belongs to its publisher; the Actor reads public pages and endpoints and leaves out personal contact details.
@@ -1128,7 +1128,111 @@ DLD open-data rents pageOfficial search and CSV download by handManual extracts;
 DXB Interact / rental indexOfficial charts and the RERA rental indexAverages, not contract-level rows; not a data feed
 Paid property data platformsCleaned market data with supportSubscriptions; the Ejari register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
+
+
+---
+
+# ElevenLabs Text to Speech – v3, v4, Multilingual v2 (BYOK) data API | Daemon Data
+
+Source: https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/
+
+ElevenLabs Text to Speech – v3, v4, Multilingual v2 (BYOK) data API
+
+ElevenLabs Text to Speech is a pay-per-record Apify Actor by Daemon Data that returns ElevenLabs text to speech on Apify: text, batches or dataset rows to MP3 with your own ElevenLabs API key (BYOK). v3, v4, Multilingual v2, Flash v2.5; a long text comes back as one MP3; any voice your account can use. Empty input lists 20 Voice Library voices. ElevenLabs bills its own credits. as JSON, CSV or Excel. It costs $0.002 per 1,000 characters spoken with the default options ($2.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
+
+Daemon Data ElevenLabs Text to Speech on Apify   Listing as plain text
+
+Output fields
+The most useful top-level fields with values from a real record; the full list is type, index, status, audioUrl, audioKey, fileSizeBytes, durationSeconds, characters, billedCharacters, submittedCharacters, textHash, pieces, voiceId, modelId, outputFormat, languageCode, keyMode, text, textTruncated, source, sourceRef, error, createdAt, name, category, gender, age, accent, language, locale, useCase, descriptive, description, previewUrl, languages, clonedByCount, usageCharacters1y, freeUsersAllowed, featured, voiceSource, libraryUrl. Per-field notes and the OpenAPI definition are on the Apify API page.
+FieldTypeExample
+typestring"audio"
+indexnumber1
+statusstring"ok"
+audioUrlstring"https://api.apify.com/v2/key-value-stores/<store-id>/records/audio...
+audioKeystring"audio-0001.mp3"
+fileSizeBytesnumber131284
+durationSecondsnumber8.2
+charactersnumber117
+billedCharactersnumber117
+submittedCharactersnumber117
+piecesnumber1
+voiceIdstring"JBFqnCBsd6RMkjVDRZzb"
+modelIdstring"eleven_multilingual_v2"
+outputFormatstring"mp3_44100_128"
+keyModestring"own"
+
+Input and how to call it
+
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
+
+{}
+
+One HTTP call starts a run, waits for it and returns the records (token from console.apify.com):
+
+curl -X POST "https://api.apify.com/v2/acts/data_daemon~elevenlabs-text-to-speech-api/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{}'
+
+Python: ApifyClient(token).actor("data_daemon/elevenlabs-text-to-speech-api").call(run_input=...). Python, Node.js and n8n calling instructions.
+AI assistant (MCP): add the remote server https://mcp.apify.com/?tools=data_daemon/elevenlabs-text-to-speech-api with header Authorization: Bearer YOUR_APIFY_TOKEN in Claude, ChatGPT, Cursor or VS Code and ask for the data in plain words.
+
+All input fields
+FieldTypeMeaning
+textstringText to read aloud. The default limit is 50,000 characters per text. Eligible runs can raise it to 100,000 in Limits. A completed text comes back as one MP3.
+textsarrayExtra texts, one MP3 each, with the same voice and settings. In the API each entry can also be an object {"text": "...", "fileName": "intro"} to name its file.
+elevenLabsApiKeystringRequired for speech. Create a key with Text to Speech permission under ElevenLabs → Developers → API Keys. Add Voices read permission to list your account's voices. Apify encrypts this field. ElevenLabs bills speech to your account.
+voiceIdstringA voice ID your ElevenLabs account and model can use. The default is George (JBFqnCBsd6RMkjVDRZzb). To find public voice IDs, run the Voice Library search.
+modelIdstringElevenLabs model used for speech. The Apify character fee is the same across models. ElevenLabs applies its own model and voice rates.
+outputFormatstringMP3 sample rate and bitrate. 192 kbps needs a higher ElevenLabs plan.
+languageCodestringOptional ISO 639-1 language code for models that support it. The default Multilingual v2 model infers language from the text.
+stabilitynumber0 to 1. Lower is more expressive, higher is steadier. Empty: the voice's own setting.
+similarityBoostnumber0 to 1. How closely the speech follows the original voice. Empty: the voice's own setting.
+stylenumber0 to 1. Exaggerates the voice's style (Multilingual v2). Empty: the voice's own setting.
+speednumber0.7 to 1.2; 1 is normal.
+useSpeakerBoostbooleanMakes the voice closer to the original speaker. Empty: the voice's own setting.
+datasetIdstringApify dataset ID with text fields. Select a dataset this run can read. In an Actor integration, use {{resource.defaultDatasetId}}. A completed text produces one MP3.
+textFieldstringThe dataset field that holds each text. Empty: the first of text, content, transcript, markdown, body, description, caption, summary, article, message. A dotted path such as data.text works too.
+maxTextsintegerMaximum texts selected from direct input and the source dataset combined. On Apify Free, the Actor selects at most 20 texts and budgets up to 20,000 submitted speech characters.
+maxCharactersPerTextintegerMaximum normalized text characters per MP3. Lower bitrates and more memory can help long texts fit. The Actor also checks the final audio size. A skipped text incurs no Apify character fee.
+maxTotalCharactersintegerMaximum normalized speech-text characters the Actor may submit, counting every attempt. ElevenLabs credit use depends on the voice, model and provider accounting. Set a credit quota on your ElevenLabs key to limit provider spend.
+charactersPerRequestintegerMaximum characters in each request. Defaults to 9,000, or 4,500 for Eleven v3. Text is split at natural boundaries when possible and at the request limit otherwise.
+voiceSearchstringWords to search the ElevenLabs Voice Library for (name, style, description), such as narrator, British, calm or podcast. A run without text lists voices even when this is empty.
+voiceLanguagestringLanguage code such as en, es, de, hi or ja.
+voiceGenderstringGender label of the voice.
+voiceAgestringAge label of the voice.
+voiceAccentstringAccent label such as american, british, australian or indian.
+voiceCategorystringVoice Library category assigned by ElevenLabs.
+voiceUseCasestringWhat the voice was made for.
+voiceSortstringOrder of public Voice Library results. Applies when the run searches the library.
+includeMyVoicesbooleanRequires a key with Voices read permission. Show available voices from your account before public Voice Library results.
+maxVoicesintegerVoice results listed in one run ($0.0005 each).
+
+Price
+$0.002 per 1,000 characters spoken ($2.00 per 1,000); $0.0005 per voice listed ($0.50 per 1,000); $0.001 per run. List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
+EventPricePer 1,000Charged when
+1,000 characters spoken$0.002$2.00Charged per 1,000 characters spoken with your own ElevenLabs key, before the MP3 is saved; the run's total is rounded up once. A failed or skipped text is not charged, unless its charge was already confirmed when the run was interrupted or its storage failed, or could not be confirmed: that text is not delivered and may have been charged. ElevenLabs bills its credits to your account separately.
+Voice listed$0.0005$0.50One voice from the ElevenLabs Voice Library search (or your own voices) in the dataset, charged before the rows are saved. A preview link is included only when ElevenLabs provides one. The search uses no ElevenLabs credits.
+Actor Start$0.001Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).
+Cost example: 50 1,000 characters spokens with default options cost $0.101, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 2,500 1,000 characters spokens before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
+
+Questions buyers ask
+Why my own key?
+Your own key means the voices of your account, your plan's terms and rate limits, and the audio is made on your account. You pay ElevenLabs directly for speech and this Actor only for the run.
+What if the key or quota fails?
+If ElevenLabs rejects your key, quota, voice, model or format, the Actor reports the reason and stops speech generation when the remaining texts would get the same error. Completed results remain available. Apify character fees apply to completed texts. The start fee and any separately listed voices still apply. Repeated rate limits or an ElevenLabs outage also stop the run instead of waiting it out.
+Is maxTotalCharacters an ElevenLabs credit limit?
+No. It is the maximum normalized speech-text characters the Actor may submit, counting every attempt. ElevenLabs credit use depends on the voice, model and provider accounting. Set a credit quota on your ElevenLabs key to limit provider spend.
+Can I use it from code or an AI agent?
+Yes. Call it through the Apify API, the Python or JavaScript client, or the Apify MCP server. An agent can search voices first (no key), then speak with the chosen voiceId.
+How long are the files kept?
+They live in the run's key-value store under your Apify data retention. Copy them elsewhere if you need them longer.
+Is this an official ElevenLabs product?
+No. It is an independent Actor by Daemon Data that calls the public ElevenLabs API with your key.
+Something is wrong or missing
+Open an issue on the Issues tab with the run ID.
+
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1176,7 +1280,7 @@ salaryMaxLpanullnull
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1261,7 +1365,7 @@ foundit.in websiteSearch for a visitorNo export; syndicated apply links are one 
 Naukri, LinkedIn or Indeed ActorsLarger boardsDifferent coverage; this API reads foundit only
 Other foundit Actors on Apify StoreSame boardCompare salary-band handling, apply-URL resolution and price per 1,000
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1305,7 +1409,7 @@ descriptionHtmlstring"<h2>Requirements</h2><p>Python experience</p>"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "categories": [
@@ -1374,7 +1478,7 @@ OptionWhat it gives youWhere it falls short for this job
 Get on Board public APIPublic category job data and company expansionYou maintain pagination, local filters, exports and persistent delivered-ID memory
 Other Get on Board ActorsStructured jobs from the same sourceCompare description inclusion, country eligibility, only-new memory and total price
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1422,7 +1526,7 @@ acceptsPwdbooleantrue
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "searchTerms": [
@@ -1502,7 +1606,7 @@ Gupy job portal (portal.gupy.io)Search and apply as a candidateNo export; one jo
 Other Gupy Actors on Apify StoreSame sourceCompare description coverage, only-new memory and price per 1,000
 Build your own scraperFull controlThe portal's build ID changes; you maintain pagination, de-duplication and scheduling
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1513,9 +1617,9 @@ Source: https://datadmon.github.io/actors/hirist-jobs-scraper/
 
 Hirist tech job listings as JSON API
 
-Hirist.tech Jobs Scraper is a pay-per-record Apify Actor by Daemon Data that returns India IT and tech jobs with full descriptions, skills, salary when disclosed as JSON, CSV or Excel. It costs $0.005 per job with the default options ($5.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
+Hirist Jobs Scraper (Hirist.tech) is a pay-per-record Apify Actor by Daemon Data that returns India IT and tech jobs with full descriptions, skills, salary when disclosed as JSON, CSV or Excel. It costs $0.005 per job with the default options ($5.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
 
-Daemon Data Hirist.tech Jobs Scraper on Apify   Listing as plain text
+Daemon Data Hirist Jobs Scraper (Hirist.tech) on Apify   Listing as plain text
 
 Checked on 18 Oct 2026
 data engineer matched 3,420 open Hirist jobs (239 posted in the last 7 days), python developer 1,884 and java 730. Most rows carry an AmbitionBox company profile, and the median python developer job had about 240 applicants.
@@ -1550,7 +1654,7 @@ mandatorySkillsarray["Python", "Data Structure", "Algorithm", "System Design", "
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1636,7 +1740,7 @@ Hirist.tech websiteSearch and alerts for a logged-in userNo bulk export or API
 Other Hirist Actors on Apify StoreSame boardCompare full-description coverage, AmbitionBox fields, only-new mode, price
 Build your own scraperFull controlMaintenance of endpoints, pagination and de-duplication is on you
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1683,7 +1787,7 @@ fileSizeKbnumber207
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "reports": [
@@ -1737,7 +1841,7 @@ HKEXnews and the disclosure-of-interests searchThe official pages: title search,
 Market-data terminals and vendor feedsFilings next to prices, news and analyticsAnnual contracts; far more than a filings feed needs
 Stock-information websitesAnnouncement lists and top CCASS holders per stockPages for reading, not an API; no whole-market feed and no change history you control
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1751,6 +1855,9 @@ IIMJobs job listings as JSON API
 IIMJobs Jobs Scraper is a pay-per-record Apify Actor by Daemon Data that returns India MBA, finance, consulting and management jobs with full descriptions as JSON, CSV or Excel. It costs $0.005 per job with the default options ($5.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
 
 Daemon Data IIMJobs Jobs Scraper on Apify   Listing as plain text
+
+Checked on 18 Oct 2026
+product manager matched 4,097 open IIMJobs listings and investment banking matched 652. On the first page of product manager, the median job already had about 170 applicants.
 
 Who uses it, for what
 You areWhat you get
@@ -1782,7 +1889,7 @@ mandatorySkillsarray["IT Product Management"]
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1869,7 +1976,7 @@ IIMJobs website and recruiter dashboardSearch and email alerts for a logged-in u
 Other IIMJobs Actors on Apify StoreSimilar scraping of the same boardCompare fields (salary, AmbitionBox profile, only-new mode) and price per 1,000
 Build your own scraperFull controlThe board's JSON endpoints change; you maintain pagination, de-duplication and scheduling
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1904,7 +2011,7 @@ estimatedShippingCostUsdnumber8714.26
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "companies": [
@@ -1958,7 +2065,7 @@ ImportYeti's official API (data.importyeti.com)REST endpoints for company profil
 Paid trade-data platforms (Panjiva, ImportGenius and similar)Global customs data, contacts, analyticsTeam subscriptions; more than a per-company shipment watch needs
 Other ImportYeti Actors on Apify StoreSame sourceCompare shipment vs profile output, price per 1,000 and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1997,7 +2104,7 @@ companyClassstring"Public Company"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "cins": [
@@ -2072,7 +2179,7 @@ MCA portalThe official register, one company at a timeSign-in and manual look-up
 Company-information subscriptionsDashboards with financials and reportsPriced per report or per seat
 Our India New Company Registrations ActorCompanies by incorporation dateA date feed, not a lookup; no emails or directors
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2083,7 +2190,7 @@ Source: https://datadmon.github.io/actors/india-ipo-tracker/
 
 India IPO GMP & subscription data API (JSON)
 
-India IPO Tracker API is a pay-per-record Apify Actor by Daemon Data that returns live IPO GMP, QIB/NII/retail subscription, calendar, listing data as JSON, CSV or Excel. It costs $0.003 per ipo report row with the default options ($3.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
+India IPO Tracker API is a pay-per-record Apify Actor by Daemon Data that returns live IPO GMP, QIB/NII/retail subscription, calendar, listing data as JSON, CSV or Excel. It costs $0.005 per ipo report row with the default options ($5.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
 
 Daemon Data India IPO Tracker API on Apify   Listing as plain text
 
@@ -2093,7 +2200,7 @@ A live GMP report had about 50 rows (every upcoming, open and recently listed IP
 Why teams use it
 Two sources joined for you. GMP and subscription come from different public IPO reports. Every record carries the same stable slug (e.g. paras-healthcare-ipo), so you can join reports without fuzzy name matching.
 Mainboard and SME in one feed, with ISIN, BSE scrip code and NSE symbol on subscription, IPO-list and listing-performance rows for joining to your security master.
-Cheap to poll. Plain HTTP, no browser: a GMP refresh costs about 15 cents.
+Cheap to poll. Plain HTTP, no browser: a GMP refresh costs about 25 cents.
 Never fails on input. Unknown options are ignored with a warning and the run still succeeds, so schedules and webhooks keep working.
 No contract. Pay per row, cancel by stopping the schedule.
 
@@ -2118,7 +2225,7 @@ listingGainPercentnullnull
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "reports": [
@@ -2139,21 +2246,19 @@ AI assistant (MCP): add the remote server https://mcp.apify.com/?tools=data_daem
 
 All input fields
 FieldTypeMeaning
-reportsarrayWhich IPO datasets to extract. Each produces its own reportType records. Default: live GMP (gmp) plus the IPO event calendar (calendar), about 55-80 rows depending on how many IPOs are live, about $0.17-0.25 at $0.003 per row. Add subscription for QIB/NII/Retail multiples (every IPO of the current calendar year so far, about 300 rows) and currentIpos for status, price band, lot size and dates (about 300 rows). gmpPerformance compares the last GMP with the actual listing price (about 280 rows per year). gmpHistory returns the day-by-day GMP of every IPO in the live GMP list, one row per IPO per day (241 rows for 25 IPOs on 13 Nov 2026, about $0.72); use ipoNames to get one IPO only.
+reportsarrayWhich IPO datasets to extract. Each produces its own reportType records. Default: live GMP (gmp) plus the IPO event calendar (calendar), about 55-80 rows depending on how many IPOs are live, about $0.28-0.40 at $0.005 per row. Add subscription for QIB/NII/Retail multiples (every IPO of the current calendar year so far, about 300 rows) and currentIpos for status, price band, lot size and dates (about 300 rows). gmpPerformance compares the last GMP with the actual listing price (about 280 rows per year). gmpHistory returns the day-by-day GMP of every IPO in the live GMP list, one row per IPO per day (241 rows for 25 IPOs on 13 Nov 2026, about $1.21 at today's price); use ipoNames to get one IPO only.
 categorystringMainboard IPOs, SME IPOs, or both (all). Applies to every report except the event calendar.
 yearintegerCalendar year (YYYY, 2000 to next year) for the year-scoped reports. Leave empty for the current year (recommended). Only gmpPerformance has full history for past years (2025 returns about 380 rows); ipoList, subscription, listingPerformance and currentIpos return only a handful of rows for past years because the sources publish them for the current calendar year. gmp and calendar are always live and ignore this field. Invalid values are ignored with a warning, the run does not fail.
 includeIpoDetailsbooleanAlso fetch each IPO's detail page (price band, lot size, timetable, reservation, anchor investors, financials, objects of the issue). Emits one extra ipoDetail record per IPO, charged $0.015 per detail page on top of the rows.
 ipoNamesarrayOnly for the gmpHistory report: return the day-by-day GMP of these IPOs instead of every IPO in the live GMP list. Matches part of the name, any letter case (Jio Platforms, jio, jio-platforms-ipo). An IPO must be in the live GMP list (upcoming, open, closed or listed in about the last four weeks). Leave empty for all of them. A name that matches nothing is reported in the run's status message; the run does not fail.
-maxItemsintegerStop after this many records (0 = no limit). Each record costs $0.003; each IPO detail page $0.015.
+maxItemsintegerStop after this many records (0 = no limit). Each record costs $0.005; each IPO detail page $0.015.
 
 Price
-$0.003 per ipo report row ($3.00 per 1,000); $0.015 per ipo detail page ($15.00 per 1,000). List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
+$0.005 per ipo report row ($5.00 per 1,000); $0.015 per ipo detail page ($15.00 per 1,000). List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
 EventPricePer 1,000Charged when
-IPO report row$0.003$3.00One record from any IPO report (current IPOs, GMP, subscription, list, listing performance, GMP performance, calendar).
+IPO report row$0.005$5.00One record from any IPO report (current IPOs, GMP, subscription, list, listing performance, GMP performance, calendar).
 IPO detail page$0.015$15.00One full IPO detail record (price band, lot size, timetable, reservation, anchors, financials, objects).
-Cost example: 50 ipo report rows with default options cost $0.15, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 1,666 ipo report rows before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
-
-Scheduled change from 2026-12-07: ipo report row $0.005 ($5.00 per 1,000), ipo detail page $0.015 ($15.00 per 1,000).
+Cost example: 50 ipo report rows with default options cost $0.25, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 1,000 ipo report rows before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
 
 What it is not for
 Non-Indian IPOs; secondary-market prices (use Tickertape). The data belongs to its publisher; the Actor reads public pages and endpoints and leaves out personal contact details.
@@ -2176,7 +2281,7 @@ BSE and NSE websitesOfficial bid data while an issue is openNo GMP; bot protecti
 Free IPO GMP accuracy explorer
 Compare 2026 IPO GMP with actual listing gain: filter mainboard/SME, issue size and GMP bands, inspect the methodology and download CSV or JSON.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2215,7 +2320,7 @@ Why does a run fail saying the API token may not read the board datasets?
 The feed starts each board's Actor in your account and then reads that run's dataset to merge the jobs. A run started with an API token whose permission mode is "Restricted access" may start the board runs but may not read their datasets. The feed checks this right after the first board has started: it stops that board run, starts no other board and fails with a message that says so; the stopped board run is charged its run start and any job it had already saved. In Apify Console, under Settings > API & Integrations, edit the token and set the permission mode for running Actors to "Full access", or start the feed with a token without limited permissions.
 Is it legal to scrape job listings?
 The feed reads publicly visible job listings, the same information any visitor sees, without logging in; it does not collect recruiter contact details. Check that your use complies with the laws that apply to you.
-Public status, schema and absence of an own pricing record checked 2026-12-06. See the public listing for the complete input and latest terms.
+Public status, schema and absence of an own pricing record checked 2026-12-07. See the public listing for the complete input and latest terms.
 
 
 ---
@@ -2237,7 +2342,7 @@ Tools: search_jobs, search_all_boards, new_jobs_since, get_results, list_boards.
 Public example pages
 India Jobs MCP: Data Analyst Jobs in Bangalore (3 Boards)
 Questions and limits
-Public status, schema and absence of an own pricing record checked 2026-12-06. See the public listing for the complete input and latest terms.
+Public status, schema and absence of an own pricing record checked 2026-12-07. See the public listing for the complete input and latest terms.
 
 
 ---
@@ -2279,7 +2384,7 @@ companyClassstring"Private"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "recentDates": 3,
@@ -2339,7 +2444,7 @@ MCA portal (mca.gov.in) master dataOfficial lookup of one company by CIN or name
 Paid company-data platforms (Tofler, Probe42 and similar)Financials, directors and filingsSubscriptions priced per seat or per report; overkill for a daily new-incorporations list
 Other MCA Actors on Apify StoreNew-company lists from the same registerCompare price per 1,000, CIN decoding, filters before charging and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2387,7 +2492,7 @@ postedAtstring"2026-10-09T00:00:00.000Z"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "queries": [
@@ -2470,7 +2575,7 @@ Instahyre websiteCandidate and employer accountsNo export or API; salary and app
 Hirist or IIMJobs APIs (same publisher)Applicant counts and salary bandsDifferent boards; Instahyre is the one with company headcount and size filters
 Other Instahyre Actors on Apify StoreSame boardCompare price per 1,000, company-profile fields and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2509,7 +2614,7 @@ remoteTypestring"Full Remote"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "keywords": [
@@ -2570,7 +2675,7 @@ Jobgether's websiteSearch by title, country, experience and salary in the browse
 Jobgether's public jobs endpointA documented JSON list of jobs for agents25 jobs a page and 250 per search, without skills or the employer's apply link
 General job aggregator APIsMany boards behind one subscriptionMonthly plans; remote-only fields such as the countries a job is open to are often missing
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2618,7 +2723,7 @@ countrystring"United States"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "cities": [
@@ -2697,7 +2802,7 @@ Luma website and iCal feedsBrowse; subscribe to one calendarNo cross-city export
 Eventbrite or Meetup ActorsOther event platformsDifferent events; this API reads Luma only
 Other Luma Actors on Apify StoreSame sourceCompare detail fields (hosts, tickets, GPS) and price per 1,000
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2733,7 +2838,7 @@ developerstring"Kolte Patil Developers Ltd."
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "cities": [
@@ -2784,7 +2889,7 @@ Magicbricks website and appSearch and alerts for a personNo export or API
 Other Magicbricks Actors on Apify StoreSame portalCompare price per sq ft, carpet area, possession fields, only-new mode and price per 1,000
 Build your own scraperFull controlThe site needs an unblocking proxy; you pay for and maintain it
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2811,7 +2916,7 @@ Top-level fields of each record: id, dedupKey, url, title, company, experienceMi
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "queries": [
@@ -2870,7 +2975,7 @@ Naukri.com website and employer integrationsCandidate search/apply and employer 
 Other Naukri Actors on Apify StoreSame boardCompare price per 1,000 with details included, salary in LPA, whole-board export past the 15,000-result limit and only-new mode
 Build your own scraperFull controlYou keep up with Naukri's API, paging limit and job-page format yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2881,7 +2986,7 @@ Source: https://datadmon.github.io/actors/nse-corporate-announcements/
 
 NSE corporate announcements and filings as JSON API
 
-NSE Corporate Announcements API is a pay-per-record Apify Actor by Daemon Data that returns NSE India corporate filings: announcements with category, summary and PDF link, corporate actions with ex-dates, board meetings, bulk and block deals, credit ratings, shareholding patterns and IPO offer documents as JSON, CSV or Excel. It costs $0.003 per filing row with the default options ($3.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
+NSE Corporate Announcements API is a pay-per-record Apify Actor by Daemon Data that returns NSE India corporate filings: announcements with category, summary and PDF link, corporate actions with ex-dates, board meetings, bulk and block deals, credit ratings, shareholding patterns and IPO offer documents as JSON, CSV or Excel. It costs $0.005 per filing row with the default options ($5.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
 
 Daemon Data NSE Corporate Announcements API on Apify   Listing as plain text
 
@@ -2916,7 +3021,7 @@ disseminatedAtstring"2026-11-10T15:27:53+05:30"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "reports": [
@@ -2947,18 +3052,16 @@ fromDatestringFirst day (YYYY-MM-DD, India time) for every selected report. Use 
 toDatestringLast day (YYYY-MM-DD, India time). Empty = today for filings, today + Days ahead for calendars.
 segmentsarrayNSE segments. equities (default) is the main board. sme is NSE Emerge (announcements, corporate actions, board meetings, shareholding, offer documents, insider trading, takeover disclosures, financial results, shareholders). debt, mf (mutual funds and ETFs) and invitsreits apply to announcements only.
 dealTypesarrayFor the deals report: bulk deals (client, buy or sell, quantity, price), block deals, and daily short-selling quantities. Default: all three.
-maxItemsintegerStop each report after this many rows (newest first for filings, soonest first for calendars). 0 = no limit. Each row costs $0.003, so the default 50 rows cost $0.15.
+maxItemsintegerStop each report after this many rows (newest first for filings, soonest first for calendars). The limit applies to each selected report separately, so 6 reports with the default 50 return up to 300 rows. 0 = no limit. Each row costs $0.005, so the default 50 rows of one report cost $0.25. With 0 on a long backfill, set a maximum cost per run in the run options: without one a run stops only when it has every row or when your Apify account reaches its monthly usage limit.
 onlyNewbooleanRemember what was delivered and return only rows that are new since the last run with the same state name. Rows already delivered are skipped and not charged again, so a scheduled run with Days back 2 never misses a late filing and never bills one twice. An offer document whose stage changes (draft to red herring to final) is delivered again with changeType: "updated".
 stateNamestringName of the only-new memory. Use a different name for each independent feed (for example one per watchlist). Letters, digits, dash and underscore.
 estimateOnlybooleanCount the rows this input would deliver with no row limit and price them at your plan, without delivering or charging anything. The count and a ready input are in the run's status message, the ESTIMATE record and the Daily feed and next steps tab. List reports are counted exactly with your filters; financial results, insider trading and shareholders are counted in filings (no file is read) and turned into rows with measured ratios.
 
 Price
-$0.003 per filing row ($3.00 per 1,000). List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
+$0.005 per filing row ($5.00 per 1,000). List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
 EventPricePer 1,000Charged when
-Filing row$0.003$3.00One row saved to the dataset: an NSE announcement, corporate action, board meeting, calendar event, deal, credit rating, shareholding pattern or offer document. Rows left out by filters, and rows already delivered in only-new mode, are never charged.
-Cost example: 50 filing rows with default options cost $0.15, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 1,666 filing rows before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
-
-Scheduled change from 2026-12-07: filing row $0.005 ($5.00 per 1,000).
+Filing row$0.005$5.00One row saved to the dataset: an NSE announcement, corporate action, board meeting, calendar event, deal, credit rating, shareholding pattern or offer document. Rows left out by filters, and rows already delivered in only-new mode, are never charged.
+Cost example: 50 filing rows with default options cost $0.25, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 1,000 filing rows before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
 
 What it is not for
 Prices or a push stream (it is a polled feed); BSE-only filings. The data belongs to its publisher; the Actor reads public pages and endpoints and leaves out personal contact details.
@@ -2980,7 +3083,7 @@ NSE website (corporate filings pages)Official tables of announcements, actions, 
 NSE Data & Analytics licensed feedsOfficial licensed market-data productsCommercial licence and contract
 Broker and market-data APIsPrices, holdings and some corporate actionsFilings text, PDF links, bulk deals and ratings are usually missing
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2991,7 +3094,7 @@ Source: https://datadmon.github.io/actors/onlinejobs-ph-scraper/
 
 OnlineJobs.ph jobs with wages as JSON API
 
-OnlineJobs.ph Scraper is a pay-per-record Apify Actor by Daemon Data that returns OnlineJobs.ph Philippine remote and virtual-assistant jobs with wage parsed to min/max/currency/period, hours per week, skills and full description as JSON, CSV or Excel. It costs $0.0008 per job with the default options ($0.80 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
+OnlineJobs.ph Scraper is a pay-per-record Apify Actor by Daemon Data that returns OnlineJobs.ph Philippine remote and virtual-assistant jobs with wage parsed to min/max/currency/period, hours per week, skills and full description as JSON, CSV or Excel. It costs $0.002 per job with the default options ($2.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
 
 Daemon Data OnlineJobs.ph Scraper on Apify   Listing as plain text
 
@@ -3016,7 +3119,7 @@ salaryInferredbooleanfalse
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "keywords": [
@@ -3041,19 +3144,17 @@ workTypesarrayKeep only these types. Jobs marked "Any" by the employer match eve
 skillsarrayKeep only jobs tagged with one of these OnlineJobs.ph skills, e.g. Shopify, Bookkeeping, Video Editing (case-insensitive, partial match). Empty = no skill filter.
 postedWithinDaysintegerKeep jobs posted in the last N days (postedAt). Results are newest first, so reading stops at the first older job.
 includeDetailsbooleanAdds the full job description, hours per week, date updated and employer id from the job page (one extra request per job). Off: listing data only (title, wage, type, posting time, skill tags, a short excerpt), faster.
-maxResultsintegerStop after this many saved jobs (default 50, about $0.04). 0 = no cap: up to 285 jobs per search.
+maxResultsintegerStop after this many saved jobs (default 50, about $0.10). 0 = no cap: up to 285 jobs per search.
 onlyNewSinceLastRunbooleanRemember delivered job ids in a key-value store named onlinejobs-ph-state and skip them next time (not charged). Schedule it daily with no keywords for a full-board feed.
 stateNamestringName of the only-new memory. By default it follows the keywords, work types and skills.
 skipIdsarrayOnlineJobs.ph job ids you already have (the number at the end of the job URL). Neither saved nor charged.
 
 Price
-$0.0008 per job ($0.80 per 1,000); $0.001 per run. List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
+$0.002 per job ($2.00 per 1,000); $0.001 per run. List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
 EventPricePer 1,000Charged when
-Job$0.0008$0.80One OnlineJobs.ph job saved to the dataset with type of work, wage (as written and parsed), hours per week, skills, posting time and full description. Jobs left out by filters, only-new mode or skipIds, and jobs deleted by the employer, are never charged.
+Job$0.002$2.00One OnlineJobs.ph job saved to the dataset with type of work, wage (as written and parsed), hours per week, skills, posting time and full description. Jobs left out by filters, only-new mode or skipIds, and jobs deleted by the employer, are never charged.
 Actor Start$0.001Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).
-Cost example: 50 jobs with default options cost $0.041, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 6,250 jobs before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
-
-Scheduled change from 2026-12-07: job $0.002 ($2.00 per 1,000), actor start $0.001.
+Cost example: 50 jobs with default options cost $0.101, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 2,500 jobs before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
 
 What it is not for
 Employer contact details (not on public pages). The data belongs to its publisher; the Actor reads public pages and endpoints and leaves out personal contact details.
@@ -3069,7 +3170,7 @@ OnlineJobs.ph websiteSearch and apply as a Filipino job seeker; employer plans t
 Other OnlineJobs.ph Actors on Apify StoreSame boardCompare price per 1,000 (from $0.80 to $4.90), parsed wage min/max/period, hours per week and only-new mode
 Build your own scraperFull controlEach search lists at most 285 jobs; you split by keyword, parse free-text wages and skip deleted jobs yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3116,7 +3217,7 @@ remotebooleanfalse
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "careerSiteUrls": [
@@ -3193,7 +3294,7 @@ The employer's own career siteBrowse and applyOne employer at a time, no export
 Multi-ATS job APIs (Workday, Greenhouse, Lever and others)Several ATS platforms in one productUsually higher price per 1,000; check whether Oracle Recruiting Cloud is actually covered
 Open-source ATS crawlersFreeYou host, schedule and maintain them
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3237,7 +3338,7 @@ languageProbabilitynumber0.994
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "podcasts": [
@@ -3310,7 +3411,7 @@ Open an issue on the Actor's Issues tab with the run ID or the link that failed.
 Why does an only-new run fail with "insufficient permissions"?
 Only-new mode remembers what it has delivered in a named key-value store in your account (podcast-transcript-state). A run started with an API token whose permission mode is "Restricted access" may not open named storages, so the run stops before it transcribes or saves anything and its status message says so. In Apify Console, under Settings > API & Integrations, edit the token and set the permission mode for running Actors to "Full access" (the default for a token with limited permissions), or use a token without limited permissions, or switch onlyNewSinceLastRun off. Checked on 29 November 2026: a restricted token was refused even with every Storages permission; the same token in "Full access" mode ran the feed.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3340,7 +3441,7 @@ totalnumber646.0
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "code": "import pandas as pd\n\n\ndef main(rows, ctx):\n    df = pd.DataFrame(rows)\n    df[\"total\"] = df[\"price\"] * df[\"qty\"]\n    return df.groupby(\"category\", as_index=False)[\"total\"].sum().sort_values(\"total\", ascending=False)\n",
@@ -3423,7 +3524,7 @@ Any Dataset works as input. Some from the same maker whose rows are often filter
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID. More data tools from the same maker: Daemon Data on Apify.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3459,7 +3560,7 @@ languageProbabilitynumber0.998
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "urls": [
@@ -3527,7 +3628,7 @@ Turn on onlyNew and use one stateName per feed. Later runs with the same name sk
 Is my data sent to a third party?
 No. The audio is downloaded into the run, transcribed there and deleted when the video is done. The transcript is stored in your run's dataset.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3538,9 +3639,9 @@ Source: https://datadmon.github.io/actors/saudi-etimad-tenders/
 
 Saudi Etimad government tenders and awards as JSON feed
 
-Etimad Tenders API (منافسات اعتماد) is a pay-per-record Apify Actor by Daemon Data that returns Saudi government tenders from the Etimad procurement portal: agency, type, activity, region, Gregorian and Hijri deadlines, document fee and status, plus award results (bidders, winning supplier, amount) as JSON, CSV or Excel. It costs $0.003 per tender record with the default options ($3.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
+Etimad Tenders API (منافسات وترسية اعتماد) is a pay-per-record Apify Actor by Daemon Data that returns Saudi government tenders from the Etimad procurement portal: agency, type, activity, region, Gregorian and Hijri deadlines, document fee and status, plus award results (bidders, winning supplier, amount) as JSON, CSV or Excel. It costs $0.003 per tender record with the default options ($3.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
 
-Daemon Data Etimad Tenders API (منافسات اعتماد) on Apify   Listing as plain text
+Daemon Data Etimad Tenders API (منافسات وترسية اعتماد) on Apify   Listing as plain text
 
 Checked on 9 Nov 2026
 The Etimad portal listed 291,416 tenders in total. On 9 Nov 2026 the last-two-days example returned 183 new tenders (about 90 a day) with agency, activity, region, type, deadlines and document fee; a {} run returns the 50 newest in about 10 seconds. Awarded tenders add bidders, the awarded supplier and the award value.
@@ -3574,7 +3675,7 @@ publishedDatestring"2026-11-05"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "publishedWithin": "2d",
@@ -3628,7 +3729,7 @@ Etimad portal (tenders.etimad.sa)Official tender search and tender pagesOne sear
 Etimad Contracts Plus / paid tender alertsOfficial and commercial alert servicesPer-query or subscription pricing
 Tender aggregator subscriptionsMulti-country tender databases with supportSubscriptions; the Etimad listings themselves are public
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3675,7 +3776,7 @@ skillsarray["accounts payable", "accounts receivable", "accountants"]
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "searchTerms": [
@@ -3747,7 +3848,7 @@ Shine.com websiteSearch and alerts for a logged-in userNo bulk export or API
 Other Shine Actors on Apify StoreSame boardCompare description and salary-range coverage, only-new mode and price per 1,000
 Build your own scraperFull controlYou parse the app's page data, follow job pages and maintain de-duplication
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3791,7 +3892,7 @@ runsPaidAdsbooleantrue
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "domains": [
@@ -3859,7 +3960,7 @@ ImportYeti Scraper: US import records and suppliers of a company.
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID and the domain that went wrong. More data tools from the same maker: Daemon Data on Apify.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3906,7 +4007,7 @@ scorecardarray[{"name": "Performance", "tag": "Low", "colour": "red", "descripti
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "mode": "index",
@@ -3968,7 +4069,7 @@ Exchange data feeds (NSE, BSE)Official, real timeLicence fees and bot protection
 Tickertape website and ProThe same pages for a personNo bulk export or API
 Python libraries that read exchange sitesFreeBreak when the exchange changes; fundamentals and shareholding history are thin
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4015,7 +4116,7 @@ caseNumberstring"CR-2026-007272"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "noticeTypes": [
@@ -4085,7 +4186,7 @@ The Gazette website and its paid data serviceOfficial notices; a subscription da
 Companies House APIOfficial company status, freeChanges appear weeks after the petition is advertised
 Other Gazette Actors on Apify StoreSame noticesCompare linked-data fields (company number, addresses) and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4133,7 +4234,7 @@ salaryMaxnumber40000
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "opportunityTypes": [
@@ -4213,7 +4314,7 @@ Unstop website and appBrowse and register as a student or professionalNo export;
 Other Unstop Actors on Apify StoreSame sourceCompare listing types covered (jobs, internships, hackathons, competitions), prize and eligibility fields and price per 1,000
 Build your own clientFull controlYou map filters, paging and the listing types yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4253,7 +4354,7 @@ querystring"python"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "queries": [
@@ -4323,7 +4424,7 @@ Public WTTJ company job pagesBrowse and apply to public vacanciesManual reading;
 Other WTTJ Actors on Apify StoreStructured data from the same sourceCompare coverage, description inclusion, only-new memory and price
 Build your own API clientControl over public search and detail requestsYou maintain source configuration, filters, pagination and persistent job IDs
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4359,7 +4460,7 @@ workArrangementstring"Work From Office"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "cities": [
@@ -4410,7 +4511,7 @@ WorkIndia website and appSearch and apply as a candidateNo export or API; one jo
 Apna or Shine APIs (same publisher)Other India boards with salariesDifferent coverage; WorkIndia is strongest for delivery, telecaller, office and field jobs
 Build your own scraperFull controlYou maintain sitemap paging, job-page parsing, expired-page handling and de-duplication
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4446,7 +4547,7 @@ citystring"São Paulo"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-06; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-07; this build does not run paid example searches.
 
 {
   "locations": [
@@ -4510,7 +4611,7 @@ Zap Imóveis and VivaReal websitesSearch and alerts for a personNo export; listi
 Other Zap or VivaReal Actors on Apify StoreSame portalsCompare price per 1,000, condo fee and IPTU fields, both portals in one run and only-new mode
 Build your own clientFull controlEach search returns at most about 1,000 listings; you split by price and zone and remove duplicates yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-06; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-07; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4728,7 +4829,7 @@ Every record carries the same stable `slug` (for example `paras-healthcare-ipo`)
 
 ## What it costs
 
-$3 per 1,000 report rows and $15 per 1,000 IPO detail pages. The default run (live GMP plus calendar, about 80 rows) costs about $0.25; a full year-to-date snapshot with subscription and current IPOs about $2; a broker app polling GMP every 30 minutes during bidding hours about $2 per trading day.
+$5 per 1,000 report rows (since 7 December 2026) and $15 per 1,000 IPO detail pages. The default run (live GMP plus calendar, about 80 rows) costs about $0.40; a full year-to-date snapshot with subscription and current IPOs about $3.40; a broker app polling GMP every 30 minutes during bidding hours about $3.50 per trading day.
 
 ## Questions and answers
 
@@ -4985,7 +5086,7 @@ Gazette notices are Crown copyright under the Open Government Licence v3.0; reus
 
 Source: https://datadmon.github.io/dubai-property-data/
 
-**Dubai Property Data API** is Daemon Data's product line of three pay-per-row Apify Actors that read the Dubai Land Department's open-data gateway and return the registered sales register, the Ejari rent-contract register and the real-estate project register as JSON, CSV or Excel. You pay $0.002 per transaction row (since 29 November 2026), $0.001 per rent-contract row ($0.002 from 7 December 2026) and $0.005 per project record, on your own Apify account, with no seat licence, no UAE Pass and no proxy. Every number on this page was measured on the date stated next to it.
+**Dubai Property Data API** is Daemon Data's product line of three pay-per-row Apify Actors that read the Dubai Land Department's open-data gateway and return the registered sales register, the Ejari rent-contract register and the real-estate project register as JSON, CSV or Excel. You pay $0.002 per transaction row (since 29 November 2026), $0.002 per rent-contract row (since 7 December 2026) and $0.005 per project record, on your own Apify account, with no seat licence, no UAE Pass and no proxy. Every number on this page was measured on the date stated next to it.
 
 ## What you get
 
@@ -5006,16 +5107,16 @@ The three registers share DLD's area and project names, so `area` and `project` 
 
 ## What common jobs cost
 
-Prices are the listed Apify Free and Starter tier (higher plans pay 15-30% less); platform compute adds about $0.004 per 1,000 rows. Row counts are the DLD gateway's own totals, read on 9 November 2026, and match the cost tables in each Actor's README. Sales cost $0.002 a row since 29 November 2026; rents rise from $0.001 to $0.002 a row on 7 December 2026, and the rent column below shows the price until then.
+Prices are the listed Apify Free and Starter tier (higher plans pay 15-30% less); platform compute adds about $0.004 per 1,000 rows. Row counts are the DLD gateway's own totals, read on 9 November 2026, and match the cost tables in each Actor's README. Sales cost $0.002 a row since 29 November 2026 and rents $0.002 a row since 7 December 2026.
 
-| Job | Sales (DLD transactions, $0.002/row) | Rents (Ejari, $0.001/row until 6 December 2026) | Projects (DLD register, $0.005/record) |
+| Job | Sales (DLD transactions, $0.002/row) | Rents (Ejari, $0.002/row) | Projects (DLD register, $0.005/record) |
 |---|---|---|---|
-| **Sample**: the default `{}` run | 200 rows from the last 7 days, $0.40 | 200 rows from the last 7 days, $0.20 | 50 most recently approved active projects, $0.25 |
-| **Backfill, one month** (October 2026) | 17,646 rows (11,978 sales), about $35.30 | 112,045 unit rows, about $112; 95,572 with one row per contract, about $96 | whole register: 915 projects, about $4.58; plus 215 developers, about $5.65 |
-| **Backfill, year to date** (1 January to 9 November 2026) | 187,282 rows (138,303 sales), about $375 | 995,340 unit rows, about $995 | not applicable: the register is this year's projects |
-| **Daily feed** (one scheduled run a day, `onlyNew`) | about 520-570 rows a day, about $31-34 a month | about 3,300-3,600 rows a day, about $100-112 a month (about $96 per contract) | 15-30 new approvals a month plus changed records, about $1 a month |
+| **Sample**: the default `{}` run | 200 rows from the last 7 days, $0.40 | 200 rows from the last 7 days, $0.40 | 50 most recently approved active projects, $0.25 |
+| **Backfill, one month** (October 2026) | 17,646 rows (11,978 sales), about $35.30 | 112,045 unit rows, about $224; 95,572 with one row per contract, about $191 | whole register: 915 projects, about $4.58; plus 215 developers, about $5.65 |
+| **Backfill, year to date** (1 January to 9 November 2026) | 187,282 rows (138,303 sales), about $375 | 995,340 unit rows, about $1,991 | not applicable: the register is this year's projects |
+| **Daily feed** (one scheduled run a day, `onlyNew`) | about 520-570 rows a day, about $31-34 a month | about 3,300-3,600 rows a day, about $200-224 a month (about $191 per contract) | 15-30 new approvals a month plus changed records, about $1 a month |
 
-Per-seat analytics subscriptions for Dubai property data are typically listed at about AED 1,000 a month, or AED 5,000-15,000 a year, per seat (published and estimated list prices, November 2026). A full month of every registered DLD transaction here is about $35 and a month of every Ejari contract about $96-112, billed per row.
+Per-seat analytics subscriptions for Dubai property data are typically listed at about AED 1,000 a month, or AED 5,000-15,000 a year, per seat (published and estimated list prices, November 2026). A full month of every registered DLD transaction here is about $35 and a month of every Ejari contract about $191-224, billed per row.
 
 ### Copy-paste inputs
 
@@ -5024,6 +5125,18 @@ Sample, any Actor: `{}`.
 Backfill, one calendar month: sales `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "maxItems": 0}`; rents `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "oneRowPerContract": true, "maxItems": 0}`; projects `{"status": "all", "maxItems": 0}` (add `"dataset": "developers"` in a second run for the developers list).
 
 Daily feed (save as a task, schedule it daily): sales `{"daysBack": 2, "onlyNew": true, "stateName": "dld-daily", "maxItems": 0}`; rents `{"daysBack": 2, "onlyNew": true, "stateName": "ejari-daily", "oneRowPerContract": true, "maxItems": 0}`; projects `{"status": "all", "maxItems": 0, "onlyNew": true, "stateName": "register-watch"}`.
+
+## Sample, quote, then export with a spending cap
+
+Three steps, and only the third one costs more than a few cents:
+
+1. **Inspect a sample.** The 500-row CSV and JSON files below are real output of the Actors; open them before you create an account.
+2. **Ask for a free quote for one calendar month.** Add `"estimateOnly": true` to the input. The run asks the DLD gateway for its row count, prices it at your plan's rate and stops: 0 rows are saved and nothing is charged. Sales: `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "transactionGroup": "sales", "maxItems": 0, "estimateOnly": true}` on [Dubai DLD Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input). Rents: `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "dateType": "registrationDate", "oneRowPerContract": true, "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input). The field name is case-sensitive; a misspelt `estimateOnly` is ignored and the run is a normal, charged export.
+3. **Export that month with a cap.** Run the same input without `estimateOnly` and set **Maximum cost per run** in the run options to the figure the quote names. The cap is a ceiling, not a price: you pay for the rows saved. Without a cap, Apify stops a run at what is left of your account's monthly usage limit (Billing > Usage limits).
+
+What the quote counts: the rows of your date range and filters at the gateway. With `oneRowPerContract` or `propertySubTypes` on the rent Actor the count is an upper bound ("at most"), because the gateway counts unit rows before contracts are merged and other sub-types are dropped. A run that stops at its cap has saved part of the month, not all of it: compare the saved rows with the quote before you treat a file as complete.
+
+**Registration date or lease start.** The rent Actor selects contracts by their Ejari registration date unless you choose another `dateType`, so a month's export is what was registered in that month. That is a different set from the leases that start in the month: of the 5,511 unit rows registered for Business Bay in October 2026, 1,496 have a lease start outside October (our count on the October export). Use `"dateType": "startDate"` or `"endDate"` when the lease period is what you report on.
 
 ## Free sample files
 
@@ -5051,7 +5164,7 @@ The DLD gateway serves the current calendar year only: on 9 November 2026 a 2025
 
 **How much is a full month, and how much is a year?**
 
-October 2026: 17,646 DLD transactions (about $35.30), 112,045 Ejari unit rows or 95,572 contracts (about $112 or $96), the whole project register 915 rows (about $4.58). Year to date, 1 January to 9 November 2026: 187,282 transactions (about $375) and 995,340 Ejari unit rows (about $995). Filters (`transactionGroup`, `areas`, `propertySubTypes`, `usage`) reduce the rows you pay for.
+October 2026: 17,646 DLD transactions (about $35.30), 112,045 Ejari unit rows or 95,572 contracts (about $224 or $191), the whole project register 915 rows (about $4.58). Year to date, 1 January to 9 November 2026: 187,282 transactions (about $375) and 995,340 Ejari unit rows (about $1,991). A free quote (below) gives today's count and cost for your own dates and filters. Filters (`transactionGroup`, `areas`, `propertySubTypes`, `usage`) reduce the rows you pay for.
 
 **Why can one Ejari contract appear as many rows?**
 
