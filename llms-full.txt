@@ -1,6 +1,6 @@
 # Daemon Data
 
-> Daemon Data publishes 43 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-08. Historical measurements retain their stated dates.
+> Daemon Data publishes 44 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-08. Historical measurements retain their stated dates.
 
 ## Data APIs
 
@@ -37,6 +37,7 @@
 - [Oracle HCM career sites](https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/): every requisition on any Oracle Recruiting Cloud career site. $5.00 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/oracle-hcm-jobs-scraper (plain text: https://apify.com/data_daemon/oracle-hcm-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/oracle-hcm-jobs-scraper
 - [Podcast Transcript API – Audio Transcription, Speech to Text](https://datadmon.github.io/actors/podcast-transcript-api/): Podcast transcripts from a show name, an Apple Podcasts or Spotify link, an RSS feed or any audio/video file link: full text, timestamps, SRT and episode details as JSON. Whisper runs inside the Actor, no API key. $0.0025 per audio minute; failed links and silent files are free.. $2.50 per 1,000 audio minute (fast model)s. Apify listing: https://apify.com/data_daemon/podcast-transcript-api (plain text: https://apify.com/data_daemon/podcast-transcript-api.md). MCP: https://mcp.apify.com/?tools=data_daemon/podcast-transcript-api
 - [Python Code Runner – pandas, DuckDB & SQL on Apify Datasets](https://datadmon.github.io/actors/python-code-runner/): Run your own Python or DuckDB SQL on rows from an Apify Dataset or a JSON array in one API call. pandas, DuckDB, pyarrow and openpyxl preinstalled, extra pip packages on request. Rows back in the Dataset; errors come back as data. About $3 per 1,000 runs.. $2.00 per 1,000 code runs. Apify listing: https://apify.com/data_daemon/python-code-runner (plain text: https://apify.com/data_daemon/python-code-runner.md). MCP: https://mcp.apify.com/?tools=data_daemon/python-code-runner
+- [RealForeclose & RealTaxDeed Auctions + Ohio Sheriff Sales](https://datadmon.github.io/actors/realforeclose-realtaxdeed-auctions/): county foreclosure, tax deed and Ohio sheriff sale auctions from 183 RealForeclose, RealTaxDeed and sheriff sale sites in Florida, Ohio, Colorado, Arizona and New Jersey: sale calendar, case, parcel, address, opening bid, status and sale result. $5.00 per 1,000 auction rows. Apify listing: https://apify.com/data_daemon/realforeclose-realtaxdeed-auctions (plain text: https://apify.com/data_daemon/realforeclose-realtaxdeed-auctions.md). MCP: https://mcp.apify.com/?tools=data_daemon/realforeclose-realtaxdeed-auctions
 - [Instagram Reels Transcript – TikTok & Facebook Video to Text](https://datadmon.github.io/actors/reels-transcript-api/): Batch-transcribe public Instagram Reels, TikTok and Facebook videos. Get text, timestamps, SRT and opening hooks from links or an Apify scraper dataset. Fast transcription costs $0.004 per audio minute plus a per-run start fee.. $4.00 per 1,000 audio minute (fast model)s. Apify listing: https://apify.com/data_daemon/reels-transcript-api (plain text: https://apify.com/data_daemon/reels-transcript-api.md). MCP: https://mcp.apify.com/?tools=data_daemon/reels-transcript-api
 - [Saudi government tenders (Etimad)](https://datadmon.github.io/actors/saudi-etimad-tenders/): Saudi government tenders from the Etimad procurement portal: agency, type, activity, region, Gregorian and Hijri deadlines, document fee and status, plus award results (bidders, winning supplier, amount). $3.00 per 1,000 tender records. Apify listing: https://apify.com/data_daemon/saudi-etimad-tenders (plain text: https://apify.com/data_daemon/saudi-etimad-tenders.md). MCP: https://mcp.apify.com/?tools=data_daemon/saudi-etimad-tenders
 - [Shine jobs](https://datadmon.github.io/actors/shine-jobs-scraper/): Shine.com India jobs by keyword and city with full descriptions, salary range, experience, skills and industry. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/shine-jobs-scraper (plain text: https://apify.com/data_daemon/shine-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/shine-jobs-scraper
@@ -901,13 +902,11 @@ Dubai property sales in the last 7 days (DLD): Every Dubai property sale registe
 Dubai off-plan transactions this week: Off-plan property sales registered with the Dubai Land Department this week: developer project, area, unit type, AED price and price per sqm. Official DLD open data. {"transactionGroup": "sales", "offPlan": "offplan", "maxItems": 5000}
 Dubai mortgages registered this week (DLD): Mortgage registrations recorded by the Dubai Land Department in the last 7 days: mortgage value in AED, area, project, property type and procedure. Official DLD open data. {"transactionGroup": "mortgages", "maxItems": 5000}
 Dubai ready (secondary) property sales, last 7 days (DLD): Ready (completed, non-off-plan) property sales registered with the Dubai Land Department in the last 7 days: AED price, price per sqm, area, project, rooms and property type. Official DLD open data. {"transactionGroup": "sales", "offPlan": "ready", "maxItems": 3000}
-Dubai commercial property sales this week (DLD): Offices, shops and other commercial units sold in Dubai and registered with the Dubai Land Department in the last 7 days: AED value, price per sqm, area, project and size. {"transactionGroup": "sales", "usage": "commercial", "maxItems": 5000}
-Latest Dubai property transactions, last 3 days (DLD): The newest sales, mortgages and gifts registered with the Dubai Land Department in the last 3 days (3 days so that weekends are covered): AED value, price per sqm, area, project, rooms and size. Official DLD open data. S {"daysBack": 3, "sort": "TRANSACTION_NUMBER_DESC", "maxItems": 3000}
 Dubai DLD property transactions, last 24 hours, as JSON: Every Dubai Land Department transaction registered in the last day: sales, mortgages and gifts with area, project, property type, size and AED value, as JSON or CSV. Schedule it daily for a transaction feed. {"daysBack": 1, "transactionGroup": "all", "sort": "TRANSACTION_NUMBER_DESC", "maxItems": 1000}
 
 Alternatives, honestly
 OptionWhat it gives youWhere it falls short for this job
-Dubai Pulse open-data portalOfficial downloads by handManual extracts, cleaning needed, no schedule
+Data.Dubai open-data portalOfficial bulk files, free, reachable from inside the UAEDownloads by hand, no row filter or schedule
 DXB Interact dashboardOfficial charts and lookupsNot a data feed
 Paid DLD data productsCleaned data with supportSubscriptions; the register itself is open data
 
@@ -1118,6 +1117,8 @@ Saved inputs you can run with one click on Apify (Examples tab); each has its ow
 Dubai Marina Rent Prices API - Ejari Flat Contracts, 7 Days: Every registered Ejari rent contract for a flat in Dubai Marina (DLD area Marsa Dubai) in the last 7 days, newest first: annual rent in AED, rent per sqm, size, new lease or renewal, lease start and end dates, and the pr {"daysBack": 7, "areas": ["Marsa Dubai"], "usage": "residential", "propertySubTypes": ["Flat"], "oneRowPerContract": true, "sort": "newestFirst", "maxItems": 10
 Business Bay Office Rents API - Ejari Commercial Leases: Every registered Ejari office lease in Business Bay in the last 7 days, newest first: annual rent in AED, rent per sqm, size, building/project, new lease or renewal, start and end dates. About two in three rows are Ejari {"daysBack": 7, "areas": ["Business Bay"], "usage": "commercial", "propertySubTypes": ["Office"], "oneRowPerContract": true, "sort": "newestFirst", "maxItems": 
 JVC Dubai Rents: Ejari Contracts of the Last 7 Days (JSON): The 100 newest residential Ejari rent contracts registered in Jumeirah Village Circle (DLD area Al Barsha South Fourth) in the last 7 days. Run on 8 Dec 2026: 100 rows registered 7-8 Dec, median annual rent AED 63,808, m {"areas": ["JVC"], "daysBack": 7, "usage": "residential", "sort": "newestFirst", "maxItems": 100}
+Dubai New Residential Leases 2026: Ejari Rent Contracts (JSON): New residential Ejari leases registered in Dubai: annual rent in AED, size, rent per sqm, area and lease dates. Signed leases, not asking rents. The whole slice, 1 Jan to 8 Dec 2026: 359,843 rows, $719.69 at $0.002 a row {"contractVersion": "new", "usage": "residential", "daysBack": 7, "maxItems": 100}
+Business Bay Rents 2026: Ejari Rent Contracts, Dubai (JSON): Ejari rent contracts registered in Business Bay, Dubai: annual rent in AED, size, rent per sqm, lease dates. Signed leases, not asking rents. The whole area, 1 Jan to 8 Dec 2026: 51,298 rows, $102.60 at $0.002 a row (fre {"areas": ["Business Bay"], "daysBack": 30, "maxItems": 100}
 
 Alternatives, honestly
 OptionWhat it gives youWhere it falls short for this job
@@ -1719,7 +1720,7 @@ Hirist daily feed: only new Python developer jobs (schedule it): A ready-made da
 
 Questions buyers ask
 How much does it cost to scrape Hirist jobs?
-$0.005 per job with its full description (plus $0.001 per run at the default memory, one more per GB above 1 GB), so 100 jobs cost $0.50 and a 34-jobs-a-day feed about $5 a month. The price is in force since 3 December 2026 ($0.002 per job before).
+$0.005 per job with its full description (plus $0.001 per run at the default memory, one more per GB above 1 GB), so a 100-job run costs $0.501 and a 34-jobs-a-day feed about $5 a month. The price is in force since 3 December 2026 ($0.002 per job before).
 Is there a Hirist API?
 Not a public one. This Actor reads the JSON the hirist.tech site itself loads and exposes it as a REST API with schedules, webhooks and only-new-jobs runs.
 Is Hirist.tech real or fake?
@@ -3532,6 +3533,80 @@ Published by Daemon Data (data_daemon on Apify Store). Prices, fields and exampl
 
 ---
 
+# RealForeclose & RealTaxDeed Auctions + Ohio Sheriff Sales data API | Daemon Data
+
+Source: https://datadmon.github.io/actors/realforeclose-realtaxdeed-auctions/
+
+RealForeclose & RealTaxDeed Auctions + Ohio Sheriff Sales data API
+
+RealForeclose & RealTaxDeed Auctions + Ohio Sheriff Sales is a pay-per-record Apify Actor by Daemon Data that returns county foreclosure, tax deed and Ohio sheriff sale auctions from 183 RealForeclose, RealTaxDeed and sheriff sale sites in Florida, Ohio, Colorado, Arizona and New Jersey: sale calendar, case, parcel, address, opening bid, status and sale result as JSON, CSV or Excel. It costs $0.005 per auction row with the default options ($5.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
+
+Daemon Data RealForeclose & RealTaxDeed Auctions + Ohio Sheriff Sales on Apify   Listing as plain text
+
+Output fields
+The most useful top-level fields with values from a real record; the full list is county, state, siteHost, saleType, auctionDate, auctionTime, auctionId, caseNumber, certificateNumber, parcelId, parcelUrl, propertyAddress, city, stateZip, zip, finalJudgmentAmount, openingBid, assessedValue, appraisedValue, depositRequirement, plaintiffMaxBid, status, statusText, soldAt, soldAtText, soldAmount, soldTo, area, fields, url, scrapedAt. Per-field notes and the OpenAPI definition are on the Apify API page.
+FieldTypeExample
+countystring"Miami-Dade"
+statestring"FL"
+siteHoststring"www.miamidade.realforeclose.com"
+saleTypestring"FORECLOSURE"
+auctionDatestring"2026-12-02"
+auctionTimestring"09:00 AM ET"
+auctionIdstring"1527291"
+caseNumberstring"2026-009540-CA-01"
+certificateNumbernullnull
+parcelIdstring"28-2203-073-1530"
+parcelUrlstring"https://www.miamidade.gov/Apps/PA/propertysearch/#/?folio=28220307...
+propertyAddressstring"2775 NE 187 ST 524"
+citystring"AVENTURA"
+stateZipstring"FL- 33180"
+zipstring"33180"
+
+Input and how to call it
+
+Example input. Fields and pricing were checked against the public listing on 2026-12-08; this build does not run paid example searches.
+
+{
+  "counties": [
+    "Miami-Dade FL foreclosure",
+    "Orange FL foreclosure"
+  ],
+  "maxItems": 50
+}
+
+One HTTP call starts a run, waits for it and returns the records (token from console.apify.com):
+
+curl -X POST "https://api.apify.com/v2/acts/data_daemon~realforeclose-realtaxdeed-auctions/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"counties": ["Miami-Dade FL foreclosure", "Orange FL foreclosure"], "maxItems": 50}'
+
+Python: ApifyClient(token).actor("data_daemon/realforeclose-realtaxdeed-auctions").call(run_input=...). Python, Node.js and n8n calling instructions.
+AI assistant (MCP): add the remote server https://mcp.apify.com/?tools=data_daemon/realforeclose-realtaxdeed-auctions with header Authorization: Bearer YOUR_APIFY_TOKEN in Claude, ChatGPT, Cursor or VS Code and ask for the data in plain words.
+
+All input fields
+FieldTypeMeaning
+countiesarrayCounty names, with or without state and sale type, or a site host or URL. Orange reads every Orange site (foreclosure and tax deed); Orange FL foreclosure, myorangeclerk.realforeclose.com or a pasted site URL reads one. On a site that lists both sale types (Miami-Dade), a sale type in the entry keeps that type's rows: Miami-Dade tax deed. Upper and lower case do not matter. A name that matches no site stops the run before any request and lists the closest names. Combined with States as a union. With no county and no state the run reads Miami-Dade and Orange (Florida) foreclosure sales.
+statesarrayEvery site of these states, in addition to Counties.
+saleTypestringKeeps rows of one sale type. Ohio sheriff sales count as foreclosure. Sites that cannot hold the type are not read, and sale days of the other type are skipped from the calendar without a request.
+statusstringupcoming reads the waiting and running lists only. sold keeps closed rows whose status says sold. canceled keeps closed rows that were not sold: cancelled, withdrawn, postponed or closed without a sale. Rows the filter leaves out are not charged.
+dateFromstringFirst sale day to read, YYYY-MM-DD (included). Empty: today (US Eastern) minus Days back.
+dateTostringLast sale day to read, YYYY-MM-DD (included). Empty: today (US Eastern) plus Days ahead. One run reads at most 366 days.
+daysBackintegerUsed when Sale days from is empty: the window starts this many days before today (US Eastern date).
+daysAheadintegerUsed when Sale days to is empty: the window ends this many days after today (US Eastern date).
+maxItemsintegerThe run stops after saving this many rows. 0 = no limit. Sites are read side by side, each from its earliest sale day in the window.
+estimateOnlybooleanFree quote. Reads the sale calendars only (one request per site per month of the window), adds up the scheduled counts of the sale days in the window and prices them at the per-row price of your plan, then stops: 0 rows are saved and none is charged. The figure is an upper bound: the sale type and status filters are applied to the rows when they are read and can only lower it, and Maximum rows caps it. A site whose calendar cannot be read is named and left out of the figures. In JSON the value must be the boolean true; any other value than true or false stops the run before anything is fetched or charged. The quote is in the status message, in the ESTIMATE record of the run's key-value store and in the run summary.
+
+Price
+$0.005 per auction row ($5.00 per 1,000). List prices for Apify Free and Starter plans; Scale and Business plans pay 15% to 30% less.
+EventPricePer 1,000Charged when
+Auction row$0.005$5.00One auction row saved to the dataset. A free quote (estimateOnly) saves no row and charges nothing.
+Cost example: 50 auction rows with default options cost $0.25, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 1,000 auction rows before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
+
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-08; the listing is the canonical description of the Actor.
+
+
+---
+
 # Instagram Reels Transcript – TikTok & Facebook Video to Text data API | Daemon Data
 
 Source: https://datadmon.github.io/actors/reels-transcript-api/
@@ -3708,7 +3783,7 @@ regionsarrayExecution region: Riyadh, Makkah, Madinah, Qassim, Eastern Province,
 documentFeestringPrice of the tender documents (booklet), a proxy for contract size. The portal answers this filter slowly (10-30 s per page).
 includeDetailsbooleanAlso read each tender's public detail page: purpose, contract duration, insurance and guarantee requirements, submission method, contractor classification, execution region and city, activities, expected award and work-start dates, and the published award results (bidders with offer amounts, awarded supplier and award value). Adds one tender-details event per tender (4 requests each, about 1-2 s per tender).
 maxItemsintegerMaximum tenders to save, newest first (0 = everything that matches). Each saved tender is one charged event; the default of 50 keeps a first try at about $0.15 ($0.50 with details).
-estimateOnlybooleanFree quote. Asks Etimad how many tenders this job can save at most (page 1 of each listing query the run would send, in the publication window the run would read first; with maxItems set, also the window the run would read without it, for the cost of every matching tender; with an agency name, Etimad's agency list first, as the run does) and prices them at the full per-row rate of your plan, then stops: 0 tenders are saved to the dataset and no tender or detail page is charged. In JSON the field name is case-sensitive, estimateOnly, and the value must be the boolean true: a misspelt name is ignored and the run is a normal, charged export, and any other value than true or false stops the run before anything is fetched or charged. Every figure is a ceiling ("up to"), not a forecast: the run saves and charges at most that many, often fewer. The quote lists the reasons for the job: several keywords or other multi-value filters (a tender found by two queries is counted twice), a date range, an agency name the agency list does not resolve to a few agency codes, a stage or filter (the portal lists unified-procurement tenders under every stage and keyword, and the run leaves out those that do not fit), Only new or changed (the quote does not read the memory) and, with Include details, tenders saved without their detail page, which pay the plain tender price. When Etimad gives no total, a first page shorter than 24 rows is counted directly; a full first page without a total leaves the quote incomplete, with no number. Costs are rounded up to the cent, and the quote gives the maximum cost per run to set (the cost plus a small margin). The quote is in the run's status message, in the ESTIMATE record of the run's key-value store and in the Daily feed and back-fill tab of Output, with the same input ready to run (proxy settings are not copied: set them again). Etimad publishes new tenders every day, so a run made later can return a different number. Turn it off to run the job.
+estimateOnlybooleanFree quote. Asks Etimad how many tenders this job can save at most (page 1 of each listing query the run would send, in the publication window the run would read first; with an agency name, Etimad's agency list first, as the run does) and prices them at the full per-row rate of your plan, then stops: 0 tenders are saved to the dataset and no tender or detail page is charged. In JSON the field name is case-sensitive, estimateOnly, and the value must be the boolean true: a misspelt name is ignored and the run is a normal, charged export, and any other value than true or false stops the run before anything is fetched or charged. Every figure is a ceiling ("up to"), not a forecast: the run saves and charges at most that many, often fewer. The quote lists the reasons for the job: several keywords or other multi-value filters (a tender found by two queries is counted twice), a date range, an agency name the agency list does not resolve to a few agency codes, a stage or filter (the portal lists unified-procurement tenders under every stage and keyword, and the run leaves out those that do not fit), Only new or changed (the quote does not read the memory) and, with Include details, tenders saved without their detail page, which pay the plain tender price. When Etimad gives no total, a first page shorter than 24 rows is counted directly; a full first page without a total leaves the quote incomplete, with no number. Costs are rounded up to the cent, and the quote gives the maximum cost per run to set (the cost plus a small margin). The quote is in the run's status message, in the ESTIMATE record of the run's key-value store and in the Daily feed and back-fill tab of Output; the same input ready to run is in that tab and in ESTIMATE (proxy settings are not copied: set them again). Etimad publishes new tenders every day, so a run made later can return a different number. Turn it off to run the job.
 onlyNewbooleanFor scheduled runs: deliver (and charge) a tender only when it is new to this State name or when its status, submission deadline, enquiry deadline, opening date or name changed since the last delivery. Each row then carries changeType (new or updated). Memory lasts 400 days.
 stateNamestringName of the only-new memory. Use a different name for each independent feed.
 
@@ -4624,7 +4699,7 @@ Published by Daemon Data (data_daemon on Apify Store). Prices, fields and exampl
 
 Source: https://datadmon.github.io/guides/dubai-land-department-transactions-json/
 
-The Dubai Land Department (DLD) publishes every registered property transaction in Dubai as open data: each sale, off-plan pre-registration, mortgage registration and gift, with the transaction date, the value in AED, the area and project, property type, rooms, parking and size. It is the only source of **actual registered prices** for Dubai; listing portals show asking prices. This guide explains what the register contains, how much data it produces and how to pull it as JSON.
+The Dubai Land Department (DLD) publishes every registered property transaction in Dubai as open data: each sale, off-plan pre-registration, mortgage registration and gift, with the transaction date, the value in AED, the area and project, property type, rooms, parking and size. The register holds the **actual registered prices** for Dubai; listing portals show asking prices. This guide explains what the register contains, how much data it produces and how to pull it as JSON.
 
 ## What a week of DLD data looks like (measured 11 to 18 October 2026)
 
@@ -4644,7 +4719,9 @@ Every record carries the transaction date (ISO), transaction number, `procedure`
 
 ## Free portals versus the register as data
 
-Dubai Pulse (the government open-data portal) and DXB Interact (DLD's dashboard) let you look up transactions and download extracts by hand. They are the right tools for a one-off question. They are the wrong tools for a daily feed into a database, a valuation model that needs price per square metre by project, or an app that shows registered prices next to listings, because each extract is manual and the files need cleaning. The Daemon Data API reads the same DLD open-data service, pages through the whole date range 500 rows at a time and returns analysis-ready records.
+The official route is Data.Dubai, the government open-data portal that replaced Dubai Pulse. It publishes the transaction register as free files, refreshed daily, and states that it is reachable only from inside the UAE. If you work inside the UAE, start there. DLD's own [real-estate data page](https://dubailand.gov.ae/en/open-data/real-estate-data/) and DXB Interact (DLD's dashboard) let you look up transactions and download extracts by hand; they are the right tools for a one-off question.
+
+The Daemon Data API reads the same DLD open-data service from anywhere, without registration. It is for a reader who cannot reach Data.Dubai, or who wants one date range and a few filters as typed rows: a daily feed into a database, a valuation model that needs price per square metre by project, or an app that shows registered prices next to listings. It pages through the whole date range 500 rows at a time. With `"estimateOnly": true` a run gives a free quote of the row count and cost and saves nothing, and an export stops at the maximum cost per run you set.
 
 ## How to pull it
 
@@ -4661,6 +4738,8 @@ For a daily feed, save the input with `daysBack: 1` as a task and schedule it; t
 ## What it costs
 
 $2 per 1,000 transactions (the price since 29 November 2026), nothing else. A month of all sales (about 11,000 rows) costs about $22; a weekly residential feed about $5 a week; a daily feed of everything about $33 a month. Apify's free plan includes $5 of usage every month.
+
+For larger slices (sales only, off-plan, ready, mortgages, one month, the year so far), the product page lists row counts and prices from free quotes run on 8 Dec 2026, with the input for each: [free sample, quote your slice, set the cap, export](/dubai-property-data/#free-sample-quote-your-slice-set-the-cap-export).
 
 ## Questions and answers
 
@@ -4682,7 +4761,7 @@ No. The open-data service carries no personal data, and the API adds none.
 
 **How far back can I go?**
 
-Any date range the DLD service holds; the input accepts `fromDate` and `toDate`, or `daysBack` up to 365.
+Any date range the DLD service holds; the input accepts `fromDate` and `toDate`, or `daysBack` up to 365. The DLD gateway answers for the current calendar year only (checked 30 Nov 2026: 2025 date ranges returned no rows). Earlier years are published on Data.Dubai, the official open-data portal: free files, refreshed daily, and by the portal's own statement reachable only from inside the UAE.
 
 
 ---
@@ -5090,7 +5169,35 @@ Gazette notices are Crown copyright under the Open Government Licence v3.0; reus
 
 Source: https://datadmon.github.io/dubai-property-data/
 
-**Dubai Property Data API** is Daemon Data's product line of three pay-per-row Apify Actors that read the Dubai Land Department's open-data gateway and return the registered sales register, the Ejari rent-contract register and the real-estate project register as JSON, CSV or Excel. You pay $0.002 per transaction row (since 29 November 2026), $0.002 per rent-contract row (since 7 December 2026) and $0.005 per project record, on your own Apify account, with no seat licence, no UAE Pass and no proxy. Every number on this page was measured on the date stated next to it.
+**Dubai Property Data API** is Daemon Data's product line of three pay-per-row Apify Actors that read the Dubai Land Department's open-data gateway and return the registered sales register, the Ejari rent-contract register and the real-estate project register as JSON, CSV or Excel.
+
+## Free sample, quote your slice, set the cap, export
+
+1. **Free sample.** Real Actor output, 500 rows each, no account or form: Ejari rents [CSV](/data/dubai/ejari-rent-contracts-sample-500.csv) · [JSON](/data/dubai/ejari-rent-contracts-sample-500.json), DLD sales [CSV](/data/dubai/dld-sales-sample-500.csv) · [JSON](/data/dubai/dld-sales-sample-500.json). Capture date, inputs and fields: [sample README](/data/dubai/README.md).
+2. **Quote your slice.** Paste a row's input from the table into the linked Input tab and start the run. With `"estimateOnly": true` the run reads the row count at the source, prices it at your plan's rate and stops: no rows are saved and nothing is charged. Change the dates and filters to your own slice.
+3. **Set the cap.** In the run options set **Maximum cost per run** to the figure the quote names. The cap is a ceiling, not a price: you pay for the rows saved.
+4. **Export.** Run the same input with `"estimateOnly": false`. For a range longer than a month, run one calendar month per run; the quote lists the months.
+
+| Slice | Rows | Price | Free quote input and where to paste it |
+|---|---|---|---|
+| **Rents**: November 2026, all contracts | 100,166 | $200.34 | `{"fromDate": "2026-11-01", "toDate": "2026-11-30", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Rents**: new residential leases, 2026 | 359,843 | $719.69 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "contractVersion": "new", "usage": "residential", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Rents**: commercial, 2026 | 241,809 | $483.62 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "usage": "commercial", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Rents**: Business Bay, 2026 | 51,298 | $102.60 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "areas": ["Business Bay"], "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Sales**: sales only, 2026 | 147,673 | $295.35 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Sales**: off-plan sales, 2026 | 98,466 | $196.94 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "offplan", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Sales**: ready sales, 2026 | 49,207 | $98.42 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "ready", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Mortgages**, 2026 | 44,767 | $89.54 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "mortgages", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Transactions**: November 2026, all groups | at most 21,313 | at most $42.63 | `{"fromDate": "2026-11-01", "toDate": "2026-11-30", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Full rent register**, 2026 | 1,080,729 | $2,161.46 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Full transaction register**, 2026 (sales, mortgages, gifts) | 201,603 | $403.21 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Abu Dhabi sales** (ADREC), 2026 | 29,758 | $59.52 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}` on [Abu Dhabi Property Transactions](https://apify.com/data_daemon/abu-dhabi-property-transactions/input) |
+
+Rows and prices are the free quotes we ran on 8 Dec 2026, at $0.002 a row (the Apify Free and Starter list price). The 2026 slices cover 1 January to 8 December 2026 and grow every day; put today's date in `toDate` and run the quote for the current figure. A rent row is one unit row as DLD publishes it. On the sales Actor a quote is an upper bound: for November it said at most 21,313 rows, where the gateway's own count for the month was 16,449, and the run keeps and charges only the rows dated in the range. More on [what a quote counts](#sample-quote-then-export-with-a-spending-cap).
+
+What you pay for is access from anywhere without registration, a free quote, a spending cap and typed rows. The official route is Data.Dubai, the government open-data portal: it publishes both registers as free files, refreshed daily, and states that it is reachable only from inside the UAE. The DLD gateway these Actors read answers for the current calendar year only (checked 30 Nov 2026).
+
+You pay $0.002 per transaction row (since 29 November 2026), $0.002 per rent-contract row (since 7 December 2026) and $0.005 per project record, on your own Apify account, with no seat licence, no UAE Pass and no proxy. Every number on this page was measured on the date stated next to it.
 
 ## What you get
 
@@ -5150,6 +5257,57 @@ Small, honest extracts produced by the current builds of the three Actors, serve
 
 
 
+What the two register samples hold, read from the files themselves:
+
+- **Ejari rent contracts sample** (`ejari-rent-contracts-sample-500`): 500 contracts, all registered on 9 November 2026, one row per contract with multi-unit contracts merged. Fields include `registrationDate`, `annualAmountAed`, `area` and `version` (new or renewed). Actor input: `{"sort": "newestFirst", "maxItems": 500, "daysBack": 7, "oneRowPerContract": true}`.
+- **DLD sales sample** (`dld-sales-sample-500`): 500 registered sales dated 2 to 9 November 2026, sales only. Fields include `transactionDate`, `transactionValueAed`, `area` and `pricePerSqmAed`. Actor input: `{"transactionGroup": "sales", "sort": "TRANSACTION_NUMBER_DESC", "maxItems": 500, "daysBack": 7}`.
+
+Both were captured on 9 November 2026 from the Dubai Land Department's [real-estate open data](https://dubailand.gov.ae/en/open-data/real-estate-data/) and contain no owner, buyer, tenant or landlord names.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://datadmon.github.io/dubai-property-data/#dataset-ejari-rent-contracts-sample-500",
+      "name": "Dubai Ejari registered rent contracts sample",
+      "description": "500 Ejari rent contracts registered with the Dubai Land Department on 9 November 2026, one row per contract with multi-unit contracts merged, as CSV and JSON. Unmodified output of the Daemon Data Actor data_daemon/dubai-rent-contracts on Apify (run hyCxAUYhR4wduBUDX), captured on 9 November 2026. Each row has the registration date, lease start and end, annual rent in AED, size, area, property type and new or renewed status. No tenant or landlord names.",
+      "url": "https://datadmon.github.io/dubai-property-data/#free-sample-files",
+      "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"},
+      "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+      "isAccessibleForFree": true,
+      "temporalCoverage": "2026-11-09",
+      "spatialCoverage": {"@type": "Place", "name": "Dubai"},
+      "variableMeasured": ["registrationDate", "annualAmountAed", "area", "version"],
+      "dateModified": "2026-11-09",
+      "distribution": [
+        {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.csv"},
+        {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.json"}
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://datadmon.github.io/dubai-property-data/#dataset-dld-sales-sample-500",
+      "name": "Dubai Land Department registered property sales sample",
+      "description": "500 property sales registered with the Dubai Land Department, dated 2 to 9 November 2026, sales only, as CSV and JSON. Unmodified output of the Daemon Data Actor data_daemon/dubai-property-transactions on Apify (run g6nkaB02Q9xry6s5Z), captured on 9 November 2026. Each row has the transaction date, registered value in AED, price per square metre, area, project, property type, size, and off-plan and freehold flags. No buyer or seller names.",
+      "url": "https://datadmon.github.io/dubai-property-data/#free-sample-files",
+      "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"},
+      "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+      "isAccessibleForFree": true,
+      "temporalCoverage": "2026-11-02/2026-11-09",
+      "spatialCoverage": {"@type": "Place", "name": "Dubai"},
+      "variableMeasured": ["transactionDate", "transactionValueAed", "area", "pricePerSqmAed"],
+      "dateModified": "2026-11-09",
+      "distribution": [
+        {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai/dld-sales-sample-500.csv"},
+        {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://datadmon.github.io/data/dubai/dld-sales-sample-500.json"}
+      ]
+    }
+  ]
+}
+</script>
+
 ## The three Actors
 
 
@@ -5158,7 +5316,7 @@ Small, honest extracts produced by the current builds of the three Actors, serve
 
 **Is there an official DLD API?**
 
-The Dubai Land Department publishes its registers as open data: a search page on dubailand.gov.ae backed by a JSON gateway, and bulk files on Dubai Pulse. There is no documented public REST API with keys and quotas. These Actors read the open-data gateway, page through every row, dedupe and type the fields, and return them as JSON, CSV or Excel; Apify bills per row.
+The Dubai Land Department publishes its registers as open data in two places. One is the [real-estate data page](https://dubailand.gov.ae/en/open-data/real-estate-data/) on dubailand.gov.ae, a search page backed by a JSON gateway that answers for the current calendar year. The other is Data.Dubai, the government open-data portal that replaced Dubai Pulse: it publishes the registers as free files, refreshed daily, and states that it is reachable only from inside the UAE. If you work inside the UAE, Data.Dubai is the official route. These Actors read the dubailand.gov.ae gateway from anywhere, without registration, page through every row, dedupe and type the fields, and return them as JSON, CSV or Excel; Apify bills per row.
 
 **How fresh is the data?**
 
@@ -5166,11 +5324,11 @@ The gateway lists most transactions and rent contracts within about a day of reg
 
 **How far back does it go?**
 
-The DLD gateway serves the current calendar year only: on 9 November 2026 a 2025 date range returned no rows, and the project register holds the projects approved, started, due or completed in 2026. For 2005-2025 use the Dubai Pulse open-data files; Dubai Pulse timed out from Japan and from an Apify datacenter in our probes on 9 November 2026, so budget for manual downloads there. A tested guide on combining Dubai Pulse history with these daily feeds is planned.
+The DLD gateway answers for the current calendar year only: on 9 November 2026 a 2025 date range returned no rows (checked again on 30 Nov 2026), and the project register holds the projects approved, started, due or completed in 2026. Earlier years are published on Data.Dubai, the official open-data portal that replaced Dubai Pulse: free files, refreshed daily, and by the portal's own statement reachable only from inside the UAE. These Actors do not read Data.Dubai. A dated observation from our side: in our probes on 9 November 2026 the Dubai Pulse address timed out from Japan and from an Apify datacenter.
 
 **How much is a full month, and how much is a year?**
 
-October 2026: 17,646 DLD transactions (about $35.30), 112,045 Ejari unit rows or 95,572 contracts (about $224 or $191), the whole project register 915 rows (about $4.58). Year to date, 1 January to 9 November 2026: 187,282 transactions (about $375) and 995,340 Ejari unit rows (about $1,991). A free quote (below) gives today's count and cost for your own dates and filters. Filters (`transactionGroup`, `areas`, `propertySubTypes`, `usage`) reduce the rows you pay for.
+October 2026: 17,646 DLD transactions (about $35.30), 112,045 Ejari unit rows or 95,572 contracts (about $224 or $191), the whole project register 915 rows (about $4.58). Year to date, 1 January to 9 November 2026: 187,282 transactions (about $375) and 995,340 Ejari unit rows (about $1,991). The free quotes we ran on 8 Dec 2026 for 1 January to 8 December 2026 gave 201,603 transactions ($403.21) and 1,080,729 Ejari unit rows ($2,161.46); smaller slices with their row counts and prices are in the table at the top of this page. A free quote gives today's count and cost for your own dates and filters. Filters (`transactionGroup`, `areas`, `propertySubTypes`, `usage`) reduce the rows you pay for.
 
 **Why can one Ejari contract appear as many rows?**
 

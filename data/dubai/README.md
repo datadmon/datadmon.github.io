@@ -63,4 +63,4 @@ The CSV files are UTF-8 with a header row; nested values, if any, are JSON strin
 
 ## Limits
 
-The DLD gateway serves the current calendar year only (checked 9 November 2026: a 2025 date range returned no rows); earlier years are in the Dubai Pulse open-data files. DLD keeps adding to, and occasionally correcting, the last few days of the sales and rent registers, so a sample taken later for the same dates can differ slightly.
+The DLD gateway answers for the current calendar year only (checked 9 November 2026: a 2025 date range returned no rows). The official route for full files, earlier years included, is Data.Dubai, the government open-data portal that replaced Dubai Pulse: free files, refreshed daily, and by the portal's own statement reachable only from inside the UAE. DLD keeps adding to, and occasionally correcting, the last few days of the sales and rent registers, so a sample taken later for the same dates can differ slightly.
