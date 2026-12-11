@@ -4780,6 +4780,7 @@ Every residential and commercial lease in Dubai is registered in **Ejari**, the 
 - **Date:** the Ejari **registration date**. A lease registered in November can start later.
 - **Area names** are DLD's official names. Three that differ from everyday names: `Al Barsha South Fourth` is Jumeirah Village Circle (JVC), `Marsa Dubai` is Dubai Marina and `Burj Khalifa` is Downtown Dubai.
 - Medians, not averages: a handful of very large contracts would pull an average up.
+- The October figures come from the re-read of 9 December 2026 and differ slightly from the first read of 9 November used in our [October article](https://dev.to/datadaemon/what-dubai-tenants-actually-pay-95572-ejari-rent-contracts-registered-in-october-2026-by-area-2nkd) (66,846 single-unit flat contracts here, 66,525 there; the medians agree).
 
 ## Dubai flats, November 2026 at a glance
 
