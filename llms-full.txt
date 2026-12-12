@@ -3205,7 +3205,7 @@ Alternatives, honestly
 OptionWhat it gives youWhere it falls short for this job
 OnlineJobs.ph websiteSearch and apply as a Filipino job seeker; employer plans to post and contactNo export, API or alerts feed; one job page at a time
 Other OnlineJobs.ph Actors on Apify StoreSame boardCompare price per 1,000 (from $0.80 to $4.90), parsed wage min/max/period, hours per week and only-new mode
-Build your own scraperFull controlEach search lists at most 285 jobs; you split by keyword, parse free-text wages and skip deleted jobs yourself
+Build your own scraperFull controlThe available history varies by search. You split by keyword, parse free-text wages and skip deleted jobs yourself.
 
 Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-12; the listing is the canonical description of the Actor.
 
