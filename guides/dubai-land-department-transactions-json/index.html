@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dubai Land Department transactions as JSON | Daemon Data</title>
-<meta name="description" content="What the Dubai Land Department transaction register contains (sales, off-plan, mortgages, gifts), how many transactions it records a week in October 2026, ">
+<meta name="description" content="Compare 11,902 registered Dubai sales with all 17,562 October 2026 transactions. Quote a DLD export, sample ten sales and set up a daily JSON or CSV feed.">
 <link rel="canonical" href="https://datadmon.github.io/guides/dubai-land-department-transactions-json/">
 <meta property="og:title" content="Dubai Land Department transactions as JSON | Daemon Data">
-<meta property="og:description" content="What the Dubai Land Department transaction register contains (sales, off-plan, mortgages, gifts), how many transactions it records a week in October 2026, ">
+<meta property="og:description" content="Compare 11,902 registered Dubai sales with all 17,562 October 2026 transactions. Quote a DLD export, sample ten sales and set up a daily JSON or CSV feed.">
 <meta property="og:url" content="https://datadmon.github.io/guides/dubai-land-department-transactions-json/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Daemon Data">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <link rel="alternate" type="text/plain" href="https://datadmon.github.io/llms.txt" title="llms.txt">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%2322D3EE'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "TechArticle", "@id": "https://datadmon.github.io/guides/dubai-land-department-transactions-json/", "headline": "Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them", "description": "What the Dubai Land Department transaction register contains (sales, off-plan, mortgages, gifts), how many transactions it records a week in October 2026, what the free portals give you, and how to get the register as JSON or CSV for $2 per 1,000 transactions.", "url": "https://datadmon.github.io/guides/dubai-land-department-transactions-json/", "datePublished": "2026-10-21", "dateModified": "2026-12-13", "author": {"@id": "https://datadmon.github.io/#org"}, "publisher": {"@id": "https://datadmon.github.io/#org"}, "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "about": [{"@id": "https://apify.com/data_daemon/dubai-property-transactions#software"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://datadmon.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "TechArticle", "@id": "https://datadmon.github.io/guides/dubai-land-department-transactions-json/", "headline": "Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them", "description": "Compare 11,902 registered Dubai sales with all 17,562 October 2026 transactions. Quote a DLD export, sample ten sales and set up a daily JSON or CSV feed.", "url": "https://datadmon.github.io/guides/dubai-land-department-transactions-json/", "datePublished": "2026-10-21", "dateModified": "2026-12-15", "author": {"@id": "https://datadmon.github.io/#org"}, "publisher": {"@id": "https://datadmon.github.io/#org"}, "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "about": [{"@id": "https://apify.com/data_daemon/dubai-property-transactions#software"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://datadmon.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them"}]}]}</script>
 <style>
 :root{--ink:#0b1020;--muted:#5b6478;--line:#e5e7eb;--accent:#0e7490;--bg:#fff;--soft:#f6f8fa}
 *{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
@@ -35,73 +35,72 @@ dl.faq dt{font-weight:600;margin-top:1em}dl.faq dd{margin:.3em 0 0}footer{border
 <header><div class="wrap"><a class="brand" href="/">Daemon Data</a><nav><a href="/actors/">Data APIs</a><a href="/guides/">Guides</a><a href="/docs/">How to call</a><a href="/about/">About</a></nav></div></header>
 <main>
 <div class="breadcrumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a> › Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them</div>
-<h1>Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them</h1><p>The Dubai Land Department (DLD) publishes every registered property transaction in Dubai as open data: each sale, off-plan pre-registration, mortgage registration and gift, with the transaction date, the value in AED, the area and project, property type, rooms, parking and size. The register holds the <strong>actual registered prices</strong> for Dubai; listing portals show asking prices. This guide explains what the register contains, how much data it produces and how to pull it as JSON.</p>
-<h2 id="what-a-week-of-dld-data-looks-like-measured-11-to-18-october-2026">What a week of DLD data looks like (measured 11 to 18 October 2026)</h2>
+<h1>Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them</h1><p>The Dubai Land Department (DLD) publishes registered sales, mortgages and gifts. Each transaction has a date and a registered value. Use the sales filter when you want sold prices. The default includes all three transaction groups.</p>
+<h2 id="the-dld-register-in-october-2026">The DLD register in October 2026</h2>
 <table>
 <thead>
 <tr>
 <th>Transaction group</th>
-<th>Transactions per week</th>
+<th>Saved rows</th>
 <th>Notes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Sales</td>
-<td>about 2,600</td>
-<td>1,650 off-plan (developer pre-registrations), 950 ready properties</td>
+<td>11,902</td>
+<td>Includes ready properties and off-plan sales</td>
 </tr>
 <tr>
 <td>Mortgages</td>
-<td>about 1,300</td>
-<td>registrations and modifications, separated by the <code>procedure</code> field</td>
+<td>4,629</td>
+<td>Inspect <code>procedure</code> for the type of registration</td>
 </tr>
 <tr>
 <td>Gifts</td>
-<td>about 160</td>
-<td>transfers between family members</td>
+<td>1,031</td>
+<td>Exclude from sold-price comparisons</td>
 </tr>
 <tr>
-<td>Land plots</td>
-<td>about 220 of the sales</td>
-<td><code>propertyType: "land"</code></td>
-</tr>
-<tr>
-<td><strong>Total</strong></td>
-<td><strong>about 4,100</strong></td>
-<td>a typical week is 3,000 to 6,000</td>
+<td><strong>All groups</strong></td>
+<td><strong>17,562</strong></td>
+<td>Complete export by transaction date</td>
 </tr>
 </tbody>
 </table>
-<p>Roughly 2,500 of the 2,600 weekly sales are residential; the rest are commercial.</p>
+<p>The October export contained 11,900 distinct transaction numbers for 11,902 sales. Keep a source row reference. Removing duplicates by <code>transactionNumber</code> alone drops real records.</p>
 <h2 id="fields-in-each-record">Fields in each record</h2>
-<p>Every record carries the transaction date (ISO), transaction number, <code>procedure</code> (for example <code>Sale</code>, <code>Delayed Sell</code>, <code>Sell - Pre registration</code>, mortgage registration or modification), transaction group, property type and sub-type, usage (residential or commercial), area and project names (a master project only on the rare rows where DLD names one, under 1%), rooms, parking, actual area in square metres, value in AED and a precomputed <code>pricePerSqmAed</code>, plus boolean off-plan and freehold flags. Arabic names are available as an optional object. The register contains no owner names or contact details.</p>
+<p>Each row includes the ISO transaction date, transaction number, group and procedure, along with property type, area, project, room count, size, AED value and price per square metre where available. Some fields can be empty. Check the off-plan and freehold flags separately. Arabic names are optional. The register does not list owner contacts.</p>
 <h2 id="free-portals-versus-the-register-as-data">Free portals versus the register as data</h2>
-<p>The official route is Data.Dubai, the government open-data portal that replaced Dubai Pulse. It publishes the transaction register as free files, refreshed daily, and states that it is reachable only from inside the UAE. If you work inside the UAE, start there. DLD's own <a href="https://dubailand.gov.ae/en/open-data/real-estate-data/">real-estate data page</a> and DXB Interact (DLD's dashboard) let you look up transactions and download extracts by hand; they are the right tools for a one-off question.</p>
-<p>The Daemon Data API reads the same DLD open-data service from anywhere, without registration. It is for a reader who cannot reach Data.Dubai, or who wants one date range and a few filters as typed rows: a daily feed into a database, a valuation model that needs price per square metre by project, or an app that shows registered prices next to listings. It pages through the whole date range 500 rows at a time. With <code>"estimateOnly": true</code> a run gives a free quote of the row count and cost and saves nothing, and an export stops at the maximum cost per run you set.</p>
+<p>For a manual lookup, start with the <a href="https://dubailand.gov.ae/en/open-data/real-estate-data/">DLD real-estate data page</a>. The official Data.Dubai portal also publishes files. For a one-off question, a download may be enough.</p>
+<p>The Actor reads up to 2,000 rows per page. Set <code>"estimateOnly": true</code> to get a free quote before exporting. The exact name and boolean matter. A misspelt option can launch a paid run. In the default transaction-date mode the quote is an upper bound because the gateway search includes extra days on each side. Only rows saved in the requested range incur a row charge. Check the suggested run limit, remaining account allowance and timeout. Large jobs can be refused before the first row or stop early.</p>
 <h2 id="how-to-pull-it">How to pull it</h2>
-<p>One call returns last week's residential unit sales (about 2,500 rows, about $5):</p>
+<p>This paid request returns a <strong>sample of up to ten residential unit sales</strong> dated today or on the seven preceding UTC dates. The list-price maximum is $0.02. Set <code>APIFY_TOKEN</code> in the environment first.</p>
 <pre><code class="language-bash">curl -X POST &quot;https://api.apify.com/v2/acts/data_daemon~dubai-property-transactions/run-sync-get-dataset-items&quot; \
   -H &quot;Authorization: Bearer $APIFY_TOKEN&quot; \
   -H &quot;Content-Type: application/json&quot; \
-  -d '{&quot;daysBack&quot;: 7, &quot;transactionGroup&quot;: &quot;sales&quot;, &quot;usage&quot;: &quot;residential&quot;, &quot;propertyType&quot;: &quot;unit&quot;, &quot;maxItems&quot;: 0}'
+  -d '{&quot;daysBack&quot;: 7, &quot;transactionGroup&quot;: &quot;sales&quot;, &quot;usage&quot;: &quot;residential&quot;, &quot;propertyType&quot;: &quot;unit&quot;, &quot;maxItems&quot;: 10}'
 </code></pre>
-<p>For a daily feed, save the input with <code>daysBack: 1</code> as a task and schedule it; the ready-made example page "Dubai DLD property transactions, last 24 hours, as JSON" returned 1,000 transactions in 6 seconds on 21 October 2026. For a date range use <code>fromDate</code> and <code>toDate</code> (<code>YYYY-MM-DD</code>). To filter by area, read the <code>area</code> and <code>project</code> fields of the output; the service's own area id filter returns no rows at present.</p>
+<p><strong>For a daily sales feed</strong>, quote the window first. This example has no row limit. It covers today and yesterday on the UTC calendar.</p>
+<pre><code class="language-json">{&quot;daysBack&quot;:1,&quot;transactionGroup&quot;:&quot;sales&quot;,&quot;onlyNew&quot;:true,&quot;stateName&quot;:&quot;daily-dubai-sales&quot;,&quot;maxItems&quot;:0,&quot;estimateOnly&quot;:true}
+</code></pre>
+<p>To export, change <code>estimateOnly</code> to <code>false</code> after setting the maximum cost. Verify the first window completed before saving the feed as a daily task. Keep the same state name and filters. A regular export does not seed feed history. End older exports one date before the first feed window begins to avoid paying for overlapping rows. A wider window can catch late updates. Only-new mode remembers rows for 120 days by transaction date. Changed rows can be billed again.</p>
+<p>Use inclusive <code>fromDate</code> and <code>toDate</code> values for historical work. The ready-made yesterday-and-today example includes mortgages and gifts and stops at 1,000 rows. It can be incomplete. Filter area names after download. Sending <code>areas</code> to this Actor does not restrict the paid export.</p>
 <h2 id="what-it-costs">What it costs</h2>
-<p>$2 per 1,000 transactions (the price since 29 November 2026), nothing else. A month of all sales (about 11,000 rows) costs about $22; a weekly residential feed about $5 a week; a daily feed of everything about $33 a month. Apify's free plan includes $5 of usage every month.</p>
+<p>At the $0.002 list price, 1,000 saved transactions cost $2. The 11,902 October sales would cost about $23.80. All 17,562 transaction rows would cost about $35.12. A feed’s first delivery can cover several dates and cost more than later runs.</p>
 <p>For larger slices (sales only, off-plan, ready, mortgages, one month, the year so far), the product page lists row counts and prices from free quotes run on 8 Dec 2026, with the input for each: <a href="/dubai-property-data/#free-sample-quote-your-slice-set-the-cap-export">free sample, quote your slice, set the cap, export</a>.</p>
 <h2 id="questions-and-answers">Questions and answers</h2>
 <h3 id="is-this-official-dubai-land-department-data">Is this official Dubai Land Department data?</h3>
-<p>Yes. The API reads the Dubai Land Department's own open-data transactions service, the same register that paid DLD data products resell. It is published by the department for reuse.</p>
+<p>Yes. The API reads the Dubai Land Department's own open-data transactions service, the same register that paid DLD data products resell. Check the department’s terms for your intended use.</p>
 <h3 id="are-these-asking-prices-or-sold-prices">Are these asking prices or sold prices?</h3>
-<p>Registered transaction values, that is what buyers actually paid or what was registered for a mortgage or gift. Asking prices come from listing portals and are not in the register.</p>
+<p>These are registered values. Use the sales group for sold-price comparisons. Mortgage and gift values have a different meaning.</p>
 <h3 id="how-do-i-tell-an-off-plan-pre-registration-from-a-completed-sale">How do I tell an off-plan pre-registration from a completed sale?</h3>
-<p>Use the <code>procedure</code> field: <code>Sell - Pre registration</code> is a developer pre-registration, <code>Sale</code> and <code>Delayed Sell</code> are completed sales. The <code>offPlan</code> input filter and the boolean flag in each record do the same split.</p>
+<p>Select <code>"transactionGroup": "sales"</code> and use the <code>offPlan</code> input or the returned boolean. Check <code>procedure</code> when you need the underlying registration type. A short list of procedure labels can miss sales.</p>
 <h3 id="does-the-register-include-owner-names">Does the register include owner names?</h3>
-<p>No. The open-data service carries no personal data, and the API adds none.</p>
+<p>No. The transaction export has no field for an owner name or contact details.</p>
 <h3 id="how-far-back-can-i-go">How far back can I go?</h3>
-<p>Any date range the DLD service holds; the input accepts <code>fromDate</code> and <code>toDate</code>, or <code>daysBack</code> up to 365. The DLD gateway answers for the current calendar year only (checked 30 Nov 2026: 2025 date ranges returned no rows). Earlier years are published on Data.Dubai, the official open-data portal: free files, refreshed daily, and by the portal's own statement reachable only from inside the UAE.</p><h2>Related data APIs</h2><ul><li><a href="/actors/dubai-property-transactions/">Dubai DLD transactions</a>: Dubai Land Department sales, mortgages and gifts with AED value and price/sqm ($2.00 per 1,000 with default options)</li></ul><p class="meta">Written 2026-10-21, facts checked 2026-10-21. Numbers come from the actors' own runs and the source websites on the dates stated.</p><p class="meta">Content updated 2026-12-08. Historical measurements retain their original observation dates.</p>
+<p>The Actor accepts <code>fromDate</code> and <code>toDate</code>, or <code>daysBack</code> up to 365. The Dubai gateway returned no rows for 2025 dates when checked on 30 November 2026. The Actor limits requests to the Dubai calendar year it serves. Recheck availability when the year changes. A zero result outside the served range does not establish that no sales took place.</p><h2>Related data APIs</h2><ul><li><a href="/actors/dubai-property-transactions/">Dubai DLD transactions</a>: Dubai Land Department sales, mortgages and gifts with AED value and price/sqm ($2.00 per 1,000 with default options)</li></ul><p class="meta">Written 2026-10-21, facts checked 2026-12-15. Numbers come from the actors' own runs and the source websites on the dates stated.</p><p class="meta">Content updated 2026-12-15. Historical measurements retain their original observation dates.</p>
 </main>
-<footer><div class="wrap"><p>Daemon Data publishes <a href="https://apify.com/data_daemon">Actors on Apify Store</a> (account <code>data_daemon</code>). Public catalogue and prices checked 2026-12-13; historical measurements keep their stated dates. Page content updated 2026-12-13. Not affiliated with the websites the data comes from. <a href="https://github.com/datadmon/apify-data-actors-examples">Code examples on GitHub</a> · <a href="/llms.txt">llms.txt</a></p></div></footer>
+<footer><div class="wrap"><p>Daemon Data publishes <a href="https://apify.com/data_daemon">Actors on Apify Store</a> (account <code>data_daemon</code>). Public catalogue and prices checked 2026-12-15; historical measurements keep their stated dates. Page content updated 2026-12-15. Not affiliated with the websites the data comes from. <a href="https://github.com/datadmon/apify-data-actors-examples">Code examples on GitHub</a> · <a href="/llms.txt">llms.txt</a></p></div></footer>
 </body>
 </html>

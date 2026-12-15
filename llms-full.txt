@@ -1,6 +1,6 @@
 # Daemon Data
 
-> Daemon Data publishes 44 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-13. Historical measurements retain their stated dates.
+> Daemon Data publishes 44 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-15. Historical measurements retain their stated dates.
 
 ## Data APIs
 
@@ -59,7 +59,7 @@
 
 ## Guides
 
-- [Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them](https://datadmon.github.io/guides/dubai-land-department-transactions-json/): What the Dubai Land Department transaction register contains (sales, off-plan, mortgages, gifts), how many transactions it records a week in October 2026, what the free portals give you, and how to get the register as JSON or CSV for $2 per 1,000 transactions.
+- [Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them](https://datadmon.github.io/guides/dubai-land-department-transactions-json/): Compare 11,902 registered Dubai sales with all 17,562 October 2026 transactions. Quote a DLD export, sample ten sales and set up a daily JSON or CSV feed.
 - [Dubai rent prices by area, November 2026: what 57,121 Ejari flat contracts show](https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/): Median annual rents of new and renewed flat leases in the 20 busiest Dubai areas, by size band and against October 2026, from every Ejari rent contract registered in November 2026; how to pull the same contracts as JSON with a free quote first.
 - [How to export every IIMJobs and Hirist job as a daily feed](https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/): A full-board export of IIMJobs.com (management, finance, consulting) and Hirist.tech (tech) jobs for job aggregators and hiring trackers: every listing in a date window, only-new mode for daily runs, full descriptions and stable job IDs.
 - [How to get new IIMJobs postings in Google Sheets every morning](https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/): A daily feed of new IIMJobs.com jobs (MBA, finance, consulting, product) in Google Sheets and Slack, without duplicates: the only-new mode of the IIMJobs Jobs Scraper on Apify plus a ready n8n workflow.
@@ -122,7 +122,7 @@ plotAreaSqmnumber49853.68
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "daysBack": 7,
@@ -179,7 +179,7 @@ ADREC market-data page (DARI)The official table with filters and an Excel export
 Property portalsAsking prices and listingsNot registered prices; no off-plan primary sales by project
 Paid market reports and data platformsAnalysis, indices and cleaned dataSubscriptions or quarterly PDFs, not row-level sales you can query
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -227,7 +227,7 @@ locationTextstring"Bengaluru/Bangalore"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "cities": [
@@ -299,7 +299,7 @@ Apna website and appSearch and apply as a candidateNo export or API; one job at 
 Other Apna Actors on Apify StoreSame boardCompare full-board coverage, salary and locality fields, only-new mode and price per 1,000
 Build your own scraperFull controlYou handle the 500-result keyword cap, deep-page repeats, city ids and de-duplication
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -345,7 +345,7 @@ attachmentSizestring"3.36 MB"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "reports": [
@@ -396,7 +396,7 @@ BSE website (corporate announcements pages)Official tables of announcements, act
 BSE licensed data productsOfficial licensed market-data productsCommercial licence and contract
 Broker and market-data APIsPrices, holdings and some corporate actionsFiling text, PDF links and bulk deals are usually missing
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -432,7 +432,7 @@ teamstring"Backend"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "careerSiteUrls": [
@@ -492,7 +492,7 @@ Saved inputs you can run with one click on Apify (Examples tab); each has its ow
 Workday jobs: software engineer jobs posted in the last 7 days: Software engineer jobs posted in the last 7 days on company career sites that run on Workday (myworkdayjobs.com), searched across the built-in list of Workday employers, with location, posting date, apply URL and full de {"platforms": ["workday"], "keywords": ["software engineer"], "postedWithinDays": 7, "maxJobs": 50, "includeDescription": true, "careerSiteUrls": []}
 Greenhouse, Lever and Ashby jobs: data engineer, last 7 days: Data engineer jobs posted in the last 7 days across thousands of company job boards on Greenhouse, Lever and Ashby, in one schema: company, title, locations, workplace type, salary range where the employer publishes it,  {"platforms": ["greenhouse", "lever", "ashby"], "keywords": ["data engineer"], "postedWithinDays": 7, "maxJobs": 100, "includeDescription": true, "careerSiteUrl
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -531,7 +531,7 @@ conditionstring"new"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "merchantFeedUrls": [
@@ -604,7 +604,7 @@ OpenAI Shopify connectionSyncs a Shopify catalogue to ChatGPTShopify stores only
 Feed management platformsHosted multi-channel product feed toolsMonthly subscription; set-up per channel
 Writing the file by handFine for a handful of productsNo checks; variants, price format and GTINs are easy to get wrong
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -648,7 +648,7 @@ facebookUrlstring"https://www.facebook.com/emaar"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "companyNames": [
@@ -716,7 +716,7 @@ No. It returns company-level data only.
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID and the name that went wrong. More data tools from the same maker: Daemon Data on Apify.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -752,7 +752,7 @@ experienceTextstring"4 - 8 years"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "categories": [
@@ -812,7 +812,7 @@ Cutshort websiteSearch and apply as a candidate; recruiter plans for employersNo
 Instahyre or Hirist APIs (same publisher)Other India tech boardsDifferent coverage; Cutshort is strongest for funded startups and shows salary ranges on most jobs
 Other Cutshort Actors on Apify StoreSame boardCompare price per 1,000, company-profile fields, salary range and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -866,7 +866,7 @@ parkingstring"B2-7328,B2-7328T"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "transactionGroup": "sales",
@@ -925,7 +925,7 @@ Data.Dubai open-data portalOfficial bulk files, free, reachable from inside the 
 DXB Interact dashboardOfficial charts and lookupsNot a data feed
 Paid DLD data productsCleaned data with supportSubscriptions; the register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -974,7 +974,7 @@ inspectionDatestring"2026-09-24"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "status": "active",
@@ -1021,7 +1021,7 @@ Unit-level sales (use the DLD transactions Actor); projects outside the current-
 Ready-made example pages
 Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
 Active Dubai off-plan projects API (DLD register, escrow): Every active project approved by the Dubai Land Department as JSON: project and developer, declared value in AED and value per unit, escrow account number, construction progress, unit counts, area, planning zone, approva {"status": "active", "maxItems": 0}
-Newly approved Dubai projects, last 30 days (DLD launch radar): Real estate projects the Dubai Land Department approved in the last 30 days, as JSON: project and developer, declared value, escrow account number, unit counts, area, planned start and completion. DLD approved 15-30 proj {"status": "active", "daysBack": 30, "dateType": "adoptionDate", "maxItems": 0}
+Active Dubai projects approved today or in the past 30 days: Export active Dubai projects by approval date, from 30 days ago through today (UTC), with the DLD project name, developer, area and planned dates. The saved limit of 0 means all matching projects. Set a smaller sample by {"status": "active", "daysBack": 30, "dateType": "adoptionDate", "maxItems": 0}
 
 Alternatives, honestly
 OptionWhat it gives youWhere it falls short for this job
@@ -1029,7 +1029,7 @@ DLD open-data projects pageOfficial search by date type, status and areaFour par
 Property portals' project pagesMarketing content, renders, launch pricesOnly advertised projects; no escrow account, declared value or regulator status
 Paid off-plan data platformsCleaned project databases with supportSubscriptions; the DLD register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1077,7 +1077,7 @@ propertyTypestring"Unit"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "daysBack": 7,
@@ -1144,7 +1144,7 @@ DLD open-data rents pageOfficial search and CSV download by handManual extracts;
 DXB Interact / rental indexOfficial charts and the RERA rental indexAverages, not contract-level rows; not a data feed
 Paid property data platformsCleaned market data with supportSubscriptions; the Ejari register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1180,7 +1180,7 @@ keyModestring"own"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {}
 
@@ -1254,7 +1254,7 @@ No. It is an independent Actor by Daemon Data that calls the public ElevenLabs A
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1302,7 +1302,7 @@ salaryMaxLpanullnull
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1388,7 +1388,7 @@ foundit.in websiteSearch for a visitorNo export; syndicated apply links are one 
 Naukri, LinkedIn or Indeed ActorsLarger boardsDifferent coverage; this API reads foundit only
 Other foundit Actors on Apify StoreSame boardCompare salary-band handling, apply-URL resolution and price per 1,000
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1432,7 +1432,7 @@ descriptionHtmlstring"<h2>Requirements</h2><p>Python experience</p>"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "categories": [
@@ -1502,7 +1502,7 @@ OptionWhat it gives youWhere it falls short for this job
 Get on Board public APIPublic category job data and company expansionYou maintain pagination, local filters, exports and persistent delivered-ID memory
 Other Get on Board ActorsStructured jobs from the same sourceCompare description inclusion, country eligibility, only-new memory and total price
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1550,7 +1550,7 @@ acceptsPwdbooleantrue
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "searchTerms": [
@@ -1631,7 +1631,7 @@ Gupy job portal (portal.gupy.io)Search and apply as a candidateNo export; one jo
 Other Gupy Actors on Apify StoreSame sourceCompare description coverage, only-new memory and price per 1,000
 Build your own scraperFull controlThe portal's build ID changes; you maintain pagination, de-duplication and scheduling
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1679,7 +1679,7 @@ mandatorySkillsarray["Python", "Data Structure", "Algorithm", "System Design", "
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1731,11 +1731,11 @@ Non-tech roles (use IIMJobs). The data belongs to its publisher; the Actor reads
 
 Ready-made example pages
 Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
-Python developer jobs in Bangalore posted this week (Hirist): Fresh Python developer openings in Bangalore from Hirist with full descriptions, skills, salary when shown and applicant count. {"queries": ["python developer"], "locations": ["Bangalore"], "postedWithinDays": 7, "includeDescription": true, "maxJobsPerQuery": 100}
-Remote tech jobs in India (Hirist): Remote software, data and DevOps jobs on Hirist with full job descriptions, skills, applicant count and salary when shown. {"queries": ["software engineer", "data engineer", "devops"], "locations": ["Remote"], "postedWithinDays": 15, "includeDescription": true, "maxJobsPerQuery": 60
-Fresher and entry-level IT jobs in India (0–2 years): Entry-level developer, QA and support roles on Hirist for 0–2 years of experience, with descriptions and applicant counts. {"queries": ["software developer", "qa engineer", "support engineer"], "minExperience": 0, "maxExperience": 2, "postedWithinDays": 15, "includeDescription": tru
-DevOps engineer jobs in India, last 3 days (Hirist): DevOps, SRE and cloud-infrastructure engineer roles posted on Hirist.tech in the last 3 days, with company, city, experience band, salary when disclosed, skills and the full job description. {"site": "hirist", "queries": ["devops engineer"], "postedWithinDays": 3, "includeDescription": true, "maxJobsPerQuery": 50}
-Every new Hirist tech job: full-board feed (last 3 days): Every job posted on Hirist.tech in the last 3 days (backend, frontend, data, DevOps, QA, AI/ML, SAP and security roles), with the full job description, skills, salary in LPA when shown, experience range, applicants and A {"site": "hirist", "allJobs": true, "postedWithinDays": 3, "includeDescription": true, "maxJobs": 600, "onlyNewSinceLastRun": true, "stateName": "hirist-full-bo
+Python developer jobs in Bangalore posted this week (Hirist): Fresh Python developer openings in Bangalore from Hirist with full descriptions, skills, salary when shown and applicant count. Up to 100 jobs. At list price, 100 jobs cost $0.501 including the run start. {"queries": ["python developer"], "locations": ["Bangalore"], "postedWithinDays": 7, "includeDescription": true, "maxJobsPerQuery": 100}
+Remote tech jobs in India (Hirist): Remote software, data and DevOps jobs on Hirist with full job descriptions, skills, applicant count and salary when shown. Up to 60 jobs per query (180 total). At list price, 180 jobs cost $0.901 including the run start. {"queries": ["software engineer", "data engineer", "devops"], "locations": ["Remote"], "postedWithinDays": 15, "includeDescription": true, "maxJobsPerQuery": 60
+Fresher and entry-level IT jobs in India (0–2 years): Entry-level developer, QA and support roles on Hirist for 0–2 years of experience, with descriptions and applicant counts. Up to 60 jobs per query (180 total). At list price, 180 jobs cost $0.901 including the run start. {"queries": ["software developer", "qa engineer", "support engineer"], "minExperience": 0, "maxExperience": 2, "postedWithinDays": 15, "includeDescription": tru
+DevOps engineer jobs in India, last 3 days (Hirist): DevOps, SRE and cloud-infrastructure engineer roles posted on Hirist.tech in the last 3 days, with company, city, experience band, salary when disclosed, skills and the full job description. Up to 50 jobs. At list price, {"site": "hirist", "queries": ["devops engineer"], "postedWithinDays": 3, "includeDescription": true, "maxJobsPerQuery": 50}
+Hirist tech jobs feed, up to 600 from the last 3 days: Search across all Hirist roles posted in the last 3 days. Save up to 600 jobs per run with descriptions, experience and salary when shown. At list price, 600 jobs cost $3.001 including the run start. Keep the same state  {"site": "hirist", "allJobs": true, "postedWithinDays": 3, "includeDescription": true, "maxJobs": 600, "onlyNewSinceLastRun": true, "stateName": "hirist-full-bo
 Data engineer jobs in India posted this week (Hirist): Data engineer jobs posted on Hirist.tech in the last 7 days: Spark, Databricks, Snowflake, Airflow, Kafka and cloud data-platform roles across Bangalore, Hyderabad, Pune, Gurgaon and remote, with the full job description {"site": "hirist", "queries": ["data engineer"], "postedWithinDays": 7, "includeDescription": true, "maxJobsPerQuery": 100}
 Cyber security jobs in India posted this week (Hirist): Cyber security and information security jobs posted on Hirist.tech in the last 7 days (21 on 30 October 2026): security architecture, application and cloud security, SIEM, incident response, GRC and ISMS roles in Bangalo {"site": "hirist", "queries": ["cyber security", "information security"], "postedWithinDays": 7, "includeDescription": true, "maxJobsPerQuery": 40}
 AI, machine learning and GenAI engineer jobs in India this week: Machine learning, generative AI and LLM engineer jobs posted on Hirist.tech in the last 7 days (103 on 30 October 2026, three searches merged): ML engineers, data scientists, GenAI and agentic AI engineers in Bangalore,  {"site": "hirist", "queries": ["machine learning", "generative ai", "llm"], "postedWithinDays": 7, "includeDescription": true, "maxJobsPerQuery": 60}
@@ -1765,7 +1765,7 @@ Hirist.tech websiteSearch and alerts for a logged-in userNo bulk export or API
 Other Hirist Actors on Apify StoreSame boardCompare full-description coverage, AmbitionBox fields, only-new mode, price
 Build your own scraperFull controlMaintenance of endpoints, pagination and de-duplication is on you
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1812,7 +1812,7 @@ fileSizeKbnumber207
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "reports": [
@@ -1867,7 +1867,7 @@ HKEXnews and the disclosure-of-interests searchThe official pages: title search,
 Market-data terminals and vendor feedsFilings next to prices, news and analyticsAnnual contracts; far more than a filings feed needs
 Stock-information websitesAnnouncement lists and top CCASS holders per stockPages for reading, not an API; no whole-market feed and no change history you control
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1915,7 +1915,7 @@ mandatorySkillsarray["IT Product Management"]
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1968,15 +1968,15 @@ Tech roles (use Hirist). The data belongs to its publisher; the Actor reads publ
 
 Ready-made example pages
 Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
-Product manager jobs in India (IIMJobs): Product management roles on IIMJobs with full descriptions, experience range, salary when disclosed and applicant count. {"queries": ["product manager"], "postedWithinDays": 15, "includeDescription": true, "maxJobsPerQuery": 100}
-Investment banking and finance jobs in India (IIMJobs): Investment banking, private equity, corporate finance and CA roles from IIMJobs with descriptions and applicant counts. {"queries": ["investment banking", "private equity", "corporate finance"], "postedWithinDays": 30, "includeDescription": true, "maxJobsPerQuery": 60}
-Management consulting jobs for MBAs (IIMJobs): Strategy and management consulting openings on IIMJobs, filtered to 2–8 years of experience, with full descriptions. {"queries": ["management consulting", "strategy consultant"], "minExperience": 2, "maxExperience": 8, "postedWithinDays": 30, "includeDescription": true, "maxJo
-FP&A jobs in India posted in the last 3 days (IIMJobs): Financial planning & analysis (FP&A) roles posted on IIMJobs in the last 3 days, with the full job description, salary band when disclosed, experience range, skills and applicant count. {"site": "iimjobs", "queries": ["financial planning and analysis", "fp&a"], "postedWithinDays": 3, "includeDescription": true, "maxJobsPerQuery": 50}
-Chief of staff and founder's office jobs in India (IIMJobs): Chief of staff and founder's office roles at Indian startups and corporates posted on IIMJobs in the last 30 days, with company, salary band, experience range and the full job description. {"site": "iimjobs", "queries": ["chief of staff", "founder's office"], "postedWithinDays": 30, "includeDescription": true, "maxJobsPerQuery": 50}
-HR business partner and talent acquisition jobs (IIMJobs): HRBP and talent acquisition roles posted on IIMJobs in the last 7 days, with company, location, experience range, salary when disclosed and applicant count. Useful for HR job alerts and hiring-trend tracking. {"site": "iimjobs", "queries": ["hr business partner", "talent acquisition"], "postedWithinDays": 7, "includeDescription": true, "maxJobsPerQuery": 50}
-Brand and marketing manager jobs in India this week (IIMJobs): Brand manager and marketing manager roles posted on IIMJobs in the last 7 days (FMCG, D2C, consumer tech), with company, city, salary band, experience and the full job description. {"site": "iimjobs", "queries": ["brand manager", "marketing manager"], "postedWithinDays": 7, "includeDescription": true, "maxJobsPerQuery": 50}
-Private equity and equity research jobs in Mumbai (IIMJobs): Private equity, fund and equity research roles in Mumbai posted on IIMJobs in the last 30 days, with firm, experience band, salary when disclosed, skills and the full job description. {"site": "iimjobs", "queries": ["private equity", "equity research"], "locations": ["Mumbai"], "postedWithinDays": 30, "includeDescription": true, "maxJobsPerQu
-IIMJobs full-board feed, up to 600 jobs from the last 3 days: Search across all IIMJobs roles posted in the last 3 days. This example saves up to 600 jobs per run, with descriptions, experience, skills, applicant counts and disclosed salary. Only-new mode skips jobs this feed has a {"site": "iimjobs", "allJobs": true, "postedWithinDays": 3, "includeDescription": true, "maxJobs": 600, "onlyNewSinceLastRun": true, "stateName": "iimjobs-full-
+Product manager jobs in India (IIMJobs): Product management roles on IIMJobs with full descriptions, experience range, salary when disclosed and applicant count. Up to 100 jobs. At list price, 100 jobs cost $0.501 including the run start. {"queries": ["product manager"], "postedWithinDays": 15, "includeDescription": true, "maxJobsPerQuery": 100}
+Investment banking and finance jobs in India (IIMJobs): Investment banking, private equity, corporate finance and CA roles from IIMJobs with descriptions and applicant counts. Up to 60 jobs per query (180 total). At list price, 180 jobs cost $0.901 including the run start. {"queries": ["investment banking", "private equity", "corporate finance"], "postedWithinDays": 30, "includeDescription": true, "maxJobsPerQuery": 60}
+Management consulting jobs for MBAs (IIMJobs): Strategy and management consulting openings on IIMJobs, filtered to 2–8 years of experience, with full descriptions. Up to 60 jobs per query (120 total). At list price, 120 jobs cost $0.601 including the run start. {"queries": ["management consulting", "strategy consultant"], "minExperience": 2, "maxExperience": 8, "postedWithinDays": 30, "includeDescription": true, "maxJo
+FP&A jobs in India posted in the last 3 days (IIMJobs): Financial planning & analysis (FP&A) roles posted on IIMJobs in the last 3 days, with the full job description, salary band when disclosed, experience range, skills and applicant count. Up to 50 jobs per query (100 total {"site": "iimjobs", "queries": ["financial planning and analysis", "fp&a"], "postedWithinDays": 3, "includeDescription": true, "maxJobsPerQuery": 50}
+Chief of staff and founder's office jobs in India (IIMJobs): Chief of staff and founder's office roles at Indian startups and corporates posted on IIMJobs in the last 30 days, with company, salary band, experience range and the full job description. Up to 50 jobs per query (100 to {"site": "iimjobs", "queries": ["chief of staff", "founder's office"], "postedWithinDays": 30, "includeDescription": true, "maxJobsPerQuery": 50}
+HR business partner and talent acquisition jobs (IIMJobs): HRBP and talent acquisition roles posted on IIMJobs in the last 7 days, with company, location, experience range, salary when disclosed and applicant count. Useful for HR job alerts and hiring-trend tracking. Up to 50 jo {"site": "iimjobs", "queries": ["hr business partner", "talent acquisition"], "postedWithinDays": 7, "includeDescription": true, "maxJobsPerQuery": 50}
+Brand and marketing manager jobs in India this week (IIMJobs): Brand manager and marketing manager roles posted on IIMJobs in the last 7 days (FMCG, D2C, consumer tech), with company, city, salary band, experience and the full job description. Up to 50 jobs per query (100 total). At {"site": "iimjobs", "queries": ["brand manager", "marketing manager"], "postedWithinDays": 7, "includeDescription": true, "maxJobsPerQuery": 50}
+Private equity and equity research jobs in Mumbai (IIMJobs): Private equity, fund and equity research roles in Mumbai posted on IIMJobs in the last 30 days, with firm, experience band, salary when disclosed, skills and the full job description. Up to 50 jobs per query (100 total). {"site": "iimjobs", "queries": ["private equity", "equity research"], "locations": ["Mumbai"], "postedWithinDays": 30, "includeDescription": true, "maxJobsPerQu
+IIMJobs full-board feed, up to 600 jobs from the last 3 days: Search across all IIMJobs roles posted in the last 3 days. Save up to 600 jobs per run with descriptions, experience and salary when shown. At list price, 600 jobs cost $3.001 including the run start. Keep the same state {"site": "iimjobs", "allJobs": true, "postedWithinDays": 3, "includeDescription": true, "maxJobs": 600, "onlyNewSinceLastRun": true, "stateName": "iimjobs-full-
 IIMJobs daily feed: only new product manager jobs (schedule it): A ready-made daily feed task: product manager jobs posted on IIMJobs in the last 3 days, only jobs this feed has not delivered before. Copy it to your account, change the keywords or add cities, then Schedule -> Daily. T {"site": "iimjobs", "queries": ["product manager"], "postedWithinDays": 3, "onlyNewSinceLastRun": true, "stateName": "iimjobs-pm-daily-feed", "includeDescriptio
 
 Questions buyers ask
@@ -2003,7 +2003,7 @@ IIMJobs website and recruiter dashboardSearch and email alerts for a logged-in u
 Other IIMJobs Actors on Apify StoreSimilar scraping of the same boardCompare fields (salary, AmbitionBox profile, only-new mode) and price per 1,000
 Build your own scraperFull controlThe board's JSON endpoints change; you maintain pagination, de-duplication and scheduling
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2038,7 +2038,7 @@ estimatedShippingCostUsdnumber8714.26
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "companies": [
@@ -2093,7 +2093,7 @@ ImportYeti's official API (data.importyeti.com)REST endpoints for company profil
 Paid trade-data platforms (Panjiva, ImportGenius and similar)Global customs data, contacts, analyticsTeam subscriptions; more than a per-company shipment watch needs
 Other ImportYeti Actors on Apify StoreSame sourceCompare shipment vs profile output, price per 1,000 and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2132,7 +2132,7 @@ companyClassstring"Public Company"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "cins": [
@@ -2208,7 +2208,7 @@ MCA portalThe official register, one company at a timeSign-in and manual look-up
 Company-information subscriptionsDashboards with financials and reportsPriced per report or per seat
 Our India New Company Registrations ActorCompanies by incorporation dateA date feed, not a lookup; no emails or directors
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2254,7 +2254,7 @@ listingGainPercentnullnull
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "reports": [
@@ -2311,7 +2311,7 @@ BSE and NSE websitesOfficial bid data while an issue is openNo GMP; bot protecti
 Free IPO GMP accuracy explorer
 Compare 2026 IPO GMP with actual listing gain: filter mainboard/SME, issue size and GMP bands, inspect the methodology and download CSV or JSON.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2335,7 +2335,7 @@ Example input
 }
 Run through the Apify REST API or SDK; download the resulting dataset as JSON, CSV or Excel. Set board, row and total-charge limits before searching. Use only-new mode with a stable state name for repeated feeds.
 Public example pages
-New jobs in India in the last 24 hours, all 9 boards
+India jobs feed from 10 boards with a one-day filter
 Software Engineer Jobs in Bangalore Across 4 Indian Boards
 Questions and limits
 Is there an API for Indian job boards like IIMJobs, foundit or Apna?
@@ -2350,7 +2350,7 @@ Why does a run fail saying the API token may not read the board datasets?
 The feed starts each board's Actor in your account and then reads that run's dataset to merge the jobs. A run started with an API token whose permission mode is "Restricted access" may start the board runs but may not read their datasets. The feed checks this right after the first board has started: it stops that board run, starts no other board and fails with a message that says so; the stopped board run is charged its run start and any job it had already saved. In Apify Console, under Settings > API & Integrations, edit the token and set the permission mode for running Actors to "Full access", or start the feed with a token without limited permissions.
 Is it legal to scrape job listings?
 The feed reads publicly visible job listings, the same information any visitor sees, without logging in; it does not collect recruiter contact details. Check that your use complies with the laws that apply to you.
-Public status, schema and absence of an own pricing record checked 2026-12-13. See the public listing for the complete input and latest terms.
+Public status, schema and absence of an own pricing record checked 2026-12-15. See the public listing for the complete input and latest terms.
 
 
 ---
@@ -2372,7 +2372,7 @@ Tools: search_jobs, search_all_boards, new_jobs_since, get_results, list_boards.
 Public example pages
 India Jobs MCP: Data Analyst Jobs in Bangalore (3 Boards)
 Questions and limits
-Public status, schema and absence of an own pricing record checked 2026-12-13. See the public listing for the complete input and latest terms.
+Public status, schema and absence of an own pricing record checked 2026-12-15. See the public listing for the complete input and latest terms.
 
 
 ---
@@ -2414,7 +2414,7 @@ companyClassstring"Private"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "recentDates": 3,
@@ -2475,7 +2475,7 @@ MCA portal (mca.gov.in) master dataOfficial lookup of one company by CIN or name
 Paid company-data platforms (Tofler, Probe42 and similar)Financials, directors and filingsSubscriptions priced per seat or per report; overkill for a daily new-incorporations list
 Other MCA Actors on Apify StoreNew-company lists from the same registerCompare price per 1,000, CIN decoding, filters before charging and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2523,7 +2523,7 @@ postedAtstring"2026-10-09T00:00:00.000Z"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "queries": [
@@ -2607,7 +2607,7 @@ Instahyre websiteCandidate and employer accountsNo export or API; salary and app
 Hirist or IIMJobs APIs (same publisher)Applicant counts and salary bandsDifferent boards; Instahyre is the one with company headcount and size filters
 Other Instahyre Actors on Apify StoreSame boardCompare price per 1,000, company-profile fields and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2646,7 +2646,7 @@ remoteTypestring"Full Remote"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "keywords": [
@@ -2707,7 +2707,7 @@ Jobgether's websiteSearch by title, country, experience and salary in the browse
 Jobgether's public jobs endpointA documented JSON list of jobs for agents25 jobs a page and 250 per search, without skills or the employer's apply link
 General job aggregator APIsMany boards behind one subscriptionMonthly plans; remote-only fields such as the countries a job is open to are often missing
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2755,7 +2755,7 @@ countrystring"United States"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "cities": [
@@ -2809,7 +2809,7 @@ Attendee or guest lists (never collected). The data belongs to its publisher; th
 
 Ready-made example pages
 Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
-Tech events in San Francisco this week (Luma): Every Luma (lu.ma) Tech-category event in and around San Francisco starting in the next 7 days, with venue, GPS, prices, hosts, organiser calendar and full description. Save it as your own task and schedule it weekly. {"cities": ["San Francisco"], "categories": ["tech"], "daysAhead": 7, "maxEvents": 100}
+Tech events in San Francisco this week (Luma): Find up to 100 Luma tech events in and around San Francisco starting in the next 7 days. Export the venue, location, prices, hosts, organiser calendar and event description where available. {"cities": ["San Francisco"], "categories": ["tech"], "daysAhead": 7, "maxEvents": 100}
 
 Questions buyers ask
 How much does it cost to scrape Luma?
@@ -2835,7 +2835,7 @@ Luma website and iCal feedsBrowse; subscribe to one calendarNo cross-city export
 Eventbrite or Meetup ActorsOther event platformsDifferent events; this API reads Luma only
 Other Luma Actors on Apify StoreSame sourceCompare detail fields (hosts, tickets, GPS) and price per 1,000
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2871,7 +2871,7 @@ developerstring"Kolte Patil Developers Ltd."
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "cities": [
@@ -2923,7 +2923,7 @@ Magicbricks website and appSearch and alerts for a personNo export or API
 Other Magicbricks Actors on Apify StoreSame portalCompare price per sq ft, carpet area, possession fields, only-new mode and price per 1,000
 Build your own scraperFull controlThe site needs an unblocking proxy; you pay for and maintain it
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2950,7 +2950,7 @@ Top-level fields of each record: id, dedupKey, url, title, company, experienceMi
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "queries": [
@@ -3010,7 +3010,7 @@ Naukri.com website and employer integrationsCandidate search/apply and employer 
 Other Naukri Actors on Apify StoreSame boardCompare price per 1,000 with details included, salary in LPA, whole-board export past the 15,000-result limit and only-new mode
 Build your own scraperFull controlYou keep up with Naukri's API, paging limit and job-page format yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3056,7 +3056,7 @@ disseminatedAtstring"2026-11-10T15:27:53+05:30"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "reports": [
@@ -3119,7 +3119,7 @@ NSE website (corporate filings pages)Official tables of announcements, actions, 
 NSE Data & Analytics licensed feedsOfficial licensed market-data productsCommercial licence and contract
 Broker and market-data APIsPrices, holdings and some corporate actionsFilings text, PDF links, bulk deals and ratings are usually missing
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3155,7 +3155,7 @@ salaryInferredbooleanfalse
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "keywords": [
@@ -3207,7 +3207,7 @@ OnlineJobs.ph websiteSearch and apply as a Filipino job seeker; employer plans t
 Other OnlineJobs.ph Actors on Apify StoreSame boardCompare price per 1,000 (from $0.80 to $4.90), parsed wage min/max/period, hours per week and only-new mode
 Build your own scraperFull controlThe available history varies by search. You split by keyword, parse free-text wages and skip deleted jobs yourself.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3254,7 +3254,7 @@ remotebooleanfalse
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "careerSiteUrls": [
@@ -3303,7 +3303,7 @@ Workday, Greenhouse, Lever, Ashby, SmartRecruiters (use Career Site Jobs API). T
 Ready-made example pages
 Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
 Up to 300 open jobs on Oracle's career site: Export up to 300 open jobs from Oracle Careers with descriptions, locations, job functions and posting dates. At list price, 300 jobs cost $1.501 including the run start. Lower maxJobsPerSite for a smaller sample. {"careerSiteUrls": ["https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/requisitions"], "includeDetails": true, "maxJobsPerSite": 3
-JPMorgan Chase jobs in India posted this week (Oracle HCM): New JPMorgan Chase requisitions located in India (Bengaluru, Mumbai, Hyderabad) posted in the last 7 days, pulled from JPMC's Oracle Cloud HCM career site with job family, business unit, full description and apply link. {"careerSiteUrls": ["https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions"], "location": "India", "postedWithinDays": 7, "inc
+JPMorgan Chase jobs in India posted this week (Oracle HCM): Search JPMorgan Chase careers for up to 100 jobs in India with the 7-day posting filter. Export job descriptions, locations and posting dates. At list price, 100 jobs cost $0.501 including the run start. {"careerSiteUrls": ["https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions"], "location": "India", "postedWithinDays": 7, "inc
 Weekly hiring tracker: JPMorgan, Kotak, DTCC (Oracle HCM): One run, three employers: the 50 newest requisitions from the last 7 days on each of the Oracle Cloud HCM career sites of JPMorgan Chase, Kotak Mahindra Bank and DTCC, in one dataset. Swap in any Oracle career-site URLs  {"careerSiteUrls": ["https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions", "https://hcbt.fa.em2.oraclecloud.com/hcmUI/Candid
 Oracle and Marriott jobs from the past 7 days: Read up to 40 jobs per employer from the Oracle and Marriott career sites. Export job descriptions and locations in one dataset. At list price, 80 jobs cost $0.401 including the run start. {"careerSiteUrls": ["https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/requisitions", "https://ejwl.fa.us2.oraclecloud.com/hcmUI/C
 
@@ -3331,7 +3331,7 @@ The employer's own career siteBrowse and applyOne employer at a time, no export
 Multi-ATS job APIs (Workday, Greenhouse, Lever and others)Several ATS platforms in one productUsually higher price per 1,000; check whether Oracle Recruiting Cloud is actually covered
 Open-source ATS crawlersFreeYou host, schedule and maintain them
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3375,7 +3375,7 @@ languageProbabilitynumber0.994
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "podcasts": [
@@ -3449,7 +3449,7 @@ Open an issue on the Actor's Issues tab with the run ID or the link that failed.
 Why does an only-new run fail with "insufficient permissions"?
 Only-new mode remembers what it has delivered in a named key-value store in your account (podcast-transcript-state). A run started with an API token whose permission mode is "Restricted access" may not open named storages, so the run stops before it transcribes or saves anything and its status message says so. In Apify Console, under Settings > API & Integrations, edit the token and set the permission mode for running Actors to "Full access" (the default for a token with limited permissions), or use a token without limited permissions, or switch onlyNewSinceLastRun off. Checked on 29 November 2026: a restricted token was refused even with every Storages permission; the same token in "Full access" mode ran the feed.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3479,7 +3479,7 @@ totalnumber646.0
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "code": "import pandas as pd\n\n\ndef main(rows, ctx):\n    df = pd.DataFrame(rows)\n    df[\"total\"] = df[\"price\"] * df[\"qty\"]\n    return df.groupby(\"category\", as_index=False)[\"total\"].sum().sort_values(\"total\", ascending=False)\n",
@@ -3567,7 +3567,7 @@ Any Dataset works as input. Some from the same maker whose rows are often filter
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID. More data tools from the same maker: Daemon Data on Apify.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3603,7 +3603,7 @@ zipstring"33180"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "counties": [
@@ -3642,7 +3642,7 @@ EventPricePer 1,000Charged when
 Auction row$0.005$5.00One auction row saved to the dataset. A free quote (estimateOnly) saves no row and charges nothing.
 Cost example: 50 auction rows with default options cost $0.25, including any start fee. This is an illustrative record count; set explicit row and total-charge caps for your run. Apify's free plan includes $5 of usage a month, about 1,000 auction rows before start fees; the Actor's own compute is included in the per-record price, and records skipped by filters, de-duplication or only-new mode are not charged.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3678,7 +3678,7 @@ languageProbabilitynumber0.998
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "urls": [
@@ -3746,7 +3746,7 @@ Turn on onlyNew and use one stateName per feed. Later runs with the same name sk
 Is my data sent to a third party?
 No. The audio is downloaded into the run, transcribed there and deleted when the video is done. The transcript is stored in your run's dataset.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3793,7 +3793,7 @@ publishedDatestring"2026-11-05"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "publishedWithin": "2d",
@@ -3849,7 +3849,7 @@ Etimad portal (tenders.etimad.sa)Official tender search and tender pagesOne sear
 Etimad Contracts Plus / paid tender alertsOfficial and commercial alert servicesPer-query or subscription pricing
 Tender aggregator subscriptionsMulti-country tender databases with supportSubscriptions; the Etimad listings themselves are public
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -3896,7 +3896,7 @@ skillsarray["accounts payable", "accounts receivable", "accountants"]
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "searchTerms": [
@@ -3969,7 +3969,7 @@ Shine.com websiteSearch and alerts for a logged-in userNo bulk export or API
 Other Shine Actors on Apify StoreSame boardCompare description and salary-range coverage, only-new mode and price per 1,000
 Build your own scraperFull controlYou parse the app's page data, follow job pages and maintain de-duplication
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4013,7 +4013,7 @@ runsPaidAdsbooleantrue
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "domains": [
@@ -4082,7 +4082,7 @@ ImportYeti Scraper: US import records and suppliers of a company.
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID and the domain that went wrong. More data tools from the same maker: Daemon Data on Apify.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4129,7 +4129,7 @@ scorecardarray[{"name": "Performance", "tag": "Low", "colour": "red", "descripti
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "mode": "index",
@@ -4192,7 +4192,7 @@ Exchange data feeds (NSE, BSE)Official, real timeLicence fees and bot protection
 Tickertape website and ProThe same pages for a personNo bulk export or API
 Python libraries that read exchange sitesFreeBreak when the exchange changes; fundamentals and shareholding history are thin
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4239,7 +4239,7 @@ caseNumberstring"CR-2026-007272"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "noticeTypes": [
@@ -4310,7 +4310,7 @@ The Gazette website and its paid data serviceOfficial notices; a subscription da
 Companies House APIOfficial company status, freeChanges appear weeks after the petition is advertised
 Other Gazette Actors on Apify StoreSame noticesCompare linked-data fields (company number, addresses) and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4358,7 +4358,7 @@ salaryMaxnumber40000
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "opportunityTypes": [
@@ -4439,7 +4439,7 @@ Unstop website and appBrowse and register as a student or professionalNo export;
 Other Unstop Actors on Apify StoreSame sourceCompare listing types covered (jobs, internships, hackathons, competitions), prize and eligibility fields and price per 1,000
 Build your own clientFull controlYou map filters, paging and the listing types yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4479,7 +4479,7 @@ querystring"python"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "queries": [
@@ -4550,7 +4550,7 @@ Public WTTJ company job pagesBrowse and apply to public vacanciesManual reading;
 Other WTTJ Actors on Apify StoreStructured data from the same sourceCompare coverage, description inclusion, only-new memory and price
 Build your own API clientControl over public search and detail requestsYou maintain source configuration, filters, pagination and persistent job IDs
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4586,7 +4586,7 @@ workArrangementstring"Work From Office"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "cities": [
@@ -4638,7 +4638,7 @@ WorkIndia website and appSearch and apply as a candidateNo export or API; one jo
 Apna or Shine APIs (same publisher)Other India boards with salariesDifferent coverage; WorkIndia is strongest for delivery, telecaller, office and field jobs
 Build your own scraperFull controlYou maintain sitemap paging, job-page parsing, expired-page handling and de-duplication
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4674,7 +4674,7 @@ citystring"São Paulo"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-13; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-15; this build does not run paid example searches.
 
 {
   "locations": [
@@ -4739,7 +4739,7 @@ Zap Imóveis and VivaReal websitesSearch and alerts for a personNo export; listi
 Other Zap or VivaReal Actors on Apify StoreSame portalsCompare price per 1,000, condo fee and IPTU fields, both portals in one run and only-new mode
 Build your own clientFull controlEach search returns at most about 1,000 listings; you split by price and zone and remove duplicates yourself
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-13; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-15; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4748,46 +4748,54 @@ Published by Daemon Data (data_daemon on Apify Store). Prices, fields and exampl
 
 Source: https://datadmon.github.io/guides/dubai-land-department-transactions-json/
 
-The Dubai Land Department (DLD) publishes every registered property transaction in Dubai as open data: each sale, off-plan pre-registration, mortgage registration and gift, with the transaction date, the value in AED, the area and project, property type, rooms, parking and size. The register holds the **actual registered prices** for Dubai; listing portals show asking prices. This guide explains what the register contains, how much data it produces and how to pull it as JSON.
+The Dubai Land Department (DLD) publishes registered sales, mortgages and gifts. Each transaction has a date and a registered value. Use the sales filter when you want sold prices. The default includes all three transaction groups.
 
-## What a week of DLD data looks like (measured 11 to 18 October 2026)
+## The DLD register in October 2026
 
-| Transaction group | Transactions per week | Notes |
+| Transaction group | Saved rows | Notes |
 |---|---|---|
-| Sales | about 2,600 | 1,650 off-plan (developer pre-registrations), 950 ready properties |
-| Mortgages | about 1,300 | registrations and modifications, separated by the `procedure` field |
-| Gifts | about 160 | transfers between family members |
-| Land plots | about 220 of the sales | `propertyType: "land"` |
-| **Total** | **about 4,100** | a typical week is 3,000 to 6,000 |
+| Sales | 11,902 | Includes ready properties and off-plan sales |
+| Mortgages | 4,629 | Inspect `procedure` for the type of registration |
+| Gifts | 1,031 | Exclude from sold-price comparisons |
+| **All groups** | **17,562** | Complete export by transaction date |
 
-Roughly 2,500 of the 2,600 weekly sales are residential; the rest are commercial.
+
+The October export contained 11,900 distinct transaction numbers for 11,902 sales. Keep a source row reference. Removing duplicates by `transactionNumber` alone drops real records.
 
 ## Fields in each record
 
-Every record carries the transaction date (ISO), transaction number, `procedure` (for example `Sale`, `Delayed Sell`, `Sell - Pre registration`, mortgage registration or modification), transaction group, property type and sub-type, usage (residential or commercial), area and project names (a master project only on the rare rows where DLD names one, under 1%), rooms, parking, actual area in square metres, value in AED and a precomputed `pricePerSqmAed`, plus boolean off-plan and freehold flags. Arabic names are available as an optional object. The register contains no owner names or contact details.
+Each row includes the ISO transaction date, transaction number, group and procedure, along with property type, area, project, room count, size, AED value and price per square metre where available. Some fields can be empty. Check the off-plan and freehold flags separately. Arabic names are optional. The register does not list owner contacts.
 
 ## Free portals versus the register as data
 
-The official route is Data.Dubai, the government open-data portal that replaced Dubai Pulse. It publishes the transaction register as free files, refreshed daily, and states that it is reachable only from inside the UAE. If you work inside the UAE, start there. DLD's own [real-estate data page](https://dubailand.gov.ae/en/open-data/real-estate-data/) and DXB Interact (DLD's dashboard) let you look up transactions and download extracts by hand; they are the right tools for a one-off question.
+For a manual lookup, start with the [DLD real-estate data page](https://dubailand.gov.ae/en/open-data/real-estate-data/). The official Data.Dubai portal also publishes files. For a one-off question, a download may be enough.
 
-The Daemon Data API reads the same DLD open-data service from anywhere, without registration. It is for a reader who cannot reach Data.Dubai, or who wants one date range and a few filters as typed rows: a daily feed into a database, a valuation model that needs price per square metre by project, or an app that shows registered prices next to listings. It pages through the whole date range 500 rows at a time. With `"estimateOnly": true` a run gives a free quote of the row count and cost and saves nothing, and an export stops at the maximum cost per run you set.
+The Actor reads up to 2,000 rows per page. Set `"estimateOnly": true` to get a free quote before exporting. The exact name and boolean matter. A misspelt option can launch a paid run. In the default transaction-date mode the quote is an upper bound because the gateway search includes extra days on each side. Only rows saved in the requested range incur a row charge. Check the suggested run limit, remaining account allowance and timeout. Large jobs can be refused before the first row or stop early.
 
 ## How to pull it
 
-One call returns last week's residential unit sales (about 2,500 rows, about $5):
+This paid request returns a **sample of up to ten residential unit sales** dated today or on the seven preceding UTC dates. The list-price maximum is $0.02. Set `APIFY_TOKEN` in the environment first.
 
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/data_daemon~dubai-property-transactions/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"daysBack": 7, "transactionGroup": "sales", "usage": "residential", "propertyType": "unit", "maxItems": 0}'
+  -d '{"daysBack": 7, "transactionGroup": "sales", "usage": "residential", "propertyType": "unit", "maxItems": 10}'
 ```
 
-For a daily feed, save the input with `daysBack: 1` as a task and schedule it; the ready-made example page "Dubai DLD property transactions, last 24 hours, as JSON" returned 1,000 transactions in 6 seconds on 21 October 2026. For a date range use `fromDate` and `toDate` (`YYYY-MM-DD`). To filter by area, read the `area` and `project` fields of the output; the service's own area id filter returns no rows at present.
+**For a daily sales feed**, quote the window first. This example has no row limit. It covers today and yesterday on the UTC calendar.
+
+```json
+{"daysBack":1,"transactionGroup":"sales","onlyNew":true,"stateName":"daily-dubai-sales","maxItems":0,"estimateOnly":true}
+```
+
+To export, change `estimateOnly` to `false` after setting the maximum cost. Verify the first window completed before saving the feed as a daily task. Keep the same state name and filters. A regular export does not seed feed history. End older exports one date before the first feed window begins to avoid paying for overlapping rows. A wider window can catch late updates. Only-new mode remembers rows for 120 days by transaction date. Changed rows can be billed again.
+
+Use inclusive `fromDate` and `toDate` values for historical work. The ready-made yesterday-and-today example includes mortgages and gifts and stops at 1,000 rows. It can be incomplete. Filter area names after download. Sending `areas` to this Actor does not restrict the paid export.
 
 ## What it costs
 
-$2 per 1,000 transactions (the price since 29 November 2026), nothing else. A month of all sales (about 11,000 rows) costs about $22; a weekly residential feed about $5 a week; a daily feed of everything about $33 a month. Apify's free plan includes $5 of usage every month.
+At the $0.002 list price, 1,000 saved transactions cost $2. The 11,902 October sales would cost about $23.80. All 17,562 transaction rows would cost about $35.12. A feed’s first delivery can cover several dates and cost more than later runs.
 
 For larger slices (sales only, off-plan, ready, mortgages, one month, the year so far), the product page lists row counts and prices from free quotes run on 8 Dec 2026, with the input for each: [free sample, quote your slice, set the cap, export](/dubai-property-data/#free-sample-quote-your-slice-set-the-cap-export).
 
@@ -4795,23 +4803,23 @@ For larger slices (sales only, off-plan, ready, mortgages, one month, the year s
 
 **Is this official Dubai Land Department data?**
 
-Yes. The API reads the Dubai Land Department's own open-data transactions service, the same register that paid DLD data products resell. It is published by the department for reuse.
+Yes. The API reads the Dubai Land Department's own open-data transactions service, the same register that paid DLD data products resell. Check the department’s terms for your intended use.
 
 **Are these asking prices or sold prices?**
 
-Registered transaction values, that is what buyers actually paid or what was registered for a mortgage or gift. Asking prices come from listing portals and are not in the register.
+These are registered values. Use the sales group for sold-price comparisons. Mortgage and gift values have a different meaning.
 
 **How do I tell an off-plan pre-registration from a completed sale?**
 
-Use the `procedure` field: `Sell - Pre registration` is a developer pre-registration, `Sale` and `Delayed Sell` are completed sales. The `offPlan` input filter and the boolean flag in each record do the same split.
+Select `"transactionGroup": "sales"` and use the `offPlan` input or the returned boolean. Check `procedure` when you need the underlying registration type. A short list of procedure labels can miss sales.
 
 **Does the register include owner names?**
 
-No. The open-data service carries no personal data, and the API adds none.
+No. The transaction export has no field for an owner name or contact details.
 
 **How far back can I go?**
 
-Any date range the DLD service holds; the input accepts `fromDate` and `toDate`, or `daysBack` up to 365. The DLD gateway answers for the current calendar year only (checked 30 Nov 2026: 2025 date ranges returned no rows). Earlier years are published on Data.Dubai, the official open-data portal: free files, refreshed daily, and by the portal's own statement reachable only from inside the UAE.
+The Actor accepts `fromDate` and `toDate`, or `daysBack` up to 365. The Dubai gateway returned no rows for 2025 dates when checked on 30 November 2026. The Actor limits requests to the Dubai calendar year it serves. Recheck availability when the year changes. A zero result outside the served range does not establish that no sales took place.
 
 
 ---
@@ -5346,30 +5354,30 @@ Source: https://datadmon.github.io/dubai-property-data/
 ## Free sample, quote your slice, set the cap, export
 
 1. **Free sample.** Real Actor output, 500 rows each, no account or form: Ejari rents [CSV](/data/dubai/ejari-rent-contracts-sample-500.csv) · [JSON](/data/dubai/ejari-rent-contracts-sample-500.json), DLD sales [CSV](/data/dubai/dld-sales-sample-500.csv) · [JSON](/data/dubai/dld-sales-sample-500.json). Capture date, inputs and fields: [sample README](/data/dubai/README.md).
-2. **Quote your slice.** Paste a row's input from the table into the linked Input tab and start the run. With `"estimateOnly": true` the run reads the row count at the source, prices it at your plan's rate and stops: no rows are saved and nothing is charged. Change the dates and filters to your own slice.
-3. **Set the cap.** In the run options set **Maximum cost per run** to the figure the quote names. The cap is a ceiling, not a price: you pay for the rows saved.
-4. **Export.** Run the same input with `"estimateOnly": false`. For a range longer than a month, run one calendar month per run; the quote lists the months.
+2. **Quote your slice.** Use the Input tab for the register in the table. Set your dates and filters. Keep the exact spelling and boolean in `"estimateOnly": true`. It returns a quote with zero data rows and no row charge. A misspelt option can start a paid export.
+3. **Set the limits.** Check both **Maximum cost per run** and your remaining account allowance under **Billing > Limits**. The lower limit applies. Use the recommended maximum for the specific month in the current quote. Ejari adds a margin of 1% or $0.05, whichever is higher, then rounds the limit up to a cent. You pay for saved rows.
+4. **Export.** Set `"estimateOnly": false` on the input you checked. For Dubai transactions and rents, split long exports by calendar month. A large request can be refused before delivery or stop partway. Check the run summary before you treat a file as complete. The separate Abu Dhabi quote covers the range in one estimate. Its `readyInput` removes the row limit. Keep a positive `maxItems` for a smaller sample.
 
-| Slice | Rows | Price | Free quote input and where to paste it |
+| Slice | Rows in the quote | Estimated row charge | Free quote input and where to paste it |
 |---|---|---|---|
-| **Rents**: November 2026, all contracts | 100,166 | $200.34 | `{"fromDate": "2026-11-01", "toDate": "2026-11-30", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
-| **Rents**: new residential leases, 2026 | 359,843 | $719.69 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "contractVersion": "new", "usage": "residential", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
-| **Rents**: commercial, 2026 | 241,809 | $483.62 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "usage": "commercial", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
-| **Rents**: Business Bay, 2026 | 51,298 | $102.60 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "areas": ["Business Bay"], "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
-| **Sales**: sales only, 2026 | 147,673 | $295.35 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
-| **Sales**: off-plan sales, 2026 | 98,466 | $196.94 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "offplan", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
-| **Sales**: ready sales, 2026 | 49,207 | $98.42 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "ready", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
-| **Mortgages**, 2026 | 44,767 | $89.54 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "mortgages", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Rents**: November 2026, all unit rows | 100,166 | $200.34 (suggested limit $202.34) | `{"fromDate": "2026-11-01", "toDate": "2026-11-30", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Rents**: new residential leases, 2026 | 359,843 | $719.69 (suggested limit $726.89) | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "contractVersion": "new", "usage": "residential", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Rents**: commercial, 2026 | 241,809 | $483.62 (suggested limit $488.46) | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "usage": "commercial", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Rents**: Business Bay, 2026 | 51,298 | $102.60 (suggested limit $103.63) | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "areas": ["Business Bay"], "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Sales**: sales only, 2026 | at most 147,673 | at most $295.35 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Sales**: off-plan sales, 2026 | at most 98,466 | at most $196.94 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "offplan", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Sales**: ready sales, 2026 | at most 49,207 | at most $98.42 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "ready", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Mortgages**, 2026 | at most 44,767 | at most $89.54 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "mortgages", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
 | **Transactions**: November 2026, all groups | at most 21,313 | at most $42.63 | `{"fromDate": "2026-11-01", "toDate": "2026-11-30", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
-| **Full rent register**, 2026 | 1,080,729 | $2,161.46 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
-| **Full transaction register**, 2026 (sales, mortgages, gifts) | 201,603 | $403.21 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
+| **Full rent register**, 2026 | 1,080,729 | $2,161.46 (suggested limit $2,183.08 for the range) | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input) |
+| **Full transaction register**, 2026 (sales, mortgages, gifts) | at most 201,603 | at most $403.21 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}` on [Dubai Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input) |
 | **Abu Dhabi sales** (ADREC), 2026 | 29,758 | $59.52 | `{"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}` on [Abu Dhabi Property Transactions](https://apify.com/data_daemon/abu-dhabi-property-transactions/input) |
 
-Rows and prices are the free quotes we ran on 8 Dec 2026, at $0.002 a row (the Apify Free and Starter list price). The 2026 slices cover 1 January to 8 December 2026 and grow every day; put today's date in `toDate` and run the quote for the current figure. A rent row is one unit row as DLD publishes it. On the sales Actor a quote is an upper bound: for November it said at most 21,313 rows, where the gateway's own count for the month was 16,449, and the run keeps and charges only the rows dated in the range. More on [what a quote counts](#sample-quote-then-export-with-a-spending-cap).
+These are quotes from **8 December 2026** at $0.002 a row. The year-to-date inputs cover 1 January through 8 December. A rent row represents one unit before any contract grouping. An annual amount is a planning figure. Quote individual export months before ordering. The transaction quote allows extra dates around the requested range. In November it allowed up to 21,313 rows. The gateway count for the month was 16,449. [See how the quotes work](#sample-quote-then-export-with-a-spending-cap).
 
-What you pay for is access from anywhere without registration, a free quote, a spending cap and typed rows. The official route is Data.Dubai, the government open-data portal: it publishes both registers as free files, refreshed daily, and states that it is reachable only from inside the UAE. The DLD gateway these Actors read answers for the current calendar year only (checked 30 Nov 2026).
+Dubai’s DLD and Abu Dhabi’s ADREC use separate registers. On 30 November 2026 the Dubai gateway returned no data for 2025 transaction dates or 2025 Ejari registration dates. That check says nothing about lease start and end dates. ADREC has sales dating to January 2019. Check the first and last dates returned before planning a year-end export.
 
-You pay $0.002 per transaction row (since 29 November 2026), $0.002 per rent-contract row (since 7 December 2026) and $0.005 per project record, on your own Apify account, with no seat licence, no UAE Pass and no proxy. Every number on this page was measured on the date stated next to it.
+List prices are $0.002 per transaction, $0.002 per rent row and $0.005 per project record. The hosted Dubai exports use managed proxy settings by default. You need an Apify account to run them.
 
 ## What you get
 
@@ -5379,45 +5387,55 @@ You pay $0.002 per transaction row (since 29 November 2026), $0.002 per rent-con
 | **Rents** (Ejari contracts) | [Dubai Rent Contracts (Ejari)](/actors/dubai-rent-contracts/) | one registered tenancy contract (or one unit of a multi-unit contract) | registration date, lease start and end, annual rent, contract value, size, rent per sq m, area, project, property type and sub-type, new lease or renewal, units in contract |
 | **Projects** (DLD register) | [Dubai Real Estate Projects](/actors/dubai-real-estate-projects/) | one DLD-registered development project, or one registered developer | project number and name, developer, status, declared value, escrow account number, construction progress, unit counts, area, approval, start, planned-end and completion dates |
 
-The three registers share DLD's area and project names, so `area` and `project` join across them: rent per sq m over sale price per sq m gives gross rental yield by community; a developer's declared value per unit sits next to the prices actually registered in its project.
+**Combining registers.** A project name can refer to several records or be missing. Transactions and rents may carry `project`. The project register uses `name`. Among 6,848 October 2026 off-plan sales, 4,105 had an exact name match in the project list checked on 9 December. Only 1,962 matched both name and area. Keep unmatched rows, check ambiguous matches and preserve the source record. A repeated `transactionNumber` can represent distinct sales.
 
 ## Who uses it
 
 - **Valuers and mortgage teams**: registered prices and rents per sq m by area and project, for income valuations and price-per-sq-m benchmarks.
-- **Proptech teams and portals**: a daily feed of every registration into their own database, each row delivered and charged once.
+- **Proptech teams and portals** can load recent registrations into their own databases. Run the first feed before backfilling older dates to avoid paying twice for the overlap.
 - **Brokerages and property managers**: last month's sales and new leases in their communities for comparables and client reports; leases ending next month for renewal prospects.
 - **Researchers, funds and analysts**: full-month or year-to-date backfills for market studies, yield models and absorption tracking by project.
 
 ## What common jobs cost
 
-Prices are the listed Apify Free and Starter tier (higher plans pay 15-30% less). Platform compute is included in the price on all three Actors: they are pay-per-event, and Apify charges the listed events only. Row counts are the DLD gateway's own totals, read on 9 November 2026, and match the cost tables in each Actor's README. Sales cost $0.002 a row since 29 November 2026 and rents $0.002 a row since 7 December 2026.
+The table uses list prices. The October transaction figures below count rows in our saved export. Other historical counts were taken on 9 November 2026. DLD can revise the register. Transaction totals include mortgages and gifts unless you request sales only. Daily cost estimates assume that the first window has already been loaded.
 
 | Job | Sales (DLD transactions, $0.002/row) | Rents (Ejari, $0.002/row) | Projects (DLD register, $0.005/record) |
 |---|---|---|---|
-| **Sample**: the default `{}` run | 200 rows from the last 7 days, $0.40 | 200 rows from the last 7 days, $0.40 | 50 most recently approved active projects, $0.25 |
-| **Backfill, one month** (October 2026) | 17,646 rows (11,978 sales), about $35.30 | 112,045 unit rows, about $224; 95,572 with one row per contract, about $191 | whole register: 915 projects, about $4.58; plus 215 developers, about $5.65 |
+| **Sample** with `{}` through the API | Up to 200 transactions across all groups, $0.40 | Up to 200 unit rows, $0.40 | Up to 50 active projects ordered by project number, $0.25 |
+| **Backfill, one month** (October 2026) | 17,562 rows, about $35.12 for all groups or $23.80 for the 11,902 sales | 112,045 unit rows, about $224; 95,572 with one row per contract, about $191 | whole register: 915 projects, about $4.58; plus 215 developers, about $5.65 |
 | **Backfill, year to date** (1 January to 9 November 2026) | 187,282 rows (138,303 sales), about $375 | 995,340 unit rows, about $1,991 | not applicable: the register is this year's projects |
-| **Daily feed** (one scheduled run a day, `onlyNew`) | about 520-570 rows a day, about $31-34 a month | about 3,300-3,600 rows a day, about $200-224 a month (about $191 per contract) | 15-30 new approvals a month plus changed records, about $1 a month |
+| **Daily feed** with `onlyNew` | About 520–570 rows a day across all transaction groups, $31–34 a month | About 3,300–3,600 unit rows a day, $198–216 per 30 days | New and changed records at $0.005 each |
 
-Per-seat analytics subscriptions for Dubai property data are typically listed at about AED 1,000 a month, or AED 5,000-15,000 a year, per seat (published and estimated list prices, November 2026). A full month of every registered DLD transaction here is about $35 and a month of every Ejari contract about $191-224, billed per row.
+The default transaction and rent windows cover today and the seven preceding UTC dates. The Console form opens with a 100-row sample ($0.20 at list price) on both. Check the JSON before starting. A zero row limit means all matches.
 
 ### Copy-paste inputs
 
-Sample, any Actor: `{}`.
+For a small paid sample on any of these three Actors, use `{"maxItems": 10}`. The larger inputs below have no row limit. Quote transaction and rent exports first.
 
-Backfill, one calendar month: sales `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "maxItems": 0}`; rents `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "oneRowPerContract": true, "maxItems": 0}`; projects `{"status": "all", "maxItems": 0}` (add `"dataset": "developers"` in a second run for the developers list).
+**One calendar month and a project snapshot**
 
-Daily feed (save as a task, schedule it daily): sales `{"daysBack": 2, "onlyNew": true, "stateName": "dld-daily", "maxItems": 0}`; rents `{"daysBack": 2, "onlyNew": true, "stateName": "ejari-daily", "oneRowPerContract": true, "maxItems": 0}`; projects `{"status": "all", "maxItems": 0, "onlyNew": true, "stateName": "register-watch"}`.
+- For sales alone use `{"fromDate":"2026-10-01","toDate":"2026-10-31","transactionGroup":"sales","maxItems":0}`.
+- For one row per lease use `{"fromDate":"2026-10-01","toDate":"2026-10-31","oneRowPerContract":true,"maxItems":0}` on the rent Actor.
+- For projects of any status use `{"status":"all","maxItems":0}` on the project Actor. The project snapshot has its own charge.
+
+**Daily feeds**
+
+- Dubai sales use `{"daysBack":2,"transactionGroup":"sales","onlyNew":true,"stateName":"dld-sales-daily","maxItems":0}`.
+- Ejari contracts use `{"daysBack":2,"onlyNew":true,"stateName":"ejari-daily","oneRowPerContract":true,"maxItems":0}`.
+- Project changes use `{"status":"all","maxItems":0,"onlyNew":true,"stateName":"register-watch"}`.
+
+The transaction and rent feeds check **three UTC dates** including today. Run and verify the first window, then end the older export one date before the window begins. A regular export leaves feed history empty, so starting the feed second can charge for the overlap. Keep the same filters and state name. Only-new mode remembers recent rows for 120 days by transaction or registration date. Older history needs separate fixed ranges. Changes can generate new charges. Project history lasts 400 days and the first run includes matching projects already on file.
 
 ## Sample, quote, then export with a spending cap
 
-Three steps, and only the third one costs more than a few cents:
+The sample downloads and quotes below are free. The third step starts a paid export.
 
 1. **Inspect a sample.** The 500-row CSV and JSON files below are real output of the Actors; open them before you create an account.
-2. **Ask for a free quote for one calendar month.** Add `"estimateOnly": true` to the input. The run asks the DLD gateway for its row count, prices it at your plan's rate and stops: 0 rows are saved and nothing is charged. Sales: `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "transactionGroup": "sales", "maxItems": 0, "estimateOnly": true}` on [Dubai DLD Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input). Rents: `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "dateType": "registrationDate", "oneRowPerContract": true, "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input). The field name is case-sensitive; a misspelt `estimateOnly` is ignored and the run is a normal, charged export.
-3. **Export that month with a cap.** Run the same input without `estimateOnly` and set **Maximum cost per run** in the run options to the figure the quote names. The cap is a ceiling, not a price: you pay for the rows saved. Without a cap, Apify stops a run at what is left of your account's monthly usage limit (Billing > Usage limits).
+2. **Ask for a free quote for one calendar month.** Add `"estimateOnly": true` to the input. The run prices the gateway count at your plan’s rate. It saves zero rows and costs nothing. Use `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "transactionGroup": "sales", "maxItems": 0, "estimateOnly": true}` on [Dubai DLD Property Transactions](https://apify.com/data_daemon/dubai-property-transactions/input). For rents, use `{"fromDate": "2026-10-01", "toDate": "2026-10-31", "dateType": "registrationDate", "oneRowPerContract": true, "maxItems": 0, "estimateOnly": true}` on [Dubai Rent Contracts](https://apify.com/data_daemon/dubai-rent-contracts/input). The field name is case-sensitive. A misspelt `estimateOnly` is ignored and the run is a normal, charged export.
+3. **Export that month with a cap.** Check the maximum cost recommended in the quote and the remaining monthly allowance. Both must cover the export. Set the run limit, keep the same filters and dates and change `estimateOnly` to `false`. A short timeout or insufficient budget can prevent delivery.
 
-What the quote counts: on the rent Actor, the rows of your date range and filters at the gateway; with `oneRowPerContract` or `propertySubTypes` the count is an upper bound ("at most"), because the gateway counts unit rows before contracts are merged and other sub-types are dropped. On the sales Actor the quote is also an upper bound ("at most") in the default date mode: it counts the range with 4 days before and 7 after, the run keeps and charges only the rows dated in the range, and a complete month saves fewer rows than the quote (October 2026, all transaction groups: at most 23,904 quoted, 17,562 saved). A run that stops at its cap has saved part of the month, not all of it; its status message then says "Stopped early". Check the run's status and status message before you treat a file as complete.
+**What the quote counts.** Ejari counts unit rows before `oneRowPerContract` grouping and `propertySubTypes` filtering. Those options can reduce the delivered count. The default transaction quote reads four extra days before the window and seven after. It is an upper bound. An October 2026 quote allowed 23,904 rows across all groups. The export saved 17,562 rows in range. Check for “Stopped early” in the run status before treating a file as complete.
 
 For a whole year of transactions, the [2026 archive script](https://dev.to/datadaemon/dubais-2026-property-transactions-leave-dlds-open-data-on-31-december-how-to-keep-a-full-copy-in-13gd) orders one run per month and records each run in a manifest. If a download is interrupted, the same command fetches the recorded run's dataset and does not start, or charge, a second one (run on 7 December 2026: killed while waiting, rerun, same run, 737 rows).
 
@@ -5488,19 +5506,21 @@ Both were captured on 9 November 2026 from the Dubai Land Department's [real-est
 
 **Is there an official DLD API?**
 
-The Dubai Land Department publishes its registers as open data in two places. One is the [real-estate data page](https://dubailand.gov.ae/en/open-data/real-estate-data/) on dubailand.gov.ae, a search page backed by a JSON gateway that answers for the current calendar year. The other is Data.Dubai, the government open-data portal that replaced Dubai Pulse: it publishes the registers as free files, refreshed daily, and states that it is reachable only from inside the UAE. If you work inside the UAE, Data.Dubai is the official route. These Actors read the dubailand.gov.ae gateway from anywhere, without registration, page through every row, dedupe and type the fields, and return them as JSON, CSV or Excel; Apify bills per row.
+The Dubai Land Department publishes a [real-estate data page](https://dubailand.gov.ae/en/open-data/real-estate-data/) and the official Data.Dubai portal provides files. The Actors read DLD’s gateway and return typed rows. The transaction export preserves repeated source records. In the October export, 11,902 sales had 11,900 distinct transaction numbers. Filtering by transaction number alone would lose rows.
 
 **How fresh is the data?**
 
-The gateway lists most transactions and rent contracts within about a day of registration, and DLD keeps adding to (and occasionally correcting) the last few days. A daily feed with a 2-day window and `onlyNew` catches late registrations and delivers each row once. The project register changes when DLD approves, updates or completes a project; the change feed delivers only those records.
+DLD can add and correct records after registration. With `daysBack: 2` the feed checks today and the previous two UTC dates. Registrations outside that window need a wider check. Choosing `onlyNew` on the same feed skips remembered rows. Inspect the status after each run and account for changes that can be delivered again.
 
 **How far back does it go?**
 
-The DLD gateway answers for the current calendar year only: on 9 November 2026 a 2025 date range returned no rows (checked again on 30 Nov 2026), and the project register holds the projects approved, started, due or completed in 2026. Earlier years are published on Data.Dubai, the official open-data portal that replaced Dubai Pulse: free files, refreshed daily, and by the portal's own statement reachable only from inside the UAE. These Actors do not read Data.Dubai. A dated observation from our side: in our probes on 9 November 2026 the Dubai Pulse address timed out from Japan and from an Apify datacenter.
+On 9 and 30 November 2026 a 2025 query returned no Dubai records for transaction dates or Ejari registration dates. Lease start and end dates can be outside the registration year. Check availability again after the year changes. The project register has separate approval, start, planned end and completion filters. The Actors do not read the historical files from Data.Dubai.
 
 **How much is a full month, and how much is a year?**
 
-October 2026: 17,646 DLD transactions (about $35.30), 112,045 Ejari unit rows or 95,572 contracts (about $224 or $191), the whole project register 915 rows (about $4.58). Year to date, 1 January to 9 November 2026: 187,282 transactions (about $375) and 995,340 Ejari unit rows (about $1,991). The free quotes we ran on 8 Dec 2026 for 1 January to 8 December 2026 gave 201,603 transactions ($403.21) and 1,080,729 Ejari unit rows ($2,161.46); smaller slices with their row counts and prices are in the table at the top of this page. A free quote gives today's count and cost for your own dates and filters. Filters (`transactionGroup`, `areas`, `propertySubTypes`, `usage`) reduce the rows you pay for.
+At list price, the 17,562 transaction rows saved in our October 2026 export would cost $35.124 before rounding. The 11,902 sales alone would cost $23.804. For a year-to-date budget, use the dated quotes above and request each month separately.
+
+**Choose filters for the correct register.** Dubai transactions accept `transactionGroup`, `propertyType` and `usage`. They do not support `areas` or `propertySubTypes`. These rent filters can be ignored on transactions, leaving a citywide export. For transactions, filter by area name after downloading. The charge covers the rows saved before your local filtering.
 
 **Why can one Ejari contract appear as many rows?**
 
