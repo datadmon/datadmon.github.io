@@ -2381,6 +2381,19 @@ Use this Streamable HTTP MCP URL with your Apify token in the Authorization head
 https://data-daemon--india-jobs-mcp.apify.actor/mcp
 Authorization: Bearer YOUR_APIFY_TOKEN
 Tools: search_jobs, search_all_boards, new_jobs_since, get_results, list_boards. Start with list_boards to read coverage and live board prices. Searches can return pending run IDs; collect them with get_results.
+Limit the first search to four listings
+Call search_all_boards with these arguments. Two starts and up to four listings cost at most $0.022 in Free plan event fees, plus platform usage. Each board charges for its listing even when two listings share a job.
+{
+  "boards": [
+    "iimjobs",
+    "hirist"
+  ],
+  "keywords": "data analyst",
+  "maxPerBoard": 2
+}
+Read paid results again
+Pass the run IDs from boardRuns to get_results as runIds. This reads each board separately without starting another search. Check the status and keep each listing once by id, since earlier results are included.
+For new listings, call new_jobs_since with the same boards and keywords. Choose a stateName. Put the original id values and all alsoListedIds in skipIds. Keep that list and name on every repeat. Board start fees still apply when there are no matches.
 Public example pages
 India Jobs MCP: Data Analyst Jobs in Bangalore (3 Boards)
 Questions and limits
