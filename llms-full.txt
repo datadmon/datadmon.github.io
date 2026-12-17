@@ -3193,7 +3193,7 @@ salaryInferredbooleanfalse
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-16; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-17; this build does not run paid example searches.
 
 {
   "keywords": [
@@ -3218,7 +3218,7 @@ keywordsarraySearch words as typed on OnlineJobs.ph, e.g. virtual assistant, boo
 workTypesarrayKeep only these types. Jobs marked "Any" by the employer match every type. Empty = all.
 skillsarrayKeep only jobs tagged with one of these OnlineJobs.ph skills, e.g. Shopify, Bookkeeping, Video Editing (case-insensitive, partial match). Empty = no skill filter.
 postedWithinDaysintegerKeep jobs posted in the last N days (postedAt). Results are newest first, so reading stops at the first older job.
-includeDetailsbooleanAdds the full job description, hours per week, date updated and employer id from the job page (one extra request per job). Off: listing data only (title, wage, type, posting time, skill tags, a short excerpt), faster.
+includeDetailsbooleanOpen job pages for descriptions, hours, update dates and employer IDs. Jobs without a readable description or with a mismatched ID are deferred without a job charge. See deferredJobIds in RUN-SUMMARY. Turn off for faster, listing-only results with a short excerpt.
 maxResultsintegerStop after this many saved jobs (default 50, about $0.10). Set 0 for no saved-job cap. The Actor reads up to ten pages per search. Set a maximum run cost to limit spending.
 onlyNewSinceLastRunbooleanRemember delivered job IDs in the key-value store onlinejobs-ph-state and skip them on later runs without charging for those jobs. Daily runs can miss older postings. Check searchWindows in RUN-SUMMARY when choosing an interval.
 stateNamestringName of the only-new memory. By default it follows the keywords, work types and skills.
@@ -3239,13 +3239,17 @@ Saved inputs you can run with one click on Apify (Examples tab); each has its ow
 Recent OnlineJobs.ph jobs with a 24-hour filter: Leave keywords empty to search across the board for visible jobs posted in the last 24 hours. Results include wages, skills and job descriptions. OnlineJobs.ph may show less than a full day of posts. Check searchWindows  {"postedWithinDays": 1, "includeDetails": true, "maxResults": 0, "keywords": []}
 Virtual assistant jobs on OnlineJobs.ph with wages, last 7 days: Get virtual assistant jobs from OnlineJobs.ph as JSON via API: the newest 150 VA jobs of the last 7 days (about 3 days of posts on 1 November 2026), with the wage as written and parsed to min, max, currency and hour or m {"keywords": ["virtual assistant"], "postedWithinDays": 7, "includeDetails": true, "maxResults": 150}
 
+Questions buyers ask
+What if a job page fails?
+With includeDetails on, a failed request, missing description or mismatched job ID can leave you below maxResults. Check RUN-SUMMARY.deferredJobIds. These jobs have no job charge and stay out of feed history and the suggested exclusions. If none of the requested jobs could be delivered because details failed, the run reports a failure. A run start can still cost money.
+
 Alternatives, honestly
 OptionWhat it gives youWhere it falls short for this job
 OnlineJobs.ph websiteSearch and apply as a Filipino job seeker; employer plans to post and contactNo export, API or alerts feed; one job page at a time
 Other OnlineJobs.ph Actors on Apify StoreSame boardCompare price per 1,000 (from $0.80 to $4.90), parsed wage min/max/period, hours per week and only-new mode
 Build your own scraperFull controlThe available history varies by search. You split by keyword, parse free-text wages and skip deleted jobs yourself.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-16; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-17; the listing is the canonical description of the Actor.
 
 
 ---
