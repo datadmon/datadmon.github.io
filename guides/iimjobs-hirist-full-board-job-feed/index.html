@@ -36,6 +36,45 @@ dl.faq dt{font-weight:600;margin-top:1em}dl.faq dd{margin:.3em 0 0}footer{border
 <main>
 <div class="breadcrumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a> › How to export IIMJobs and Hirist jobs and keep a daily feed</div>
 <h1>How to export IIMJobs and Hirist jobs and keep a daily feed</h1><p>The <strong>IIMJobs Jobs Scraper</strong> and <strong>Hirist.tech Jobs Scraper</strong> can search a whole board by posting date. Choose IIMJobs for management, finance and consulting roles or Hirist for technology roles. Use one independent feed per board and check the run summary before treating an export as complete.</p>
+<h2 id="try-two-jobs-before-importing-the-board">Try two jobs before importing the board</h2>
+<p>For a new feed, open the <a href="https://apify.com/data_daemon/iimjobs-jobs-scraper/examples/all-iimjobs-jobs-full-board-feed">IIMJobs full-board example</a> or the <a href="https://apify.com/data_daemon/hirist-jobs-scraper/examples/all-hirist-tech-jobs-full-board-feed">Hirist full-board example</a>. <strong>Change the total job limit from 600 to 2 before starting.</strong> Keep only-new mode on and use the same state name for each run of that feed. If you already have a one-time export, use its run summary as described below.</p>
+<table>
+<thead>
+<tr>
+<th>One board at 17 December 2026 Free-plan rates</th>
+<th style="text-align: right;">Job fees</th>
+<th style="text-align: right;">Starts</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two jobs in one run</td>
+<td style="text-align: right;">$0.010</td>
+<td style="text-align: right;">$0.001</td>
+<td style="text-align: right;">$0.011</td>
+</tr>
+<tr>
+<td>Five additional jobs in a second run</td>
+<td style="text-align: right;">$0.025</td>
+<td style="text-align: right;">$0.001</td>
+<td style="text-align: right;">$0.026</td>
+</tr>
+<tr>
+<td>All 600 jobs if the example fills its original limit</td>
+<td style="text-align: right;">$3.000</td>
+<td style="text-align: right;">$0.001</td>
+<td style="text-align: right;">$3.001</td>
+</tr>
+<tr>
+<td>4,000 jobs across 28 runs</td>
+<td style="text-align: right;">$20.000</td>
+<td style="text-align: right;">$0.028</td>
+<td style="text-align: right;">$20.028</td>
+</tr>
+</tbody>
+</table>
+<p>On 17 December we tested both examples with separate histories. On each board the first run delivered two jobs. Raising the limit to five on the same feed skipped those two IDs and delivered five different jobs. The two runs together cost $0.037 at list rates per board. The 4,000-job row is a budget illustration. Actual volume depends on the board, dates and filters.</p>
 <h2 id="how-much-there-is">How much there is</h2>
 <p>Measured on 26 October 2026 with the boards' own date filters:</p>
 <table>
@@ -68,17 +107,20 @@ dl.faq dt{font-weight:600;margin-top:1em}dl.faq dd{margin:.3em 0 0}footer{border
 </ul>
 <p>On 17 December 2026 a three-job keyword trial on each board was followed by a continuation. Each continuation kept the 30-day filter, skipped all three trial jobs and delivered three other jobs. This check covered the handoff. It did not measure total board coverage.</p>
 <h2 id="step-1-start-a-new-board-feed">Step 1. Start a new board feed</h2>
-<p>For a fresh feed, open the <a href="https://apify.com/data_daemon/iimjobs-jobs-scraper">IIMJobs Jobs Scraper</a> or <a href="https://apify.com/data_daemon/hirist-jobs-scraper">Hirist.tech Jobs Scraper</a>. Choose a name for your board and set <strong>Maximum cost per run</strong> before starting. This example has no job count limit and can deliver several hundred jobs on its first run.</p>
+<p>For an API start, the IIMJobs input below uses the same two-job limit. On the Hirist Actor use <code>"site": "hirist"</code> and <code>"stateName": "hirist-full-board-daily-feed"</code>. If you already started either example, keep your existing state name and exclusions. Switching names can cause repeat charges. Set <strong>Maximum cost per run</strong> before starting.</p>
 <pre><code class="language-json">{
+  &quot;site&quot;: &quot;iimjobs&quot;,
   &quot;allJobs&quot;: true,
   &quot;postedWithinDays&quot;: 3,
+  &quot;includeDescription&quot;: true,
+  &quot;maxJobs&quot;: 2,
   &quot;onlyNewSinceLastRun&quot;: true,
-  &quot;stateName&quot;: &quot;iimjobs-full-board&quot;
+  &quot;stateName&quot;: &quot;iimjobs-full-board-daily-feed&quot;
 }
 </code></pre>
 <p>The Actor ignores keywords and reads listings in the posting window, newest first. The job ID, title, company, locations, salary when disclosed and description when available can be included. The <code>locations</code> filter, experience range and <code>maxJobs</code> still apply. If the summary reports <code>deferredDetails</code>, the Actor withheld those jobs without charging a job fee. An expired detail page can still yield a paid listing with a blank description.</p>
 <h2 id="step-2-keep-the-same-input-for-daily-updates">Step 2. Keep the same input for daily updates</h2>
-<p>Save the input as an Apify task. Use a single daily schedule. Keep the same <code>stateName</code> and any <code>skipJobIds</code>. Jobs retained in the feed history are skipped without a job charge. A new state name creates a fresh history and can repeat deliveries.</p>
+<p>After the trial, choose a total job limit that covers your expected volume and budget. Leaving the limit at two can miss jobs as the window moves. Save the input as an Apify task. Use a single daily schedule. Keep the same <code>stateName</code> and any <code>skipJobIds</code>. Jobs retained in the feed history are skipped without a job charge. The start fee still applies.</p>
 <p>The window counts calendar days in India time. Three days allow some overlap. If a job or spending limit is reached, review the remaining budget and run the same only-new feed again before missed jobs age out. Resolve any history warnings first. Check <code>RUN-SUMMARY.unsavedJobIds</code> if a history write failed.</p>
 <h2 id="step-3-load-the-results">Step 3. Load the results</h2>
 <p>The dataset of each run is available as JSON, CSV or Excel through the Apify API, so a database loader, an n8n or Make workflow, or a Google Sheets import can pick it up. Key on <code>dedupKey</code> (for example <code>iimjobs:1741775</code>), which is stable across runs and boards.</p>

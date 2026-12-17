@@ -5015,6 +5015,19 @@ Source: https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/
 
 The **IIMJobs Jobs Scraper** and **Hirist.tech Jobs Scraper** can search a whole board by posting date. Choose IIMJobs for management, finance and consulting roles or Hirist for technology roles. Use one independent feed per board and check the run summary before treating an export as complete.
 
+## Try two jobs before importing the board
+
+For a new feed, open the [IIMJobs full-board example](https://apify.com/data_daemon/iimjobs-jobs-scraper/examples/all-iimjobs-jobs-full-board-feed) or the [Hirist full-board example](https://apify.com/data_daemon/hirist-jobs-scraper/examples/all-hirist-tech-jobs-full-board-feed). **Change the total job limit from 600 to 2 before starting.** Keep only-new mode on and use the same state name for each run of that feed. If you already have a one-time export, use its run summary as described below.
+
+| One board at 17 December 2026 Free-plan rates | Job fees | Starts | Total |
+|---|---:|---:|---:|
+| Two jobs in one run | $0.010 | $0.001 | $0.011 |
+| Five additional jobs in a second run | $0.025 | $0.001 | $0.026 |
+| All 600 jobs if the example fills its original limit | $3.000 | $0.001 | $3.001 |
+| 4,000 jobs across 28 runs | $20.000 | $0.028 | $20.028 |
+
+On 17 December we tested both examples with separate histories. On each board the first run delivered two jobs. Raising the limit to five on the same feed skipped those two IDs and delivered five different jobs. The two runs together cost $0.037 at list rates per board. The 4,000-job row is a budget illustration. Actual volume depends on the board, dates and filters.
+
 ## How much there is
 
 Measured on 26 October 2026 with the boards' own date filters:
@@ -5037,14 +5050,17 @@ On 17 December 2026 a three-job keyword trial on each board was followed by a co
 
 ## Step 1. Start a new board feed
 
-For a fresh feed, open the [IIMJobs Jobs Scraper](https://apify.com/data_daemon/iimjobs-jobs-scraper) or [Hirist.tech Jobs Scraper](https://apify.com/data_daemon/hirist-jobs-scraper). Choose a name for your board and set **Maximum cost per run** before starting. This example has no job count limit and can deliver several hundred jobs on its first run.
+For an API start, the IIMJobs input below uses the same two-job limit. On the Hirist Actor use `"site": "hirist"` and `"stateName": "hirist-full-board-daily-feed"`. If you already started either example, keep your existing state name and exclusions. Switching names can cause repeat charges. Set **Maximum cost per run** before starting.
 
 ```json
 {
+  "site": "iimjobs",
   "allJobs": true,
   "postedWithinDays": 3,
+  "includeDescription": true,
+  "maxJobs": 2,
   "onlyNewSinceLastRun": true,
-  "stateName": "iimjobs-full-board"
+  "stateName": "iimjobs-full-board-daily-feed"
 }
 ```
 
@@ -5052,7 +5068,7 @@ The Actor ignores keywords and reads listings in the posting window, newest firs
 
 ## Step 2. Keep the same input for daily updates
 
-Save the input as an Apify task. Use a single daily schedule. Keep the same `stateName` and any `skipJobIds`. Jobs retained in the feed history are skipped without a job charge. A new state name creates a fresh history and can repeat deliveries.
+After the trial, choose a total job limit that covers your expected volume and budget. Leaving the limit at two can miss jobs as the window moves. Save the input as an Apify task. Use a single daily schedule. Keep the same `stateName` and any `skipJobIds`. Jobs retained in the feed history are skipped without a job charge. The start fee still applies.
 
 The window counts calendar days in India time. Three days allow some overlap. If a job or spending limit is reached, review the remaining budget and run the same only-new feed again before missed jobs age out. Resolve any history warnings first. Check `RUN-SUMMARY.unsavedJobIds` if a history write failed.
 
