@@ -942,39 +942,47 @@ Daemon Data Dubai Real Estate Projects API on Apify   Listing as plain text
 
 Part of the Dubai Property Data API product line with Dubai DLD transactions, Dubai rent contracts (Ejari): one cost table for sample, backfill and daily-feed jobs, and free sample files (CSV and JSON) from all three registers.
 
-Checked on 9 Nov 2026
-The DLD register held 915 projects worth AED 212 billion (323,000 units): 601 active, 114 pending approval, 180 finished in 2026, 14 cancelled. Escrow account numbers on 803 of them. DLD approved 15-30 projects a month in 2026; most projects by developer: Binghatti 37, Emaar 29, Azizi 17. A full-register run returns all 915 rows in about 20 seconds.
+Start a project import in small batches
+Two records cost $0.01 at list price. Turn on Only new or changed before the first run. Later runs with the same filters and state name skip unchanged records. A regular snapshot leaves no such history.
+{
+  "status": "all",
+  "maxItems": 2,
+  "onlyNew": true,
+  "stateName": "project-register"
+}
+Open Output → Delivery and fees or read RUN-SUMMARY. Check saved, remaining and remainingRecordFeesUsd before raising either limit. The remaining fee is an estimate because the register can change.
+To check an approval period, choose adoptionDate and set the dates. A project number sorts differently from an approval date. When comparing other registers, check potential matches individually. Only 1,962 of 6,848 October 2026 off-plan sales matched both project name and area exactly in the 9 December register.
+
+Checked on 17 Dec 2026
+The four views of the current-year DLD register returned 1,256 rows covering 971 project numbers, including 647 active projects. The default snapshot delivered the 50 highest-numbered active projects for $0.25 at list price. A separate check found 229 developer records. In a repeat import with a $0.01 limit, the Actor skipped both earlier projects and delivered two different ones.
 
 Why teams use it
-The complete register in one run. DLD's open-data page shows the projects whose chosen date (start, planned end, approval or completion) falls in the current year, and the four views overlap only partly (401, 323, 280 and 171 rows). The Actor reads all four and merges them by project number, so a finished project keeps its completion date and an active one its approval date: 915 projects instead of 401.
-Escrow account numbers. Every active project carries the escrow account registered with DLD (803 of 915 rows). Off-plan payments in Dubai must go to this account; check it before paying a developer.
-Change feed. With onlyNew a project is delivered once, and again only when its status, construction progress, completion date, planned end, value, unit count or escrow account changes, labelled changeType: "new" or "updated". Unchanged projects are not charged.
-Community names work. DLD uses official area names ("Madinat Al Mataar", "Al Barsha South Fourth"); this Actor also accepts Dubai South, Expo City, JVC, JVT, JLT, Dubai Marina, Downtown, Dubai Hills, Dubai Islands, Business Bay, Creek Harbour, Sports City, Motor City, Damac Hills, Arjan, Town Square and more.
-Value per dwelling. valuePerUnitAed divides the declared value by apartments plus villas (not by land plots), a quick sanity check against launch prices.
-Open data, business data only. Project and developer records as DLD publishes them; no buyer or owner data.
+Build a project table. DLD presents four views, one for each of start, planned end, approval and completion. On 9 December 2026 those views contained 406, 324, 311 and 191 rows. Merging by project number gave 952 projects across all statuses. The default search selects active projects only.
+Monitor changes. Keep status set to all to see a project move out of active status. Only-new runs return new records and changes in the watched fields. A project disappearing from the current register does not generate a deletion record.
+Check dates. For an approval report, filter by adoptionDate and sort your export by that field. The default sort uses project number. In the same December snapshot, 28 of the 50 highest-numbered active projects were also among the 50 most recently approved.
+Compare areas. Use a DLD area name or a supported community name such as JVC, Dubai South, Palm Jumeirah or Business Bay. A project appearing under more than one planning zone still gets one row. The output keeps the first nonempty zone.
 
 Output fields
 The most useful top-level fields with values from a real record; the full list is projectNumber, name, developer, developerNumber, status, projectType, projectValueAed, valuePerUnitAed, escrowAccountNumber, percentCompleted, startDate, endDate, adoptionDate, adoptionDateTime, inspectionDate, completionDate, description, area, masterProject, zone, landCount, buildingCount, villaCount, unitCount, totalUnits, registrationDate, registrationDateTime, licenseNumber, licenseIssueDate, licenseExpiryDate, licenseValid, licenseSource, licenseType, legalStatus, phone, fax, website, chamberOfCommerceNumber, changeType, previouslyDeliveredOn, arabic, source, scrapedAt. Per-field notes and the OpenAPI definition are on the Apify API page.
 FieldTypeExample
 projectNumbernumber4588
 namestring"YIGO LUXE"
-developerstring"YANGTZE INTERNATIONAL REAL ESTATE DEVELOPER L.L.C"
 developerNumbernumber2328
 statusstring"Active"
-projectTypestring"Normal"
 projectValueAednumber100000000
 valuePerUnitAednumber274725
-escrowAccountNumberstring"1001226851309004"
 percentCompletednumber0
 startDatestring"2026-11-30"
 endDatestring"2030-03-30"
 adoptionDatestring"2026-10-12"
-adoptionDateTimestring"2026-10-12T11:53:28"
-inspectionDatestring"2026-09-24"
+areastring"Nadd Hessa"
+villaCountnumber0
+unitCountnumber364
+scrapedAtstring"2026-11-09T12:09:31.512Z"
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-16; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-17; this build does not run paid example searches.
 
 {
   "status": "active",
@@ -993,19 +1001,19 @@ AI assistant (MCP): add the remote server https://mcp.apify.com/?tools=data_daem
 
 All input fields
 FieldTypeMeaning
-datasetstringWhich DLD register to read. projects (default): every project DLD currently publishes, i.e. whose start, planned end, approval or completion date falls in the current year (915 projects on 9 Nov 2026, AED 212 billion, 323,000 units). developers: developers registered with DLD this year (215). Older years are not served by the DLD open-data gateway.
-statusstringProjects only. active (default) = approved projects with an escrow account, approval date and construction progress; pending = newly registered projects awaiting approval (the earliest signal of a launch); finished = completed this year; all = everything incl. cancelled. On 9 Nov 2026: 601 active, 114 pending, 180 finished, 14 cancelled, 6 conditional.
+datasetstringProjects combines four current-year views of the DLD register by project number. A start, planned end, approval or completion can bring a project into scope. Developers reads current-year registrations separately. The gateway has limited historical coverage.
+statusstringFilter by the status shown on the DLD record. The default is active. Use all to include changes between statuses, cancellations and conditional records. The filter also applies in change feeds.
 fromDatestringOptional. Start of a date range (included), YYYY-MM-DD, applied to Date type (projects) or the registration date (developers). Leave all date fields empty to read the whole current register.
 toDatestringOptional. End of the range (included), YYYY-MM-DD. Defaults to today when From date or Days back is set.
-daysBackintegerOptional. Instead of From date: the last N days up to To date (or today), both ends included. E.g. 30 with Date type adoptionDate gives the projects DLD approved in the last month (about 15-25 per month in 2026).
+daysBackintegerWithout From date, count back N days from To date (default today in UTC). Both dates are included. For example, 30 covers the end date plus the preceding 30 dates.
 dateTypestringProjects only; which project date the range applies to. Ignored when no date range is given.
 areasarrayProjects only. Official DLD area names or community names, e.g. Madinat Al Mataar (Dubai South), Palm Deira (Dubai Islands), Al Barsha South Fourth (JVC), Business Bay, Wadi Al Safa 5. Each area is fetched with its own query. Leave empty for all of Dubai. Unknown names are skipped with a suggestion in the run status.
 developersarrayKeep only records whose developer name contains one of these texts (case-insensitive), e.g. Emaar, Binghatti, Damac, Sobha. Works for both registers. Filtered-out rows are not charged.
 minProjectValueAedintegerProjects only. Keep projects whose declared value is at least this amount, e.g. 500000000 for AED 500 million and above. Filtered-out rows are not charged.
-sortstringDLD numbers projects and developers in registration order, so newestFirst with Max items returns the latest registrations.
+sortstringSort by project or developer number, highest first by default. To select a period of project approvals, set the date range and use adoptionDate.
 includeArabicbooleanAdd an arabic object with the Arabic project, developer, area and zone names.
-maxItemsintegerMaximum records to save (0 = the whole register). Each saved record is one charged event; the default of 50 keeps a first try at about $0.25.
-onlyNewbooleanFor scheduled runs: deliver (and charge) a project only when it is new to this State name or when its status, % completed, completion date, end date, value, unit count or escrow account changed since the last delivery. Each row then carries changeType (new or updated). Memory lasts 400 days.
+maxItemsintegerUp to 50 records by default ($0.25 at list price). Set 0 for all matches within your spending limit. Open Delivery and fees to check remaining records. For a staged import, enable Only new or changed before the first run.
+onlyNewbooleanStart with this enabled to continue a capped export. Reuse the same state name, register and filters. Records are charged when first delivered or when watched fields change. Projects track status, progress, completion, planned end, value, total units and escrow account. Developers track name, licence number and expiry. Earlier snapshots taken with this off are not remembered.
 stateNamestringName of the only-new memory. Use a different name for each independent feed.
 
 Price
@@ -1020,8 +1028,18 @@ Unit-level sales (use the DLD transactions Actor); projects outside the current-
 
 Ready-made example pages
 Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
-Active Dubai off-plan projects API (DLD register, escrow): Every active project approved by the Dubai Land Department as JSON: project and developer, declared value in AED and value per unit, escrow account number, construction progress, unit counts, area, planning zone, approva {"status": "active", "maxItems": 0}
+Active Dubai off-plan projects API (DLD register, escrow): Active projects in the current-year Dubai Land Department register, with developer, value, area, progress, planned completion and available escrow details. The 17 Dec 2026 check found 647 active matches ($3.235 at list p {"status": "active", "maxItems": 0}
 Active Dubai projects approved today or in the past 30 days: Export active Dubai projects by approval date, from 30 days ago through today (UTC), with the DLD project name, developer, area and planned dates. The saved limit of 0 means all matching projects. Set a smaller sample by {"status": "active", "daysBack": 30, "dateType": "adoptionDate", "maxItems": 0}
+
+Questions buyers ask
+Can I export older project years?
+This Actor reads the current-year views the public gateway makes available. A project from an earlier year can appear through a date in the current year. A date filter cannot recover a project missing from every view. Save the snapshots you need before the year changes.
+What should I do if a run stops?
+After a successful capped only-new run, use the same search, state name and history setting to continue. If a run failed while saving history, compare the dataset with the last successful delivery before retrying. A different state name starts a separate history and can lead to repeat charges.
+Why did an only-new run fail with insufficient permissions?
+Only-new delivery requires a named key-value store in your Apify account. A token restricted to the current run may lack access. Run the search in Console with access to that store. If you switch off only-new, records from earlier deliveries can be charged again.
+Where can I report a problem?
+Open an issue with your filters, the limits and the relevant counts from Delivery and fees. Omit credentials and private data. Check that your intended use of the register complies with applicable rules.
 
 Alternatives, honestly
 OptionWhat it gives youWhere it falls short for this job
@@ -1029,7 +1047,7 @@ DLD open-data projects pageOfficial search by date type, status and areaFour par
 Property portals' project pagesMarketing content, renders, launch pricesOnly advertised projects; no escrow account, declared value or regulator status
 Paid off-plan data platformsCleaned project databases with supportSubscriptions; the DLD register itself is open data
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-16; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-17; the listing is the canonical description of the Actor.
 
 
 ---
