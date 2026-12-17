@@ -2338,7 +2338,10 @@ India Jobs Feed searches ten Indian job boards (Naukri, IIMJobs, Hirist, foundit
 Open India Jobs Feed | Naukri + 9 Indian Job Boards in One API on Apify
 Price and coverage
 No fee of its own. Searches run the selected board Actors in your Apify account at each board’s price, including any start fee. Platform usage may apply. Boards: Naukri, IIMJobs, Hirist, foundit, Instahyre, Shine, Cutshort, Apna, WorkIndia and Unstop. Salary is normalized to LPA; cross-board duplicates are folded conservatively. Source salary and description coverage varies.
-Try two jobs each from IIMJobs and Hirist
+Check the board fees before you search
+On build 0.1.19 or later, confirm Preview board fees only appears in Input. Turn it on (estimateOnly set to true) and open Board fees in Output. You can see how many listings fit each board’s cap without starting a board or changing your job history. The feed still uses platform resources. Older builds can ignore the flag and start paid searches.
+Compare four board combinations from one data analyst search, including the cost before duplicates were merged.
+Paid trial with two jobs each from IIMJobs and Hirist
 At the Free rate, four job listings and two board starts cost $0.022 before platform usage. The input caps each board at $0.03. You may see fewer than four rows because matching jobs share a row. Both boards charge for their listings before the merge.
 {
   "boards": [
@@ -2375,7 +2378,7 @@ Why does a run fail saying the API token may not read the board datasets?
 The feed starts each board's Actor in your account and then reads that run's dataset to merge the jobs. A run started with an API token whose permission mode is "Restricted access" may start the board runs but may not read their datasets. The feed checks this right after the first board has started: it stops that board run, starts no other board and fails with a message that says so; the stopped board run is charged its run start and any job it had already saved. In Apify Console, under Settings > API & Integrations, edit the token and set the permission mode for running Actors to "Full access", or start the feed with a token without limited permissions.
 Is it legal to scrape job listings?
 The feed reads publicly visible job listings, the same information any visitor sees, without logging in; it does not collect recruiter contact details. Check that your use complies with the laws that apply to you.
-Public status, schema and absence of an own pricing record checked 2026-12-16. See the public listing for the complete input and latest terms.
+Public status, schema and absence of an own pricing record checked 2026-12-17. See the public listing for the complete input and latest terms.
 
 
 ---
@@ -5193,9 +5196,38 @@ No. GMP is an unofficial indicator; the data is provided for information and res
 
 Source: https://datadmon.github.io/guides/india-job-boards-data-compared/
 
-India has no single job board. Recruiters post management roles on IIMJobs, software roles on Hirist, mass-market and syndicated roles on foundit (formerly Monster India) and product-company tech roles on Instahyre, and none of the four offers a public API. This guide compares the four boards as **data sources**: what each one covers, which fields it exposes, how fresh the postings are and what it costs to pull them through the Daemon Data APIs on Apify. All counts were measured on 18 to 21 October 2026 with the APIs themselves.
+IIMJobs covers management roles, Hirist covers software jobs, foundit carries a broad mix of direct and syndicated listings, and Instahyre focuses on product companies. The four-board comparison below uses October 2026 measurements. A separate December search shows how adding boards affects cost and the number of distinct results.
 
-**Scope note, 6 November 2026:** the measurements below remain the original four-board October sample. The current catalogue also includes [Naukri](/actors/naukri-jobs-scraper/), [Cutshort](/actors/cutshort-jobs-scraper/), other boards, [India Jobs Feed](/actors/india-jobs-feed/) (ten boards in one schema) and [India Jobs MCP](/actors/india-jobs-mcp/) for agents. Their inclusion here is a navigation update, not a new comparative measurement. Use the [live catalogue](/actors/) for current public products and prices.
+## What did a data analyst search cost?
+
+On 17 December 2026 we ran [India Jobs Feed](/actors/india-jobs-feed/) with `data analyst`, no city filter, a seven-day window and a limit of 20 jobs per board. The ten-board search returned **164 rows from 166 listings**. We then ran the same merge on subsets of those listings to compare three smaller orders.
+
+| Boards | Listings billed | Rows saved | Titles containing “data analyst” | Board fees |
+|---|---:|---:|---:|---:|
+| IIMJobs and Hirist | 40 | 39 | 11 | $0.2020 |
+| Those two plus foundit and Instahyre | 80 | 79 | 46 | $0.2360 |
+| Seven boards listed below | 106 | 105 | 59 | $0.0918 |
+| All ten | 166 | 164 | 71 | $0.3248 |
+
+The seven were Naukri, foundit, Instahyre, Shine, Cutshort, Apna and WorkIndia. Adding IIMJobs, Hirist and Unstop cost another **$0.2330** and yielded 12 more matching titles in this sample. If you need a particular board or employer, check those results before choosing by price alone.
+
+These are Free-plan list fees for starts and listings, before platform usage. Boards charge before the feed merges duplicates. We counted the words “data analyst” together in saved titles, ignoring case and accepting a space or hyphen. A match can still be unsuitable, and a relevant job can have a different title. Counts depend on the search, date and caps.
+
+### Check the budget before buying a search
+
+In [India Jobs Feed on Apify](https://apify.com/data_daemon/india-jobs-feed), use build 0.1.19 or later and confirm **Preview board fees only** appears in Input. Earlier builds can ignore `estimateOnly` and start paid searches. With the preview enabled, the feed reads prices and uses platform resources. It starts no boards and leaves job history unchanged.
+
+```json
+{
+  "estimateOnly": true,
+  "boards": ["iimjobs", "hirist"],
+  "keywords": ["data analyst"],
+  "maxJobsPerBoard": 500,
+  "maxCostPerBoardUsd": 1
+}
+```
+
+Open **Board fees** in Output and select your plan. At the 17 December Free rates, $1 **per board** fits 199 listings each after the start fee. That puts 398 listings within budget for $1.992 in board fees. Buying all 1,000 would require at least $2.501 per board and enough matches. The preview never raises your limits. Review each cap before switching to a paid search.
 
 ## Coverage, measured
 
@@ -5222,7 +5254,7 @@ India has no single job board. Recruiters post management roles on IIMJobs, soft
 
 ## Freshness and feeds
 
-IIMJobs, Hirist and foundit let the API ask the site for postings from the last N days, so a daily feed is cheap: a `postedWithinDays: 1` run only touches new jobs. Instahyre's search has no date filter, so the API reads the posting date from each job page; in practice you run it in **only-new mode**, where the API remembers the job ids it has already delivered (in a key-value store in your own Apify account) and later runs return only what is new on the site. All four APIs share that only-new mode, the `skipJobIds` field and the same `queries` / `locations` input, so one pipeline can read all four boards.
+IIMJobs, Hirist and foundit accept a posting window. Instahyre checks dates on job pages. A one-day window can overlap a previous run or miss jobs after a delay. For a daily import, use a wider window and enable **only-new mode** from the first run. Each board Actor remembers delivered IDs in your Apify account. All four accept `skipJobIds` for known IDs, along with `queries` and `locations`. The combined feed uses `skipIds` and `keywords` instead.
 
 ### Start an IIMJobs feed with a total cap
 
@@ -5254,7 +5286,7 @@ For code, use the [Python and Node only-new-jobs examples](https://github.com/da
 | foundit | $0.80 per 1,000 jobs, description included, plus $0.001 per run |
 | Instahyre | $0.80 per 1,000 jobs, description included, plus $0.001 per run |
 
-A 50-job daily feed therefore costs between about $1.25 and $7.50 a month depending on the board. Jobs skipped by only-new mode or by your filters are never charged.
+For 30 runs on one board delivering 50 jobs each, the listed fees total $1.23 on foundit or Instahyre and $7.53 on IIMJobs or Hirist. These totals include one start per run. Skipping a known ID before delivery saves the job fee. The start fee still applies.
 
 ## Which board for which question
 
@@ -5279,7 +5311,7 @@ Mostly. All four return `id`, `title`, `company.name`, `locations`, `skills`, `p
 
 **How fresh is the data?**
 
-As fresh as the run: each run reads the live site. The job-board APIs finish a 50-job run in well under a minute. IIMJobs, Hirist and foundit filter by posting date on the server; Instahyre needs only-new mode or a per-job date check.
+Each search reads the live board. Check posting dates and the run summary before treating a time window as complete. Caps, unavailable detail pages and board-specific date filters can all affect coverage.
 
 **Why are recruiter names missing?**
 
