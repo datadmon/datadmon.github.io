@@ -1,6 +1,6 @@
 # Daemon Data
 
-> Daemon Data publishes 44 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-16. Historical measurements retain their stated dates.
+> Daemon Data publishes 44 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-17. Historical measurements retain their stated dates.
 
 ## Data APIs
 
@@ -61,8 +61,8 @@
 
 - [Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them](https://datadmon.github.io/guides/dubai-land-department-transactions-json/): Compare 11,902 registered Dubai sales with all 17,562 October 2026 transactions. Quote a DLD export, sample ten sales and set up a daily JSON or CSV feed.
 - [Dubai rent prices by area, November 2026: what 57,121 Ejari flat contracts show](https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/): Median annual rents of new and renewed flat leases in the 20 busiest Dubai areas, by size band and against October 2026, from every Ejari rent contract registered in November 2026; how to pull the same contracts as JSON with a free quote first.
-- [How to export every IIMJobs and Hirist job as a daily feed](https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/): A full-board export of IIMJobs.com (management, finance, consulting) and Hirist.tech (tech) jobs for job aggregators and hiring trackers: every listing in a date window, only-new mode for daily runs, full descriptions and stable job IDs.
-- [How to get new IIMJobs postings in Google Sheets every morning](https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/): A daily feed of new IIMJobs.com jobs (MBA, finance, consulting, product) in Google Sheets and Slack, without duplicates: the only-new mode of the IIMJobs Jobs Scraper on Apify plus a ready n8n workflow.
+- [How to export IIMJobs and Hirist jobs and keep a daily feed](https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/): Export IIMJobs and Hirist listings across the board, continue a capped import without repeating saved jobs and start a daily feed with stable IDs.
+- [How to get new IIMJobs postings in Google Sheets every morning](https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/): Send IIMJobs listings to Google Sheets and Slack with n8n. Keep your trial exclusions, avoid overlapping schedules and check each run for missing jobs.
 - [India IPO GMP and subscription data as JSON: what the numbers mean and how to get them](https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/): Grey market premium, QIB/NII/retail subscription, the IPO calendar and listing performance for Indian mainboard and SME IPOs: what each figure means, how often it changes, and how to pull all of it as JSON for $5 per 1,000 rows.
 - [India job board data compared: IIMJobs, Hirist, Foundit and Instahyre as APIs](https://datadmon.github.io/guides/india-job-boards-data-compared/): Which Indian job board to pull data from for recruiters, aggregators and hiring-signal research: coverage, fields (salary, applicants, company profile), freshness and price per 1,000 jobs, measured in October 2026.
 - [Oracle Recruiting Cloud career sites: how to export every job of an employer as JSON](https://datadmon.github.io/guides/oracle-recruiting-cloud-career-sites-export/): How to recognise an Oracle Recruiting Cloud (Oracle HCM) career site, how many jobs large employers list on them (Kotak 16,521, Marriott 13,286, JPMorgan 7,262 in October 2026), and how to export all of them, or only the new ones each day, as JSON for $5 per 1,000.
@@ -1646,6 +1646,11 @@ Hirist Jobs Scraper (Hirist.tech) is a pay-per-record Apify Actor by Daemon Data
 
 Daemon Data Hirist Jobs Scraper (Hirist.tech) on Apify   Listing as plain text
 
+Finish an import or start a daily feed
+After a trial, open Output → Run summary. For a limited or interrupted export, copy continueImport.input when present to keep the original posting window. For regular updates, copy nextRun.input from your latest export. It uses a three-day window. Keep skipJobIds in both cases so you avoid paying for those jobs again.
+On 17 December 2026, a 30-day keyword search saved three jobs. Its continuation skipped those three and saved three different jobs. At current list prices, each three-job run costs $0.016 in events, including one start. Each run has its own spending limit. Check deferredDetails for withheld jobs before moving on.
+Set up a board-wide feed or send new jobs to Google Sheets.
+
 Checked on 18 Oct 2026
 data engineer matched 3,420 open Hirist jobs (239 posted in the last 7 days), python developer 1,884 and java 730. Most rows carry an AmbitionBox company profile, and the median python developer job had about 240 applicants.
 
@@ -1679,7 +1684,7 @@ mandatorySkillsarray["Python", "Data Structure", "Algorithm", "System Design", "
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-16; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-17; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1711,10 +1716,10 @@ locationsarrayOptional. Cities as Hirist lists them: Bangalore, Hyderabad, Pune,
 minExperienceintegerOnly jobs whose experience range reaches at least this many years. Integer 0-40.
 maxExperienceintegerOnly jobs whose experience range starts at or below this many years. Integer 0-40.
 postedWithinDaysintegerOnly jobs posted in the last N days. Integer 1-365. Days count in India time, so 1 means today only: use 3 with a daily only-new schedule, 7 for a weekly report. Leave empty for all open jobs.
-includeDescriptionbooleanOn (default): full, untruncated description as HTML and plain text, plus the company profile. No extra charge since 2 November 2026. Off: listing fields only, about twice as fast, which is enough for counting jobs or sizing a market.
-maxJobsPerQueryintegerStop a keyword after this many new jobs (default 40). Cost: $0.005 per job, description included, so 40 jobs = $0.20. Raise it for full exports: data engineer alone has about 3,400 open jobs.
+includeDescriptionbooleanBy default, include the full HTML and plain text when available. A failed request or a conflicting job ID defers that job without a job charge. A removed detail page or absent text can leave a charged listing blank. Turn off to get listing fields only.
+maxJobsPerQueryintegerCheck up to this many new matching jobs per keyword (default 40). Failed detail requests can leave fewer saved jobs. At list price, 40 jobs cost $0.20 plus the run start. See RUN-SUMMARY.continueImport.input to continue.
 maxJobsintegerHard cap on saved jobs for the whole run across all keywords (0 = no cap).
-onlyNewSinceLastRunbooleanOn: deliver only jobs that an earlier run with the same stateName has not already delivered, and skip the rest without charging. If postedWithinDays is empty it is set to 3 so each run stays small. Off (default): return every matching job.
+onlyNewSinceLastRunbooleanSkip jobs already delivered under this feed name. The posting window defaults to 3 days in this mode. After a trial, copy all of RUN-SUMMARY.nextRun.input to exclude the trial rows. Turning this on alone does not import past job IDs.
 stateNamestringOptional name for this search's memory when onlyNewSinceLastRun is on, e.g. python-bangalore-daily. Leave empty to derive it from the keywords, locations and experience filters. Use a new key to start over.
 skipJobIdsarrayJob IDs you already have (the id field from earlier runs). They are skipped before any detail fetch and never charged. Large lists are fine.
 sitestringKeep hirist (default) for IT and tech jobs. Set iimjobs only for management, finance and MBA jobs from IIMJobs.com; the output format is the same, and the dedicated IIMJobs Jobs Scraper documents it.
@@ -1751,7 +1756,7 @@ Hirist.tech is a legitimate Indian tech job board owned by Info Edge, the Naukri
 Can I filter by city and experience?
 Yes: locations, minExperience, maxExperience and postedWithinDays. A single city is passed to Hirist's own search; several cities are matched on our side.
 Does it return the full job description?
-Yes, as HTML and plain text, untruncated, plus skills, applicant and view counts, salary in LPA when shown and the AmbitionBox company profile when one exists.
+Yes, when available. The default includes the full HTML and plain text. A removed detail page or an empty source description can leave these fields blank. Check deferredDetails for jobs withheld after a lookup problem.
 Why is recruiter.name null?
 Hirist shows recruiter names only to logged-in users. The Actor keeps the recruiter's designation and does not work around the site's choice. Company name and domain come from the job; an AmbitionBox profile is included only when its identity matches.
 Hirist vs Naukri?
@@ -1765,7 +1770,7 @@ Hirist.tech websiteSearch and alerts for a logged-in userNo bulk export or API
 Other Hirist Actors on Apify StoreSame boardCompare full-description coverage, AmbitionBox fields, only-new mode, price
 Build your own scraperFull controlMaintenance of endpoints, pagination and de-duplication is on you
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-16; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-17; the listing is the canonical description of the Actor.
 
 
 ---
@@ -1882,6 +1887,11 @@ IIMJobs Jobs Scraper is a pay-per-record Apify Actor by Daemon Data that returns
 
 Daemon Data IIMJobs Jobs Scraper on Apify   Listing as plain text
 
+Finish an import or start a daily feed
+After a trial, open Output → Run summary. For a limited or interrupted export, copy continueImport.input when present to keep the original posting window. For regular updates, copy nextRun.input from your latest export. It uses a three-day window. Keep skipJobIds in both cases so you avoid paying for those jobs again.
+On 17 December 2026, a 30-day keyword search saved three jobs. Its continuation skipped those three and saved three different jobs. At current list prices, each three-job run costs $0.016 in events, including one start. Each run has its own spending limit. Check deferredDetails for withheld jobs before moving on.
+Set up a board-wide feed or send new jobs to Google Sheets.
+
 Checked on 18 Oct 2026
 product manager matched 4,097 open IIMJobs listings and investment banking matched 652. On the first page of product manager, the median job already had about 170 applicants.
 
@@ -1915,7 +1925,7 @@ mandatorySkillsarray["IT Product Management"]
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-16; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-17; this build does not run paid example searches.
 
 {
   "queries": [
@@ -1948,10 +1958,10 @@ locationsarrayOptional. Cities as IIMJobs lists them: Mumbai, Bangalore, Delhi N
 minExperienceintegerOnly jobs whose experience range reaches at least this many years. Integer 0-40.
 maxExperienceintegerOnly jobs whose experience range starts at or below this many years. Integer 0-40.
 postedWithinDaysintegerOnly jobs posted in the last N days. Integer 1-365. Days count in India time, so 1 means today only: use 3 with a daily only-new schedule, 7 for a weekly report. Leave empty for all open jobs.
-includeDescriptionbooleanOn (default): full description as HTML and plain text, plus the company profile. No extra charge since 2 November 2026. Off: listing fields only, about twice as fast, which is enough for counting jobs or sizing a market.
-maxJobsPerQueryintegerStop a keyword after this many new jobs (default 40). Cost: $0.005 per job, description included, so 40 jobs = $0.20. Raise it for full exports: product manager alone has about 4,000 open jobs.
+includeDescriptionbooleanBy default, include the full HTML and plain text when available. A failed request or a conflicting job ID defers that job without a job charge. A removed detail page or absent text can leave a charged listing blank. Turn off to get listing fields only.
+maxJobsPerQueryintegerCheck up to this many new matching jobs per keyword (default 40). Failed detail requests can leave fewer saved jobs. At list price, 40 jobs cost $0.20 plus the run start. See RUN-SUMMARY.continueImport.input to continue.
 maxJobsintegerHard cap on saved jobs for the whole run across all keywords (0 = no cap).
-onlyNewSinceLastRunbooleanOn: deliver only jobs that an earlier run with the same stateName has not already delivered, and skip the rest without charging. If postedWithinDays is empty it is set to 3 so each run stays small. Off (default): return every matching job.
+onlyNewSinceLastRunbooleanSkip jobs already delivered under this feed name. The posting window defaults to 3 days in this mode. After a trial, copy all of RUN-SUMMARY.nextRun.input to exclude the trial rows. Turning this on alone does not import past job IDs.
 stateNamestringOptional name for this search's memory when onlyNewSinceLastRun is on, e.g. pm-bangalore-daily. Leave empty to derive it from the keywords, locations and experience filters. Use a new key to start over.
 skipJobIdsarrayJob IDs you already have (the id field from earlier runs). They are skipped before any detail fetch and never charged. Large lists are fine.
 sitestringKeep iimjobs (default) for management, finance, consulting and MBA jobs. Set hirist only for IT and tech jobs from Hirist.tech; the output format is the same, and the dedicated Hirist Jobs Scraper documents it.
@@ -1987,7 +1997,7 @@ No public one. This Actor reads the JSON that the iimjobs.com website itself loa
 Which roles does IIMJobs cover?
 Management, consulting, finance, CA/CFA, sales, marketing, HR and MBA-track roles at Indian and global companies, mostly 2 to 25 years of experience.
 Does it return the full job description?
-Yes, as HTML and plain text, plus skills, applicant and view counts, salary in LPA when disclosed and the AmbitionBox company profile when one exists.
+Yes, when available. The default includes the full HTML and plain text. A removed detail page or an empty source description can leave these fields blank. Check deferredDetails for jobs withheld after a lookup problem.
 Why is recruiter.name null?
 IIMJobs shows recruiter names only to logged-in users. The Actor keeps the recruiter's designation and does not work around the site's choice. Company name and domain come from the job; an AmbitionBox profile is included only when its identity matches.
 IIMJobs vs Naukri: which should I scrape?
@@ -2003,7 +2013,7 @@ IIMJobs website and recruiter dashboardSearch and email alerts for a logged-in u
 Other IIMJobs Actors on Apify StoreSimilar scraping of the same boardCompare fields (salary, AmbitionBox profile, only-new mode) and price per 1,000
 Build your own scraperFull controlThe board's JSON endpoints change; you maintain pagination, de-duplication and scheduling
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-16; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-17; the listing is the canonical description of the Actor.
 
 
 ---
@@ -2017,6 +2027,9 @@ ImportYeti US import records (bills of lading) API
 ImportYeti Scraper & API is a pay-per-record Apify Actor by Daemon Data that returns US import records from ImportYeti: latest bills of lading per importer or supplier, or a company profile with top suppliers as JSON, CSV or Excel. It costs $0.002 per shipment with the default options ($2.00 per 1,000); no login to the source site and no proxy or browser to set up on your side, and the same input runs from the Apify console, one REST call, Python, Node.js, n8n or an AI assistant through MCP.
 
 Daemon Data ImportYeti Scraper & API on Apify   Listing as plain text
+
+How many bills will you get?
+The limit is a ceiling. On 17 December 2026 the Walmart, Home Depot and IKEA Supply example returned one dated bill per company. It skipped 27 hidden entries without shipment fees. At current list prices the three bills and one start cost $0.007 in events. Public coverage can change or drop to zero. Check RUN-SUMMARY.limitedPages for the count on each affected page.
 
 Output fields
 The most useful top-level fields with values from a real record; the full list is id, importer, importerUrl, importerAddress, importerCountry, importerCountryCode, supplier, supplierUrl, supplierAddress, supplierCountry, supplierCountryCode, date, billOfLading, masterBillOfLading, houseBillOfLading, billType, weightKg, quantity, quantityUnit, containers, description, shippingRoute, estimatedShippingCostUsd, pageType, name, url, address, website, otherWebsites, mostRecentShipment, totalShipments, shipmentsLast12Months, avgTeuPerMonth, avgTeuPerShipment, estimatedTotalShippingCostUsd, topSuppliers, topImporters, hsCodes, topLanes, billTypes, monthlyShipments, databaseUpdated, scrapedAt. Per-field notes and the OpenAPI definition are on the Apify API page.
@@ -2038,7 +2051,7 @@ estimatedShippingCostUsdnumber8714.26
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-16; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-17; this build does not run paid example searches.
 
 {
   "companies": [
@@ -2062,9 +2075,9 @@ All input fields
 FieldTypeMeaning
 companiesarrayCompany names or ImportYeti URLs, e.g. Walmart, ikea-supply, https://www.importyeti.com/company/wal-mart. A name is turned into the page address (Ikea Supply becomes /company/ikea-supply); if it is not found, copy the exact URL from importyeti.com.
 suppliersarraySupplier names or ImportYeti supplier URLs, e.g. https://www.importyeti.com/supplier/foxconn. Shipments then list the US importers they ship to.
-outputstringshipments: one row per recent bill of lading (the page lists the 50 newest). profile: one row per company with totals, top suppliers (or, for supplier pages, top US buyers), HS codes, port lanes and monthly shipments for up to the last 24 months that had shipments.
+outputstringshipments returns dated bills with visible numbers. A public page can show just one bill or none. Hidden entries cost no shipment fee. See RUN-SUMMARY for limited pages. profile returns one row per company with available totals, trading partners, HS codes, port lanes and monthly shipments.
 shippedWithinDaysintegerShipments mode: keep bills of lading dated within the last N days.
-maxShipmentsPerCompanyintegerUp to 50 (ImportYeti shows the 50 newest bills of lading per company).
+maxShipmentsPerCompanyintegerRead up to this many visible bills per page before your date and exclusion filters. The maximum is 50. A page can expose fewer bills.
 topSuppliersintegerProfile mode: how many suppliers (company pages) or US buyers (supplier pages) to include, up to 50, largest first.
 maxResultsintegerStop after this many saved rows (default 100). 0 = no cap.
 onlyNewSinceLastRunbooleanShipments: skip bills of lading delivered by earlier runs. Profiles: deliver a company again only after it has a newer shipment. Memory is kept in a key-value store named importyeti-state (skipped rows are not charged).
@@ -2084,7 +2097,7 @@ Air and land shipments; imports into other countries. The data belongs to its pu
 
 Ready-made example pages
 Saved inputs you can run with one click on Apify (Examples tab); each has its own page:
-Latest bills of lading: Walmart, Home Depot, IKEA (ImportYeti): Get US import records as JSON via API: the 50 newest ocean bills of lading ImportYeti lists for Walmart, Home Depot USA and IKEA Supply, 150 shipments (latest 28 October 2026; suppliers in China, India, Colombia, Vietnam {"companies": ["walmart", "home depot", "ikea supply"], "output": "shipments", "maxShipmentsPerCompany": 50, "maxResults": 150}
+Latest bills of lading: Walmart, Home Depot, IKEA (ImportYeti): Get visible US ocean bills of lading for Walmart, Home Depot USA and IKEA Supply as JSON. Up to 50 per company (150 total). A page may show one bill or none. Our 17 Dec 2026 check returned three dated bills across the th {"companies": ["walmart", "home depot", "ikea supply"], "output": "shipments", "maxShipmentsPerCompany": 50, "maxResults": 150}
 
 Alternatives, honestly
 OptionWhat it gives youWhere it falls short for this job
@@ -2093,7 +2106,7 @@ ImportYeti's official API (data.importyeti.com)REST endpoints for company profil
 Paid trade-data platforms (Panjiva, ImportGenius and similar)Global customs data, contacts, analyticsTeam subscriptions; more than a per-company shipment watch needs
 Other ImportYeti Actors on Apify StoreSame sourceCompare shipment vs profile output, price per 1,000 and only-new mode
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-16; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-17; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4009,6 +4022,9 @@ SpyFu Scraper is a pay-per-record Apify Actor by Daemon Data that returns SpyFu 
 
 Daemon Data SpyFu Scraper on Apify   Listing as plain text
 
+Check which domains need another lookup
+A domain with no figures gets a free row. If a response still cannot be matched to the requested domain after an individual check, the scraper skips that item without a domain fee. Three consecutive mismatches stop the run. Read OUTPUT.unverifiedDomains and OUTPUT.notDeliveredItems before retrying. The list shows up to 2,000 items. Check the saved rows first and retry only missing items. Each run has its own start fee.
+
 Why teams use it
 Qualify a lead list by ad spend: runsPaidAds and monthlyAdBudgetUsd tell you which companies on a list buy search ads and roughly how much, in one flat row per domain.
 Competitor and client audits for agencies: organic keywords, clicks, value and strength for every client and competitor in one run, the same figures every month.
@@ -4038,7 +4054,7 @@ runsPaidAdsbooleantrue
 
 Input and how to call it
 
-Example input. Fields and pricing were checked against the public listing on 2026-12-16; this build does not run paid example searches.
+Example input. Fields and pricing were checked against the public listing on 2026-12-17; this build does not run paid example searches.
 
 {
   "domains": [
@@ -4107,7 +4123,7 @@ ImportYeti Scraper: US import records and suppliers of a company.
 Something is wrong or missing
 Open an issue on the Issues tab with the run ID and the domain that went wrong. More data tools from the same maker: Daemon Data on Apify.
 
-Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-16; the listing is the canonical description of the Actor.
+Published by Daemon Data (data_daemon on Apify Store). Prices, fields and example pages read from the live Apify listing on 2026-12-17; the listing is the canonical description of the Actor.
 
 
 ---
@@ -4968,11 +4984,11 @@ print(len(rows), "new flat leases; median annual rent AED",
 
 ---
 
-# How to export every IIMJobs and Hirist job as a daily feed
+# How to export IIMJobs and Hirist jobs and keep a daily feed
 
 Source: https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/
 
-Job aggregators, HR-tech products and hiring-market trackers usually need **all** of a job board, not the results of a few keywords. IIMJobs.com (MBA, finance, consulting, sales, HR and senior management roles in India) and Hirist.tech (India's tech-only board) have no public export. Since 26 October 2026 the **IIMJobs Jobs Scraper** and the **Hirist.tech Jobs Scraper** on Apify can deliver every listing a board shows in a date window, with the same fields as a keyword search.
+The **IIMJobs Jobs Scraper** and **Hirist.tech Jobs Scraper** can search a whole board by posting date. Choose IIMJobs for management, finance and consulting roles or Hirist for technology roles. Use one independent feed per board and check the run summary before treating an export as complete.
 
 ## How much there is
 
@@ -4985,9 +5001,18 @@ Measured on 26 October 2026 with the boards' own date filters:
 
 Weekends are quieter: on a Sunday IIMJobs showed 17 new listings.
 
-## Step 1: run the full board once
+## If you already have a one-time export
 
-Open the [IIMJobs Jobs Scraper](https://apify.com/data_daemon/iimjobs-jobs-scraper) (or the [Hirist.tech Jobs Scraper](https://apify.com/data_daemon/hirist-jobs-scraper)), switch on **All jobs on the board** and run it with:
+A trial started with only-new mode off has no saved feed history. Open **Output → Run summary** and choose the next input.
+
+- **Finish the current import.** Copy `continueImport.input` if it is available. It keeps your posting window, search filters and caps. Use the latest summary after each run to keep all previous exclusions. Check the cost ceiling each time. New listings can appear as the window moves.
+- **Begin daily updates.** Copy `nextRun.input` from the latest export. Keep `skipJobIds` to avoid paying for earlier rows again and `stateName` to track later deliveries. This input checks the last three days. Review your limits before scheduling and restore any proxy settings separately.
+
+On 17 December 2026 a three-job keyword trial on each board was followed by a continuation. Each continuation kept the 30-day filter, skipped all three trial jobs and delivered three other jobs. This check covered the handoff. It did not measure total board coverage.
+
+## Step 1. Start a new board feed
+
+For a fresh feed, open the [IIMJobs Jobs Scraper](https://apify.com/data_daemon/iimjobs-jobs-scraper) or [Hirist.tech Jobs Scraper](https://apify.com/data_daemon/hirist-jobs-scraper). Choose a name for your board and set **Maximum cost per run** before starting. This example has no job count limit and can deliver several hundred jobs on its first run.
 
 ```json
 {
@@ -4998,15 +5023,15 @@ Open the [IIMJobs Jobs Scraper](https://apify.com/data_daemon/iimjobs-jobs-scrap
 }
 ```
 
-The Actor ignores the keywords and walks every listing posted in the window, newest first. Each row has the job ID, title, company (with industry, size and AmbitionBox rating when available), locations, experience range, salary in LPA when disclosed, skills, applicant and view counts, posting time and the full job description. `locations`, the experience range and `maxJobs` still apply if you only want part of the board. Putting `*` in the keywords does the same as the switch.
+The Actor ignores keywords and reads listings in the posting window, newest first. The job ID, title, company, locations, salary when disclosed and description when available can be included. The `locations` filter, experience range and `maxJobs` still apply. If the summary reports `deferredDetails`, the Actor withheld those jobs without charging a job fee. An expired detail page can still yield a paid listing with a blank description.
 
-## Step 2: schedule it daily
+## Step 2. Keep the same input for daily updates
 
-Create a daily Apify schedule for the run (or a saved task with this input). Because of **only-new mode**, every later run returns only jobs the feed named by `stateName` has not delivered yet; repeats are skipped and not charged. We checked this on 26 October 2026: two back-to-back runs returned 15 and then 2 jobs, with no job delivered twice.
+Save the input as an Apify task. Use a single daily schedule. Keep the same `stateName` and any `skipJobIds`. Jobs retained in the feed history are skipped without a job charge. A new state name creates a fresh history and can repeat deliveries.
 
-The date window counts calendar days in India time. Three days is a safe window for a daily schedule: it covers weekends and a run that starts late, and only-new mode removes the overlap.
+The window counts calendar days in India time. Three days allow some overlap. If a job or spending limit is reached, review the remaining budget and run the same only-new feed again before missed jobs age out. Resolve any history warnings first. Check `RUN-SUMMARY.unsavedJobIds` if a history write failed.
 
-## Step 3: load it where you need it
+## Step 3. Load the results
 
 The dataset of each run is available as JSON, CSV or Excel through the Apify API, so a database loader, an n8n or Make workflow, or a Google Sheets import can pick it up. Key on `dedupKey` (for example `iimjobs:1741775`), which is stable across runs and boards.
 
@@ -5016,7 +5041,7 @@ The [Foundit Jobs Scraper](https://apify.com/data_daemon/foundit-jobs-scraper) a
 
 ## Costs and limits
 
-Each Actor charges per job saved, with the price shown on its Apify pricing tab; jobs skipped by only-new mode are free. A board-wide daily feed is roughly the number of new jobs per day from the table above. Set **Maximum cost per run** on the schedule if you want a hard ceiling; the run stops cleanly at that limit and says so.
+Each run has a start charge. The per-job rate applies to saved jobs and is shown on the Actor’s Pricing tab. Check `jobLimits`, `stoppedEarly` and `failedSearches` in the run summary. Even a successful run can have gaps if the source ended early or the budget ran out.
 
 
 ---
@@ -5025,40 +5050,54 @@ Each Actor charges per job saved, with the price shown on its Apify pricing tab;
 
 Source: https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/
 
-Recruiters, career coaches and hiring-market analysts who follow **IIMJobs.com** usually want one thing: the jobs that appeared since yesterday, in a spreadsheet, without copying them by hand and without seeing the same posting twice. IIMJobs has no public API or export, so this guide sets up a daily feed with the **IIMJobs Jobs Scraper** on Apify and a free n8n workflow that writes the rows to Google Sheets and posts a summary to Slack.
+Use the IIMJobs Jobs Scraper to add new postings to Google Sheets and send a Slack summary. The workflow below runs once a day. Give each search one feed name and use one scheduler so two runs cannot compete for the same history.
 
 ## What you get in each row
 
-Every job comes back as one row with the job ID, title, company (name, industry, size and AmbitionBox rating when available), locations, experience range, salary in LPA when the recruiter discloses it, skills, applicant count, posting date, the public job URL and, if you switch it on, the full job description. Most IIMJobs recruiters hide pay, so a `salaryHidden` flag tells you which rows have none.
+The default spreadsheet maps the job ID, title, company, locations, experience, disclosed salary, skills, applicant count, posting time and job URL. The n8n example uses listing fields only. A run with `includeDescription` enabled also requests job descriptions when available. Add separate columns if you want those fields in the sheet.
 
 Demand is large enough to make a feed worthwhile: a `product manager` search matched 4,097 open IIMJobs listings and `investment banking` 652 when we measured them between 18 and 21 October 2026.
 
-## Step 1: run the Actor once with only-new mode
+## Before you start
 
-Open the [IIMJobs Jobs Scraper on Apify](https://apify.com/data_daemon/iimjobs-jobs-scraper), click **Try for free** and paste this input:
+If you already ran a one-time trial, open **Output → Run summary**. To start daily updates, copy `nextRun.input` in full into your saved task or n8n request body. Keep `stateName` and `skipJobIds`. Starting from the sample below creates a separate feed and can charge you for the trial rows again.
+
+To finish a wider or capped export first, use the latest `continueImport.input` when available. It preserves your posting window and excludes jobs already delivered in that chain. The daily feed uses a shorter three-day window. Check the spending limit and any proxy settings before each new setup.
+
+## Step 1. Choose your search
+
+For a new search, the [IIMJobs Jobs Scraper](https://apify.com/data_daemon/iimjobs-jobs-scraper) and the n8n workflow below accept the same input. The following JSON matches the workflow. Set your keywords and feed name before the first run. Lower both job limits for a small test.
 
 ```json
 {
-  "queries": ["product manager", "investment banking"],
+  "queries": [
+    "product manager",
+    "investment banking"
+  ],
+  "locations": [],
   "onlyNewSinceLastRun": true,
-  "stateName": "my-daily-feed",
+  "stateName": "n8n-iimjobs-daily",
+  "includeDescription": false,
+  "maxJobsPerQuery": 50,
   "maxJobs": 100
 }
 ```
 
-`onlyNewSinceLastRun` makes the Actor remember which job IDs this feed (named by `stateName`) has already delivered. The next run returns only jobs it has not sent before, and **skipped repeats are not charged**. We checked this on 23 October 2026: two back-to-back runs with the same feed name returned six different jobs and no repeats.
+The first only-new run can deliver existing jobs from the last three days. Following runs with the same `stateName` skip jobs still in history without a job fee. A cap of 50 per keyword can leave other matching jobs behind. Check `RUN-SUMMARY.jobLimits` before assuming the sheet is complete.
 
-## Step 2: schedule it
+## Step 2. Choose one scheduler
 
-In Apify Console open **Schedules**, create a daily schedule (for example 08:00 in Asia/Kolkata) and add the Actor run or a saved task with the input above. Each morning the dataset of that run contains only the new postings.
+For Google Sheets and Slack, let the n8n workflow start the Actor. It includes an 08:00 trigger. Check the workflow time zone and leave the Apify schedule off. To keep results in Apify alone, save the input as a task and choose a daily time in Console instead.
 
-## Step 3: send the rows to Google Sheets and Slack with n8n
+Keep the dataset from any manual test that starts an only-new feed. Import those rows into the sheet if you need them there. Subsequent runs skip them while they remain in the feed history.
 
-If you use [n8n](https://n8n.io), import the ready workflow [iimjobs-new-jobs-to-google-sheets-and-slack.json](https://github.com/datadmon/apify-data-actors-examples/blob/main/n8n/iimjobs-new-jobs-to-google-sheets-and-slack.json). It runs at 08:00, calls the Actor through the Apify API with only-new mode, **upserts** each job into a `Jobs` tab (matched on `id`, so re-runs never duplicate rows) and posts the count and the first five jobs to a Slack channel. Setup:
+## Step 3. Send new jobs to Google Sheets and Slack with n8n
+
+Import the [n8n workflow](https://github.com/datadmon/apify-data-actors-examples/blob/main/n8n/iimjobs-new-jobs-to-google-sheets-and-slack.json). It calls the Actor, updates or adds rows in the `Jobs` tab using `id`, and posts a summary to Slack. The sheet key prevents duplicate rows in that sheet. The feed history controls repeat job charges.
 
 1. Create an n8n *Header Auth* credential named `Authorization` with the value `Bearer YOUR_APIFY_TOKEN` (Apify Console → Settings → API & Integrations).
 2. Connect Google Sheets and paste your sheet URL. Add a `Jobs` tab with the header row `id, title, company, locations, experience, salaryLpa, skills, applicants, postedAt, url`.
-3. Connect Slack, pick a channel, edit the `queries` and activate the workflow.
+3. Connect Slack and choose a channel. Confirm that the HTTP request body matches the search and feed name you chose in step 1, then activate the workflow.
 
 The request URL already carries `maxTotalChargeUsd=0.6`, a hard cost cap per run.
 
@@ -5067,9 +5106,9 @@ Prefer code? The same feed is a few lines of Python with the official `apify-cli
 ## Tips
 
 - **One feed per question.** Use a separate `stateName` for each search you track, for example `pm-mumbai` and `ib-all-india`. Changing the queries under the same name mixes their memory.
-- **Narrow the first run.** The first run delivers a capped baseline of open jobs; later runs add only the new ones. Add `"postedWithinDays": 1` if you never want older postings.
+- **Check delivery.** A nonzero `deferredDetails` means the Actor withheld jobs after a failed detail lookup. Check history warnings and retry the same feed while the postings remain visible. A new start fee can apply.
 - **Tech roles instead?** Point the same workflow at `data_daemon~hirist-jobs-scraper`; the input and output fields are the same.
-- **Cost.** Both Actors are pay-per-result with a free trial; the current price is on each Apify page.
+- **Cost.** Both Actors charge per job saved plus a run start. Set **Maximum cost per run** in Apify when testing. Check the current rate and the HTTP request limit before activating n8n.
 
 ## FAQ
 
