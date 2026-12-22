@@ -1,11 +1,12 @@
 # Daemon Data
 
-> Daemon Data publishes 44 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-22. Historical measurements retain their stated dates.
+> Daemon Data publishes 48 public Actors on Apify Store (https://apify.com/data_daemon), verified at build time against the Apify API. Data Actors read public JSON endpoints or pages and return structured records (JSON, CSV, Excel). Most charge per record; India Jobs Feed and India Jobs MCP have no own fee, with downstream board Actor charges. Call via REST, Python/Node.js, n8n/Make/Zapier or MCP (`https://mcp.apify.com/?tools=data_daemon/<actor>`, header `Authorization: Bearer <APIFY_TOKEN>`). FREE-plan list prices checked 2026-12-22. Historical measurements retain their stated dates.
 
 ## Data APIs
 
 - [Abu Dhabi property transactions (ADREC)](https://datadmon.github.io/actors/abu-dhabi-property-transactions/): Abu Dhabi property sales from ADREC market data since 2019 with AED price, price/sqm, district, project and bedrooms. $2.00 per 1,000 sales. Apify listing: https://apify.com/data_daemon/abu-dhabi-property-transactions (plain text: https://apify.com/data_daemon/abu-dhabi-property-transactions.md). MCP: https://mcp.apify.com/?tools=data_daemon/abu-dhabi-property-transactions
 - [Apna jobs](https://datadmon.github.io/actors/apna-jobs-scraper/): Apna (apna.co) India jobs with salary, locality, department, work mode and full descriptions; full-board export. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/apna-jobs-scraper (plain text: https://apify.com/data_daemon/apna-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/apna-jobs-scraper
+- [Bien'ici listings (France)](https://datadmon.github.io/actors/bienici-scraper/): Scrape Bien'ici (bienici.com) property listings in France: price, fees, area, rooms, energy class (DPE), description, coordinates, agency and dates in every row. Any city, department, region or all of France, for sale or rent. Only-new mode. $1.50 per 1,000 listings.. $1.50 per 1,000 listings. Apify listing: https://apify.com/data_daemon/bienici-scraper (plain text: https://apify.com/data_daemon/bienici-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/bienici-scraper
 - [BSE announcements and filings](https://datadmon.github.io/actors/bse-corporate-announcements/): BSE India corporate filings: announcements with category, subject, summary and PDF link, corporate actions with ex-dates, board meetings, the results calendar and bulk and block deals, with scrip code, symbol and ISIN on equity rows. $3.00 per 1,000 filing rows. Apify listing: https://apify.com/data_daemon/bse-corporate-announcements (plain text: https://apify.com/data_daemon/bse-corporate-announcements.md). MCP: https://mcp.apify.com/?tools=data_daemon/bse-corporate-announcements
 - [Company career sites (5 ATS platforms)](https://datadmon.github.io/actors/career-site-jobs-scraper/): jobs straight from company career sites on Workday, Greenhouse, Lever, Ashby and SmartRecruiters in one schema: title, location, remote, salary range, date, description and apply URL, for your own company list or across companies by title, place and date. $1.00 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/career-site-jobs-scraper (plain text: https://apify.com/data_daemon/career-site-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/career-site-jobs-scraper
 - [ChatGPT product feed generator](https://datadmon.github.io/actors/chatgpt-product-feed-generator/): the OpenAI product feed for ChatGPT Business Hub (CSV and JSONL) built from a Google Merchant feed, a WooCommerce store or schema.org product pages, with every row checked against the spec. $1.00 per 1,000 product rows. Apify listing: https://apify.com/data_daemon/chatgpt-product-feed-generator (plain text: https://apify.com/data_daemon/chatgpt-product-feed-generator.md). MCP: https://mcp.apify.com/?tools=data_daemon/chatgpt-product-feed-generator
@@ -15,12 +16,14 @@
 - [Dubai real estate projects (DLD register)](https://datadmon.github.io/actors/dubai-real-estate-projects/): registered Dubai real estate projects from the official Dubai Land Department register: developer, status, project value, escrow account, % completed, units, area and dates, plus the DLD registered-developers list with licence dates. $5.00 per 1,000 project records. Apify listing: https://apify.com/data_daemon/dubai-real-estate-projects (plain text: https://apify.com/data_daemon/dubai-real-estate-projects.md). MCP: https://mcp.apify.com/?tools=data_daemon/dubai-real-estate-projects
 - [Dubai rent contracts (Ejari)](https://datadmon.github.io/actors/dubai-rent-contracts/): registered Dubai rent contracts (Ejari) from the official Dubai Land Department register: annual rent, contract value, size, rent per sqm, area, project, property type, new vs renewed and lease dates (signed leases, not asking rents). $2.00 per 1,000 rent contract rows. Apify listing: https://apify.com/data_daemon/dubai-rent-contracts (plain text: https://apify.com/data_daemon/dubai-rent-contracts.md). MCP: https://mcp.apify.com/?tools=data_daemon/dubai-rent-contracts
 - [ElevenLabs Text to Speech – v3, v4, Multilingual v2 (BYOK)](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/): ElevenLabs text to speech on Apify: text, batches or dataset rows to MP3 with your own ElevenLabs API key (BYOK). v3, v4, Multilingual v2, Flash v2.5; a long text comes back as one MP3; any voice your account can use. Empty input lists 20 Voice Library voices. ElevenLabs bills its own credits.. $2.00 per 1,000 1,000 characters spokens. Apify listing: https://apify.com/data_daemon/elevenlabs-text-to-speech-api (plain text: https://apify.com/data_daemon/elevenlabs-text-to-speech-api.md). MCP: https://mcp.apify.com/?tools=data_daemon/elevenlabs-text-to-speech-api
+- [Fotocasa listings (Spain)](https://datadmon.github.io/actors/fotocasa-property-scraper/): Scrape Fotocasa (fotocasa.es) property listings in Spain: price, price cuts, m², bedrooms, address, coordinates, full description, agency or private owner, exact dates. Any city, province or all of Spain in one run. Optional energy data. $1 per 1,000 listings.. $1.00 per 1,000 listings. Apify listing: https://apify.com/data_daemon/fotocasa-property-scraper (plain text: https://apify.com/data_daemon/fotocasa-property-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/fotocasa-property-scraper
 - [Foundit jobs](https://datadmon.github.io/actors/foundit-jobs-scraper/): foundit.in jobs by keyword, city, experience and freshness, full descriptions included. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/foundit-jobs-scraper (plain text: https://apify.com/data_daemon/foundit-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/foundit-jobs-scraper
 - [Get on Board jobs (LATAM)](https://datadmon.github.io/actors/getonbrd-jobs-scraper/): LATAM tech jobs with monthly USD salary, full descriptions, country eligibility and persistent only-new feeds. $0.80 per 1,000 job with full descriptions. Apify listing: https://apify.com/data_daemon/getonbrd-jobs-scraper (plain text: https://apify.com/data_daemon/getonbrd-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/getonbrd-jobs-scraper
 - [Gupy jobs (Brazil)](https://datadmon.github.io/actors/gupy-jobs-scraper/): Brazil jobs from the Gupy portal with full descriptions, city, state, workplace type and contract type. $0.80 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/gupy-jobs-scraper (plain text: https://apify.com/data_daemon/gupy-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/gupy-jobs-scraper
 - [Hirist jobs](https://datadmon.github.io/actors/hirist-jobs-scraper/): India IT and tech jobs with full descriptions, skills, salary when disclosed. $5.00 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/hirist-jobs-scraper (plain text: https://apify.com/data_daemon/hirist-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/hirist-jobs-scraper
 - [HKEX announcements, director dealings and CCASS](https://datadmon.github.io/actors/hkex-news-filings/): Hong Kong Exchange (HKEX) data as JSON: HKEXnews announcements with category, title and document link; director and substantial-shareholder dealings (disclosure of interests); CCASS shareholding by participant. Stock-code watchlists, only-new feed. $3 per 1,000 filings, $1 per 1,000 CCASS rows.. $3.00 per 1,000 announcement or dealing rows. Apify listing: https://apify.com/data_daemon/hkex-news-filings (plain text: https://apify.com/data_daemon/hkex-news-filings.md). MCP: https://mcp.apify.com/?tools=data_daemon/hkex-news-filings
 - [IIMJobs jobs](https://datadmon.github.io/actors/iimjobs-jobs-scraper/): India MBA, finance, consulting and management jobs with full descriptions. $5.00 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/iimjobs-jobs-scraper (plain text: https://apify.com/data_daemon/iimjobs-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/iimjobs-jobs-scraper
+- [ImmoScout24 listings (Germany)](https://datadmon.github.io/actors/immobilienscout24-property-scraper/): Scrape ImmoScout24 (immobilienscout24.de), the German property portal: price, m², rooms, address, coordinates, private or agency, dates. Any city or all of Germany in one run, no page limit. Optional warm rent, year built, energy data, description. $1 per 1,000 listings.. $1.00 per 1,000 listings. Apify listing: https://apify.com/data_daemon/immobilienscout24-property-scraper (plain text: https://apify.com/data_daemon/immobilienscout24-property-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/immobilienscout24-property-scraper
 - [ImportYeti US import records](https://datadmon.github.io/actors/importyeti-scraper/): US import records from ImportYeti: latest bills of lading per importer or supplier, or a company profile with top suppliers. $2.00 per 1,000 shipments. Apify listing: https://apify.com/data_daemon/importyeti-scraper (plain text: https://apify.com/data_daemon/importyeti-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/importyeti-scraper
 - [India company data (MCA)](https://datadmon.github.io/actors/india-company-data/): Indian company records from the MCA register by CIN or name: status, incorporation date, capital, registered office, company email, compliance flags and the board of directors with DIN. $3.00 per 1,000 companys. Apify listing: https://apify.com/data_daemon/india-company-data (plain text: https://apify.com/data_daemon/india-company-data.md). MCP: https://mcp.apify.com/?tools=data_daemon/india-company-data
 - [India IPO GMP](https://datadmon.github.io/actors/india-ipo-tracker/): live IPO GMP, QIB/NII/retail subscription, calendar, listing data. $5.00 per 1,000 ipo report rows. Apify listing: https://apify.com/data_daemon/india-ipo-tracker (plain text: https://apify.com/data_daemon/india-ipo-tracker.md). MCP: https://mcp.apify.com/?tools=data_daemon/india-ipo-tracker
@@ -35,6 +38,7 @@
 - [NSE announcements and filings](https://datadmon.github.io/actors/nse-corporate-announcements/): NSE India corporate filings: announcements with category, summary and PDF link, corporate actions with ex-dates, board meetings, bulk and block deals, credit ratings, shareholding patterns and IPO offer documents. $5.00 per 1,000 filing rows. Apify listing: https://apify.com/data_daemon/nse-corporate-announcements (plain text: https://apify.com/data_daemon/nse-corporate-announcements.md). MCP: https://mcp.apify.com/?tools=data_daemon/nse-corporate-announcements
 - [OnlineJobs.ph remote VA jobs](https://datadmon.github.io/actors/onlinejobs-ph-scraper/): OnlineJobs.ph Philippine remote and virtual-assistant jobs with wage parsed to min/max/currency/period, hours per week, skills and full description. $2.00 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/onlinejobs-ph-scraper (plain text: https://apify.com/data_daemon/onlinejobs-ph-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/onlinejobs-ph-scraper
 - [Oracle HCM career sites](https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/): every requisition on any Oracle Recruiting Cloud career site. $5.00 per 1,000 jobs. Apify listing: https://apify.com/data_daemon/oracle-hcm-jobs-scraper (plain text: https://apify.com/data_daemon/oracle-hcm-jobs-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/oracle-hcm-jobs-scraper
+- [Otodom, Storia and Imovirtual listings (Poland, Romania, Portugal)](https://datadmon.github.io/actors/otodom-storia-imovirtual-scraper/): Scrape property listings from Otodom.pl (Poland), Storia.ro (Romania) and Imovirtual.com (Portugal): price, price per m², area, rooms, address, agency, dates. Whole country in one run. Optional description, coordinates, year built. $1 per 1,000 listings.. $1.00 per 1,000 listings. Apify listing: https://apify.com/data_daemon/otodom-storia-imovirtual-scraper (plain text: https://apify.com/data_daemon/otodom-storia-imovirtual-scraper.md). MCP: https://mcp.apify.com/?tools=data_daemon/otodom-storia-imovirtual-scraper
 - [Podcast Transcript API – Audio Transcription, Speech to Text](https://datadmon.github.io/actors/podcast-transcript-api/): Podcast transcripts from a show name, an Apple Podcasts or Spotify link, an RSS feed or any audio/video file link: full text, timestamps, SRT and episode details as JSON. Whisper runs inside the Actor, no API key. $0.0025 per audio minute; failed links and silent files are free.. $2.50 per 1,000 audio minute (fast model)s. Apify listing: https://apify.com/data_daemon/podcast-transcript-api (plain text: https://apify.com/data_daemon/podcast-transcript-api.md). MCP: https://mcp.apify.com/?tools=data_daemon/podcast-transcript-api
 - [Python Code Runner – pandas, DuckDB & SQL on Apify Datasets](https://datadmon.github.io/actors/python-code-runner/): Run your own Python or DuckDB SQL on rows from an Apify Dataset or a JSON array in one API call. pandas, DuckDB, pyarrow and openpyxl preinstalled, extra pip packages on request. Rows back in the Dataset; errors come back as data. About $3 per 1,000 runs.. $2.00 per 1,000 code runs. Apify listing: https://apify.com/data_daemon/python-code-runner (plain text: https://apify.com/data_daemon/python-code-runner.md). MCP: https://mcp.apify.com/?tools=data_daemon/python-code-runner
 - [RealForeclose & RealTaxDeed Auctions + Ohio Sheriff Sales](https://datadmon.github.io/actors/realforeclose-realtaxdeed-auctions/): county foreclosure, tax deed and Ohio sheriff sale auctions from 183 RealForeclose, RealTaxDeed and sheriff sale sites in Florida, Ohio, Colorado, Arizona and New Jersey: sale calendar, case, parcel, address, opening bid, status and sale result. $5.00 per 1,000 auction rows. Apify listing: https://apify.com/data_daemon/realforeclose-realtaxdeed-auctions (plain text: https://apify.com/data_daemon/realforeclose-realtaxdeed-auctions.md). MCP: https://mcp.apify.com/?tools=data_daemon/realforeclose-realtaxdeed-auctions
@@ -212,7 +216,7 @@ Dubai rent contracts
 Dubai property sales
 ZAP and VivaReal listings
 Dubai building projects
-Magicbricks listings
+ImmoScout24 listings
 
 Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
 
@@ -380,6 +384,182 @@ Hirist
 Oracle career sites
 OnlineJobs.ph
 Company career sites
+
+Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
+
+
+---
+
+# Bien'ici listings API (France) | Daemon Data
+
+Source: https://datadmon.github.io/actors/bienici-scraper/
+
+Bien'ici listings
+Homes for sale and rent in France: price, fees, size, energy class and coordinates.
+Home	City	Rooms	Size	Energy class	Price	
+Apartment	Viry-Châtillon	3	64 m²	C	€ 154,000	
+House	Juvisy-sur-Orge	4	80 m²	G	€ 220,000	
+House	Grigny	5	103 m²	D	€ 315,000	
+House	Savigny-sur-Orge	7	187 m²	D	€ 494,000	
+House	Sulniac	5	102 m²	C	€ 336,000	
+Apartment	Joué-lès-Tours	2	39 m²	C	€ 124,200	
+Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+1,000 listings cost $1.50
+How many listings?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 3,333 listings. You set the most a run may cost.
+List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
+Measured on 22 Dec 2026
+Bien'ici listed about 61,300 flats and houses for rent in France. The site shows at most 2,500 listings per search; the Actor splits larger searches, and one run read 48,799 rentals before it reached its cost limit, each listing once.
+
+What is in a row
+
+Field	Example from a real record	
+id	citya-1-868-TAPP868-970992	
+url	https://www.bienici.com/annonce/citya-1-868-TAPP868-970992	
+title	Appartement	
+description	Rue Pietra Scritta, à proximité immédiate de la gare routière...	
+transaction	sale	
+propertyType	apartment	
+price	285000	
+pricePerSqm	5399.77	
+priceHasDecreased	false	
+feesPaidBy	seller	
+
+All 70 fields
+id
+url
+title
+description
+transaction
+propertyType
+isNewBuild
+price
+priceTo
+pricePerSqm
+priceHasDecreased
+priceWithoutFees
+agencyFeePercent
+feesPaidBy
+rentWithoutCharges
+rentCharges
+deposit
+tenantFees
+furnished
+availableFrom
+areaSqm
+areaToSqm
+landAreaSqm
+rooms
+roomsTo
+bedrooms
+bathrooms
+showerRooms
+toilets
+floor
+buildingFloors
+yearBuilt
+heating
+exposure
+energyClass
+energyKwhPerSqm
+emissionsClass
+emissionsKgPerSqm
+yearlyEnergyCostMin
+yearlyEnergyCostMax
+parkingPlaces
+hasElevator
+hasBalcony
+hasTerrace
+hasGarden
+hasPool
+hasCellar
+needsWork
+inCondominium
+condominiumLots
+condominiumFeesPerYear
+city
+postalCode
+departmentCode
+district
+inseeCode
+latitude
+longitude
+coordinatesPrecision
+coordinatesRadiusM
+advertiserType
+advertiserName
+reference
+isExclusiveMandate
+has3dTour
+publishedAt
+modifiedAt
+imageCount
+imageUrls
+scrapedAt
+What each one means: OpenAPI definition on Apify.
+
+Call it from your code
+curl
+curl -X POST "https://api.apify.com/v2/acts/data_daemon~bienici-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"transaction": "sale", "propertyTypes": ["apartment", "house"], "locations": ["Paris 11"], "maxResults": 50}'
+Python
+import os
+from apify_client import ApifyClient
+
+client = ApifyClient(os.environ["APIFY_TOKEN"])
+run = client.actor("data_daemon/bienici-scraper").call(run_input={'transaction': 'sale', 'propertyTypes': ['apartment', 'house'], 'locations': ['Paris 11'], 'maxResults': 50})
+rows = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+AI assistant
+Add this remote server to Claude, ChatGPT, Cursor or VS Code and ask in plain words.
+https://mcp.apify.com/?tools=data_daemon/bienici-scraper
+Authorization: Bearer YOUR_APIFY_TOKEN
+The token is in your Apify account. Set a maximum charge before a big run.
+All 19 input fields
+Field	What it does	
+transaction	Listings for sale (achat) or for rent (location).	
+propertyTypes	One or more types. All of them are read in one search per location.	
+locations	Empty = all of France. One per line: a city (Paris, Lyon), an arrondissement (Paris 11), a postal code (75011), a department (Haute-Savoie), a region (Bretagne, Île-de-France), or a search address copied from bienici.com. Accents are optional. Names are checked with the site's own location search, and the status message says when one is unknown.	
+minPrice	Sale price, or monthly rent.	
+maxPrice	Sale price, or monthly rent.	
+minArea	Living area.	
+maxArea	Living area.	
+minRooms	Rooms without kitchen and bathroom, as French listings count them.	
+maxRooms	Rooms without kitchen and bathroom, as French listings count them.	
+minBedrooms	Number of bedrooms.	
+furnished	For rentals: only furnished or only unfurnished homes.	
+postedWithinDays	Only listings the site dates to the last N days (1 = the last 24 hours). Listings without a date are left out.	
+includeDevelopments	Also return developers' programmes (price and size ranges instead of one home). Left out by default, and then not charged. New homes sold one by one are always included.	
+includeImages	All photo URLs in imageUrls.	
+maxResultsPerSearch	Cap per location. 0 = no cap.	
+maxResults	Stop after this many saved listings (default 50, about $0.08). 0 = no cap (the run's maximum cost still applies). Up to 2,500 listings of one search come newest first; a larger search is read in parts, newest first within each part.	
+onlyNewSinceLastRun	Remember delivered listing ids in a key-value store named bienici-state in your account and skip them next time (not charged). Use with a schedule for a daily new-listings feed. One memory keeps the last 200,000 ids, each until no run has seen it for 180 days; a listing whose id is no longer kept can be delivered and charged again.	
+stateName	Name of the only-new memory. By default it follows sale/rent, property types and locations, so different feeds don't mix. Give each part of a feed with more than 200,000 listings its own name.	
+skipIds	Ids you already have. They are neither saved nor charged.	
+
+Price
+You pay for the rows you receive. Rows left out by your filters or by only-new mode are free, and so is the computing time.
+Listings	Cost with one start	
+100	$0.15	
+1,000	$1.50	
+10,000	$15	
+100,000	$150	
+What is charged, and when
+Event	Price	Charged when	
+Listing	$0.0015	One Bien'ici listing saved, with description, energy report, coordinates and photos.	
+Actor start	$0.001	Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).	
+
+When something else fits better
+
+Bien'ici website and app. Search and alerts for a person. No export; one listing page at a time.
+Build your own client. Full control. One search shows at most 2,500 listings, so you split larger ones by price and area yourself.
+
+Close by
+Dubai rent contracts
+Dubai property sales
+ZAP and VivaReal listings
+Abu Dhabi property sales
+Dubai building projects
 
 Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
 
@@ -1276,7 +1456,7 @@ Dubai rent contracts
 ZAP and VivaReal listings
 Abu Dhabi property sales
 Dubai building projects
-Magicbricks listings
+ImmoScout24 listings
 
 Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
 
@@ -1458,7 +1638,7 @@ Dubai rent contracts
 Dubai property sales
 ZAP and VivaReal listings
 Abu Dhabi property sales
-Magicbricks listings
+ImmoScout24 listings
 
 Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
 
@@ -1472,12 +1652,12 @@ Source: https://datadmon.github.io/actors/dubai-rent-contracts/
 Dubai rent contracts
 Leases registered in Ejari: yearly rent, size, area, new or renewed.
 Registered	Area	Type	Lease	Size	Rent a year	
-15 Dec 2026	Al Barsha South Fourth	Flat	Renewed	73 sqm	AED 80,000	
-15 Dec 2026	Jabal Ali First	Flat	New	60 sqm	AED 39,700	
-15 Dec 2026	Ras Al Khor Industrial Third	Flat	Renewed	143 sqm	AED 66,000	
-15 Dec 2026	Al Thanyah Fifth	Flat	New	38 sqm	AED 60,000	
-15 Dec 2026	Muhaisanah Fourth	Flat	Renewed	105 sqm	AED 45,999	
-15 Dec 2026	Al Mamzer	Flat	New	69 sqm	AED 53,000	
+1 Dec 2026	Al Satwa	Flat	Renewed	126 sqm	AED 105,000	
+1 Dec 2026	Business Bay	Flat	Renewed	119 sqm	AED 108,946	
+1 Dec 2026	Eyal Nasser	Flat	New	72 sqm	AED 43,000	
+1 Dec 2026	Al Wasl	Flat	Renewed	71 sqm	AED 60,638	
+1 Dec 2026	Mirdif	Villa	Renewed	446 sqm	AED 95,000	
+1 Dec 2026	Hadaeq Sheikh Mohammed Bin Rashid	Villa	Renewed	466 sqm	AED 572,308	
 Six real rows, read on 22 December 2026. A row holds more fields than fit here.
 1,000 rent rows cost $2
 How many rent rows?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 2,500 rent rows. You set the most a run may cost.
@@ -1613,7 +1793,7 @@ Dubai property sales
 ZAP and VivaReal listings
 Abu Dhabi property sales
 Dubai building projects
-Magicbricks listings
+ImmoScout24 listings
 
 Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
 
@@ -1787,6 +1967,179 @@ ChatGPT product feed
 Luma events
 
 Fields, prices and examples come from the listing on Apify, which is also there as plain text.
+
+
+---
+
+# Fotocasa listings API (Spain) | Daemon Data
+
+Source: https://datadmon.github.io/actors/fotocasa-property-scraper/
+
+Fotocasa listings
+Homes for sale and rent in Spain: price, price cuts, size, rooms and full description.
+Home	City	Province	Size	Price	Price cut	
+Detached house	Los Alcázares	Murcia	104 m²	€ 489,900		
+Flat	Ponferrada	León	58 m²	€ 77,892		
+Detached house	Muro de Alcoy	Alicante	156 m²	€ 155,000		
+Flat	Alicante / Alacant	Alicante	66 m²	€ 285,000		
+Detached house	Benissa	Alicante	240 m²	€ 1,195,000		
+Country house	Riells i Viabrea	Girona	500 m²	€ 1,199,000		
+Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+1,000 listings cost $1
+How many listings?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 5,000 listings. You set the most a run may cost.
+List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
+Measured on 22 Dec 2026
+Fotocasa listed 505,400 homes for sale, 44,090 for rent and 46,800 rooms to share in Spain. One run returned all 44,090 homes for rent in under 3 minutes, each listing once.
+
+What is in a row
+
+Field	Example from a real record	
+id	191713715	
+url	https://www.fotocasa.es/es/comprar/vivienda/madrid-capital/aire-ac...	
+transaction	sale	
+propertyType	apartment	
+propertySubtype	ground floor	
+price	415000	
+pricePerSqm	3990.38	
+priceReducedBy	null	
+areaSqm	104	
+rooms	3	
+
+All 62 fields
+id
+listingId
+url
+transaction
+propertyType
+propertySubtype
+price
+pricePeriod
+pricePerSqm
+priceReducedBy
+previousPrice
+areaSqm
+rooms
+bathrooms
+floor
+floorName
+condition
+hasElevator
+hasTerrace
+hasBalcony
+hasGarden
+hasPool
+hasParking
+hasStorageRoom
+hasAirConditioning
+hasHeating
+isFurnished
+petsAllowed
+address
+neighborhood
+district
+city
+area
+province
+region
+postalCode
+latitude
+longitude
+description
+advertiserType
+advertiserName
+advertiserId
+advertiserUrl
+developmentName
+developmentUrl
+hasVirtualTour
+publishedAt
+imageCount
+imageUrls
+detailsRead
+scrapedAt
+reference
+plotAreaSqm
+buildingAge
+orientation
+heatingType
+hotWaterType
+energyClass
+energyKwhPerSqm
+emissionsClass
+emissionsKgPerSqm
+equipment
+What each one means: OpenAPI definition on Apify.
+
+Call it from your code
+curl
+curl -X POST "https://api.apify.com/v2/acts/data_daemon~fotocasa-property-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"transaction": "sale", "propertyTypes": ["apartment", "house"], "locations": ["Madrid"], "maxResults": 50}'
+Python
+import os
+from apify_client import ApifyClient
+
+client = ApifyClient(os.environ["APIFY_TOKEN"])
+run = client.actor("data_daemon/fotocasa-property-scraper").call(run_input={'transaction': 'sale', 'propertyTypes': ['apartment', 'house'], 'locations': ['Madrid'], 'maxResults': 50})
+rows = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+AI assistant
+Add this remote server to Claude, ChatGPT, Cursor or VS Code and ask in plain words.
+https://mcp.apify.com/?tools=data_daemon/fotocasa-property-scraper
+Authorization: Bearer YOUR_APIFY_TOKEN
+The token is in your Apify account. Set a maximum charge before a big run.
+All 23 input fields
+Field	What it does	
+transaction	Homes and other property for sale, for rent, rooms in shared flats, or rent with an option to buy.	
+propertyTypes	One or more types. Apartments and houses together are all homes.	
+locations	Empty = all of Spain. One per line: a city (Madrid), a district or quarter with its city (Chamberí, Madrid), a province (Málaga provincia), a region (Andalucía), an island (Mallorca), a postal code (28001), or a results address copied from fotocasa.es. Accents are optional. The status message says when a place is unknown.	
+minPrice	Asking price, or monthly rent. Listings without a price are left out when a price limit is set.	
+maxPrice	Asking price, or monthly rent.	
+minArea	Built area as the advertiser gives it.	
+maxArea	Built area as the advertiser gives it.	
+minRooms	Number of bedrooms.	
+maxRooms	Number of bedrooms.	
+minBathrooms	Number of bathrooms.	
+features	Only listings the site marks with every one of these features.	
+condition	Only listings in one of these conditions. Many advertisers leave the condition out.	
+construction	New homes (obra nueva), or everything else.	
+priceReduced	Only listings whose price has been lowered. priceReducedBy and previousPrice tell by how much.	
+advertiser	Only private owners, or only agencies. The others are left out and not charged.	
+postedWithinDays	Only listings published in the last N days.	
+includeDetails	Adds the energy certificate, agency reference, age of the building, plot size, orientation, heating type and the full equipment list. One more request per listing; $0.002 per listing instead of $0.001. Description, coordinates and photos are always included.	
+includeImages	All photo URLs in imageUrls.	
+maxResultsPerSearch	Cap per place and property group. 0 = no cap.	
+maxResults	Stop after this many saved listings (default 50, about $0.05). 0 = no cap (the run's maximum cost still applies). Up to 5,000 listings of one search come newest first; a larger search is read in parts, newest first within each part.	
+onlyNewSinceLastRun	Remember delivered listing ids in a key-value store named fotocasa-state in your account and skip them next time (not charged). Use with a schedule for a daily new-listings feed. One memory keeps the last 200,000 ids, each until no run has seen it for 180 days; a listing whose id is no longer kept can be delivered and charged again.	
+stateName	Name of the only-new memory. By default it follows sale/rent, property types and places, so different feeds don't mix. Give each part of a feed with more than 200,000 listings its own name.	
+skipIds	Ids you already have (191713715). They are neither saved nor charged.	
+
+Price
+You pay for the rows you receive. Rows left out by your filters or by only-new mode are free, and so is the computing time.
+Listings	Cost with one start	
+100	$0.10	
+1,000	$1	
+10,000	$10	
+100,000	$100	
+What is charged, and when
+Event	Price	Charged when	
+Listing	$0.001	One property listing saved, with description, coordinates and photos.	
+Listing with details	$0.002	One property listing saved with the fields of its own page (energy certificate, agency reference, building age, equipment...). Charged instead of Listing.	
+Actor start	$0.001	Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).	
+
+When something else fits better
+
+Fotocasa website and app. Search and alerts for a person. No export; one listing page at a time.
+Build your own client. Full control. One search shows at most about 10,000 listings, so you split larger ones and remove duplicates yourself.
+
+Close by
+Dubai rent contracts
+Dubai property sales
+ZAP and VivaReal listings
+Abu Dhabi property sales
+Dubai building projects
+
+Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
 
 
 ---
@@ -2811,6 +3164,211 @@ Oracle career sites
 OnlineJobs.ph
 Company career sites
 Naukri
+
+Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
+
+
+---
+
+# ImmoScout24 listings API (Germany) | Daemon Data
+
+Source: https://datadmon.github.io/actors/immobilienscout24-property-scraper/
+
+ImmoScout24 listings
+Homes, land and offices in Germany: price or cold rent, size, rooms, address and dates.
+Listing	City	Rooms	Size	Price	Listed	
+"Wunderschöne Terrassenwohnung mit ca.…	Berlin-Zehlendorf	2	66 m²	€ 1,095 a month	22 Dec 2026	
+Charmante 2-Zimmer-Wohnung mit Balkon…	Hamburg	2	48 m²	€ 662 a month	22 Dec 2026	
+Helle 4-Zimmer-Wohnung mit…	Oberhausen	4	85 m²	€ 680 a month	22 Dec 2026	
+Penthouse mit 3,5 Zimmern: Großzügiges…	Tamm	3.5	109 m²	€ 1,250 a month	22 Dec 2026	
+Wohnen im Westend: 3-Zimmer mit tollem…	Frankfurt am Main	3	94 m²	€ 1,790 a month	22 Dec 2026	
+3-Raumwohnung im Stadtzentrum	Nordhausen	3	59 m²	€ 380 a month	22 Dec 2026	
+Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+1,000 listings cost $1
+How many listings?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 5,000 listings. You set the most a run may cost.
+List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
+Measured on 22 Dec 2026
+ImmoScout24 listed 83,700 flats for rent and 242,600 houses for sale in Germany. One run read the 30,000 newest rental flats in under 3 minutes; another returned all 7,049 houses for rent, and the same feed started again found nothing new and charged for no listing.
+
+What is in a row
+
+Field	Example from a real record	
+id	is24-400376321	
+url	https://www.immobilienscout24.de/expose/400376321	
+title	Zuhause mit 2 Zimmern in München Fürstenried	
+transaction	rent	
+propertyType	apartment	
+price	1400	
+currency	EUR	
+priceUnit	per month	
+pricePerSqm	28.57	
+areaSqm	49	
+
+All 92 fields
+id
+listingId
+portal
+country
+url
+title
+transaction
+propertyType
+price
+currency
+priceUnit
+priceOnRequest
+minimumBid
+pricePerSqm
+areaSqm
+plotAreaSqm
+totalAreaSqm
+rentableFromSqm
+rooms
+address
+street
+postalCode
+city
+quarter
+latitude
+longitude
+state
+energyClass
+advertiserType
+isProject
+onlyOnImmoScout24
+earlyAccessUntil
+publishedText
+publishedAt
+publishedPrecision
+imageUrls
+detailsRead
+scrapedAt
+district
+description
+equipmentText
+locationText
+otherText
+propertySubtype
+condition
+interiorQuality
+yearBuilt
+lastRenovated
+floor
+buildingFloors
+bedrooms
+bathrooms
+usableAreaSqm
+totalRent
+serviceCharges
+heatingCosts
+heatingIncluded
+deposit
+monthlyOwnerCharges
+rentalIncomePerYear
+rentMultiple
+commission
+isRented
+availableFrom
+originalPrice
+priceRating
+similarPriceFrom
+similarPriceTo
+similarPriceUnit
+heatingType
+energySource
+energyCertificate
+energyDemandKwh
+hasBalcony
+hasGarden
+hasKitchen
+hasLift
+hasCellar
+isStepFree
+isFurnished
+isNewBuild
+parkingSpaces
+parkingType
+petsAllowed
+internetSpeed
+facts
+advertiserReference
+advertiserName
+advertiserId
+advertiserProfileUrl
+advertiserWebsite
+imageCount
+What each one means: OpenAPI definition on Apify.
+
+Call it from your code
+curl
+curl -X POST "https://api.apify.com/v2/acts/data_daemon~immobilienscout24-property-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"transaction": "rent", "propertyTypes": ["apartment"], "locations": ["Berlin"], "maxResults": 50}'
+Python
+import os
+from apify_client import ApifyClient
+
+client = ApifyClient(os.environ["APIFY_TOKEN"])
+run = client.actor("data_daemon/immobilienscout24-property-scraper").call(run_input={'transaction': 'rent', 'propertyTypes': ['apartment'], 'locations': ['Berlin'], 'maxResults': 50})
+rows = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+AI assistant
+Add this remote server to Claude, ChatGPT, Cursor or VS Code and ask in plain words.
+https://mcp.apify.com/?tools=data_daemon/immobilienscout24-property-scraper
+Authorization: Bearer YOUR_APIFY_TOKEN
+The token is in your Apify account. Set a maximum charge before a big run.
+All 25 input fields
+Field	What it does	
+transaction	Listings for rent or for sale.	
+propertyTypes	Each type is its own search. Rooms and furnished flats exist for rent only, investment property and foreclosures for sale only.	
+locations	Empty = all of Germany. One per line: a city, quarter, district or state (Berlin, Köln Ehrenfeld, München (Kreis), Bayern), a postal code (10115), or the address of a results page copied from immobilienscout24.de with its filters. English names such as Munich work too. The status message says how a name was read and when one is unknown.	
+minPrice	Rent per month, or purchase price.	
+maxPrice	Rent per month, or purchase price.	
+rentType	For flats and houses for rent: whether the two price fields above mean the cold rent or the warm rent (with service charges).	
+minArea	Living area; plot for land; net floor space for commercial property.	
+maxArea	Living area; plot for land; net floor space for commercial property.	
+minRooms	As counted in Germany, half rooms allowed (2.5). Kitchen and bathroom are not counted.	
+maxRooms	As counted in Germany, half rooms allowed (2.5).	
+minBuildYear	Flats and houses.	
+maxBuildYear	Flats and houses.	
+newBuildOnly	Flats and houses marked as new build.	
+features	Only listings with all of these.	
+keywords	Only listings whose text contains this, e.g. Altbau or Dachterrasse.	
+advertiser	Only private advertisers, or only agents and companies. The others are left out and not charged.	
+postedWithinDays	Only listings first published in the last N days. 1 = the last 24 hours.	
+includeEarlyAccess	Some new rentals can be answered only by the site's paying members for the first days. Turn off to leave them out; they are then not charged. earlyAccessUntil says when that ends.	
+includeDetails	Adds the description, warm rent, service charges, deposit, year built, floor, condition, heating, energy data, features, agency and all photos. One more request per listing; $0.002 per listing instead of $0.001.	
+includeImages	Photo URLs in imageUrls.	
+maxResultsPerSearch	Cap per place and property type. 0 = no cap.	
+maxResults	Stop after this many saved listings (default 50, about $0.05). 0 = no cap (the run's maximum cost still applies).	
+onlyNewSinceLastRun	Remember delivered listing ids in a key-value store named immobilienscout24-state in your account and skip them next time (not charged). Use with a schedule for a daily new-listings feed. One memory keeps the last 200,000 ids, each until no run has seen it for 180 days; a listing whose id is no longer kept can be delivered and charged again.	
+stateName	Name of the only-new memory. By default it follows rent/sale, property types and places, so different feeds don't mix. Give each part of a feed with more than 200,000 listings its own name.	
+skipIds	Ids you already have (is24-171105815 or 171105815). They are neither saved nor charged.	
+
+Price
+You pay for the rows you receive. Rows left out by your filters or by only-new mode are free, and so is the computing time.
+Listings	Cost with one start	
+100	$0.10	
+1,000	$1	
+10,000	$10	
+100,000	$100	
+What is charged, and when
+Event	Price	Charged when	
+Listing	$0.001	One property listing saved, with the fields of the results page.	
+Listing with details	$0.002	One property listing saved with the fields of its own page (warm rent, costs, year built, energy data, description...). Charged instead of Listing.	
+Actor start	$0.001	Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).	
+
+When something else fits better
+
+ImmoScout24 website and app. Search and alerts for a person. No export; one listing page at a time.
+Build your own client. Full control. You keep up with the site's changes, read 100 listings per page and remove duplicates yourself.
+
+Close by
+Dubai rent contracts
+Dubai property sales
+ZAP and VivaReal listings
+Abu Dhabi property sales
+Dubai building projects
 
 Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
 
@@ -4953,6 +5511,186 @@ Fields, prices and examples come from the listing on Apify, which is also there 
 
 ---
 
+# Otodom, Storia and Imovirtual listings API | Daemon Data
+
+Source: https://datadmon.github.io/actors/otodom-storia-imovirtual-scraper/
+
+Otodom, Storia and Imovirtual
+Homes in Poland, Romania and Portugal: price, price per m², size and address.
+Listing	City	Size	Per m²	Price	Listed	
+OKAZJA -> RABAT 45 tys. PLN! | 3 pokoje…	Poznań	60 m²	PLN 10,888	PLN 649,990	22 Dec 2026	
+Nowe osiedle / 3-pokojowe mieszkanie…	Łódź	59 m²	PLN 8,300	PLN 492,500	22 Dec 2026	
+M07, 3 pokoje, parter, ogródek, rynek…	Nowy Sącz	58 m²	PLN 10,600	PLN 615,754	22 Dec 2026	
+Mieszkanie dwustronne - 2 pokoje - blok…	Prudnik	47 m²	PLN 3,792	PLN 179,000	22 Dec 2026	
+4 pokoje z ogródkiem 75 m² | Leśne…	Zgorzelec	59 m²	PLN 8,481	PLN 499,000	22 Dec 2026	
+3 pokoje + wydzielona sypialnia w sercu…	Tychy	64 m²	PLN 6,817	PLN 439,000	22 Dec 2026	
+Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+1,000 listings cost $1
+How many listings?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 5,000 listings. You set the most a run may cost.
+List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
+Measured on 22 Dec 2026
+Otodom listed 24,400 flats for rent in Poland and Imovirtual 11,300 in Portugal. One run per country returned them, each listing once: 11,316 for Portugal, 24,280 for Poland.
+
+What is in a row
+
+Field	Example from a real record	
+id	otodom-68754107	
+portal	Otodom	
+country	Poland	
+url	https://www.otodom.pl/pl/oferta/zamieszkaj-2-pokoje-po-generalnym-...	
+title	Zamieszkaj: 2 pokoje po generalnym remoncie przy metrze Racławicka	
+transaction	sale	
+propertyType	apartment	
+price	775000	
+currency	PLN	
+pricePerSqm	22787.42	
+
+All 70 fields
+id
+listingId
+portal
+country
+url
+title
+transaction
+propertyType
+price
+currency
+priceHidden
+pricePerSqm
+monthlyCharges
+areaSqm
+plotAreaSqm
+rooms
+roomsText
+typology
+floor
+floorText
+street
+neighborhood
+district
+city
+county
+region
+locationName
+locationId
+advertiserType
+advertiserName
+advertiserId
+isExclusive
+isPromoted
+developmentId
+developmentName
+developmentUrl
+developmentUnits
+developmentAreaFromSqm
+developmentAreaToSqm
+developmentPricePerSqmFrom
+developmentState
+createdAt
+firstListedAt
+imageCount
+imageUrls
+detailsRead
+scrapedAt
+description
+latitude
+longitude
+coordinatesRadiusM
+market
+yearBuilt
+buildingFloors
+bathrooms
+buildingType
+buildingMaterial
+ownership
+condition
+heating
+windows
+energyClass
+availableFrom
+extras
+equipment
+security
+utilities
+agencyReference
+updatedAt
+status
+What each one means: OpenAPI definition on Apify.
+
+Call it from your code
+curl
+curl -X POST "https://api.apify.com/v2/acts/data_daemon~otodom-storia-imovirtual-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"portal": "otodom", "transaction": "sale", "propertyTypes": ["apartment"], "locations": ["Warszawa"], "maxResults": 50}'
+Python
+import os
+from apify_client import ApifyClient
+
+client = ApifyClient(os.environ["APIFY_TOKEN"])
+run = client.actor("data_daemon/otodom-storia-imovirtual-scraper").call(run_input={'portal': 'otodom', 'transaction': 'sale', 'propertyTypes': ['apartment'], 'locations': ['Warszawa'], 'maxResults': 50})
+rows = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+AI assistant
+Add this remote server to Claude, ChatGPT, Cursor or VS Code and ask in plain words.
+https://mcp.apify.com/?tools=data_daemon/otodom-storia-imovirtual-scraper
+Authorization: Bearer YOUR_APIFY_TOKEN
+The token is in your Apify account. Set a maximum charge before a big run.
+All 22 input fields
+Field	What it does	
+portal	The country's portal: Otodom (Poland), Storia (Romania) or Imovirtual (Portugal). A pasted results link brings its own portal.	
+transaction	Listings for sale or for rent.	
+propertyTypes	Each type is its own search. development returns whole projects by developers (units, areas, price per m² from) instead of single homes.	
+locations	Empty = the whole country. One per line: a place name (Warszawa, Mokotów, Warszawa, Cluj-Napoca, Lisboa), or a results page address copied from otodom.pl, storia.ro or imovirtual.com with its filters. Accents are optional. Names are checked with the portal's own location search, and the status message says when one is unknown.	
+minPrice	In the portal's currency: PLN on Otodom, EUR on Storia and Imovirtual. Rent per month for rentals.	
+maxPrice	In the portal's currency: PLN on Otodom, EUR on Storia and Imovirtual. Rent per month for rentals.	
+minArea	Living area; for land, the plot.	
+maxArea	Living area; for land, the plot.	
+rooms	Number of rooms as the portal counts them (living room included). On Imovirtual a T2 has 3 rooms.	
+minBuildYear	Year built, from.	
+maxBuildYear	Year built, to.	
+market	New homes from developers (primary), resale (secondary) or both.	
+advertiser	Only listings by private owners, agencies or developers.	
+postedWithinDays	Only listings the portal dates to the last N days.	
+includeDevelopments	Apartment and house searches also list whole projects by developers (no single price). Turn off to leave them out; they are then not charged.	
+includeDetails	Adds the full description, coordinates, year built, bathrooms, building type and material, heating, energy class, condition, extras and more. One more request per listing; $0.002 per listing instead of $0.001.	
+includeImages	The photo URLs shown on the results page, in imageUrls.	
+maxResultsPerSearch	Cap per location and property type. 0 = no cap.	
+maxResults	Stop after this many saved listings (default 50, about $0.05). 0 = no cap (the run's maximum cost still applies).	
+onlyNewSinceLastRun	Remember delivered listing ids in a key-value store named otodom-storia-imovirtual-state in your account and skip them next time (not charged). Use with a schedule for a daily new-listings feed. One memory keeps the last 200,000 ids, each until no run has seen it for 180 days; a listing whose id is no longer kept can be delivered and charged again.	
+stateName	Name of the only-new memory. By default it follows portal, sale/rent, property types and locations, so different feeds don't mix. Give each part of a feed with more than 200,000 listings its own name.	
+skipIds	Ids you already have (otodom-68754324 or 68754324). They are neither saved nor charged.	
+
+Price
+You pay for the rows you receive. Rows left out by your filters or by only-new mode are free, and so is the computing time.
+Listings	Cost with one start	
+100	$0.10	
+1,000	$1	
+10,000	$10	
+100,000	$100	
+What is charged, and when
+Event	Price	Charged when	
+Listing	$0.001	One property listing saved, with the fields of the results page.	
+Listing with details	$0.002	One property listing saved with the fields of its own page (description, coordinates, year built...). Charged instead of Listing.	
+Actor start	$0.001	Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).	
+
+When something else fits better
+
+Otodom, Storia and Imovirtual websites. Search and alerts for a person. No export; one listing page at a time.
+Build your own client. Full control. You keep up with the sites' changes and slow down when they limit your requests.
+
+Close by
+Dubai rent contracts
+Dubai property sales
+ZAP and VivaReal listings
+Abu Dhabi property sales
+Dubai building projects
+
+Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
+
+
+---
+
 # Podcast Transcript API – Audio Transcription, Speech to Text data API | Daemon Data
 
 Source: https://datadmon.github.io/actors/podcast-transcript-api/
@@ -6811,12 +7549,12 @@ Source: https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/
 ZAP and VivaReal listings
 Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates.
 Listing	Neighbourhood	City	Size	Condo fee	Price	
-Apartamento com 4 Quartos à venda, 220m²	Campo Belo	São Paulo	220 m²	R$ 5,600	R$ 2,300,000	
-Apartamento com 2 Quartos à venda, 43m²	Vila Palmeiras	São Paulo	43 m²	R$ 428	R$ 480,169	
-Apartamento com 2 Quartos à venda, 55m²	Jardim São Paulo(Zona Norte)	São Paulo	55 m²	R$ 500	R$ 771,702	
-Apartamento com 2 Quartos à venda, 38m²	Vila Aurora (Zona Norte)	São Paulo	38 m²	R$ 300	R$ 355,000	
-Apartamento com 2 Quartos à venda, 40m²	Santa Teresinha	São Paulo	40 m²	R$ 387	R$ 316,785	
-Apartamento com 1 Quarto à venda, 74m²	Jardim Fonte do Morumbi	São Paulo	74 m²	R$ 1,000	R$ 960,000	
+Apartamento com 2 Quartos à venda, 33m²	Jurubatuba	São Paulo	33 m²	R$ 465	R$ 425,000	
+Apartamento com 3 Quartos à venda, 88m²	Vila Leopoldina	São Paulo	88 m²	R$ 800	R$ 1,190,000	
+Casa de Condomínio com 4 Quartos à…	Brooklin Paulista	São Paulo	595 m²	R$ 5,674	R$ 7,600,000	
+Apartamento com 2 Quartos à venda, 68m²	Vila Matilde	São Paulo	68 m²	R$ 903	R$ 680,000	
+Apartamento com 2 Quartos à venda, 70m²	Vila Bertioga	São Paulo	70 m²	R$ 1,300	R$ 690,000	
+Apartamento com 4 Quartos à venda, 180m²	Vila Mariana	São Paulo	180 m²	R$ 1,800	R$ 2,300,000	
 Six real rows, read on 22 December 2026. A row holds more fields than fit here.
 1,000 listings cost $1
 How many listings?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 5,000 listings. You set the most a run may cost.
@@ -6918,8 +7656,8 @@ sortBy	newest (created date, newest first) or relevance (the portal's default or
 includeImages	Up to 10 photo URLs per listing in imageUrls.	
 maxResultsPerSearch	Cap per location (and neighborhood). 0 = no cap. Searches with more than ~1,000 listings are split into price bands automatically.	
 maxResults	Stop after this many saved listings (default 50, about $0.05). 0 = no cap (the run's maximum cost still applies).	
-onlyNewSinceLastRun	Remember delivered listing ids in a key-value store named zap-vivareal-state in your account and skip them next time (not charged). Use with a schedule for a daily new-listings feed.	
-stateName	Name of the only-new memory. By default it follows portals, sale/rent, locations and neighborhoods, so different feeds don't mix.	
+onlyNewSinceLastRun	Remember delivered listing ids in a key-value store named zap-vivareal-state in your account and skip them next time (not charged). Use with a schedule for a daily new-listings feed. One memory keeps the last 200,000 ids, each until no run has seen it for 180 days; a listing whose id is no longer kept can be delivered and charged again.	
+stateName	Name of the only-new memory. By default it follows portals, sale/rent, locations and neighborhoods, so different feeds don't mix. Give each part of a feed with more than 200,000 listings its own name.	
 skipIds	Listing ids you already have. They are neither saved nor charged.	
 
 Price
@@ -6951,7 +7689,7 @@ Dubai rent contracts
 Dubai property sales
 Abu Dhabi property sales
 Dubai building projects
-Magicbricks listings
+ImmoScout24 listings
 
 Fields, prices and examples come from the listing on Apify, which is also there as plain text. The data belongs to its publisher; we read public pages and leave out personal contact details.
 
