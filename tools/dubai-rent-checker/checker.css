@@ -1,0 +1,23 @@
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0e7490}
+.rc-form{margin:1.5rem 0 1rem;border:1px solid #cbd5e1;border-radius:12px;padding:18px;background:#f8fafc}
+.rc-form fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;align-items:end}
+.rc-form label{display:flex;flex-direction:column;gap:5px;font-size:.9rem;font-weight:600;min-width:0}
+.rc-form input,.rc-form select{font:inherit;border:1px solid #94a3b8;background:#fff;border-radius:6px;padding:10px;min-width:0;width:100%;box-sizing:border-box;color:#0b1020}
+.rc-size{display:grid;grid-template-columns:1fr auto;gap:6px}.rc-size select{width:auto}
+.rc-out{border:1px solid #bae6fd;border-left:5px solid #0891b2;border-radius:10px;padding:16px 18px;margin:0 0 1.5rem;background:#f0f9ff}
+.rc-out h2{margin:.1rem 0 .4rem;font-size:1.25rem}.rc-out p{margin:.4rem 0}
+.rc-big{font-size:2rem;font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums}
+.rc-bar{position:relative;height:92px;margin:14px 0 4px}
+.rc-track{position:absolute;left:0;right:0;top:40px;height:10px;border-radius:6px;background:#e2e8f0}
+.rc-range{position:absolute;top:40px;height:10px;border-radius:6px;background:#67cfe0}
+.rc-mark{position:absolute;top:32px;width:4px;height:26px;border-radius:2px;transform:translateX(-2px)}
+.rc-mark span{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.78rem;font-weight:700}
+.rc-mark.new{background:#0e7490}.rc-mark.new span{top:-22px;color:#0e7490}
+.rc-mark.renewed{background:#b45309}.rc-mark.renewed span{top:30px;color:#b45309}
+.rc-mark.you{background:#0b1020;top:26px;height:38px}.rc-mark.you span{top:-24px;color:#0b1020}
+.rc-mark.end span{left:auto;right:0;transform:none}.rc-mark.begin span{left:0;transform:none}
+.table-scroll{overflow-x:auto;max-width:100%;border:1px solid #e2e8f0;border-radius:6px}.table-scroll table{margin:0;min-width:680px;font-size:.9rem}.table-scroll caption{text-align:left;padding:12px;font-weight:600}.table-scroll td{font-variant-numeric:tabular-nums;white-space:nowrap}
+#rc-line{border:1px solid #e2e8f0;border-radius:8px;padding:8px;background:#fcfdff}#rc-line svg{width:100%;height:auto;display:block;font:12px system-ui,sans-serif}
+.rc-video{position:relative;aspect-ratio:16/9;margin:1rem 0}.rc-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:10px}
+.rc-form input:focus-visible,.rc-form select:focus-visible{outline:3px solid #0891b2;outline-offset:2px}
+@media(max-width:640px){.rc-form fieldset{grid-template-columns:1fr}.rc-big{font-size:1.6rem}}
