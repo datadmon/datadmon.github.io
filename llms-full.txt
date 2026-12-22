@@ -867,7 +867,7 @@ Stripe	stripe.com	Stripe | Financial Infrastructure to Grow…	100%
 Siemens	siemens.com	Siemens home | Siemens	100%	
 Hetzner	hetzner.com	Dedicated Servers, Cloud & Hosting from…	100%	
 Brompton Bicycle	brompton.com	Brompton - The Foldable City Bike | Brompton…	100%	
-Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+Four real rows, read on 22 December 2026. A row holds more fields than fit here.
 1,000 companies found cost $0.60
 How many companies found?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 8,333 companies found. You set the most a run may cost.
 List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
@@ -1635,7 +1635,7 @@ William - Soothing and Calm	de-DE	Calm	Narrative story
 Lottie - Young British Narrator	en-GB	Relaxed	Narrative story	
 Six real rows, read on 22 December 2026. A row holds more fields than fit here.
 1 million characters cost $2
-How many times 1,000 characters?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 2,500 times 1,000 characters. You set the most a run may cost.
+How many characters?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 2,500,000 characters. You set the most a run may cost.
 List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
 What is in a row
 
@@ -1746,11 +1746,11 @@ maxVoices	Voice results listed in one run ($0.0005 each).
 
 Price
 You pay for the text it speaks, in blocks of 1,000 characters. The computing time is included.
-Times 1,000 characters	Cost with one start	
-100	$0.20	
-1,000	$2	
-10,000	$20	
-100,000	$200	
+Characters	Cost with one start	
+100,000	$0.20	
+1,000,000	$2	
+10,000,000	$20	
+100,000,000	$200	
 What is charged, and when
 Event	Price	Charged when	
 1,000 characters spoken	$0.002	Charged per 1,000 characters spoken with your own ElevenLabs key, before the MP3 is saved; the run's total is rounded up once. A failed or skipped text is not charged, unless its charge was already confirmed when the run was interrupted or its storage failed, or could not be confirmed: that text is not delivered and may have been charged. ElevenLabs bills its credits to your account separately.	
@@ -2976,7 +2976,7 @@ Company	CIN	Status	State	Incorporated	Paid-up capital
 Tata Consultancy Services Limited	L22210MH1995PLC084781	Active	Maharashtra	19 Jan 1995	₹361.8 crore	
 Infosys Limited	L85110KA1981PLC013115	Active	Karnataka	2 Jul 1981	₹2,029.1 crore	
 Reliance Industries Limited	L17110MH1973PLC019786	Active	Maharashtra	8 May 1973	₹13,532.5 crore	
-Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+Three real rows, read on 22 December 2026. A row holds more fields than fit here.
 1,000 companies cost $3
 How many companies?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 1,666 companies. You set the most a run may cost.
 List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
@@ -4204,7 +4204,7 @@ Data Analyst	Fintech Cloud	Mumbai	0 to 2 years	₹2.8 to 4 lakh
 Data Analyst	Thyrocare	Navi Mumbai	1 to 3 years	₹8 to 10 lakh		
 Data Analyst - Inventory	Aster Pharmacy	Bengaluru	0 to 2 years	₹2 to 3 lakh		
 Data analyst	Doosrigaadi Services	Chennai +1	2 to 7 years	₹0.8 to 2 lakh		
-Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+Five real rows, read on 22 December 2026. A row holds more fields than fit here.
 1,000 jobs cost $0.80
 How many jobs?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 6,250 jobs. You set the most a run may cost.
 List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
@@ -4961,7 +4961,7 @@ Podcast transcripts
 A show name or an audio link in, text with timestamps out.
 Episode	Podcast	Published	Transcribed	Words	
 Trump Lame-Duck President, Senate Wraps Up The…	Up First from NPR	21 Dec 2026	3 minutes	478	
-Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+One real row, read on 22 December 2026. A row holds more fields than fit here.
 1,000 audio minutes cost $2.50
 How many audio minutes?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 2,000 audio minutes. You set the most a run may cost.
 List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
@@ -5341,7 +5341,7 @@ Reels and TikTok transcripts
 Public Instagram, TikTok and Facebook videos as text and SRT.
 Video	Opening line	Posted	Words	
 Instagram, @natgeo	By the time autumn blows in, the four and a half month old…	28 Nov 2026	168	
-Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+One real row, read on 22 December 2026. A row holds more fields than fit here.
 1,000 audio minutes cost $4
 How many audio minutes?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 1,250 audio minutes. You set the most a run may cost.
 List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
@@ -5830,7 +5830,7 @@ Domain	Organic keywords	Organic clicks a month	Ad budget a month	Closest rival
 shopify.com	828,800	1,462,000	$10,470,000	wix.com	
 hubspot.com	669,200	909,700	$1,784,000	mailchimp.com	
 apify.com	91,600	98,340	$67,820	soliddirectory.com	
-Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+Three real rows, read on 22 December 2026. A row holds more fields than fit here.
 1,000 domains cost $3
 How many domains?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 1,666 domains. You set the most a run may cost.
 List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
@@ -5981,7 +5981,7 @@ Ticker	Company	Sector	Price	P/E	Yield
 TCS	Tata Consultancy Services Ltd	IT Services & Consulting	₹2,505.5	17.6	4.4%	
 RELIANCE	Reliance Industries Limited	Oil & Gas - Refining &…	₹1,227.7	20.4	0.5%	
 HDFCBANK	HDFC Bank Limited	Private Banks	₹863.3	16.7	1.8%	
-Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+Three real rows, read on 22 December 2026. A row holds more fields than fit here.
 1,000 full profiles cost $20
 How many full profiles?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 250 full profiles. You set the most a run may cost.
 List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.
@@ -6689,7 +6689,7 @@ Data Analyst Intern	Suzu Steel (India)	Rohtak	Engineer	₹14,000 to 16,000
 Data Analyst	Vishnu Enterprises	Chennai	Engineer	₹22,000 to 28,000	
 Data Analyst	Star Rays (Star Rays)	Surat	Engineer	₹15,000 to 35,000	
 Data Analyst	Vishnu Enterprises	Chennai	Engineer	₹20,000 to 25,000	
-Six real rows, read on 22 December 2026. A row holds more fields than fit here.
+Five real rows, read on 22 December 2026. A row holds more fields than fit here.
 1,000 jobs cost $0.80
 How many jobs?Open on ApifyApify’s free plan has $5 of usage a month, enough for about 6,250 jobs. You set the most a run may cost.
 List price, checked 22 December 2026. Scale and Business plans pay 15% to 30% less.

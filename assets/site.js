@@ -79,7 +79,7 @@
     plot.addEventListener('pointerleave', () => { cross.hidden = tip.hidden = true; });
   }
 
-  const dollars = (n) => '$' + (n >= 20 || (n && n === Math.round(n)) ? Math.round(n).toLocaleString('en-US') : n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: n < 0.1 ? 4 : 2 }));
+  const dollars = (n) => '$' + (n >= 20 || (n >= 1 && Math.abs(n - Math.round(n)) < 0.005) ? Math.round(n).toLocaleString('en-US') : n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: n < 0.1 ? 4 : 2 }));
   for (const box of all('[data-price]')) {
     const field = box.querySelector('input'); const out = box.querySelector('output');
     const update = () => {
