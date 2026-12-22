@@ -29,3 +29,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://datadmon.github.io/sitemap.xml
+Sitemap: https://datadmon.github.io/sitemap.txt
