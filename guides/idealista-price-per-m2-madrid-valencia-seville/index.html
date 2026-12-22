@@ -1,0 +1,2453 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price per m² in Madrid, Valencia, Seville by neighbourhood | Daemon Data</title>
+<meta name="description" content="Median asking price per m² for 250 neighbourhoods, from every home for sale on Idealista in Madrid, Valencia and Seville on 22 December 2026. Free CSV, and">
+<link rel="canonical" href="https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/">
+<meta property="og:title" content="Price per m² in Madrid, Valencia, Seville by neighbourhood | Daemon Data">
+<meta property="og:description" content="Median asking price per m² for 250 neighbourhoods, from every home for sale on Idealista in Madrid, Valencia and Seville on 22 December 2026. Free CSV, and">
+<meta property="og:url" content="https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Daemon Data">
+<meta property="og:image" content="https://datadmon.github.io/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1e1749">
+<link rel="alternate" type="text/plain" href="https://datadmon.github.io/llms.txt" title="llms.txt">
+<link rel="icon" href="/assets/ghost.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=75b999d9b9">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "TechArticle", "@id": "https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/", "headline": "Asking prices per m² in Madrid, Valencia and Seville, by neighbourhood (December 2026)", "description": "Median asking price per m² for 250 neighbourhoods, from every home for sale on Idealista in Madrid, Valencia and Seville on 22 December 2026. Free CSV, and a script for any other city.", "url": "https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@id": "https://datadmon.github.io/#org"}, "publisher": {"@id": "https://datadmon.github.io/#org"}, "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "about": [{"@id": "https://apify.com/data_daemon/idealista-scraper#software"}, {"@id": "https://apify.com/data_daemon/fotocasa-property-scraper#software"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://datadmon.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "Asking prices per m² in Madrid, Valencia and Seville, by neighbourhood (December 2026)"}]}]}</script>
+<script defer src="/assets/site.js?v=c7c41cbed8"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/assets/ghost.svg" width="34" height="34" alt="">Daemon Data</a>
+<nav aria-label="Main"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property</a><a href="/tools/">Free tools</a><a href="/guides/" aria-current="true">Guides</a><a href="/docs/">How to use it</a></nav>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property</a><a href="/tools/">Free tools</a><a href="/guides/">Guides</a><a href="/docs/">How to use it</a></nav></details></div></header>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="You are here"><a href="/">Home</a><a href="/guides/">Guides</a><span aria-current="page">Asking prices per m² in Madrid, Valencia and Seville, by neighbourhood (December 2026)</span></nav>
+<article class="guide"><header><h1>Asking prices per m² in Madrid, Valencia and Seville, by neighbourhood (December 2026)</h1><p class="small">Written 23 December 2026. Every number carries the date it was measured.</p></header><div class="prose"><p>A home for sale in Madrid asks <strong>€6,053 per m²</strong> at the median. Valencia asks <strong>€3,461</strong> and Seville <strong>€3,099</strong>. These are the asking prices of all 30,234 homes that Idealista listed in the three cities on the evening of 22 December 2026.</p>
+<p><a href="/data/idealista/asking-prices-by-neighbourhood-2026-12-22.csv">Download the table for 250 neighbourhoods (CSV)</a></p>
+<h2 id="the-three-cities-at-a-glance">The three cities at a glance</h2>
+<div class="scroller" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">Madrid</th>
+<th style="text-align: right;">Valencia</th>
+<th style="text-align: right;">Seville</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Homes for sale</td>
+<td style="text-align: right;">20,148</td>
+<td style="text-align: right;">6,066</td>
+<td style="text-align: right;">4,020</td>
+</tr>
+<tr>
+<td>Median asking price</td>
+<td style="text-align: right;">€520,000</td>
+<td style="text-align: right;">€335,000</td>
+<td style="text-align: right;">€288,108</td>
+</tr>
+<tr>
+<td>Median per m²</td>
+<td style="text-align: right;">€6,053</td>
+<td style="text-align: right;">€3,461</td>
+<td style="text-align: right;">€3,099</td>
+</tr>
+<tr>
+<td>Middle half of all homes, per m²</td>
+<td style="text-align: right;">€4,235 to €8,654</td>
+<td style="text-align: right;">€2,803 to €4,541</td>
+<td style="text-align: right;">€2,215 to €4,065</td>
+</tr>
+<tr>
+<td>Median size</td>
+<td style="text-align: right;">90 m²</td>
+<td style="text-align: right;">100 m²</td>
+<td style="text-align: right;">96 m²</td>
+</tr>
+<tr>
+<td>Price already cut</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Offered by the owner</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">13%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Where a price was cut, the median cut was 4% in each city.</p>
+<h2 id="madrid-the-15-dearest-neighbourhoods">Madrid: the 15 dearest neighbourhoods</h2>
+<div class="scroller" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Neighbourhood</th>
+<th style="text-align: right;">Per m²</th>
+<th style="text-align: right;">Median price</th>
+<th style="text-align: right;">Median size</th>
+<th style="text-align: right;">Homes</th>
+<th style="text-align: right;">Price cut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recoletos</td>
+<td style="text-align: right;">€14,747</td>
+<td style="text-align: right;">€2,450,000</td>
+<td style="text-align: right;">178 m²</td>
+<td style="text-align: right;">402</td>
+<td style="text-align: right;">3%</td>
+</tr>
+<tr>
+<td>Castellana</td>
+<td style="text-align: right;">€12,032</td>
+<td style="text-align: right;">€2,295,000</td>
+<td style="text-align: right;">188 m²</td>
+<td style="text-align: right;">448</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Goya</td>
+<td style="text-align: right;">€11,429</td>
+<td style="text-align: right;">€1,410,000</td>
+<td style="text-align: right;">121 m²</td>
+<td style="text-align: right;">835</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Almagro</td>
+<td style="text-align: right;">€11,200</td>
+<td style="text-align: right;">€1,898,810</td>
+<td style="text-align: right;">170 m²</td>
+<td style="text-align: right;">357</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr>
+<td>Jerónimos</td>
+<td style="text-align: right;">€11,111</td>
+<td style="text-align: right;">€1,689,000</td>
+<td style="text-align: right;">184 m²</td>
+<td style="text-align: right;">145</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>Lista</td>
+<td style="text-align: right;">€10,920</td>
+<td style="text-align: right;">€1,300,000</td>
+<td style="text-align: right;">117 m²</td>
+<td style="text-align: right;">475</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Chueca-Justicia</td>
+<td style="text-align: right;">€10,067</td>
+<td style="text-align: right;">€1,210,000</td>
+<td style="text-align: right;">120 m²</td>
+<td style="text-align: right;">390</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Ibiza</td>
+<td style="text-align: right;">€10,000</td>
+<td style="text-align: right;">€1,090,000</td>
+<td style="text-align: right;">114 m²</td>
+<td style="text-align: right;">337</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>El Viso</td>
+<td style="text-align: right;">€9,831</td>
+<td style="text-align: right;">€1,900,000</td>
+<td style="text-align: right;">206 m²</td>
+<td style="text-align: right;">213</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Trafalgar</td>
+<td style="text-align: right;">€9,746</td>
+<td style="text-align: right;">€1,075,000</td>
+<td style="text-align: right;">111 m²</td>
+<td style="text-align: right;">303</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Huertas-Cortes</td>
+<td style="text-align: right;">€9,184</td>
+<td style="text-align: right;">€1,019,000</td>
+<td style="text-align: right;">122 m²</td>
+<td style="text-align: right;">270</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Bernabéu-Hispanoamérica</td>
+<td style="text-align: right;">€8,750</td>
+<td style="text-align: right;">€949,000</td>
+<td style="text-align: right;">111 m²</td>
+<td style="text-align: right;">195</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Nuevos Ministerios-Ríos Rosas</td>
+<td style="text-align: right;">€8,731</td>
+<td style="text-align: right;">€1,100,426</td>
+<td style="text-align: right;">118 m²</td>
+<td style="text-align: right;">234</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Niño Jesús</td>
+<td style="text-align: right;">€8,572</td>
+<td style="text-align: right;">€1,095,000</td>
+<td style="text-align: right;">125 m²</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">21%</td>
+</tr>
+<tr>
+<td>Nueva España</td>
+<td style="text-align: right;">€8,539</td>
+<td style="text-align: right;">€1,320,000</td>
+<td style="text-align: right;">168 m²</td>
+<td style="text-align: right;">169</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="madrid-the-15-cheapest">Madrid: the 15 cheapest</h2>
+<div class="scroller" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Neighbourhood</th>
+<th style="text-align: right;">Per m²</th>
+<th style="text-align: right;">Median price</th>
+<th style="text-align: right;">Median size</th>
+<th style="text-align: right;">Homes</th>
+<th style="text-align: right;">Price cut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Portazgo</td>
+<td style="text-align: right;">€3,571</td>
+<td style="text-align: right;">€265,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">93</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Los Cármenes</td>
+<td style="text-align: right;">€3,565</td>
+<td style="text-align: right;">€299,000</td>
+<td style="text-align: right;">83 m²</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr>
+<td>Palomeras Bajas</td>
+<td style="text-align: right;">€3,562</td>
+<td style="text-align: right;">€240,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">149</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td>Puerta Bonita</td>
+<td style="text-align: right;">€3,560</td>
+<td style="text-align: right;">€250,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">205</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Los Rosales</td>
+<td style="text-align: right;">€3,557</td>
+<td style="text-align: right;">€244,250</td>
+<td style="text-align: right;">68 m²</td>
+<td style="text-align: right;">186</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>San Diego</td>
+<td style="text-align: right;">€3,556</td>
+<td style="text-align: right;">€220,000</td>
+<td style="text-align: right;">63 m²</td>
+<td style="text-align: right;">327</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Palomeras sureste</td>
+<td style="text-align: right;">€3,545</td>
+<td style="text-align: right;">€252,500</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">148</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Abrantes</td>
+<td style="text-align: right;">€3,534</td>
+<td style="text-align: right;">€269,900</td>
+<td style="text-align: right;">77 m²</td>
+<td style="text-align: right;">131</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Hellín</td>
+<td style="text-align: right;">€3,431</td>
+<td style="text-align: right;">€284,500</td>
+<td style="text-align: right;">81 m²</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>San Fermín</td>
+<td style="text-align: right;">€3,417</td>
+<td style="text-align: right;">€240,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td>Villaverde Alto</td>
+<td style="text-align: right;">€3,270</td>
+<td style="text-align: right;">€238,500</td>
+<td style="text-align: right;">71 m²</td>
+<td style="text-align: right;">272</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Los Ángeles</td>
+<td style="text-align: right;">€3,235</td>
+<td style="text-align: right;">€250,000</td>
+<td style="text-align: right;">84 m²</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Entrevías</td>
+<td style="text-align: right;">€3,090</td>
+<td style="text-align: right;">€243,000</td>
+<td style="text-align: right;">74 m²</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Orcasitas</td>
+<td style="text-align: right;">€2,955</td>
+<td style="text-align: right;">€322,500</td>
+<td style="text-align: right;">105 m²</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>San Cristóbal</td>
+<td style="text-align: right;">€2,941</td>
+<td style="text-align: right;">€187,000</td>
+<td style="text-align: right;">63 m²</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Recoletos asks five times as much per m² as San Cristóbal. In Vinateros 37% of the 46 homes had their price cut, the highest share among the city's neighbourhoods with at least 30 homes.</p>
+<h2 id="how-the-numbers-were-made">How the numbers were made</h2>
+<ul>
+<li>We read every home for sale that Idealista showed for each city: flats, houses, penthouses, duplexes and studios. New developments that are sold as a project are a separate section of the site and not included.</li>
+<li>Price per m² is the asking price divided by the size in the listing. Homes below 15 m² or above 1,000 m² were left out of that figure (38 of 30,234).</li>
+<li>A neighbourhood is in the table when at least 30 homes were for sale there. The names are Idealista's own.</li>
+<li>Several agencies can offer the same home. Such a home counts once for each listing.</li>
+<li><strong>Asking is not paid.</strong> Buyers negotiate, so the price in the deed can differ. The notaries and the land registry publish statistics of signed prices.</li>
+</ul>
+<p>One reading says nothing about a trend. A median also moves when the mix of homes does.</p>
+<h2 id="the-same-table-for-another-city">The same table for another city</h2>
+<p><a href="https://apify.com/data_daemon/idealista-scraper">Idealista Scraper</a> returns the listings as JSON, CSV or Excel for any city or province in Spain, Italy and Portugal. The site shows at most 1,800 results per search; the Actor splits larger searches, and all of Madrid came back in 264 seconds. 1,000 listings cost $0.50.</p>
+<p>This script reads every home for sale in Cádiz and prints the median per neighbourhood. On 22 December 2026 it saved 895 homes, with Playa Victoria - Paseo Marítimo on top at €4,563 per m².</p>
+<pre><code class="language-python">import os, statistics, collections, requests
+
+api = requests.Session()
+api.headers[&quot;Authorization&quot;] = &quot;Bearer &quot; + os.environ[&quot;APIFY_TOKEN&quot;]
+run = api.post(
+    &quot;https://api.apify.com/v2/acts/data_daemon~idealista-scraper/runs&quot;,
+    params={&quot;waitForFinish&quot;: 300, &quot;maxTotalChargeUsd&quot;: 2},
+    json={&quot;country&quot;: &quot;es&quot;, &quot;transaction&quot;: &quot;sale&quot;, &quot;locations&quot;: [&quot;Cádiz&quot;], &quot;maxResults&quot;: 0},
+).json()[&quot;data&quot;]
+print(run[&quot;status&quot;], run[&quot;statusMessage&quot;])
+homes = api.get(f&quot;https://api.apify.com/v2/datasets/{run['defaultDatasetId']}/items&quot;,
+                params={&quot;clean&quot;: 1}).json()
+
+by_area = collections.defaultdict(list)
+for home in homes:
+    if home[&quot;price&quot;] and home[&quot;areaSqm&quot;]:
+        by_area[home[&quot;neighborhood&quot;]].append(home[&quot;price&quot;] / home[&quot;areaSqm&quot;])
+for area, prices in sorted(by_area.items(), key=lambda x: -statistics.median(x[1])):
+    if len(prices) &gt;= 30:
+        print(area, len(prices), round(statistics.median(prices)))
+</code></pre>
+<p>A city the size of Seville costs about $2.01, Madrid about $10.07. For a weekly series, save the run as a task and add a schedule. With the only-new mode a run returns, and charges, only the listings that earlier runs have not delivered.</p>
+<h2 id="all-neighbourhoods-of-madrid">All neighbourhoods of Madrid</h2>
+<div class="scroller" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Neighbourhood</th>
+<th style="text-align: right;">Per m²</th>
+<th style="text-align: right;">Median price</th>
+<th style="text-align: right;">Median size</th>
+<th style="text-align: right;">Homes</th>
+<th style="text-align: right;">Price cut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recoletos</td>
+<td style="text-align: right;">€14,747</td>
+<td style="text-align: right;">€2,450,000</td>
+<td style="text-align: right;">178 m²</td>
+<td style="text-align: right;">402</td>
+<td style="text-align: right;">3%</td>
+</tr>
+<tr>
+<td>Castellana</td>
+<td style="text-align: right;">€12,032</td>
+<td style="text-align: right;">€2,295,000</td>
+<td style="text-align: right;">188 m²</td>
+<td style="text-align: right;">448</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Goya</td>
+<td style="text-align: right;">€11,429</td>
+<td style="text-align: right;">€1,410,000</td>
+<td style="text-align: right;">121 m²</td>
+<td style="text-align: right;">835</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Almagro</td>
+<td style="text-align: right;">€11,200</td>
+<td style="text-align: right;">€1,898,810</td>
+<td style="text-align: right;">170 m²</td>
+<td style="text-align: right;">357</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr>
+<td>Jerónimos</td>
+<td style="text-align: right;">€11,111</td>
+<td style="text-align: right;">€1,689,000</td>
+<td style="text-align: right;">184 m²</td>
+<td style="text-align: right;">145</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>Lista</td>
+<td style="text-align: right;">€10,920</td>
+<td style="text-align: right;">€1,300,000</td>
+<td style="text-align: right;">117 m²</td>
+<td style="text-align: right;">475</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Chueca-Justicia</td>
+<td style="text-align: right;">€10,067</td>
+<td style="text-align: right;">€1,210,000</td>
+<td style="text-align: right;">120 m²</td>
+<td style="text-align: right;">390</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Ibiza</td>
+<td style="text-align: right;">€10,000</td>
+<td style="text-align: right;">€1,090,000</td>
+<td style="text-align: right;">114 m²</td>
+<td style="text-align: right;">337</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>El Viso</td>
+<td style="text-align: right;">€9,831</td>
+<td style="text-align: right;">€1,900,000</td>
+<td style="text-align: right;">206 m²</td>
+<td style="text-align: right;">213</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Trafalgar</td>
+<td style="text-align: right;">€9,746</td>
+<td style="text-align: right;">€1,075,000</td>
+<td style="text-align: right;">111 m²</td>
+<td style="text-align: right;">303</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Huertas-Cortes</td>
+<td style="text-align: right;">€9,184</td>
+<td style="text-align: right;">€1,019,000</td>
+<td style="text-align: right;">122 m²</td>
+<td style="text-align: right;">270</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Bernabéu-Hispanoamérica</td>
+<td style="text-align: right;">€8,750</td>
+<td style="text-align: right;">€949,000</td>
+<td style="text-align: right;">111 m²</td>
+<td style="text-align: right;">195</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Nuevos Ministerios-Ríos Rosas</td>
+<td style="text-align: right;">€8,731</td>
+<td style="text-align: right;">€1,100,426</td>
+<td style="text-align: right;">118 m²</td>
+<td style="text-align: right;">234</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Niño Jesús</td>
+<td style="text-align: right;">€8,572</td>
+<td style="text-align: right;">€1,095,000</td>
+<td style="text-align: right;">125 m²</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">21%</td>
+</tr>
+<tr>
+<td>Nueva España</td>
+<td style="text-align: right;">€8,539</td>
+<td style="text-align: right;">€1,320,000</td>
+<td style="text-align: right;">168 m²</td>
+<td style="text-align: right;">169</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>Sol</td>
+<td style="text-align: right;">€8,222</td>
+<td style="text-align: right;">€820,000</td>
+<td style="text-align: right;">109 m²</td>
+<td style="text-align: right;">207</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Argüelles</td>
+<td style="text-align: right;">€8,150</td>
+<td style="text-align: right;">€1,150,000</td>
+<td style="text-align: right;">145 m²</td>
+<td style="text-align: right;">271</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Arapiles</td>
+<td style="text-align: right;">€8,099</td>
+<td style="text-align: right;">€839,000</td>
+<td style="text-align: right;">99 m²</td>
+<td style="text-align: right;">202</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Malasaña-Universidad</td>
+<td style="text-align: right;">€8,061</td>
+<td style="text-align: right;">€650,000</td>
+<td style="text-align: right;">87 m²</td>
+<td style="text-align: right;">577</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Gaztambide</td>
+<td style="text-align: right;">€8,045</td>
+<td style="text-align: right;">€870,000</td>
+<td style="text-align: right;">112 m²</td>
+<td style="text-align: right;">207</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Vallehermoso</td>
+<td style="text-align: right;">€7,746</td>
+<td style="text-align: right;">€995,000</td>
+<td style="text-align: right;">137 m²</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Fuente del Berro</td>
+<td style="text-align: right;">€7,704</td>
+<td style="text-align: right;">€720,000</td>
+<td style="text-align: right;">93 m²</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Guindalera</td>
+<td style="text-align: right;">€7,474</td>
+<td style="text-align: right;">€725,000</td>
+<td style="text-align: right;">100 m²</td>
+<td style="text-align: right;">292</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Palacio</td>
+<td style="text-align: right;">€7,374</td>
+<td style="text-align: right;">€667,500</td>
+<td style="text-align: right;">94 m²</td>
+<td style="text-align: right;">338</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Cuzco-Castillejos</td>
+<td style="text-align: right;">€7,323</td>
+<td style="text-align: right;">€775,000</td>
+<td style="text-align: right;">105 m²</td>
+<td style="text-align: right;">182</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Prosperidad</td>
+<td style="text-align: right;">€7,305</td>
+<td style="text-align: right;">€665,000</td>
+<td style="text-align: right;">90 m²</td>
+<td style="text-align: right;">207</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Cuatro Caminos</td>
+<td style="text-align: right;">€7,276</td>
+<td style="text-align: right;">€664,500</td>
+<td style="text-align: right;">94 m²</td>
+<td style="text-align: right;">238</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Castilla</td>
+<td style="text-align: right;">€7,198</td>
+<td style="text-align: right;">€877,500</td>
+<td style="text-align: right;">133 m²</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Ciudad Jardín</td>
+<td style="text-align: right;">€7,133</td>
+<td style="text-align: right;">€679,000</td>
+<td style="text-align: right;">92 m²</td>
+<td style="text-align: right;">115</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>Pacífico</td>
+<td style="text-align: right;">€6,828</td>
+<td style="text-align: right;">€630,000</td>
+<td style="text-align: right;">91 m²</td>
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Colina</td>
+<td style="text-align: right;">€6,810</td>
+<td style="text-align: right;">€890,000</td>
+<td style="text-align: right;">119 m²</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr>
+<td>Legazpi</td>
+<td style="text-align: right;">€6,781</td>
+<td style="text-align: right;">€695,000</td>
+<td style="text-align: right;">98 m²</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Imperial</td>
+<td style="text-align: right;">€6,688</td>
+<td style="text-align: right;">€550,000</td>
+<td style="text-align: right;">84 m²</td>
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Conde Orgaz-Piovera</td>
+<td style="text-align: right;">€6,663</td>
+<td style="text-align: right;">€1,462,500</td>
+<td style="text-align: right;">212 m²</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Estrella</td>
+<td style="text-align: right;">€6,639</td>
+<td style="text-align: right;">€787,500</td>
+<td style="text-align: right;">126 m²</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Montecarmelo</td>
+<td style="text-align: right;">€6,542</td>
+<td style="text-align: right;">€750,000</td>
+<td style="text-align: right;">127 m²</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Valdebebas - Valdefuentes</td>
+<td style="text-align: right;">€6,519</td>
+<td style="text-align: right;">€975,000</td>
+<td style="text-align: right;">144 m²</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Mirasierra</td>
+<td style="text-align: right;">€6,479</td>
+<td style="text-align: right;">€1,050,000</td>
+<td style="text-align: right;">164 m²</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>San Juan Bautista</td>
+<td style="text-align: right;">€6,474</td>
+<td style="text-align: right;">€668,500</td>
+<td style="text-align: right;">106 m²</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Costillares</td>
+<td style="text-align: right;">€6,423</td>
+<td style="text-align: right;">€949,000</td>
+<td style="text-align: right;">153 m²</td>
+<td style="text-align: right;">93</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Palos de la Frontera</td>
+<td style="text-align: right;">€6,363</td>
+<td style="text-align: right;">€520,000</td>
+<td style="text-align: right;">80 m²</td>
+<td style="text-align: right;">170</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr>
+<td>Delicias</td>
+<td style="text-align: right;">€6,329</td>
+<td style="text-align: right;">€530,000</td>
+<td style="text-align: right;">82 m²</td>
+<td style="text-align: right;">156</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Acacias</td>
+<td style="text-align: right;">€6,318</td>
+<td style="text-align: right;">€517,500</td>
+<td style="text-align: right;">82 m²</td>
+<td style="text-align: right;">122</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td>Lavapiés-Embajadores</td>
+<td style="text-align: right;">€6,250</td>
+<td style="text-align: right;">€395,000</td>
+<td style="text-align: right;">62 m²</td>
+<td style="text-align: right;">594</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Ciudad Universitaria</td>
+<td style="text-align: right;">€6,212</td>
+<td style="text-align: right;">€1,240,000</td>
+<td style="text-align: right;">200 m²</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Casa de Campo</td>
+<td style="text-align: right;">€6,113</td>
+<td style="text-align: right;">€529,000</td>
+<td style="text-align: right;">89 m²</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>San Pascual</td>
+<td style="text-align: right;">€6,068</td>
+<td style="text-align: right;">€570,000</td>
+<td style="text-align: right;">100 m²</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Valdemarín</td>
+<td style="text-align: right;">€6,012</td>
+<td style="text-align: right;">€1,385,000</td>
+<td style="text-align: right;">196 m²</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td>Las Tablas</td>
+<td style="text-align: right;">€6,000</td>
+<td style="text-align: right;">€690,000</td>
+<td style="text-align: right;">124 m²</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Adelfas</td>
+<td style="text-align: right;">€5,924</td>
+<td style="text-align: right;">€530,000</td>
+<td style="text-align: right;">85 m²</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">30%</td>
+</tr>
+<tr>
+<td>Virgen del Cortijo - Manoteras</td>
+<td style="text-align: right;">€5,881</td>
+<td style="text-align: right;">€550,000</td>
+<td style="text-align: right;">108 m²</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Salvador</td>
+<td style="text-align: right;">€5,725</td>
+<td style="text-align: right;">€752,500</td>
+<td style="text-align: right;">119 m²</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Aravaca</td>
+<td style="text-align: right;">€5,686</td>
+<td style="text-align: right;">€1,350,000</td>
+<td style="text-align: right;">240 m²</td>
+<td style="text-align: right;">147</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Concepción</td>
+<td style="text-align: right;">€5,670</td>
+<td style="text-align: right;">€459,900</td>
+<td style="text-align: right;">86 m²</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Bellas Vistas</td>
+<td style="text-align: right;">€5,625</td>
+<td style="text-align: right;">€354,900</td>
+<td style="text-align: right;">67 m²</td>
+<td style="text-align: right;">165</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Sanchinarro</td>
+<td style="text-align: right;">€5,625</td>
+<td style="text-align: right;">€695,000</td>
+<td style="text-align: right;">126 m²</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Chopera</td>
+<td style="text-align: right;">€5,584</td>
+<td style="text-align: right;">€439,000</td>
+<td style="text-align: right;">79 m²</td>
+<td style="text-align: right;">83</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>La Paz</td>
+<td style="text-align: right;">€5,561</td>
+<td style="text-align: right;">€709,500</td>
+<td style="text-align: right;">129 m²</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Pilar</td>
+<td style="text-align: right;">€5,547</td>
+<td style="text-align: right;">€369,950</td>
+<td style="text-align: right;">66 m²</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">21%</td>
+</tr>
+<tr>
+<td>Alameda de Osuna</td>
+<td style="text-align: right;">€5,540</td>
+<td style="text-align: right;">€607,500</td>
+<td style="text-align: right;">110 m²</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr>
+<td>Palomas</td>
+<td style="text-align: right;">€5,500</td>
+<td style="text-align: right;">€1,160,000</td>
+<td style="text-align: right;">222 m²</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Valdeacederas</td>
+<td style="text-align: right;">€5,455</td>
+<td style="text-align: right;">€420,000</td>
+<td style="text-align: right;">74 m²</td>
+<td style="text-align: right;">223</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Peñagrande</td>
+<td style="text-align: right;">€5,452</td>
+<td style="text-align: right;">€696,432</td>
+<td style="text-align: right;">109 m²</td>
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Ventilla-Almenara</td>
+<td style="text-align: right;">€5,389</td>
+<td style="text-align: right;">€445,000</td>
+<td style="text-align: right;">80 m²</td>
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr>
+<td>Canillas</td>
+<td style="text-align: right;">€5,361</td>
+<td style="text-align: right;">€482,500</td>
+<td style="text-align: right;">88 m²</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Valdezarza</td>
+<td style="text-align: right;">€5,326</td>
+<td style="text-align: right;">€405,000</td>
+<td style="text-align: right;">77 m²</td>
+<td style="text-align: right;">106</td>
+<td style="text-align: right;">21%</td>
+</tr>
+<tr>
+<td>Fuentelarreina</td>
+<td style="text-align: right;">€5,291</td>
+<td style="text-align: right;">€1,392,500</td>
+<td style="text-align: right;">261 m²</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Berruguete</td>
+<td style="text-align: right;">€5,267</td>
+<td style="text-align: right;">€357,950</td>
+<td style="text-align: right;">66 m²</td>
+<td style="text-align: right;">162</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Quintana</td>
+<td style="text-align: right;">€5,167</td>
+<td style="text-align: right;">€361,500</td>
+<td style="text-align: right;">69 m²</td>
+<td style="text-align: right;">136</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td>Rosas</td>
+<td style="text-align: right;">€5,077</td>
+<td style="text-align: right;">€499,000</td>
+<td style="text-align: right;">112 m²</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Comillas</td>
+<td style="text-align: right;">€5,035</td>
+<td style="text-align: right;">€359,445</td>
+<td style="text-align: right;">73 m²</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">27%</td>
+</tr>
+<tr>
+<td>Ventas</td>
+<td style="text-align: right;">€4,944</td>
+<td style="text-align: right;">€345,000</td>
+<td style="text-align: right;">69 m²</td>
+<td style="text-align: right;">195</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Casco Histórico de Barajas</td>
+<td style="text-align: right;">€4,903</td>
+<td style="text-align: right;">€349,500</td>
+<td style="text-align: right;">77 m²</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Pinar del Rey</td>
+<td style="text-align: right;">€4,853</td>
+<td style="text-align: right;">€380,000</td>
+<td style="text-align: right;">78 m²</td>
+<td style="text-align: right;">160</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Los Berrocales</td>
+<td style="text-align: right;">€4,785</td>
+<td style="text-align: right;">€464,450</td>
+<td style="text-align: right;">98 m²</td>
+<td style="text-align: right;">158</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr>
+<td>Marroquina</td>
+<td style="text-align: right;">€4,725</td>
+<td style="text-align: right;">€430,000</td>
+<td style="text-align: right;">92 m²</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td>El Cañaveral</td>
+<td style="text-align: right;">€4,653</td>
+<td style="text-align: right;">€510,000</td>
+<td style="text-align: right;">107 m²</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Rejas</td>
+<td style="text-align: right;">€4,622</td>
+<td style="text-align: right;">€359,750</td>
+<td style="text-align: right;">88 m²</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Media Legua</td>
+<td style="text-align: right;">€4,622</td>
+<td style="text-align: right;">€394,000</td>
+<td style="text-align: right;">88 m²</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">21%</td>
+</tr>
+<tr>
+<td>Apóstol Santiago</td>
+<td style="text-align: right;">€4,615</td>
+<td style="text-align: right;">€370,000</td>
+<td style="text-align: right;">74 m²</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Pueblo Nuevo</td>
+<td style="text-align: right;">€4,529</td>
+<td style="text-align: right;">€310,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">332</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Tres Olivos - Valverde</td>
+<td style="text-align: right;">€4,448</td>
+<td style="text-align: right;">€350,000</td>
+<td style="text-align: right;">83 m²</td>
+<td style="text-align: right;">114</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr>
+<td>Valdebernardo - Valderrivas</td>
+<td style="text-align: right;">€4,418</td>
+<td style="text-align: right;">€480,000</td>
+<td style="text-align: right;">102 m²</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">32%</td>
+</tr>
+<tr>
+<td>Puerta del Ángel</td>
+<td style="text-align: right;">€4,418</td>
+<td style="text-align: right;">€299,000</td>
+<td style="text-align: right;">73 m²</td>
+<td style="text-align: right;">171</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>El Plantío</td>
+<td style="text-align: right;">€4,392</td>
+<td style="text-align: right;">€2,315,000</td>
+<td style="text-align: right;">387 m²</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td>Vinateros</td>
+<td style="text-align: right;">€4,375</td>
+<td style="text-align: right;">€330,000</td>
+<td style="text-align: right;">80 m²</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">37%</td>
+</tr>
+<tr>
+<td>Timón</td>
+<td style="text-align: right;">€4,365</td>
+<td style="text-align: right;">€570,000</td>
+<td style="text-align: right;">100 m²</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Simancas</td>
+<td style="text-align: right;">€4,344</td>
+<td style="text-align: right;">€315,000</td>
+<td style="text-align: right;">79 m²</td>
+<td style="text-align: right;">189</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Ensanche de Vallecas - La Gavia</td>
+<td style="text-align: right;">€4,292</td>
+<td style="text-align: right;">€381,750</td>
+<td style="text-align: right;">86 m²</td>
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>San Isidro</td>
+<td style="text-align: right;">€4,241</td>
+<td style="text-align: right;">€280,000</td>
+<td style="text-align: right;">69 m²</td>
+<td style="text-align: right;">198</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr>
+<td>Los Ahijones</td>
+<td style="text-align: right;">€4,237</td>
+<td style="text-align: right;">€435,000</td>
+<td style="text-align: right;">109 m²</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr>
+<td>Pau de Carabanchel</td>
+<td style="text-align: right;">€4,213</td>
+<td style="text-align: right;">€300,000</td>
+<td style="text-align: right;">74 m²</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr>
+<td>Canillejas</td>
+<td style="text-align: right;">€4,155</td>
+<td style="text-align: right;">€312,500</td>
+<td style="text-align: right;">76 m²</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Almendrales</td>
+<td style="text-align: right;">€4,136</td>
+<td style="text-align: right;">€289,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Fontarrón</td>
+<td style="text-align: right;">€4,077</td>
+<td style="text-align: right;">€314,950</td>
+<td style="text-align: right;">77 m²</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Lucero</td>
+<td style="text-align: right;">€4,025</td>
+<td style="text-align: right;">€279,000</td>
+<td style="text-align: right;">74 m²</td>
+<td style="text-align: right;">131</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Campamento</td>
+<td style="text-align: right;">€3,996</td>
+<td style="text-align: right;">€427,500</td>
+<td style="text-align: right;">97 m²</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Santa Eugenia</td>
+<td style="text-align: right;">€3,966</td>
+<td style="text-align: right;">€341,000</td>
+<td style="text-align: right;">90 m²</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Los Cerros</td>
+<td style="text-align: right;">€3,947</td>
+<td style="text-align: right;">€358,500</td>
+<td style="text-align: right;">95 m²</td>
+<td style="text-align: right;">134</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr>
+<td>Casco Histórico de Vicálvaro</td>
+<td style="text-align: right;">€3,944</td>
+<td style="text-align: right;">€285,000</td>
+<td style="text-align: right;">71 m²</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Opañel</td>
+<td style="text-align: right;">€3,937</td>
+<td style="text-align: right;">€280,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Moscardó</td>
+<td style="text-align: right;">€3,919</td>
+<td style="text-align: right;">€295,000</td>
+<td style="text-align: right;">71 m²</td>
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Aluche</td>
+<td style="text-align: right;">€3,911</td>
+<td style="text-align: right;">€290,000</td>
+<td style="text-align: right;">75 m²</td>
+<td style="text-align: right;">189</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Valdecarros</td>
+<td style="text-align: right;">€3,887</td>
+<td style="text-align: right;">€376,500</td>
+<td style="text-align: right;">85 m²</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr>
+<td>Arcos</td>
+<td style="text-align: right;">€3,824</td>
+<td style="text-align: right;">€260,000</td>
+<td style="text-align: right;">75 m²</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Vista Alegre</td>
+<td style="text-align: right;">€3,820</td>
+<td style="text-align: right;">€275,000</td>
+<td style="text-align: right;">71 m²</td>
+<td style="text-align: right;">199</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Numancia</td>
+<td style="text-align: right;">€3,780</td>
+<td style="text-align: right;">€226,000</td>
+<td style="text-align: right;">61 m²</td>
+<td style="text-align: right;">225</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Zofío</td>
+<td style="text-align: right;">€3,742</td>
+<td style="text-align: right;">€249,500</td>
+<td style="text-align: right;">66 m²</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Butarque</td>
+<td style="text-align: right;">€3,717</td>
+<td style="text-align: right;">€294,000</td>
+<td style="text-align: right;">78 m²</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>Casco Histórico de Vallecas</td>
+<td style="text-align: right;">€3,711</td>
+<td style="text-align: right;">€258,000</td>
+<td style="text-align: right;">68 m²</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>Ambroz</td>
+<td style="text-align: right;">€3,710</td>
+<td style="text-align: right;">€250,000</td>
+<td style="text-align: right;">64 m²</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Águilas</td>
+<td style="text-align: right;">€3,679</td>
+<td style="text-align: right;">€270,000</td>
+<td style="text-align: right;">74 m²</td>
+<td style="text-align: right;">131</td>
+<td style="text-align: right;">21%</td>
+</tr>
+<tr>
+<td>Buena Vista</td>
+<td style="text-align: right;">€3,640</td>
+<td style="text-align: right;">€258,500</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">152</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Pradolongo</td>
+<td style="text-align: right;">€3,631</td>
+<td style="text-align: right;">€250,000</td>
+<td style="text-align: right;">67 m²</td>
+<td style="text-align: right;">87</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Amposta</td>
+<td style="text-align: right;">€3,605</td>
+<td style="text-align: right;">€209,000</td>
+<td style="text-align: right;">58 m²</td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>Portazgo</td>
+<td style="text-align: right;">€3,571</td>
+<td style="text-align: right;">€265,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">93</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Los Cármenes</td>
+<td style="text-align: right;">€3,565</td>
+<td style="text-align: right;">€299,000</td>
+<td style="text-align: right;">83 m²</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr>
+<td>Palomeras Bajas</td>
+<td style="text-align: right;">€3,562</td>
+<td style="text-align: right;">€240,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">149</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td>Puerta Bonita</td>
+<td style="text-align: right;">€3,560</td>
+<td style="text-align: right;">€250,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">205</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Los Rosales</td>
+<td style="text-align: right;">€3,557</td>
+<td style="text-align: right;">€244,250</td>
+<td style="text-align: right;">68 m²</td>
+<td style="text-align: right;">186</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>San Diego</td>
+<td style="text-align: right;">€3,556</td>
+<td style="text-align: right;">€220,000</td>
+<td style="text-align: right;">63 m²</td>
+<td style="text-align: right;">327</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Palomeras sureste</td>
+<td style="text-align: right;">€3,545</td>
+<td style="text-align: right;">€252,500</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">148</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Abrantes</td>
+<td style="text-align: right;">€3,534</td>
+<td style="text-align: right;">€269,900</td>
+<td style="text-align: right;">77 m²</td>
+<td style="text-align: right;">131</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Hellín</td>
+<td style="text-align: right;">€3,431</td>
+<td style="text-align: right;">€284,500</td>
+<td style="text-align: right;">81 m²</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>San Fermín</td>
+<td style="text-align: right;">€3,417</td>
+<td style="text-align: right;">€240,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td>Villaverde Alto</td>
+<td style="text-align: right;">€3,270</td>
+<td style="text-align: right;">€238,500</td>
+<td style="text-align: right;">71 m²</td>
+<td style="text-align: right;">272</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Los Ángeles</td>
+<td style="text-align: right;">€3,235</td>
+<td style="text-align: right;">€250,000</td>
+<td style="text-align: right;">84 m²</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Entrevías</td>
+<td style="text-align: right;">€3,090</td>
+<td style="text-align: right;">€243,000</td>
+<td style="text-align: right;">74 m²</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Orcasitas</td>
+<td style="text-align: right;">€2,955</td>
+<td style="text-align: right;">€322,500</td>
+<td style="text-align: right;">105 m²</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>San Cristóbal</td>
+<td style="text-align: right;">€2,941</td>
+<td style="text-align: right;">€187,000</td>
+<td style="text-align: right;">63 m²</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="all-neighbourhoods-of-valencia">All neighbourhoods of Valencia</h2>
+<div class="scroller" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Neighbourhood</th>
+<th style="text-align: right;">Per m²</th>
+<th style="text-align: right;">Median price</th>
+<th style="text-align: right;">Median size</th>
+<th style="text-align: right;">Homes</th>
+<th style="text-align: right;">Price cut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El Pla del Remei</td>
+<td style="text-align: right;">€5,843</td>
+<td style="text-align: right;">€1,100,000</td>
+<td style="text-align: right;">184 m²</td>
+<td style="text-align: right;">106</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Sant Francesc</td>
+<td style="text-align: right;">€5,667</td>
+<td style="text-align: right;">€822,500</td>
+<td style="text-align: right;">152 m²</td>
+<td style="text-align: right;">176</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Gran Vía</td>
+<td style="text-align: right;">€5,339</td>
+<td style="text-align: right;">€790,000</td>
+<td style="text-align: right;">161 m²</td>
+<td style="text-align: right;">115</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr>
+<td>Penya-Roja</td>
+<td style="text-align: right;">€5,221</td>
+<td style="text-align: right;">€670,000</td>
+<td style="text-align: right;">130 m²</td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Russafa</td>
+<td style="text-align: right;">€5,000</td>
+<td style="text-align: right;">€550,000</td>
+<td style="text-align: right;">107 m²</td>
+<td style="text-align: right;">236</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Sant Pau</td>
+<td style="text-align: right;">€4,850</td>
+<td style="text-align: right;">€559,000</td>
+<td style="text-align: right;">118 m²</td>
+<td style="text-align: right;">97</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td>Ciutat de les Arts i de les Ciencies</td>
+<td style="text-align: right;">€4,843</td>
+<td style="text-align: right;">€590,000</td>
+<td style="text-align: right;">117 m²</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>El Mercat</td>
+<td style="text-align: right;">€4,832</td>
+<td style="text-align: right;">€435,000</td>
+<td style="text-align: right;">98 m²</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>La Xerea</td>
+<td style="text-align: right;">€4,615</td>
+<td style="text-align: right;">€688,000</td>
+<td style="text-align: right;">172 m²</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td>Exposició</td>
+<td style="text-align: right;">€4,612</td>
+<td style="text-align: right;">€750,000</td>
+<td style="text-align: right;">164 m²</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">2%</td>
+</tr>
+<tr>
+<td>La Seu</td>
+<td style="text-align: right;">€4,535</td>
+<td style="text-align: right;">€445,000</td>
+<td style="text-align: right;">105 m²</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Mestalla</td>
+<td style="text-align: right;">€4,509</td>
+<td style="text-align: right;">€488,000</td>
+<td style="text-align: right;">108 m²</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>El Pilar</td>
+<td style="text-align: right;">€4,353</td>
+<td style="text-align: right;">€395,000</td>
+<td style="text-align: right;">93 m²</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Nou Campanar</td>
+<td style="text-align: right;">€4,280</td>
+<td style="text-align: right;">€485,000</td>
+<td style="text-align: right;">104 m²</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>La Roqueta</td>
+<td style="text-align: right;">€4,237</td>
+<td style="text-align: right;">€500,000</td>
+<td style="text-align: right;">116 m²</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>El Carme</td>
+<td style="text-align: right;">€4,091</td>
+<td style="text-align: right;">€399,000</td>
+<td style="text-align: right;">100 m²</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>La Punta</td>
+<td style="text-align: right;">€3,906</td>
+<td style="text-align: right;">€430,000</td>
+<td style="text-align: right;">98 m²</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Nou Benicalap</td>
+<td style="text-align: right;">€3,894</td>
+<td style="text-align: right;">€389,900</td>
+<td style="text-align: right;">113 m²</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>El Botànic</td>
+<td style="text-align: right;">€3,846</td>
+<td style="text-align: right;">€480,000</td>
+<td style="text-align: right;">121 m²</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">23%</td>
+</tr>
+<tr>
+<td>La Petxina</td>
+<td style="text-align: right;">€3,827</td>
+<td style="text-align: right;">€490,000</td>
+<td style="text-align: right;">105 m²</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Trinitat</td>
+<td style="text-align: right;">€3,776</td>
+<td style="text-align: right;">€320,000</td>
+<td style="text-align: right;">97 m²</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Playa de la Malvarrosa</td>
+<td style="text-align: right;">€3,774</td>
+<td style="text-align: right;">€280,000</td>
+<td style="text-align: right;">77 m²</td>
+<td style="text-align: right;">144</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>El Cabanyal-El Canyamelar</td>
+<td style="text-align: right;">€3,723</td>
+<td style="text-align: right;">€350,000</td>
+<td style="text-align: right;">91 m²</td>
+<td style="text-align: right;">307</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Arrancapins</td>
+<td style="text-align: right;">€3,675</td>
+<td style="text-align: right;">€449,950</td>
+<td style="text-align: right;">116 m²</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Malilla</td>
+<td style="text-align: right;">€3,670</td>
+<td style="text-align: right;">€355,000</td>
+<td style="text-align: right;">106 m²</td>
+<td style="text-align: right;">144</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Safranar</td>
+<td style="text-align: right;">€3,627</td>
+<td style="text-align: right;">€312,500</td>
+<td style="text-align: right;">87 m²</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Campanar</td>
+<td style="text-align: right;">€3,564</td>
+<td style="text-align: right;">€440,000</td>
+<td style="text-align: right;">111 m²</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">26%</td>
+</tr>
+<tr>
+<td>El Grau</td>
+<td style="text-align: right;">€3,440</td>
+<td style="text-align: right;">€330,000</td>
+<td style="text-align: right;">93 m²</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">26%</td>
+</tr>
+<tr>
+<td>Ciutat Jardí</td>
+<td style="text-align: right;">€3,398</td>
+<td style="text-align: right;">€365,000</td>
+<td style="text-align: right;">109 m²</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr>
+<td>Albors</td>
+<td style="text-align: right;">€3,374</td>
+<td style="text-align: right;">€289,000</td>
+<td style="text-align: right;">84 m²</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>La Creu del Grau</td>
+<td style="text-align: right;">€3,349</td>
+<td style="text-align: right;">€277,450</td>
+<td style="text-align: right;">81 m²</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Aiora</td>
+<td style="text-align: right;">€3,316</td>
+<td style="text-align: right;">€271,000</td>
+<td style="text-align: right;">86 m²</td>
+<td style="text-align: right;">154</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>L'Illa Perduda</td>
+<td style="text-align: right;">€3,304</td>
+<td style="text-align: right;">€307,000</td>
+<td style="text-align: right;">97 m²</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>Sant Antoni</td>
+<td style="text-align: right;">€3,258</td>
+<td style="text-align: right;">€285,000</td>
+<td style="text-align: right;">100 m²</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">2%</td>
+</tr>
+<tr>
+<td>Mont-Olivet</td>
+<td style="text-align: right;">€3,246</td>
+<td style="text-align: right;">€303,000</td>
+<td style="text-align: right;">90 m²</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Benimaclet</td>
+<td style="text-align: right;">€3,238</td>
+<td style="text-align: right;">€340,000</td>
+<td style="text-align: right;">98 m²</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">27%</td>
+</tr>
+<tr>
+<td>En Corts</td>
+<td style="text-align: right;">€3,193</td>
+<td style="text-align: right;">€289,000</td>
+<td style="text-align: right;">90 m²</td>
+<td style="text-align: right;">83</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Fonteta de Sant Lluìs</td>
+<td style="text-align: right;">€3,192</td>
+<td style="text-align: right;">€290,000</td>
+<td style="text-align: right;">97 m²</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Marxalenes</td>
+<td style="text-align: right;">€3,145</td>
+<td style="text-align: right;">€230,000</td>
+<td style="text-align: right;">80 m²</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Morvedre</td>
+<td style="text-align: right;">€3,141</td>
+<td style="text-align: right;">€331,500</td>
+<td style="text-align: right;">96 m²</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>L'Amistat</td>
+<td style="text-align: right;">€3,125</td>
+<td style="text-align: right;">€249,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">37%</td>
+</tr>
+<tr>
+<td>La Raiosa</td>
+<td style="text-align: right;">€3,063</td>
+<td style="text-align: right;">€289,000</td>
+<td style="text-align: right;">92 m²</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Beteró</td>
+<td style="text-align: right;">€3,041</td>
+<td style="text-align: right;">€299,000</td>
+<td style="text-align: right;">89 m²</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Camí Fondo</td>
+<td style="text-align: right;">€3,030</td>
+<td style="text-align: right;">€260,000</td>
+<td style="text-align: right;">86 m²</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Barrio de Favara</td>
+<td style="text-align: right;">€2,989</td>
+<td style="text-align: right;">€320,000</td>
+<td style="text-align: right;">108 m²</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Patraix</td>
+<td style="text-align: right;">€2,948</td>
+<td style="text-align: right;">€310,000</td>
+<td style="text-align: right;">104 m²</td>
+<td style="text-align: right;">134</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>La Creu Coberta</td>
+<td style="text-align: right;">€2,936</td>
+<td style="text-align: right;">€292,500</td>
+<td style="text-align: right;">96 m²</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Tres Forques</td>
+<td style="text-align: right;">€2,927</td>
+<td style="text-align: right;">€235,000</td>
+<td style="text-align: right;">85 m²</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>Nou Moles</td>
+<td style="text-align: right;">€2,906</td>
+<td style="text-align: right;">€291,000</td>
+<td style="text-align: right;">100 m²</td>
+<td style="text-align: right;">205</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td>Benicalap</td>
+<td style="text-align: right;">€2,895</td>
+<td style="text-align: right;">€245,000</td>
+<td style="text-align: right;">84 m²</td>
+<td style="text-align: right;">207</td>
+<td style="text-align: right;">21%</td>
+</tr>
+<tr>
+<td>L'Hort de Senabre</td>
+<td style="text-align: right;">€2,871</td>
+<td style="text-align: right;">€285,000</td>
+<td style="text-align: right;">100 m²</td>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>El Calvari</td>
+<td style="text-align: right;">€2,836</td>
+<td style="text-align: right;">€236,500</td>
+<td style="text-align: right;">75 m²</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Les Tendetes</td>
+<td style="text-align: right;">€2,832</td>
+<td style="text-align: right;">€280,000</td>
+<td style="text-align: right;">83 m²</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Soternes</td>
+<td style="text-align: right;">€2,828</td>
+<td style="text-align: right;">€260,000</td>
+<td style="text-align: right;">99 m²</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr>
+<td>Sant Isidre</td>
+<td style="text-align: right;">€2,826</td>
+<td style="text-align: right;">€299,000</td>
+<td style="text-align: right;">101 m²</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>La Llum</td>
+<td style="text-align: right;">€2,810</td>
+<td style="text-align: right;">€301,500</td>
+<td style="text-align: right;">96 m²</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Sant Marcellí</td>
+<td style="text-align: right;">€2,762</td>
+<td style="text-align: right;">€245,000</td>
+<td style="text-align: right;">97 m²</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr>
+<td>Tormos</td>
+<td style="text-align: right;">€2,736</td>
+<td style="text-align: right;">€219,370</td>
+<td style="text-align: right;">81 m²</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Vara de Quart</td>
+<td style="text-align: right;">€2,681</td>
+<td style="text-align: right;">€287,500</td>
+<td style="text-align: right;">102 m²</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Torrefiel</td>
+<td style="text-align: right;">€2,625</td>
+<td style="text-align: right;">€220,000</td>
+<td style="text-align: right;">91 m²</td>
+<td style="text-align: right;">171</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Na Rovella</td>
+<td style="text-align: right;">€2,625</td>
+<td style="text-align: right;">€255,000</td>
+<td style="text-align: right;">97 m²</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Ciutat Fallera</td>
+<td style="text-align: right;">€2,557</td>
+<td style="text-align: right;">€215,000</td>
+<td style="text-align: right;">88 m²</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr>
+<td>Benimàmet</td>
+<td style="text-align: right;">€2,466</td>
+<td style="text-align: right;">€204,450</td>
+<td style="text-align: right;">83 m²</td>
+<td style="text-align: right;">108</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>Els Orriols</td>
+<td style="text-align: right;">€2,430</td>
+<td style="text-align: right;">€169,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">141</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>El Castellar-L'Oliveral</td>
+<td style="text-align: right;">€2,375</td>
+<td style="text-align: right;">€195,000</td>
+<td style="text-align: right;">85 m²</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr>
+<td>Natzaret</td>
+<td style="text-align: right;">€2,210</td>
+<td style="text-align: right;">€199,000</td>
+<td style="text-align: right;">85 m²</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>La Torre</td>
+<td style="text-align: right;">€1,943</td>
+<td style="text-align: right;">€212,000</td>
+<td style="text-align: right;">94 m²</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">6%</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="all-neighbourhoods-of-seville">All neighbourhoods of Seville</h2>
+<div class="scroller" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Neighbourhood</th>
+<th style="text-align: right;">Per m²</th>
+<th style="text-align: right;">Median price</th>
+<th style="text-align: right;">Median size</th>
+<th style="text-align: right;">Homes</th>
+<th style="text-align: right;">Price cut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Buhaira - Huerta del Rey</td>
+<td style="text-align: right;">€5,179</td>
+<td style="text-align: right;">€565,000</td>
+<td style="text-align: right;">114 m²</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr>
+<td>Calle Betis - Pagés del Corro</td>
+<td style="text-align: right;">€4,700</td>
+<td style="text-align: right;">€349,999</td>
+<td style="text-align: right;">74 m²</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">28%</td>
+</tr>
+<tr>
+<td>Santa Cruz - Alfalfa</td>
+<td style="text-align: right;">€4,605</td>
+<td style="text-align: right;">€560,000</td>
+<td style="text-align: right;">120 m²</td>
+<td style="text-align: right;">107</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>San Bernardo - Avenida de Cádiz</td>
+<td style="text-align: right;">€4,583</td>
+<td style="text-align: right;">€550,000</td>
+<td style="text-align: right;">122 m²</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr>
+<td>Puerta Carmona-Puerta Osario-Amador de los Ríos</td>
+<td style="text-align: right;">€4,466</td>
+<td style="text-align: right;">€360,625</td>
+<td style="text-align: right;">81 m²</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Plaza de Cuba - República Argentina</td>
+<td style="text-align: right;">€4,400</td>
+<td style="text-align: right;">€700,000</td>
+<td style="text-align: right;">182 m²</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">3%</td>
+</tr>
+<tr>
+<td>Arenal - Museo - Tetuán</td>
+<td style="text-align: right;">€4,259</td>
+<td style="text-align: right;">€525,000</td>
+<td style="text-align: right;">129 m²</td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Encarnación-Las Setas</td>
+<td style="text-align: right;">€4,206</td>
+<td style="text-align: right;">€475,000</td>
+<td style="text-align: right;">127 m²</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">3%</td>
+</tr>
+<tr>
+<td>López de Gomara</td>
+<td style="text-align: right;">€4,167</td>
+<td style="text-align: right;">€367,900</td>
+<td style="text-align: right;">83 m²</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Plaza de la Gavidia-San Lorenzo</td>
+<td style="text-align: right;">€4,159</td>
+<td style="text-align: right;">€425,000</td>
+<td style="text-align: right;">100 m²</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Felipe II - Bueno Monreal</td>
+<td style="text-align: right;">€4,131</td>
+<td style="text-align: right;">€615,000</td>
+<td style="text-align: right;">145 m²</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>San Vicente</td>
+<td style="text-align: right;">€4,114</td>
+<td style="text-align: right;">€454,500</td>
+<td style="text-align: right;">110 m²</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td>Feria</td>
+<td style="text-align: right;">€4,091</td>
+<td style="text-align: right;">€299,000</td>
+<td style="text-align: right;">75 m²</td>
+<td style="text-align: right;">87</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Asunción - Adolfo Suárez</td>
+<td style="text-align: right;">€4,045</td>
+<td style="text-align: right;">€585,000</td>
+<td style="text-align: right;">144 m²</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr>
+<td>Parque de los Principes - Calle Niebla</td>
+<td style="text-align: right;">€4,028</td>
+<td style="text-align: right;">€417,500</td>
+<td style="text-align: right;">101 m²</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">3%</td>
+</tr>
+<tr>
+<td>Nervión</td>
+<td style="text-align: right;">€4,004</td>
+<td style="text-align: right;">€475,000</td>
+<td style="text-align: right;">121 m²</td>
+<td style="text-align: right;">134</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Alameda</td>
+<td style="text-align: right;">€3,919</td>
+<td style="text-align: right;">€350,640</td>
+<td style="text-align: right;">79 m²</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Ramón de Carranza - Madre Rafols</td>
+<td style="text-align: right;">€3,884</td>
+<td style="text-align: right;">€550,000</td>
+<td style="text-align: right;">135 m²</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>Luis Montoto - Santa Justa</td>
+<td style="text-align: right;">€3,808</td>
+<td style="text-align: right;">€475,000</td>
+<td style="text-align: right;">115 m²</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>San Julián</td>
+<td style="text-align: right;">€3,778</td>
+<td style="text-align: right;">€349,500</td>
+<td style="text-align: right;">93 m²</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>Ronda de Triana-Patrocinio-Turruñuelo</td>
+<td style="text-align: right;">€3,696</td>
+<td style="text-align: right;">€295,000</td>
+<td style="text-align: right;">78 m²</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr>
+<td>Cruz del Campo</td>
+<td style="text-align: right;">€3,667</td>
+<td style="text-align: right;">€469,750</td>
+<td style="text-align: right;">120 m²</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr>
+<td>Reina Mercedes - Heliópolis</td>
+<td style="text-align: right;">€3,631</td>
+<td style="text-align: right;">€662,500</td>
+<td style="text-align: right;">211 m²</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Arroyo - Santa Justa</td>
+<td style="text-align: right;">€3,531</td>
+<td style="text-align: right;">€335,000</td>
+<td style="text-align: right;">89 m²</td>
+<td style="text-align: right;">93</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>Parlamento - Torneo</td>
+<td style="text-align: right;">€3,475</td>
+<td style="text-align: right;">€304,825</td>
+<td style="text-align: right;">88 m²</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>Cruz Roja - Capuchinos</td>
+<td style="text-align: right;">€3,448</td>
+<td style="text-align: right;">€399,000</td>
+<td style="text-align: right;">112 m²</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Bami - Pineda</td>
+<td style="text-align: right;">€3,412</td>
+<td style="text-align: right;">€412,000</td>
+<td style="text-align: right;">120 m²</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Gran Plaza - Marqués de Pickman - Ciudad Jardín</td>
+<td style="text-align: right;">€3,269</td>
+<td style="text-align: right;">€324,500</td>
+<td style="text-align: right;">106 m²</td>
+<td style="text-align: right;">126</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>El Juncal - El Plantinar</td>
+<td style="text-align: right;">€3,182</td>
+<td style="text-align: right;">€320,000</td>
+<td style="text-align: right;">90 m²</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Tiro de Línea</td>
+<td style="text-align: right;">€3,062</td>
+<td style="text-align: right;">€215,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Los Bermejales</td>
+<td style="text-align: right;">€2,965</td>
+<td style="text-align: right;">€370,000</td>
+<td style="text-align: right;">111 m²</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">26%</td>
+</tr>
+<tr>
+<td>Jardines de Hércules</td>
+<td style="text-align: right;">€2,963</td>
+<td style="text-align: right;">€335,000</td>
+<td style="text-align: right;">114 m²</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr>
+<td>Alcalde L. Uruñuela - Palacio de Congresos</td>
+<td style="text-align: right;">€2,923</td>
+<td style="text-align: right;">€339,990</td>
+<td style="text-align: right;">109 m²</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>El Tardón</td>
+<td style="text-align: right;">€2,910</td>
+<td style="text-align: right;">€202,000</td>
+<td style="text-align: right;">72 m²</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Santa Clara</td>
+<td style="text-align: right;">€2,754</td>
+<td style="text-align: right;">€475,000</td>
+<td style="text-align: right;">178 m²</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Avenida de las Ciencias</td>
+<td style="text-align: right;">€2,737</td>
+<td style="text-align: right;">€297,450</td>
+<td style="text-align: right;">112 m²</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>Palmas Altas</td>
+<td style="text-align: right;">€2,645</td>
+<td style="text-align: right;">€378,250</td>
+<td style="text-align: right;">136 m²</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">0%</td>
+</tr>
+<tr>
+<td>Emilio Lemos</td>
+<td style="text-align: right;">€2,559</td>
+<td style="text-align: right;">€265,000</td>
+<td style="text-align: right;">105 m²</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>Pio Xii</td>
+<td style="text-align: right;">€2,525</td>
+<td style="text-align: right;">€210,000</td>
+<td style="text-align: right;">70 m²</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>Doctor Fedriani</td>
+<td style="text-align: right;">€2,389</td>
+<td style="text-align: right;">€170,000</td>
+<td style="text-align: right;">69 m²</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">13%</td>
+</tr>
+<tr>
+<td>Cerro del Águila</td>
+<td style="text-align: right;">€2,364</td>
+<td style="text-align: right;">€179,900</td>
+<td style="text-align: right;">78 m²</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Santa Aurelia</td>
+<td style="text-align: right;">€2,250</td>
+<td style="text-align: right;">€187,000</td>
+<td style="text-align: right;">79 m²</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>San Jerónimo</td>
+<td style="text-align: right;">€2,246</td>
+<td style="text-align: right;">€177,450</td>
+<td style="text-align: right;">76 m²</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Bellavista</td>
+<td style="text-align: right;">€2,191</td>
+<td style="text-align: right;">€189,900</td>
+<td style="text-align: right;">92 m²</td>
+<td style="text-align: right;">97</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Pino Montano</td>
+<td style="text-align: right;">€2,190</td>
+<td style="text-align: right;">€193,000</td>
+<td style="text-align: right;">82 m²</td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>San Pablo</td>
+<td style="text-align: right;">€2,179</td>
+<td style="text-align: right;">€147,000</td>
+<td style="text-align: right;">68 m²</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Villegas - Los Príncipes</td>
+<td style="text-align: right;">€2,158</td>
+<td style="text-align: right;">€145,000</td>
+<td style="text-align: right;">72 m²</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Parque Alcosa</td>
+<td style="text-align: right;">€1,933</td>
+<td style="text-align: right;">€169,900</td>
+<td style="text-align: right;">90 m²</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Los Pajaritos</td>
+<td style="text-align: right;">€1,597</td>
+<td style="text-align: right;">€83,000</td>
+<td style="text-align: right;">53 m²</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>Palmete-Padre Pío-Hacienda San Antonio</td>
+<td style="text-align: right;">€1,478</td>
+<td style="text-align: right;">€195,000</td>
+<td style="text-align: right;">124 m²</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>Su Eminencia - La Oliva</td>
+<td style="text-align: right;">€1,467</td>
+<td style="text-align: right;">€121,500</td>
+<td style="text-align: right;">80 m²</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>La Plata</td>
+<td style="text-align: right;">€1,437</td>
+<td style="text-align: right;">€128,500</td>
+<td style="text-align: right;">88 m²</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>Torreblanca</td>
+<td style="text-align: right;">€1,009</td>
+<td style="text-align: right;">€125,000</td>
+<td style="text-align: right;">112 m²</td>
+<td style="text-align: right;">149</td>
+<td style="text-align: right;">5%</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<details class="more" id="are-these-the-prices-people-pay"><summary>Are these the prices people pay?</summary><div><p>No. They are asking prices in public listings. Statistics of the prices in the deeds come from the notaries and the land registry.</p></div></details>
+<details class="more" id="may-i-use-the-table"><summary>May I use the table?</summary><div><p>Yes. Please name Daemon Data as the source and give the date, 22 December 2026.</p></div></details>
+<details class="more" id="is-there-an-official-idealista-api"><summary>Is there an official Idealista API?</summary><div><p>Idealista has its own API and decides who gets a key. The Actor needs no key from Idealista, only an Apify account.</p></div></details>
+<details class="more" id="do-you-have-barcelona"><summary>Do you have Barcelona?</summary><div><p>Not in this table. The script works for Barcelona too: about 13,000 homes, $6.52.</p></div></details></div><aside class="side" aria-label="About this guide"><div><div class="offer"><h2>Get these rows</h2><ul><li><a href="/actors/idealista-scraper/"><img class="logo" src="/assets/img/icons/idealista-scraper.webp" width="40" height="40" alt="" loading=lazy decoding="async"><span><b>Idealista listings</b><span>1,000 listings cost $0.50</span></span></a></li><li><a href="/actors/fotocasa-property-scraper/"><img class="logo" src="/assets/img/icons/fotocasa-property-scraper.webp" width="40" height="40" alt="" loading=lazy decoding="async"><span><b>Fotocasa listings</b><span>1,000 listings cost $1</span></span></a></li></ul></div><nav class="contents" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#the-three-cities-at-a-glance">The three cities at a glance</a></li><li><a href="#madrid-the-15-dearest-neighbourhoods">Madrid: the 15 dearest neighbourhoods</a></li><li><a href="#madrid-the-15-cheapest">Madrid: the 15 cheapest</a></li><li><a href="#how-the-numbers-were-made">How the numbers were made</a></li><li><a href="#the-same-table-for-another-city">The same table for another city</a></li><li><a href="#all-neighbourhoods-of-madrid">All neighbourhoods of Madrid</a></li><li><a href="#all-neighbourhoods-of-valencia">All neighbourhoods of Valencia</a></li><li><a href="#all-neighbourhoods-of-seville">All neighbourhoods of Seville</a></li><li><a href="#questions-and-answers">Questions and answers</a></li></ol></nav></div></aside></article>
+</main>
+<footer class="foot"><div class="wrap"><div class="cols"><p class="who"><img src="/assets/ghost.svg" width="44" height="44" alt=""><span>Daemon Data runs hosted data tools on <a href="https://apify.com/data_daemon">Apify Store</a> under the name data_daemon. We are not affiliated with the sites the data comes from.</span></p>
+<nav aria-label="More pages"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property data</a><a href="/tools/dubai-rent-checker/">Dubai rent checker</a><a href="/tools/ipo-gmp-vs-listing-gain/">IPO premium explorer</a></nav>
+<nav aria-label="Help"><a href="/docs/">How to use it</a><a href="/guides/">Guides</a><a href="https://github.com/datadmon/apify-data-actors-examples">Code on GitHub</a><a href="/about/">About and contact</a></nav></div>
+<p class="small">Prices checked 22 December 2026. This page last changed 23 December 2026. Older measurements keep their own dates. <a href="/llms.txt">Plain text for AI assistants</a></p></div></footer>
+</body>
+</html>

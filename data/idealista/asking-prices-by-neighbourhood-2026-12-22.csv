@@ -1,0 +1,251 @@
+city,neighbourhood,listings,median_eur_per_m2,median_price_eur,median_size_m2,percent_with_price_cut,percent_from_private_owners
+Madrid,Recoletos,402,14747,2450000,178,3.0,2.2
+Madrid,Castellana,448,12032,2295000,188,8.7,4.5
+Madrid,Goya,835,11429,1410000,121,8.6,3.0
+Madrid,Almagro,357,11200,1898810,170,7.3,3.6
+Madrid,Jerónimos,145,11111,1689000,184,10.3,4.1
+Madrid,Lista,475,10920,1300000,117,7.8,6.9
+Madrid,Chueca-Justicia,390,10067,1210000,120,9.0,5.6
+Madrid,Ibiza,337,10000,1090000,114,11.9,8.3
+Madrid,El Viso,213,9831,1900000,206,11.3,5.2
+Madrid,Trafalgar,303,9746,1075000,111,7.9,10.6
+Madrid,Huertas-Cortes,270,9184,1019000,122,9.3,5.9
+Madrid,Bernabéu-Hispanoamérica,195,8750,949000,111,11.8,16.4
+Madrid,Nuevos Ministerios-Ríos Rosas,234,8731,1100426,118,13.7,12.4
+Madrid,Niño Jesús,68,8572,1095000,125,20.6,14.7
+Madrid,Nueva España,169,8539,1320000,168,9.5,14.8
+Madrid,Sol,207,8222,820000,109,8.7,6.8
+Madrid,Argüelles,271,8150,1150000,145,11.4,11.8
+Madrid,Arapiles,202,8099,839000,99,12.9,11.4
+Madrid,Malasaña-Universidad,577,8061,650000,87,13.3,9.2
+Madrid,Gaztambide,207,8045,870000,112,12.6,11.1
+Madrid,Vallehermoso,101,7746,995000,137,5.9,14.9
+Madrid,Fuente del Berro,200,7704,720000,93,13.5,12.0
+Madrid,Guindalera,292,7474,725000,100,14.4,13.4
+Madrid,Palacio,338,7374,667500,94,11.8,9.5
+Madrid,Cuzco-Castillejos,182,7323,775000,105,13.2,17.0
+Madrid,Prosperidad,207,7305,665000,90,16.9,15.9
+Madrid,Cuatro Caminos,238,7276,664500,94,16.4,15.5
+Madrid,Castilla,98,7198,877500,133,12.2,7.1
+Madrid,Ciudad Jardín,115,7133,679000,92,20.0,12.2
+Madrid,Pacífico,172,6828,630000,91,14.5,16.9
+Madrid,Colina,59,6810,890000,119,5.1,6.8
+Madrid,Legazpi,85,6781,695000,98,12.9,9.4
+Madrid,Imperial,127,6688,550000,84,17.3,14.2
+Madrid,Conde Orgaz-Piovera,98,6663,1462500,212,13.3,5.1
+Madrid,Estrella,92,6639,787500,126,12.0,21.7
+Madrid,Montecarmelo,47,6542,750000,127,6.4,29.8
+Madrid,Valdebebas - Valdefuentes,70,6519,975000,144,8.6,2.9
+Madrid,Mirasierra,52,6479,1050000,164,7.7,17.3
+Madrid,San Juan Bautista,78,6474,668500,106,11.5,16.7
+Madrid,Costillares,93,6423,949000,153,10.8,10.8
+Madrid,Palos de la Frontera,170,6363,520000,80,19.4,12.9
+Madrid,Delicias,156,6329,530000,82,14.7,12.8
+Madrid,Acacias,122,6318,517500,82,22.1,15.6
+Madrid,Lavapiés-Embajadores,594,6250,395000,62,16.3,13.3
+Madrid,Ciudad Universitaria,84,6212,1240000,200,11.9,10.7
+Madrid,Casa de Campo,53,6113,529000,89,7.5,7.5
+Madrid,San Pascual,102,6068,570000,100,10.8,8.8
+Madrid,Valdemarín,85,6012,1385000,196,3.5,7.1
+Madrid,Las Tablas,101,6000,690000,124,11.9,15.8
+Madrid,Adelfas,79,5924,530000,85,30.4,15.2
+Madrid,Virgen del Cortijo - Manoteras,56,5881,550000,108,12.5,28.6
+Madrid,Salvador,52,5725,752500,119,13.5,21.2
+Madrid,Aravaca,147,5686,1350000,240,17.7,15.6
+Madrid,Concepción,121,5670,459900,86,14.0,8.3
+Madrid,Bellas Vistas,165,5625,354900,67,15.2,16.4
+Madrid,Sanchinarro,111,5625,695000,126,13.5,16.2
+Madrid,Chopera,83,5584,439000,79,18.1,14.5
+Madrid,La Paz,77,5561,709500,129,15.6,15.6
+Madrid,Pilar,140,5547,369950,66,20.7,23.6
+Madrid,Alameda de Osuna,56,5540,607500,110,5.4,30.4
+Madrid,Palomas,51,5500,1160000,222,5.9,13.7
+Madrid,Valdeacederas,223,5455,420000,74,9.4,8.1
+Madrid,Peñagrande,172,5452,696432,109,13.4,14.0
+Madrid,Ventilla-Almenara,103,5389,445000,80,25.2,18.4
+Madrid,Canillas,112,5361,482500,88,15.2,19.6
+Madrid,Valdezarza,106,5326,405000,77,20.8,27.4
+Madrid,Fuentelarreina,32,5291,1392500,261,9.4,12.5
+Madrid,Berruguete,162,5267,357950,66,18.5,14.2
+Madrid,Quintana,136,5167,361500,69,22.1,14.0
+Madrid,Rosas,45,5077,499000,112,17.8,17.8
+Madrid,Comillas,88,5035,359445,73,27.3,18.2
+Madrid,Ventas,195,4944,345000,69,16.9,17.9
+Madrid,Casco Histórico de Barajas,60,4903,349500,77,15.0,10.0
+Madrid,Pinar del Rey,160,4853,380000,78,13.8,16.2
+Madrid,Los Berrocales,158,4785,464450,98,0.0,1.3
+Madrid,Marroquina,51,4725,430000,92,21.6,11.8
+Madrid,El Cañaveral,72,4653,510000,107,5.6,13.9
+Madrid,Rejas,130,4622,359750,88,11.5,20.0
+Madrid,Media Legua,48,4622,394000,88,20.8,20.8
+Madrid,Apóstol Santiago,63,4615,370000,74,11.1,19.0
+Madrid,Pueblo Nuevo,332,4529,310000,70,17.2,13.6
+Madrid,Tres Olivos - Valverde,114,4448,350000,83,19.3,10.5
+Madrid,Valdebernardo - Valderrivas,37,4418,480000,102,32.4,24.3
+Madrid,Puerta del Ángel,171,4418,299000,73,19.9,13.5
+Madrid,El Plantío,56,4392,2315000,387,3.6,3.6
+Madrid,Vinateros,46,4375,330000,80,37.0,10.9
+Madrid,Timón,31,4365,570000,100,16.1,9.7
+Madrid,Simancas,189,4344,315000,79,12.2,14.3
+Madrid,Ensanche de Vallecas - La Gavia,172,4292,381750,86,10.5,18.6
+Madrid,San Isidro,198,4241,280000,69,19.2,13.6
+Madrid,Los Ahijones,71,4237,435000,109,0.0,1.4
+Madrid,Pau de Carabanchel,71,4213,300000,74,7.0,23.9
+Madrid,Canillejas,110,4155,312500,76,6.4,8.2
+Madrid,Almendrales,123,4136,289000,70,12.2,11.4
+Madrid,Fontarrón,62,4077,314950,77,17.7,12.9
+Madrid,Lucero,131,4025,279000,74,16.8,16.8
+Madrid,Campamento,60,3996,427500,97,16.7,11.7
+Madrid,Santa Eugenia,75,3966,341000,90,13.3,9.3
+Madrid,Los Cerros,134,3947,358500,95,0.0,0.0
+Madrid,Casco Histórico de Vicálvaro,49,3944,285000,71,18.4,4.1
+Madrid,Opañel,139,3937,280000,70,13.7,13.7
+Madrid,Moscardó,119,3919,295000,71,7.6,9.2
+Madrid,Aluche,189,3911,290000,75,14.3,14.8
+Madrid,Valdecarros,54,3887,376500,85,0.0,0.0
+Madrid,Arcos,71,3824,260000,75,18.3,5.6
+Madrid,Vista Alegre,199,3820,275000,71,14.6,12.6
+Madrid,Numancia,225,3780,226000,61,16.9,14.2
+Madrid,Zofío,84,3742,249500,66,15.5,10.7
+Madrid,Butarque,128,3717,294000,78,10.2,9.4
+Madrid,Casco Histórico de Vallecas,137,3711,258000,68,10.2,10.2
+Madrid,Ambroz,63,3710,250000,64,14.3,14.3
+Madrid,Águilas,131,3679,270000,74,20.6,12.2
+Madrid,Buena Vista,152,3640,258500,70,17.1,11.2
+Madrid,Pradolongo,87,3631,250000,67,18.4,11.5
+Madrid,Amposta,81,3605,209000,58,19.8,3.7
+Madrid,Portazgo,93,3571,265000,70,18.3,6.5
+Madrid,Los Cármenes,59,3565,299000,83,18.6,15.3
+Madrid,Palomeras Bajas,149,3562,240000,70,21.5,10.1
+Madrid,Puerta Bonita,205,3560,250000,70,18.0,12.2
+Madrid,Los Rosales,186,3557,244250,68,17.7,10.2
+Madrid,San Diego,327,3556,220000,63,17.1,9.2
+Madrid,Palomeras sureste,148,3545,252500,70,16.2,14.2
+Madrid,Abrantes,131,3534,269900,77,10.7,14.5
+Madrid,Hellín,46,3431,284500,81,17.4,17.4
+Madrid,San Fermín,55,3417,240000,70,21.8,5.5
+Madrid,Villaverde Alto,272,3270,238500,71,12.1,10.3
+Madrid,Los Ángeles,101,3235,250000,84,13.9,14.9
+Madrid,Entrevías,137,3090,243000,74,13.9,10.9
+Madrid,Orcasitas,74,2955,322500,105,8.1,17.6
+Madrid,San Cristóbal,91,2941,187000,63,9.9,8.8
+Valencia,El Pla del Remei,106,5843,1100000,184,9.4,2.8
+Valencia,Sant Francesc,176,5667,822500,152,8.5,5.7
+Valencia,Gran Vía,115,5339,790000,161,5.2,3.5
+Valencia,Penya-Roja,113,5221,670000,130,8.0,5.3
+Valencia,Russafa,236,5000,550000,107,14.8,6.4
+Valencia,Sant Pau,97,4850,559000,118,4.1,6.2
+Valencia,Ciutat de les Arts i de les Ciencies,62,4843,590000,117,8.1,6.5
+Valencia,El Mercat,82,4832,435000,98,8.5,7.3
+Valencia,La Xerea,68,4615,688000,172,4.4,2.9
+Valencia,Exposició,44,4612,750000,164,2.3,9.1
+Valencia,La Seu,67,4535,445000,105,11.9,6.0
+Valencia,Mestalla,66,4509,488000,108,18.2,6.1
+Valencia,El Pilar,102,4353,395000,93,11.8,5.9
+Valencia,Nou Campanar,32,4280,485000,104,6.2,9.4
+Valencia,La Roqueta,79,4237,500000,116,11.4,5.1
+Valencia,El Carme,95,4091,399000,100,11.6,3.2
+Valencia,La Punta,38,3906,430000,98,15.8,2.6
+Valencia,Nou Benicalap,63,3894,389900,113,7.9,7.9
+Valencia,El Botànic,65,3846,480000,121,23.1,4.6
+Valencia,La Petxina,85,3827,490000,105,8.2,5.9
+Valencia,Trinitat,45,3776,320000,97,11.1,8.9
+Valencia,Playa de la Malvarrosa,144,3774,280000,77,9.0,4.9
+Valencia,El Cabanyal-El Canyamelar,307,3723,350000,91,15.0,5.9
+Valencia,Arrancapins,180,3675,449950,116,15.0,8.3
+Valencia,Malilla,144,3670,355000,106,9.0,8.3
+Valencia,Safranar,48,3627,312500,87,6.2,2.1
+Valencia,Campanar,55,3564,440000,111,25.5,5.5
+Valencia,El Grau,99,3440,330000,93,26.3,5.1
+Valencia,Ciutat Jardí,79,3398,365000,109,25.3,5.1
+Valencia,Albors,52,3374,289000,84,9.6,1.9
+Valencia,La Creu del Grau,102,3349,277450,81,11.8,4.9
+Valencia,Aiora,154,3316,271000,86,14.9,3.9
+Valencia,L'Illa Perduda,30,3304,307000,97,20.0,6.7
+Valencia,Sant Antoni,40,3258,285000,100,2.5,5.0
+Valencia,Mont-Olivet,123,3246,303000,90,8.1,12.2
+Valencia,Benimaclet,94,3238,340000,98,26.6,6.4
+Valencia,En Corts,83,3193,289000,90,12.0,8.4
+Valencia,Fonteta de Sant Lluìs,40,3192,290000,97,7.5,5.0
+Valencia,Marxalenes,65,3145,230000,80,15.4,6.2
+Valencia,Morvedre,58,3141,331500,96,13.8,5.2
+Valencia,L'Amistat,41,3125,249000,70,36.6,0.0
+Valencia,La Raiosa,130,3063,289000,92,9.2,4.6
+Valencia,Beteró,67,3041,299000,89,11.9,9.0
+Valencia,Camí Fondo,36,3030,260000,86,8.3,5.6
+Valencia,Barrio de Favara,43,2989,320000,108,9.3,9.3
+Valencia,Patraix,134,2948,310000,104,20.1,4.5
+Valencia,La Creu Coberta,34,2936,292500,96,11.8,5.9
+Valencia,Tres Forques,61,2927,235000,85,9.8,3.3
+Valencia,Nou Moles,205,2906,291000,100,22.4,3.9
+Valencia,Benicalap,207,2895,245000,84,20.8,4.3
+Valencia,L'Hort de Senabre,89,2871,285000,100,12.4,4.5
+Valencia,El Calvari,52,2836,236500,75,15.4,7.7
+Valencia,Les Tendetes,35,2832,280000,83,14.3,5.7
+Valencia,Soternes,52,2828,260000,99,19.2,3.8
+Valencia,Sant Isidre,39,2826,299000,101,7.7,2.6
+Valencia,La Llum,32,2810,301500,96,15.6,6.2
+Valencia,Sant Marcellí,59,2762,245000,97,18.6,10.2
+Valencia,Tormos,60,2736,219370,81,11.7,8.3
+Valencia,Vara de Quart,92,2681,287500,102,8.7,8.7
+Valencia,Torrefiel,171,2625,220000,91,15.2,5.8
+Valencia,Na Rovella,75,2625,255000,97,8.0,4.0
+Valencia,Ciutat Fallera,45,2557,215000,88,17.8,6.7
+Valencia,Benimàmet,108,2466,204450,83,20.4,4.6
+Valencia,Els Orriols,141,2430,169000,70,10.6,5.0
+Valencia,El Castellar-L'Oliveral,43,2375,195000,85,4.7,7.0
+Valencia,Natzaret,54,2210,199000,85,14.8,5.6
+Valencia,La Torre,50,1943,212000,94,6.0,4.0
+Seville,Buhaira - Huerta del Rey,43,5179,565000,114,7.0,23.3
+Seville,Calle Betis - Pagés del Corro,61,4700,349999,74,27.9,14.8
+Seville,Santa Cruz - Alfalfa,107,4605,560000,120,13.1,7.5
+Seville,San Bernardo - Avenida de Cádiz,35,4583,550000,122,0.0,8.6
+Seville,Puerta Carmona-Puerta Osario-Amador de los Ríos,78,4466,360625,81,6.4,16.7
+Seville,Plaza de Cuba - República Argentina,34,4400,700000,182,2.9,11.8
+Seville,Arenal - Museo - Tetuán,143,4259,525000,129,14.0,8.4
+Seville,Encarnación-Las Setas,62,4206,475000,127,3.2,6.5
+Seville,López de Gomara,57,4167,367900,83,12.3,17.5
+Seville,Plaza de la Gavidia-San Lorenzo,51,4159,425000,100,7.8,23.5
+Seville,Felipe II - Bueno Monreal,38,4131,615000,145,10.5,26.3
+Seville,San Vicente,56,4114,454500,110,8.9,12.5
+Seville,Feria,87,4091,299000,75,12.6,17.2
+Seville,Asunción - Adolfo Suárez,57,4045,585000,144,3.5,19.3
+Seville,Parque de los Principes - Calle Niebla,30,4028,417500,101,3.3,23.3
+Seville,Nervión,134,4004,475000,121,11.2,18.7
+Seville,Alameda,45,3919,350640,79,15.6,22.2
+Seville,Ramón de Carranza - Madre Rafols,57,3884,550000,135,10.5,5.3
+Seville,Luis Montoto - Santa Justa,56,3808,475000,115,14.3,19.6
+Seville,San Julián,82,3778,349500,93,19.5,17.1
+Seville,Ronda de Triana-Patrocinio-Turruñuelo,43,3696,295000,78,0.0,18.6
+Seville,Cruz del Campo,48,3667,469750,120,0.0,2.1
+Seville,Reina Mercedes - Heliópolis,38,3631,662500,211,7.9,28.9
+Seville,Arroyo - Santa Justa,93,3531,335000,89,9.7,10.8
+Seville,Parlamento - Torneo,58,3475,304825,88,10.3,10.3
+Seville,Cruz Roja - Capuchinos,31,3448,399000,112,6.5,12.9
+Seville,Bami - Pineda,71,3412,412000,120,8.5,14.1
+Seville,Gran Plaza - Marqués de Pickman - Ciudad Jardín,126,3269,324500,106,11.1,11.9
+Seville,El Juncal - El Plantinar,41,3182,320000,90,14.6,31.7
+Seville,Tiro de Línea,33,3062,215000,70,6.1,21.2
+Seville,Los Bermejales,39,2965,370000,111,25.6,25.6
+Seville,Jardines de Hércules,37,2963,335000,114,0.0,13.5
+Seville,Alcalde L. Uruñuela - Palacio de Congresos,59,2923,339990,109,16.9,13.6
+Seville,El Tardón,45,2910,202000,72,13.3,8.9
+Seville,Santa Clara,45,2754,475000,178,11.1,15.6
+Seville,Avenida de las Ciencias,78,2737,297450,112,16.7,12.8
+Seville,Palmas Altas,64,2645,378250,136,0.0,1.6
+Seville,Emilio Lemos,40,2559,265000,105,20.0,15.0
+Seville,Pio Xii,33,2525,210000,70,12.1,9.1
+Seville,Doctor Fedriani,90,2389,170000,69,13.3,18.9
+Seville,Cerro del Águila,121,2364,179900,78,10.7,12.4
+Seville,Santa Aurelia,41,2250,187000,79,12.2,14.6
+Seville,San Jerónimo,94,2246,177450,76,14.9,10.6
+Seville,Bellavista,97,2191,189900,92,14.4,19.6
+Seville,Pino Montano,81,2190,193000,82,11.1,21.0
+Seville,San Pablo,102,2179,147000,68,14.7,4.9
+Seville,Villegas - Los Príncipes,98,2158,145000,72,16.3,5.1
+Seville,Parque Alcosa,55,1933,169900,90,5.5,5.5
+Seville,Los Pajaritos,71,1597,83000,53,5.6,2.8
+Seville,Palmete-Padre Pío-Hacienda San Antonio,137,1478,195000,124,10.9,10.2
+Seville,Su Eminencia - La Oliva,98,1467,121500,80,6.1,14.3
+Seville,La Plata,64,1437,128500,88,7.8,10.9
+Seville,Torreblanca,149,1009,125000,112,5.4,4.0
