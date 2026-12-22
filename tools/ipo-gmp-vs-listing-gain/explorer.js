@@ -42,24 +42,24 @@ const IpoExplorer = (() => {
   function bandRows(rows) {
     return bands.map(([, label, predicate]) => {
       const s = stats(rows.filter(r => predicate(r.gmpPercent)));
-      return `<tr><th scope="row">${label}</th>${[s.n, format(s.medianGmp, '%'), format(s.medianGain, '%'), format(s.mae, ' pp'), format(s.within5, '%'), format(s.within10, '%'), format(s.loss, '%')].map(v => `<td>${v}</td>`).join('')}</tr>`;
+      return `<tr><th scope="row">${label}</th>${[s.n, format(s.medianGmp, '%'), format(s.medianGain, '%'), format(s.mae), format(s.within5, '%'), format(s.within10, '%'), format(s.loss, '%')].map(v => `<td>${v}</td>`).join('')}</tr>`;
     }).join('');
   }
   function listingRows(rows) {
     if (!rows.length) return '<tr><td colspan="10">No listings match these filters. Widen the selection or reset the filters.</td></tr>';
-    return rows.map(r => `<tr><th scope="row"><a href="${escape(r.url)}">${escape(r.ipoName)}</a>${r.sourceWarning ? `<span title="${escape(r.sourceWarning)}"> †</span>` : ''}</th>${[escape(r.category), escape(r.listingDate), format(r.issueSizeCr, '', 2), format(r.issuePrice, '', 2), format(r.gmp, '', 2), format(r.gmpPercent, '%', 2), format(r.listingPrice, '', 2), format(r.listingGainPercent, '%', 2), format(r.errorPp, ' pp', 2)].map(v => `<td>${v}</td>`).join('')}</tr>`).join('');
+    return rows.map(r => `<tr><th scope="row"><a href="${escape(r.url)}">${escape(r.ipoName)}</a>${r.sourceWarning ? `<span title="${escape(r.sourceWarning)}"> †</span>` : ''}</th><td>${escape(r.category)}</td><td>${escape(r.listingDate)}</td>${[format(r.issueSizeCr, '', 2), format(r.issuePrice, '', 2), format(r.gmp, '', 2), format(r.gmpPercent, '%', 2), format(r.listingPrice, '', 2), format(r.listingGainPercent, '%', 2), format(r.errorPp, '', 2)].map(v => `<td class="num">${v}</td>`).join('')}</tr>`).join('');
   }
   function chart(rows) {
     if (!rows.length) return '<p class="empty-chart">No listings to plot for this selection.</p>';
     const low = Math.min(-10, Math.floor(Math.min(...rows.flatMap(r => [r.gmpPercent, r.listingGainPercent])) / 25) * 25);
     const high = Math.max(25, (Math.floor(Math.max(...rows.flatMap(r => [r.gmpPercent, r.listingGainPercent])) / 25) + 1) * 25);
-    const x = value => 65 + (value - low) / (high - low) * 610, y = value => 315 - (value - low) / (high - low) * 270;
-    const ticks = Array.from({length: 6}, (_, i) => {
-      const value = low + (high - low) * i / 5;
-      return `<text x="${x(value)}" y="335" text-anchor="middle">${value.toFixed(0)}%</text><text x="55" y="${y(value) + 4}" text-anchor="end">${value.toFixed(0)}%</text>`;
+    const at = value => (value - low) / (high - low) * 100;
+    const step = high - low > 100 ? 50 : 25;
+    const ticks = Array.from({length: 40}, (_, i) => -100 + i * step).filter(value => value >= low && value <= high).map(value => {
+      return `<i class="grid" style="bottom:${at(value).toFixed(1)}%"><b>${value.toFixed(0)}%</b></i><b class="tick" style="left:${at(value).toFixed(1)}%">${value.toFixed(0)}%</b>`;
     }).join('');
-    const points = rows.map(r => `<circle cx="${x(r.gmpPercent)}" cy="${y(r.listingGainPercent)}" r="3.5" fill="${r.category === 'Mainboard' ? '#0369a1' : '#b45309'}" opacity=".65"><title>${escape(r.ipoName)}: GMP ${r.gmpPercent}%, listing ${r.listingGainPercent}%</title></circle>`).join('');
-    return `<svg id="scatter" viewBox="0 0 720 370" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Last pre-listing GMP versus actual listing gain</title><desc id="chart-desc">Each dot is an issue. Blue is mainboard; orange is SME. Above the diagonal means the listing beat GMP. Exact values are in the table.</desc><path d="M65 45V315H675 M65 315L675 45" fill="none" stroke="#64748b" stroke-width="1.5"/>${ticks}${points}<text x="370" y="364" text-anchor="middle">Last GMP / issue price (%)</text><text transform="translate(15 180) rotate(-90)" text-anchor="middle">Actual listing gain (%)</text></svg>`;
+    const points = rows.map(r => `<i class="dot ${r.category === 'Mainboard' ? 'new' : 'old'}" style="left:${at(r.gmpPercent).toFixed(2)}%;bottom:${at(r.listingGainPercent).toFixed(2)}%" title="${escape(r.ipoName)}: premium ${r.gmpPercent}%, first day ${r.listingGainPercent}%"></i>`).join('');
+    return `<div class="plot scatter" role="img" aria-label="Each dot is one listing: last premium across, real listing gain up. Dots above the diagonal opened higher than the premium said. Exact figures are in the table below.">${ticks}<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="even" d="M0 100L100 0"/></svg>${points}</div>`;
   }
   function csv(rows, columns) {
     const cell = value => '"' + String(value ?? '').replace(/"/g, '""') + '"';
