@@ -1,0 +1,170 @@
+---
+title: "ZAP Imóveis and VivaReal API: Brazil listings | Daemon Data"
+description: "Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates. Read live at each run. 1,000 listings cost $1."
+url: https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/
+updated: 2026-12-24
+publisher: Daemon Data
+---
+
+# ZAP Imóveis and VivaReal API
+
+Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates. Read live at each run. 1,000 listings cost $1.
+
+New flats for sale on ZAP in the last days of October 2026 asked **R$ 11,209 per m²** in São Paulo and **R$ 6,475** in Rio de Janeiro at the median.
+
+Listings created from 28 to 31 October 2026, asking prices. 41 of our 41 checks from 4 November to 24 December 2026 returned rows.
+
+| City | New flats read | Median per m² | Median condo fee | State a condo fee |
+|---|---|---|---|---|
+| São Paulo | 2,663 | R$ 11,209 | R$ 963 | 91% |
+| Rio de Janeiro | 2,796 | R$ 6,475 | R$ 900 | 91% |
+
+| Listing | Neighbourhood | City | Size | Condo fee | Price |
+|---|---|---|---|---|---|
+| Apartamento com 3 Quartos à venda, 133m² | Cidade Monções | São Paulo | 133 m² | R$ 2,000 | R$ 2,300,000 |
+| Apartamento com 2 Quartos à venda, 96m² | Higienópolis | São Paulo | 96 m² | R$ 1,371 | R$ 1,500,000 |
+| Apartamento com 2 Quartos à venda, 44m² | Brás | São Paulo | 44 m² | R$ 400 | R$ 399,999 |
+| Apartamento com 3 Quartos à venda, 198m² | Santa Cecília | São Paulo | 198 m² | R$ 3,061 | R$ 2,200,000 |
+| Apartamento com 2 Quartos à venda, 105m² | Pinheiros | São Paulo | 105 m² | R$ 2,000 | R$ 2,000,000 |
+| Apartamento com 3 Quartos à venda, 126m² | Perdizes | São Paulo | 126 m² | R$ 2,030 | R$ 1,600,000 |
+
+Six real rows, read on 22 December 2026.
+
+1,000 listings cost $1
+
+[Open on Apify](https://apify.com/data_daemon/zap-imoveis-vivareal-scraper)
+
+The free $5 a month on Apify covers about 5,000 listings.
+
+List price, checked 24 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+
+## What is in a row
+
+| Field | Example from a real record |
+|---|---|
+| `id` | 2920089342 |
+| `portal` | Zap Imóveis |
+| `url` | https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-c... |
+| `title` | Apartamento com 4 Quartos à venda, 153m² |
+| `business` | sale |
+| `priceBrl` | 1300000 |
+| `monthlyCondoFeeBrl` | 2395 |
+| `yearlyIptuBrl` | 5000 |
+| `pricePerSqmBrl` | 8496.73 |
+| `usableAreaSqm` | 153 |
+
+### All 44 fields
+
+`id`, `portal`, `url`, `title`, `business`, `listingType`, `priceBrl`, `rentalPeriod`, `monthlyCondoFeeBrl`, `yearlyIptuBrl`, `pricePerSqmBrl`, `usableAreaSqm`, `totalAreaSqm`, `bedrooms`, `bathrooms`, `suites`, `parkingSpaces`, `unitTypes`, `unitSubTypes`, `usageTypes`, `unitFloor`, `floors`, `constructionStatus`, `condominiumName`, `amenities`, `street`, `streetNumber`, `neighborhood`, `zone`, `city`, `state`, `stateCode`, `zipCode`, `latitude`, `longitude`, `createdAt`, `updatedAt`, `publicationType`, `advertiserName`, `advertiserCreci`, `advertiserId`, `imageCount`, `imageUrls`, `scrapedAt`
+
+[OpenAPI definition](https://apify.com/data_daemon/zap-imoveis-vivareal-scraper/api/openapi)
+
+## Call it from your code or agent
+
+### curl
+
+```
+curl -X POST "https://api.apify.com/v2/actors/data_daemon~zap-imoveis-vivareal-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"locations": ["São Paulo, SP"], "business": "sale", "portals": ["zap"], "maxResults": 50}'
+```
+
+### Claude Code
+
+```
+claude mcp add --transport http zap-imoveis-vivareal "https://mcp.apify.com/?tools=data_daemon/zap-imoveis-vivareal-scraper"
+```
+
+### VS Code
+
+In `.mcp.json`, which Claude Code reads as well.
+
+```
+{
+  "mcpServers": {
+    "zap-imoveis-vivareal": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/zap-imoveis-vivareal-scraper"
+    }
+  }
+}
+```
+
+### Cursor
+
+In `.cursor/mcp.json`.
+
+```
+{
+  "mcpServers": {
+    "zap-imoveis-vivareal": {
+      "url": "https://mcp.apify.com/?tools=data_daemon/zap-imoveis-vivareal-scraper"
+    }
+  }
+}
+```
+
+MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/zap-imoveis-vivareal-scraper`. Your client opens Apify to sign in; a token in a header works too.
+
+[Token, limits and long runs](https://datadmon.github.io/docs/#one-http-call-synchronous). As a file: [Python](https://github.com/datadmon/apify-data-actors-examples/blob/main/python/zap-imoveis-vivareal-scraper.py), [Node.js](https://github.com/datadmon/apify-data-actors-examples/blob/main/node/zap-imoveis-vivareal-scraper.mjs), [n8n](https://github.com/datadmon/apify-data-actors-examples/blob/main/n8n/zap-imoveis-vivareal-scraper.json).
+
+### All 19 input fields
+
+| Field | What it does |
+|---|---|
+| `locations` | One per line: `City, UF` (`São Paulo, SP`), a state code alone (`SC`) for the whole state, `Neighborhood, City, UF` (`Moema, São Paulo, SP`), a city without the state, or a search link copied from zapimoveis.com.br or vivareal.com.br (its city, neighborhood and sale or rent are used). Each location is its own search. Accents are optional: names are checked against the portals' own location search, and the status message says when one is unknown. |
+| `business` | Listings for sale (`sale`) or for rent (`rent`; `priceBrl` is the rent per `rentalPeriod`, monthly by default). |
+| `includeShortStays` | Rentals only: also return listings priced per day (temporada / short stays). Off by default, so every rent is monthly. |
+| `portals` | `zap` (zapimoveis.com.br), `vivareal` (vivareal.com.br) or both. Both portals belong to OLX Brasil and read one listing database (1,610 of 1,612 listings were on both in a 31 Oct 2026 test), so one portal is enough; with both selected a listing id is delivered once. |
+| `listingType` | `used`: properties listed by owners and agencies (resale and rentals). `development`: new launches (lançamentos) from developers. `both`: run both. |
+| `neighborhoods` | Bairro names as the portals spell them, e.g. `Pinheiros`, `Moema`, `Copacabana`. Each neighborhood is searched in every location. |
+| `propertyTypes` | Keep only these types: `apartment`, `house`, `condominium` (casa de condomínio), `penthouse`, `flat`, `studio`, `land`, `commercial`, `office`, `warehouse`, `farm`, `parking`, or a raw code such as `APARTMENT`. Checked on each listing; others are not charged. |
+| `minPrice` | Sale price, or monthly rent for rentals. Leave empty for no limit. |
+| `maxPrice` | Sale price, or monthly rent for rentals. Leave empty for no limit. |
+| `minBedrooms` | Keep listings with at least this many bedrooms. |
+| `minArea` | Keep listings with at least this usable area. |
+| `postedWithinDays` | Only listings created in the last N days (by the portal's `createdAt`). With the default newest-first order the run stops reading a search once it reaches older listings. |
+| `sortBy` | `newest` (created date, newest first) or `relevance` (the portal's default order). |
+| `includeImages` | Up to 10 photo URLs per listing in `imageUrls`. |
+| `maxResultsPerSearch` | Cap per location (and neighborhood). Searches with more than ~1,000 listings are split into price bands automatically. |
+| `maxResults` | Stop after this many saved listings (default 50, about $0.05). 0 = no cap (the run's maximum cost still applies). |
+| `onlyNewSinceLastRun` | Remember delivered listing ids in a key-value store named `zap-vivareal-state` in your account and skip them next time (not charged). |
+| `stateName` | Name of the only-new memory. By default it follows portals, sale/rent, locations and neighborhoods, so different feeds don't mix. |
+| `skipIds` | Listing ids you already have. |
+
+## Price
+
+Rows left out by your filters or by only-new mode are free.
+
+| Listings | Cost with one start |
+|---|---|
+| 100 | $0.10 |
+| 1,000 | $1 |
+| 10,000 | $10 |
+| 100,000 | $100 |
+
+### What is charged, and when
+
+| Event | Price | Charged when |
+|---|---|---|
+| Listing | $0.001 | One property listing saved to the dataset: price, condo fee, IPTU, areas, rooms, address with coordinates, created date, agency and CRECI, photos. Listings skipped by only-new mode, skipIds or the filters are never charged. |
+| Actor Start | $0.001 | Each run, per GB of memory |
+
+## Ready-made examples
+
+- [São Paulo apartments for rent listed this week (Zap + VivaReal)](https://apify.com/data_daemon/zap-imoveis-vivareal-scraper/examples/zap-imoveis-vivareal-api-sao-paulo-apartments-for-rent)
+
+## When something else fits better
+
+This does not give you: registered sale prices (listings carry asking prices).
+
+- **Zap Imóveis and VivaReal websites.** Search and alerts for a person. No export; listing pages one at a time.
+
+## Close by
+
+- [Dubai rent contracts](https://datadmon.github.io/actors/dubai-rent-contracts/)
+- [Dubai property sales](https://datadmon.github.io/actors/dubai-property-transactions/)
+- [Abu Dhabi property sales](https://datadmon.github.io/actors/abu-dhabi-property-transactions/)
+- [Dubai building projects](https://datadmon.github.io/actors/dubai-real-estate-projects/)
+- [Idealista listings](https://datadmon.github.io/actors/idealista-scraper/)

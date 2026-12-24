@@ -1,0 +1,1796 @@
+{
+ "specVersion": "1.0",
+ "host": {
+  "displayName": "Daemon Data",
+  "identifier": "datadmon.github.io",
+  "documentationUrl": "https://datadmon.github.io/docs/"
+ },
+ "entries": [
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:dubai-rent-contracts",
+   "displayName": "Dubai rent contracts API",
+   "type": "application/mcp-server-card+json",
+   "description": "Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:18:50+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/dubai-rent-contracts",
+    "version": "1.0.2",
+    "title": "Dubai rent contracts API",
+    "description": "Leases registered in Ejari: yearly rent, size, area, new or renewed.",
+    "websiteUrl": "https://datadmon.github.io/actors/dubai-rent-contracts/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/dubai-rent-contracts",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "what did flats in Dubai Marina rent for last month",
+    "export registered Ejari rent contracts as CSV"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:dubai-property-transactions",
+   "displayName": "Dubai property transactions API",
+   "type": "application/mcp-server-card+json",
+   "description": "Registered Dubai sales, mortgages and gifts: price, price per sqm, area, project. The register grows every working day. 1,000 transactions cost $2.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:18:50+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/dubai-property-transactions",
+    "version": "1.0.2",
+    "title": "Dubai property transactions API",
+    "description": "Registered sales, mortgages and gifts with price, size, area and project.",
+    "websiteUrl": "https://datadmon.github.io/actors/dubai-property-transactions/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/dubai-property-transactions",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "get registered property sales in Dubai for one month",
+    "what did flats in Business Bay sell for"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:zap-imoveis-vivareal-scraper",
+   "displayName": "ZAP Imóveis and VivaReal API",
+   "type": "application/mcp-server-card+json",
+   "description": "Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates. Read live at each run. 1,000 listings cost $1.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/zap-imoveis-vivareal-scraper",
+    "version": "1.0.1",
+    "title": "ZAP Imóveis and VivaReal API",
+    "description": "Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates.",
+    "websiteUrl": "https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/zap-imoveis-vivareal-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "find apartments for sale in São Paulo with condo fee and IPTU",
+    "new rental listings in Rio de Janeiro every day"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:abu-dhabi-property-transactions",
+   "displayName": "Abu Dhabi property transactions API",
+   "type": "application/mcp-server-card+json",
+   "description": "Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. The source has been down since 17 December 2026. 1,000 sales cost $2.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T12:10:47+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/abu-dhabi-property-transactions",
+    "version": "1.0.2",
+    "title": "Abu Dhabi property transactions API",
+    "description": "Registered sales since 2019 with price, size, district and project.",
+    "websiteUrl": "https://datadmon.github.io/actors/abu-dhabi-property-transactions/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/abu-dhabi-property-transactions",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "get registered property sales in Abu Dhabi",
+    "sold prices per square metre on Al Reem Island"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:dubai-real-estate-projects",
+   "displayName": "Dubai real estate projects API",
+   "type": "application/mcp-server-card+json",
+   "description": "Dubai developments: developer, status, percent complete, units, escrow account, dates. Read from the register at each run. 1,000 projects cost $5.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:13:37+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/dubai-real-estate-projects",
+    "version": "1.0.1",
+    "title": "Dubai real estate projects API",
+    "description": "Registered developments: developer, status, progress, units and dates.",
+    "websiteUrl": "https://datadmon.github.io/actors/dubai-real-estate-projects/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/dubai-real-estate-projects",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "list active off-plan projects in Dubai with developer and progress",
+    "check a Dubai project in the Land Department register"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:idealista-scraper",
+   "displayName": "Idealista listings API",
+   "type": "application/mcp-server-card+json",
+   "description": "Idealista homes for sale and rent: price, price cuts, size, floor, coordinates. Whole cities, read live at each run. 1,000 listings cost $0.50.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:55:14+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/idealista-scraper",
+    "version": "1.0.0",
+    "title": "Idealista listings API",
+    "description": "Homes for sale and rent in Spain, Italy and Portugal: price, price cuts, size, floor and coordinates",
+    "websiteUrl": "https://datadmon.github.io/actors/idealista-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/idealista-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "get all homes for sale in Madrid from Idealista",
+    "new Idealista rentals in Milan since yesterday"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:immobilienscout24-property-scraper",
+   "displayName": "ImmoScout24 listings API",
+   "type": "application/mcp-server-card+json",
+   "description": "Homes, land and offices in Germany: price or cold rent, size, rooms, address, dates. Read live at each run. 1,000 listings cost $1.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:55:14+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/immobilienscout24-property-scraper",
+    "version": "1.0.0",
+    "title": "ImmoScout24 listings API",
+    "description": "Homes, land and offices in Germany: price or cold rent, size, rooms, address and dates.",
+    "websiteUrl": "https://datadmon.github.io/actors/immobilienscout24-property-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/immobilienscout24-property-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "get rental flats in Berlin from ImmoScout24",
+    "average asking rent per square metre in German cities"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:fotocasa-property-scraper",
+   "displayName": "Fotocasa listings API",
+   "type": "application/mcp-server-card+json",
+   "description": "Homes in Spain from Fotocasa: price, price cuts, size, rooms, coordinates, full description. Read live at each run. 1,000 listings cost $1.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:55:13+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/fotocasa-property-scraper",
+    "version": "1.0.0",
+    "title": "Fotocasa listings API",
+    "description": "Homes for sale and rent in Spain: price, price cuts, size, rooms and full description.",
+    "websiteUrl": "https://datadmon.github.io/actors/fotocasa-property-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/fotocasa-property-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "get homes for rent in Barcelona from Fotocasa",
+    "homes in Spain whose price was cut"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:bienici-scraper",
+   "displayName": "Bien'ici listings API",
+   "type": "application/mcp-server-card+json",
+   "description": "Homes in France from Bien'ici: price, agency fees, size, rooms, energy class, coordinates. Read live at each run. 1,000 listings cost $1.50.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:28:59+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/bienici-scraper",
+    "version": "1.0.0",
+    "title": "Bien'ici listings API",
+    "description": "Homes for sale and rent in France: price, fees, size, energy class and coordinates.",
+    "websiteUrl": "https://datadmon.github.io/actors/bienici-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/bienici-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "get flats for rent in Lyon from Bien'ici",
+    "homes for sale in France with energy class"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:otodom-storia-imovirtual-scraper",
+   "displayName": "Otodom, Storia and Imovirtual API",
+   "type": "application/mcp-server-card+json",
+   "description": "Homes in Poland, Romania and Portugal: price, price per m², size, rooms and address. Read live at each run. 1,000 listings cost $1.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/otodom-storia-imovirtual-scraper",
+    "version": "1.0.0",
+    "title": "Otodom, Storia and Imovirtual API",
+    "description": "Homes in Poland, Romania and Portugal: price, price per m², size and address.",
+    "websiteUrl": "https://datadmon.github.io/actors/otodom-storia-imovirtual-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/otodom-storia-imovirtual-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "get flats for rent in Warsaw from Otodom",
+    "homes for sale in Bucharest or Lisbon as a table"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:magicbricks-property-scraper",
+   "displayName": "Magicbricks listings API",
+   "type": "application/mcp-server-card+json",
+   "description": "Homes in India: price, price per sq ft, carpet area, locality, project, possession date. Read live at each run. 1,000 listings cost $1.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:24:11+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/magicbricks-property-scraper",
+    "version": "1.0.1",
+    "title": "Magicbricks listings API",
+    "description": "Homes in India: price, price per sq ft, carpet area, locality and project.",
+    "websiteUrl": "https://datadmon.github.io/actors/magicbricks-property-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/magicbricks-property-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "flats for sale in Pune with price per square foot",
+    "new Magicbricks listings in Bengaluru every day"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:realforeclose-realtaxdeed-auctions",
+   "displayName": "RealForeclose and RealTaxDeed API",
+   "type": "application/mcp-server-card+json",
+   "description": "Foreclosure, tax deed and sheriff sales in 183 counties: case, address, opening bid, sold amount. Read live. 1,000 auction rows cost $5.",
+   "tags": [
+    "property"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/realforeclose-realtaxdeed-auctions",
+    "version": "1.0.0",
+    "title": "RealForeclose and RealTaxDeed API",
+    "description": "Foreclosure, tax deed and Ohio sheriff sales from 183 county auction sites.",
+    "websiteUrl": "https://datadmon.github.io/actors/realforeclose-realtaxdeed-auctions/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/realforeclose-realtaxdeed-auctions",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "upcoming foreclosure auctions in Miami-Dade county",
+    "results of tax deed sales in Florida"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:india-new-company-registrations",
+   "displayName": "Newly registered companies in India API",
+   "type": "application/mcp-server-card+json",
+   "description": "New Indian companies: name, CIN, type, state, activity, capital, registered office. New names every working day. 1,000 companies cost $3.",
+   "tags": [
+    "companies"
+   ],
+   "updatedAt": "2026-12-24T11:55:14+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/india-new-company-registrations",
+    "version": "1.0.1",
+    "title": "Newly registered companies in India API",
+    "description": "Fresh incorporations: CIN, type, state, activity, capital and address.",
+    "websiteUrl": "https://datadmon.github.io/actors/india-new-company-registrations/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/india-new-company-registrations",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "companies registered in India yesterday",
+    "new private limited companies in Maharashtra this week"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:india-company-data",
+   "displayName": "MCA company data API",
+   "type": "application/mcp-server-card+json",
+   "description": "Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3.",
+   "tags": [
+    "companies"
+   ],
+   "updatedAt": "2026-12-24T11:24:11+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/india-company-data",
+    "version": "1.0.1",
+    "title": "MCA company data API",
+    "description": "Status, capital, address and directors for a CIN or a company name.",
+    "websiteUrl": "https://datadmon.github.io/actors/india-company-data/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/india-company-data",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "look up an Indian company by CIN",
+    "who are the directors of this Indian company"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:uk-gazette-insolvency-notices",
+   "displayName": "UK Gazette insolvency API",
+   "type": "application/mcp-server-card+json",
+   "description": "UK insolvency notices: company number, petitioner, court, hearing date. Read from The Gazette at each run. 1,000 notices with details cost $5.",
+   "tags": [
+    "companies"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/uk-gazette-insolvency-notices",
+    "version": "1.0.2",
+    "title": "UK Gazette insolvency API",
+    "description": "Winding-up petitions, administrations and liquidations from The Gazette.",
+    "websiteUrl": "https://datadmon.github.io/actors/uk-gazette-insolvency-notices/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/uk-gazette-insolvency-notices",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "winding-up petitions published in the UK this week",
+    "is there an insolvency notice for this company number"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:saudi-etimad-tenders",
+   "displayName": "Etimad tenders API",
+   "type": "application/mcp-server-card+json",
+   "description": "Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3.",
+   "tags": [
+    "companies"
+   ],
+   "updatedAt": "2026-12-24T11:55:14+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/saudi-etimad-tenders",
+    "version": "1.0.2",
+    "title": "Etimad tenders API",
+    "description": "Tenders on Etimad: agency, activity, region, deadlines and fees.",
+    "websiteUrl": "https://datadmon.github.io/actors/saudi-etimad-tenders/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/saudi-etimad-tenders",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "new government tenders in Riyadh",
+    "which company won this Saudi tender"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:importyeti-scraper",
+   "displayName": "ImportYeti data API",
+   "type": "application/mcp-server-card+json",
+   "description": "US bills of lading: importer, supplier, country, weight, containers, cargo. The latest ones at each run. 1,000 shipments cost $2.",
+   "tags": [
+    "companies"
+   ],
+   "updatedAt": "2026-12-24T11:24:11+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/importyeti-scraper",
+    "version": "1.0.2",
+    "title": "ImportYeti data API",
+    "description": "Bills of lading by importer or supplier, read from ImportYeti.",
+    "websiteUrl": "https://datadmon.github.io/actors/importyeti-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/importyeti-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "who supplies this US importer",
+    "latest bills of lading for a company"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:company-domain-finder",
+   "displayName": "Company name to website API",
+   "type": "application/mcp-server-card+json",
+   "description": "Company names in, official websites out, with a confidence score and social links. Checked live at each run. 1,000 companies found cost $0.60.",
+   "tags": [
+    "companies"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/company-domain-finder",
+    "version": "1.0.1",
+    "title": "Company name to website API",
+    "description": "Put in company names, get their official websites with a confidence score.",
+    "websiteUrl": "https://datadmon.github.io/actors/company-domain-finder/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/company-domain-finder",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "find the websites of these company names",
+    "LinkedIn page for a list of domains"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:iimjobs-jobs-scraper",
+   "displayName": "IIMJobs API",
+   "type": "application/mcp-server-card+json",
+   "description": "IIMJobs vacancies: full description, experience, salary when shown, skills, applicant count. Read live at each run. 1,000 jobs cost $5.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/iimjobs-jobs-scraper",
+    "version": "1.0.3",
+    "title": "IIMJobs API",
+    "description": "Management, finance and consulting jobs in India with full descriptions.",
+    "websiteUrl": "https://datadmon.github.io/actors/iimjobs-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/iimjobs-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "finance manager jobs in Mumbai from IIMJobs",
+    "all new IIMJobs vacancies every day"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:hirist-jobs-scraper",
+   "displayName": "Hirist API",
+   "type": "application/mcp-server-card+json",
+   "description": "Hirist vacancies: skills, experience, full description, applicants, employer rating. Read live at each run. 1,000 jobs cost $5.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/hirist-jobs-scraper",
+    "version": "1.0.2",
+    "title": "Hirist API",
+    "description": "Indian tech jobs with full descriptions, skills and applicant counts.",
+    "websiteUrl": "https://datadmon.github.io/actors/hirist-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/hirist-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "DevOps jobs in Bengaluru from Hirist",
+    "all new Hirist vacancies every day"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:oracle-hcm-jobs-scraper",
+   "displayName": "Oracle Recruiting Cloud API",
+   "type": "application/mcp-server-card+json",
+   "description": "Every open job on an employer's Oracle career site: title, places, date, full description. Read live at each run. 1,000 jobs cost $5.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/oracle-hcm-jobs-scraper",
+    "version": "1.0.2",
+    "title": "Oracle Recruiting Cloud API",
+    "description": "Every open job on an employer site that runs on Oracle Recruiting Cloud.",
+    "websiteUrl": "https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/oracle-hcm-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "export every open job from an Oracle careers page",
+    "new jobs at JPMorgan Chase this week"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:onlinejobs-ph-scraper",
+   "displayName": "OnlineJobs.ph API",
+   "type": "application/mcp-server-card+json",
+   "description": "Remote jobs in the Philippines: wage range, pay period, hours, skills, full description. Read live at each run. 1,000 jobs cost $2.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:24:11+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/onlinejobs-ph-scraper",
+    "version": "1.0.2",
+    "title": "OnlineJobs.ph API",
+    "description": "Remote and assistant jobs in the Philippines with wages split into numbers.",
+    "websiteUrl": "https://datadmon.github.io/actors/onlinejobs-ph-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/onlinejobs-ph-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "virtual assistant jobs in the Philippines with wages",
+    "new OnlineJobs.ph vacancies since yesterday"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:career-site-jobs-scraper",
+   "displayName": "Career site jobs API",
+   "type": "application/mcp-server-card+json",
+   "description": "Open jobs from company career sites: title, place, salary range, description, apply link. Read live at each run. 1,000 jobs cost $1.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:28:59+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/career-site-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Career site jobs API",
+    "description": "Jobs from Workday, Greenhouse, Lever, Ashby and SmartRecruiters.",
+    "websiteUrl": "https://datadmon.github.io/actors/career-site-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/career-site-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "open jobs on these companies' Workday or Greenhouse sites",
+    "data engineer jobs across company career sites"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:naukri-jobs-scraper",
+   "displayName": "Naukri API",
+   "type": "application/mcp-server-card+json",
+   "description": "Naukri vacancies: salary in LPA, experience, skills, applicants, views, full description. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/naukri-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Naukri API",
+    "description": "Indian jobs with salary in LPA, experience, skills and applicants.",
+    "websiteUrl": "https://datadmon.github.io/actors/naukri-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/naukri-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "data analyst jobs in Bengaluru with salary from Naukri",
+    "every new Naukri vacancy of the last day"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:foundit-jobs-scraper",
+   "displayName": "foundit API",
+   "type": "application/mcp-server-card+json",
+   "description": "foundit.in vacancies: employer, city, experience, skills, salary when shown, full description. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/foundit-jobs-scraper",
+    "version": "1.0.1",
+    "title": "foundit API",
+    "description": "Indian jobs by keyword, city and experience, full descriptions included.",
+    "websiteUrl": "https://datadmon.github.io/actors/foundit-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/foundit-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "sales jobs in Delhi from foundit",
+    "full export of new foundit vacancies"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:india-jobs-feed",
+   "displayName": "India jobs API",
+   "type": "application/mcp-server-card+json",
+   "description": "One search over ten Indian job boards: company, city, experience, pay, skills. Read live. No own fee: you pay each board's price and start fee.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T12:10:48+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/india-jobs-feed",
+    "version": "1.0.1",
+    "title": "India jobs API",
+    "description": "One search across ten Indian job boards, duplicates folded.",
+    "websiteUrl": "https://datadmon.github.io/actors/india-jobs-feed/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/india-jobs-feed",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "search ten Indian job boards at once",
+    "one daily feed of new jobs in India without duplicates"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:india-jobs-mcp",
+   "displayName": "India jobs MCP server",
+   "type": "application/mcp-server-card+json",
+   "description": "Ten Indian job boards as tools for Claude, Cursor and other agents. Searched live. No own fee: you pay each board's price and start fee.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T12:10:48+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/india-jobs-mcp",
+    "version": "1.0.1",
+    "title": "India jobs MCP server",
+    "description": "The same ten boards as a tool for Claude, Cursor and other agents.",
+    "websiteUrl": "https://datadmon.github.io/actors/india-jobs-mcp/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://data-daemon--india-jobs-mcp.apify.actor/mcp",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": true,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "let my assistant search Indian job boards",
+    "which jobs were posted in India since yesterday"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:instahyre-jobs-scraper",
+   "displayName": "Instahyre API",
+   "type": "application/mcp-server-card+json",
+   "description": "Instahyre tech jobs: skills, city, experience, full description, company headcount. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/instahyre-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Instahyre API",
+    "description": "Tech jobs at Indian product companies by skill, city and company size.",
+    "websiteUrl": "https://datadmon.github.io/actors/instahyre-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/instahyre-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "backend jobs at Indian startups from Instahyre",
+    "tech jobs in India by company size"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:shine-jobs-scraper",
+   "displayName": "Shine.com API",
+   "type": "application/mcp-server-card+json",
+   "description": "Shine.com vacancies: salary range, experience, skills, industry, expiry date, description. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/shine-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Shine.com API",
+    "description": "Indian jobs with salary range, experience, skills and industry.",
+    "websiteUrl": "https://datadmon.github.io/actors/shine-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/shine-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "accountant jobs in Kolkata with salary from Shine",
+    "new Shine.com vacancies every day"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:apna-jobs-scraper",
+   "displayName": "Apna API",
+   "type": "application/mcp-server-card+json",
+   "description": "Apna vacancies: salary, locality, PIN code, education, openings, work mode. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:55:13+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/apna-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Apna API",
+    "description": "Indian jobs with salary, locality, department and work mode.",
+    "websiteUrl": "https://datadmon.github.io/actors/apna-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/apna-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "delivery jobs in Hyderabad from Apna",
+    "work from home jobs in India with salary"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:workindia-jobs-scraper",
+   "displayName": "WorkIndia API",
+   "type": "application/mcp-server-card+json",
+   "description": "WorkIndia vacancies: monthly salary, locality, PIN code, education, skills, posting date. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/workindia-jobs-scraper",
+    "version": "1.0.1",
+    "title": "WorkIndia API",
+    "description": "Indian jobs with monthly salary, city, locality and PIN code.",
+    "websiteUrl": "https://datadmon.github.io/actors/workindia-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/workindia-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "telecaller jobs in Mumbai with monthly salary",
+    "warehouse jobs in India by PIN code"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:cutshort-jobs-scraper",
+   "displayName": "Cutshort API",
+   "type": "application/mcp-server-card+json",
+   "description": "Cutshort startup jobs in India: salary range, remote policy, skills, company size and stage. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/cutshort-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Cutshort API",
+    "description": "Indian startup jobs with salary range, skills and remote policy.",
+    "websiteUrl": "https://datadmon.github.io/actors/cutshort-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/cutshort-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "startup jobs in India with salary range",
+    "remote React jobs on Cutshort"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:unstop-scraper",
+   "displayName": "Unstop API",
+   "type": "application/mcp-server-card+json",
+   "description": "Internships, jobs, hackathons and quizzes: stipend or prize, deadline, eligibility. Read live at each run. 1,000 entries cost $1.50.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/unstop-scraper",
+    "version": "1.0.1",
+    "title": "Unstop API",
+    "description": "Internships, jobs, hackathons and competitions with prizes and deadlines.",
+    "websiteUrl": "https://datadmon.github.io/actors/unstop-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/unstop-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "open hackathons in India with prize money",
+    "paid internships in India closing this month"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:jobgether-jobs-scraper",
+   "displayName": "Jobgether jobs API",
+   "type": "application/mcp-server-card+json",
+   "description": "Remote jobs with salary, skills, seniority, countries and apply link. The site has refused our checks since 11 December 2026. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T12:10:48+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/jobgether-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Jobgether jobs API",
+    "description": "Remote jobs worldwide by skill, country, seniority and salary.",
+    "websiteUrl": "https://datadmon.github.io/actors/jobgether-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/jobgether-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "remote jobs open to people in Portugal",
+    "remote data engineer jobs with salary"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:welcome-to-the-jungle-jobs-scraper",
+   "displayName": "Welcome to the Jungle API",
+   "type": "application/mcp-server-card+json",
+   "description": "Jobs in France and abroad: contract type, salary when shown, company profile, description. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/welcome-to-the-jungle-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Welcome to the Jungle API",
+    "description": "Jobs from the France-focused board with company profiles.",
+    "websiteUrl": "https://datadmon.github.io/actors/welcome-to-the-jungle-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/welcome-to-the-jungle-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "jobs in Paris from Welcome to the Jungle",
+    "new French startup vacancies every day"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:getonbrd-jobs-scraper",
+   "displayName": "Get on Board jobs API",
+   "type": "application/mcp-server-card+json",
+   "description": "Latin American tech jobs: monthly pay in US dollars, seniority, skills, country eligibility. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/getonbrd-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Get on Board jobs API",
+    "description": "Latin American tech jobs with monthly salary in US dollars.",
+    "websiteUrl": "https://datadmon.github.io/actors/getonbrd-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/getonbrd-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "remote tech jobs in Latin America with salary in dollars",
+    "new Get on Board vacancies in Chile"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:gupy-jobs-scraper",
+   "displayName": "Gupy API",
+   "type": "application/mcp-server-card+json",
+   "description": "Brazilian vacancies: company, city, state, contract type, workplace, full description. Read live at each run. 1,000 jobs cost $0.80.",
+   "tags": [
+    "jobs"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/gupy-jobs-scraper",
+    "version": "1.0.1",
+    "title": "Gupy API",
+    "description": "Brazilian jobs with city, state, workplace and contract type.",
+    "websiteUrl": "https://datadmon.github.io/actors/gupy-jobs-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/gupy-jobs-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "vagas de analista em São Paulo no Gupy",
+    "new jobs in Brazil from the Gupy portal"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:india-ipo-tracker",
+   "displayName": "India IPO API",
+   "type": "application/mcp-server-card+json",
+   "description": "Indian IPOs: grey market premium, subscription by investor group, dates, listing gain. Read live at each run. 1,000 report rows cost $5.",
+   "tags": [
+    "markets"
+   ],
+   "updatedAt": "2026-12-24T11:55:14+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/india-ipo-tracker",
+    "version": "1.0.3",
+    "title": "India IPO API",
+    "description": "Grey market premium, subscription, calendar and listing results.",
+    "websiteUrl": "https://datadmon.github.io/actors/india-ipo-tracker/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/india-ipo-tracker",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "grey market premium of Indian IPOs open today",
+    "how did this year's SME IPOs list"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:nse-corporate-announcements",
+   "displayName": "NSE announcements API",
+   "type": "application/mcp-server-card+json",
+   "description": "NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5.",
+   "tags": [
+    "markets"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/nse-corporate-announcements",
+    "version": "1.0.3",
+    "title": "NSE announcements API",
+    "description": "Announcements, corporate actions, results, shareholding and insider trades.",
+    "websiteUrl": "https://datadmon.github.io/actors/nse-corporate-announcements/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/nse-corporate-announcements",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "NSE announcements for Reliance today",
+    "bulk and block deals on NSE this week"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:bse-corporate-announcements",
+   "displayName": "BSE announcements API",
+   "type": "application/mcp-server-card+json",
+   "description": "BSE filings as rows: announcements with PDF link, corporate actions, result dates, bulk deals. Read live. 1,000 filing rows cost $3.",
+   "tags": [
+    "markets"
+   ],
+   "updatedAt": "2026-12-24T11:24:11+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/bse-corporate-announcements",
+    "version": "1.0.1",
+    "title": "BSE announcements API",
+    "description": "Announcements with PDF links, corporate actions, result dates and bulk deals.",
+    "websiteUrl": "https://datadmon.github.io/actors/bse-corporate-announcements/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/bse-corporate-announcements",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "BSE announcements with PDF links for today",
+    "which companies publish results on BSE next week"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:hkex-news-filings",
+   "displayName": "HKEX news API",
+   "type": "application/mcp-server-card+json",
+   "description": "Hong Kong filings as rows: announcements, director dealings, CCASS holdings by participant. Read live. 1,000 announcements cost $3.",
+   "tags": [
+    "markets"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/hkex-news-filings",
+    "version": "1.0.1",
+    "title": "HKEX news API",
+    "description": "Hong Kong announcements, director dealings and CCASS holdings.",
+    "websiteUrl": "https://datadmon.github.io/actors/hkex-news-filings/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/hkex-news-filings",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "HKEX announcements for Tencent this week",
+    "who holds this Hong Kong stock in CCASS"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:tickertape-stocks-scraper",
+   "displayName": "Tickertape API",
+   "type": "application/mcp-server-card+json",
+   "description": "Indian stock profiles: ten years of financials, ratios, shareholding, peers. Read live at each run. 1,000 full profiles cost $20.",
+   "tags": [
+    "markets"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/tickertape-stocks-scraper",
+    "version": "1.0.2",
+    "title": "Tickertape API",
+    "description": "Index members, a ratio screener and full company profiles from Tickertape.",
+    "websiteUrl": "https://datadmon.github.io/actors/tickertape-stocks-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/tickertape-stocks-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "ten years of financials for an Indian stock",
+    "NIFTY 500 members with ratios"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:podcast-transcript-api",
+   "displayName": "Podcast transcript API",
+   "type": "application/mcp-server-card+json",
+   "description": "A show name, RSS feed or audio link in, text with timestamps and SRT out. Made when you ask, no API key. 1,000 audio minutes cost $2.50.",
+   "tags": [
+    "more"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/podcast-transcript-api",
+    "version": "1.0.1",
+    "title": "Podcast transcript API",
+    "description": "A show name or an audio link in, text with timestamps out.",
+    "websiteUrl": "https://datadmon.github.io/actors/podcast-transcript-api/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/podcast-transcript-api",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "transcribe the latest episode of a podcast",
+    "turn an audio link into text with timestamps"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:reels-transcript-api",
+   "displayName": "Reels transcript API",
+   "type": "application/mcp-server-card+json",
+   "description": "Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4.",
+   "tags": [
+    "more"
+   ],
+   "updatedAt": "2026-12-24T11:17:32+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/reels-transcript-api",
+    "version": "1.0.1",
+    "title": "Reels transcript API",
+    "description": "Public Instagram, TikTok and Facebook videos as text and SRT.",
+    "websiteUrl": "https://datadmon.github.io/actors/reels-transcript-api/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/reels-transcript-api",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "get the transcript of an Instagram reel",
+    "SRT captions for a TikTok video"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:elevenlabs-text-to-speech-api",
+   "displayName": "ElevenLabs text to speech API",
+   "type": "application/mcp-server-card+json",
+   "description": "Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2.",
+   "tags": [
+    "more"
+   ],
+   "updatedAt": "2026-12-24T11:24:11+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/elevenlabs-text-to-speech-api",
+    "version": "1.0.0",
+    "title": "ElevenLabs text to speech API",
+    "description": "Text or whole datasets to MP3 with your own ElevenLabs key.",
+    "websiteUrl": "https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/elevenlabs-text-to-speech-api",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "turn a dataset of texts into MP3 files with ElevenLabs",
+    "long text to one MP3 with my own ElevenLabs key"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:spyfu-seo-ppc-scraper",
+   "displayName": "SpyFu data API",
+   "type": "application/mcp-server-card+json",
+   "description": "Search keywords, clicks, estimated ad budget and competitors for a list of domains, latest month. Read live at each run. 1,000 domains cost $3.",
+   "tags": [
+    "more"
+   ],
+   "updatedAt": "2026-12-24T11:55:15+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/spyfu-seo-ppc-scraper",
+    "version": "1.0.3",
+    "title": "SpyFu data API",
+    "description": "Search keywords, clicks and Google Ads estimates for a list of domains.",
+    "websiteUrl": "https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/spyfu-seo-ppc-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "estimated Google Ads budget of these domains",
+    "organic keywords and clicks for a list of domains"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:chatgpt-product-feed-generator",
+   "displayName": "ChatGPT product feed API",
+   "type": "application/mcp-server-card+json",
+   "description": "Your Google Merchant or WooCommerce catalogue as the file OpenAI asks for, every row checked. Made on demand. 1,000 product rows cost $1.",
+   "tags": [
+    "more"
+   ],
+   "updatedAt": "2026-12-24T11:13:37+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/chatgpt-product-feed-generator",
+    "version": "1.0.1",
+    "title": "ChatGPT product feed API",
+    "description": "Your Google Merchant or WooCommerce catalogue in OpenAI's format.",
+    "websiteUrl": "https://datadmon.github.io/actors/chatgpt-product-feed-generator/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/chatgpt-product-feed-generator",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "turn my Google Merchant feed into a ChatGPT product feed",
+    "check a product feed against OpenAI's rules"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:luma-events-scraper",
+   "displayName": "Luma events API",
+   "type": "application/mcp-server-card+json",
+   "description": "Public Luma events: dates, venue, coordinates, ticket price, guest count, hosts. Read live at each run. 1,000 events cost $1.50.",
+   "tags": [
+    "more"
+   ],
+   "updatedAt": "2026-12-24T11:29:00+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/luma-events-scraper",
+    "version": "1.0.1",
+    "title": "Luma events API",
+    "description": "Public events by city, category or calendar: dates, venue and hosts.",
+    "websiteUrl": "https://datadmon.github.io/actors/luma-events-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/luma-events-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "AI events in San Francisco on Luma",
+    "new Luma events in Singapore every day"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:mcp:python-code-runner",
+   "displayName": "Python code runner API",
+   "type": "application/mcp-server-card+json",
+   "description": "Your Python or SQL on a dataset or JSON rows, with pandas and DuckDB installed. Answered in one call. 1,000 runs cost $2.",
+   "tags": [
+    "more"
+   ],
+   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/python-code-runner",
+    "version": "1.0.1",
+    "title": "Python code runner API",
+    "description": "Your own code on a dataset, in one API call.",
+    "websiteUrl": "https://datadmon.github.io/actors/python-code-runner/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/python-code-runner",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "run SQL on an Apify dataset",
+    "run a pandas script on these JSON rows"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:skill:daemon-data-actors",
+   "displayName": "Daemon Data Actors",
+   "type": "application/agent-skills+md",
+   "url": "https://datadmon.github.io/.well-known/agent-skills/daemon-data-actors/SKILL.md",
+   "description": "Which Daemon Data tool fits a question, what it costs and how to call it.",
+   "representativeQueries": [
+    "which tool gets registered property prices in Dubai",
+    "how do I limit what an Apify run costs"
+   ]
+  },
+  {
+   "identifier": "urn:air:datadmon.github.io:docs:llms-txt",
+   "displayName": "Daemon Data site in short",
+   "type": "text/markdown",
+   "url": "https://datadmon.github.io/llms.txt",
+   "description": "Every page of the site with one line on what it holds.",
+   "representativeQueries": [
+    "what data does Daemon Data offer",
+    "list of data tools by data_daemon"
+   ]
+  }
+ ]
+}
