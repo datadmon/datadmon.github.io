@@ -2,7 +2,7 @@
 title: "Dubai property data API: DLD sales, Ejari rents | Daemon Data"
 description: "Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows."
 url: https://datadmon.github.io/dubai-property-data/
-updated: 2026-12-23
+updated: 2026-12-24
 publisher: Daemon Data
 ---
 
@@ -100,6 +100,8 @@ No form, no account. Read on 9 November 2026 from the Dubai Land Department’s 
 | All active projects in the register | 601 | 484 KB | [CSV](https://datadmon.github.io/data/dubai/dld-projects-active.csv) or [JSON](https://datadmon.github.io/data/dubai/dld-projects-active.json) |
 | Property sales, 2 to 9 November 2026 | 500 | 398 KB | [CSV](https://datadmon.github.io/data/dubai/dld-sales-sample-500.csv) or [JSON](https://datadmon.github.io/data/dubai/dld-sales-sample-500.json) |
 | Rent contracts, registered 9 November 2026 | 500 | 343 KB | [CSV](https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.csv) or [JSON](https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.json) |
+
+**The whole of 2026 as medians.** [Rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (8,267 rows from 517,584 Ejari contracts) and [sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (1,512 rows from 125,405 sales), free to use with a link. [How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md).
 
 ## New rows every day
 

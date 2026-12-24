@@ -2,7 +2,7 @@
 title: "Dubai rent checker 2026: signed rents by area and size | Daemon Data"
 description: "Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up."
 url: https://datadmon.github.io/tools/dubai-rent-checker/
-updated: 2026-12-22
+updated: 2026-12-24
 publisher: Daemon Data
 ---
 
@@ -117,6 +117,16 @@ The checker compares by area and size only. Age, floor, view, furniture, parking
 - The middle value is the median. A size band needs at least 15 contracts to be shown. Sizes are grouped in 9 bands.
 - Areas are the Land Department's official ones; the everyday names were matched by the projects in the contracts. An official area can hold more than one community.
 - These are past contracts, not a valuation or legal advice. The checker runs in your browser and sends nothing.
+
+## Free tables: every area, every month of 2026
+
+New leases of flats fell by about 13% between January and December 2026, while renewals rose by 2%. The files behind that, free to use with a link to this page:
+
+- [Rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (CSV, 8,267 rows from 517,584 contracts, new and renewed leases apart)
+- [Rent index by month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-index.csv) (CSV, January = 100)
+- [Sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (CSV, 1,512 rows from 125,405 sales, price per square metre included)
+
+[How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md). They hold medians, no single contract. December runs to the 21st (rents) and the 22nd (sales).
 
 ## Take the contracts home
 

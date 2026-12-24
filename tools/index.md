@@ -2,7 +2,7 @@
 title: "Free data tools: Dubai rents, IPO premium, samples | Daemon Data"
 description: "Free and without an account: compare a Dubai rent with registered contracts, see how well the IPO grey market premium predicts, download CSV samples."
 url: https://datadmon.github.io/tools/
-updated: 2026-12-22
+updated: 2026-12-24
 publisher: Daemon Data
 ---
 
@@ -12,7 +12,7 @@ No account, no form. They run on the same data we sell.
 
 ## Dubai rent checker
 
-Type your area, flat size and rent. See what new tenants and renewers signed for, from 575,240 registered contracts of 2026.
+Type your area, flat size and rent. See what new tenants and renewers signed for, from 575,240 registered contracts of 2026. [Medians for every area and month](https://datadmon.github.io/tools/dubai-rent-checker/#tables) are there as free CSV files.
 
 [Check a rent](https://datadmon.github.io/tools/dubai-rent-checker/)
 

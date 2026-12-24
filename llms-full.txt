@@ -9618,6 +9618,8 @@ No form, no account. Read on 9 November 2026 from the Dubai Land Department’s 
 
 
 
+**The whole of 2026 as medians.** [Rents by area, size and month](/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (8,267 rows from 517,584 Ejari contracts) and [sale prices by area and month](/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (1,512 rows from 125,405 sales), free to use with a link. [How the tables are made](/data/dubai-2026/README.md).
+
 ## New rows every day
 
 Turn on `onlyNew` and give the feed a name. Each run then delivers, and charges, only what it has not sent you before.
