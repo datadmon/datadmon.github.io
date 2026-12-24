@@ -1,6 +1,6 @@
 ---
 title: "Abu Dhabi property transactions API: ADREC sales | Daemon Data"
-description: "Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. The source has been down since 17 December 2026. 1,000 sales cost $2."
+description: "Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. 1,000 sales cost $2. You pay for the rows you receive."
 url: https://datadmon.github.io/actors/abu-dhabi-property-transactions/
 updated: 2026-12-24
 publisher: Daemon Data
@@ -8,7 +8,7 @@ publisher: Daemon Data
 
 # Abu Dhabi property transactions API
 
-Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. The source has been down since 17 December 2026. 1,000 sales cost $2.
+Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. 1,000 sales cost $2. You pay for the rows you receive.
 
 The middle apartment sold in Abu Dhabi in 2026 (to 11 November 2026) cost **AED 20,703 per sqm**, 58% more than in 2022.
 
@@ -172,7 +172,7 @@ Rows left out by your filters or by only-new mode are free.
 
 This does not give you: mortgages, gifts, leases or rents; buyer or seller names.
 
-- **ADREC market-data page (DARI).** The official table with filters and an Excel export. Read by hand; the table pages on one column, so a plain copy repeats and drops rows.
+- **ADREC market-data page.** The official table with filters and an Excel export. Read by hand; the table pages on one column, so a plain copy repeats and drops rows.
 - **Property portals.** Asking prices and listings. Not registered prices; no off-plan primary sales by project.
 - **Paid market reports and data platforms.** Analysis, indices and cleaned data. Subscriptions or quarterly PDFs, not row-level sales you can query.
 

@@ -14,7 +14,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-24T14:40:33+09:00",
+   "updatedAt": "2026-12-24T15:44:00+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-rent-contracts",
@@ -50,7 +50,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-24T11:18:50+09:00",
+   "updatedAt": "2026-12-24T15:43:59+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-property-transactions",
@@ -118,11 +118,11 @@
    "identifier": "urn:air:datadmon.github.io:mcp:abu-dhabi-property-transactions",
    "displayName": "Abu Dhabi property transactions API",
    "type": "application/mcp-server-card+json",
-   "description": "Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. The source has been down since 17 December 2026. 1,000 sales cost $2.",
+   "description": "Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. 1,000 sales cost $2. You pay for the rows you receive.",
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-24T12:10:47+09:00",
+   "updatedAt": "2026-12-24T15:43:56+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/abu-dhabi-property-transactions",

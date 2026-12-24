@@ -6,8 +6,32 @@
   <link rel="self" type="application/atom+xml" href="https://datadmon.github.io/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-  <updated>2026-12-24T14:42:00+09:00</updated>
+  <updated>2026-12-24T15:44:00+09:00</updated>
   <author><name>Daemon Data</name><uri>https://datadmon.github.io/</uri></author>
+  <entry>
+    <title>Dubai rent contracts API: signed Ejari rents (DLD)</title>
+    <id>https://datadmon.github.io/actors/dubai-rent-contracts/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-rent-contracts/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-rent-contracts/index.md"/>
+    <updated>2026-12-24T15:44:00+09:00</updated>
+    <summary>Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.</summary>
+  </entry>
+  <entry>
+    <title>Dubai property transactions API: DLD sold prices</title>
+    <id>https://datadmon.github.io/actors/dubai-property-transactions/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-property-transactions/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-property-transactions/index.md"/>
+    <updated>2026-12-24T15:43:59+09:00</updated>
+    <summary>Registered Dubai sales, mortgages and gifts: price, price per sqm, area, project. The register grows every working day. 1,000 transactions cost $2.</summary>
+  </entry>
+  <entry>
+    <title>Abu Dhabi property transactions API: ADREC sales</title>
+    <id>https://datadmon.github.io/actors/abu-dhabi-property-transactions/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/abu-dhabi-property-transactions/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/abu-dhabi-property-transactions/index.md"/>
+    <updated>2026-12-24T15:43:56+09:00</updated>
+    <summary>Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. 1,000 sales cost $2. You pay for the rows you receive.</summary>
+  </entry>
   <entry>
     <title>Dubai rent checker 2026: signed rents by area and size</title>
     <id>https://datadmon.github.io/tools/dubai-rent-checker/</id>
@@ -47,14 +71,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/index.md"/>
     <updated>2026-12-24T14:40:44+09:00</updated>
     <summary>Median rents of new and renewed flat leases in the 20 busiest areas of Dubai, by flat size, from 50,689 Ejari contracts registered in November 2026.</summary>
-  </entry>
-  <entry>
-    <title>Dubai rent contracts API: signed Ejari rents (DLD)</title>
-    <id>https://datadmon.github.io/actors/dubai-rent-contracts/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-rent-contracts/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-rent-contracts/index.md"/>
-    <updated>2026-12-24T14:40:33+09:00</updated>
-    <summary>Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.</summary>
   </entry>
   <entry>
     <title>Free data tools: Dubai rents, IPO premium, samples</title>
@@ -143,14 +159,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-jobs-feed/index.md"/>
     <updated>2026-12-24T12:10:48+09:00</updated>
     <summary>One search over ten Indian job boards: company, city, experience, pay, skills. Read live. No own fee: you pay each board&#x27;s price and start fee.</summary>
-  </entry>
-  <entry>
-    <title>Abu Dhabi property transactions API: ADREC sales</title>
-    <id>https://datadmon.github.io/actors/abu-dhabi-property-transactions/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/abu-dhabi-property-transactions/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/abu-dhabi-property-transactions/index.md"/>
-    <updated>2026-12-24T12:10:47+09:00</updated>
-    <summary>Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. The source has been down since 17 December 2026. 1,000 sales cost $2.</summary>
   </entry>
   <entry>
     <title>SpyFu data API: SEO and ad figures by domain</title>
@@ -439,14 +447,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/bse-corporate-announcements/index.md"/>
     <updated>2026-12-24T11:24:11+09:00</updated>
     <summary>BSE filings as rows: announcements with PDF link, corporate actions, result dates, bulk deals. Read live. 1,000 filing rows cost $3.</summary>
-  </entry>
-  <entry>
-    <title>Dubai property transactions API: DLD sold prices</title>
-    <id>https://datadmon.github.io/actors/dubai-property-transactions/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-property-transactions/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-property-transactions/index.md"/>
-    <updated>2026-12-24T11:18:50+09:00</updated>
-    <summary>Registered Dubai sales, mortgages and gifts: price, price per sqm, area, project. The register grows every working day. 1,000 transactions cost $2.</summary>
   </entry>
   <entry>
     <title>Reels transcript API: Instagram, TikTok, Facebook</title>
