@@ -11,16 +11,22 @@
 <meta property="og:url" content="https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Daemon Data">
-<meta property="og:image" content="https://datadmon.github.io/assets/img/share.jpg">
+<meta property="og:image" content="https://datadmon.github.io/assets/img/share/tools-ipo-gmp-vs-listing-gain.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#1e1749">
+<link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/index.md" title="This page as Markdown">
+<link rel="alternate" type="application/atom+xml" href="https://datadmon.github.io/feed.xml" title="Changed pages">
 <link rel="alternate" type="text/plain" href="https://datadmon.github.io/llms.txt" title="llms.txt">
+<link rel="ai-catalog" href="https://datadmon.github.io/.well-known/ai-catalog.json">
+<link rel="ard" href="https://datadmon.github.io/.well-known/ard.json">
 <link rel="icon" href="/assets/ghost.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=75b999d9b9">
+<link rel="stylesheet" href="/assets/site.css?v=4d2e24b243">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "@id": "https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/#dataset", "name": "India IPO GMP vs listing gain, 2026", "description": "How accurate is IPO GMP? Explore 303 Indian listings in 2026: last GMP vs actual listing gain, accuracy by band, filters and free CSV/JSON. Final GMP shown in the historical performance table, interpreted by the source as the last pre-listing premium; individual quote timestamps are not supplied.", "url": "https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/", "creator": {"@type": "Organization", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "datePublished": "2026-11-06", "dateModified": "2026-11-06", "temporalCoverage": "2026-01-02/2026-11-05", "spatialCoverage": {"@type": "Place", "name": "India"}, "isAccessibleForFree": true, "measurementTechnique": "Retrospective comparison of InvestorGain report 377 final GMP with opening listing gain, unweighted.", "variableMeasured": [{"@type": "PropertyValue", "name": "Final GMP", "unitText": "INR"}, {"@type": "PropertyValue", "name": "Issue price", "unitText": "INR"}, {"@type": "PropertyValue", "name": "Listing opening price", "unitText": "INR"}, {"@type": "PropertyValue", "name": "Issue size", "unitText": "INR crore"}, {"@type": "PropertyValue", "name": "GMP percent", "unitText": "%"}, {"@type": "PropertyValue", "name": "Listing gain percent", "unitText": "%"}, {"@type": "PropertyValue", "name": "Signed error", "unitText": "percentage points"}], "isBasedOn": "https://www.investorgain.com/report/ipo-gmp-performance/377/", "citation": "https://www.investorgain.com/report/ipo-gmp-performance/377/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/ipo-gmp-2026.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/ipo-gmp-2026.json"}]}</script>
 <script defer src="/assets/site.js?v=c7c41cbed8"></script>
 </head>
@@ -70,7 +76,7 @@
 <p>The grey market premium is unofficial sentiment. This page measures past differences and recommends no investment.</p>
 <h2>Get fresh figures by API</h2>
 <p>The <a href="https://apify.com/data_daemon/india-ipo-tracker?utm_source=daemon-site&amp;utm_medium=tool&amp;utm_campaign=ipo-gmp-explorer">India IPO Tracker</a> returns the same <code>gmpPerformance</code> report as JSON, CSV or Excel, plus live premiums, the calendar and subscription figures. 1,000 report rows cost $5, so 303 rows come to $1.52. Ask for enough rows to cover the whole report; a capped run is not the full year.</p>
-<pre><code>curl -X POST 'https://api.apify.com/v2/acts/data_daemon~india-ipo-tracker/run-sync-get-dataset-items?timeout=120&amp;maxTotalChargeUsd=3' \
+<pre><code>curl -X POST 'https://api.apify.com/v2/actors/data_daemon~india-ipo-tracker/run-sync-get-dataset-items?timeout=120&amp;maxTotalChargeUsd=3' \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
   -d '{"reports":["gmpPerformance"],"year":2026,"category":"all","maxItems":500,"includeIpoDetails":false}'</code></pre>
@@ -81,6 +87,6 @@
 <footer class="foot"><div class="wrap"><div class="cols"><p class="who"><img src="/assets/ghost.svg" width="44" height="44" alt=""><span>Daemon Data runs hosted data tools on <a href="https://apify.com/data_daemon">Apify Store</a> under the name data_daemon. We are not affiliated with the sites the data comes from.</span></p>
 <nav aria-label="More pages"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property data</a><a href="/tools/dubai-rent-checker/">Dubai rent checker</a><a href="/tools/ipo-gmp-vs-listing-gain/">IPO premium explorer</a></nav>
 <nav aria-label="Help"><a href="/docs/">How to use it</a><a href="/guides/">Guides</a><a href="https://github.com/datadmon/apify-data-actors-examples">Code on GitHub</a><a href="/about/">About and contact</a></nav></div>
-<p class="small">Prices checked 22 December 2026. This page last changed 22 December 2026. Older measurements keep their own dates. <a href="/llms.txt">Plain text for AI assistants</a></p></div></footer>
+<p class="small">Prices checked 24 December 2026. This page last changed 24 December 2026. Older measurements keep their own dates. <a href="https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/index.md">This page as Markdown</a>, <a href="/feed.xml">feed of changes</a>, <a href="/llms.txt">site list for AI assistants</a>.</p></div></footer>
 </body>
 </html>

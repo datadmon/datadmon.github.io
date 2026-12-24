@@ -3,25 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daemon Data: pay-per-record data APIs on Apify</title>
-<meta name="description" content="49 public Daemon Data Actors on Apify: jobs, IPO GMP, stocks, property and registers, plus free tools with downloadable datasets.">
+<title>Data APIs for property, jobs and filings | Daemon Data</title>
+<meta name="description" content="49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools.">
 <link rel="canonical" href="https://datadmon.github.io/">
-<meta property="og:title" content="Daemon Data: pay-per-record data APIs on Apify">
-<meta property="og:description" content="49 public Daemon Data Actors on Apify: jobs, IPO GMP, stocks, property and registers, plus free tools with downloadable datasets.">
+<meta property="og:title" content="Data APIs for property, jobs and filings | Daemon Data">
+<meta property="og:description" content="49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools.">
 <meta property="og:url" content="https://datadmon.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Daemon Data">
 <meta property="og:image" content="https://datadmon.github.io/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#1e1749">
+<link rel="alternate" type="text/markdown" href="https://datadmon.github.io/index.md" title="This page as Markdown">
+<link rel="alternate" type="application/atom+xml" href="https://datadmon.github.io/feed.xml" title="Changed pages">
 <link rel="alternate" type="text/plain" href="https://datadmon.github.io/llms.txt" title="llms.txt">
+<link rel="ai-catalog" href="https://datadmon.github.io/.well-known/ai-catalog.json">
+<link rel="ard" href="https://datadmon.github.io/.well-known/ard.json">
 <link rel="icon" href="/assets/ghost.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=75b999d9b9">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "WebSite", "@id": "https://datadmon.github.io/#website", "url": "https://datadmon.github.io", "name": "Daemon Data", "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "WebPage", "@id": "https://datadmon.github.io/", "url": "https://datadmon.github.io/", "name": "Daemon Data: pay-per-record data APIs on Apify", "description": "49 public Daemon Data Actors on Apify: jobs, IPO GMP, stocks, property and registers, plus free tools with downloadable datasets.", "dateModified": "2026-12-23", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Daemon Data: pay-per-record data APIs on Apify"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css?v=4d2e24b243">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "WebSite", "@id": "https://datadmon.github.io/#website", "url": "https://datadmon.github.io", "name": "Daemon Data", "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "WebPage", "@id": "https://datadmon.github.io/", "url": "https://datadmon.github.io/", "name": "Data APIs for property, jobs and filings | Daemon Data", "description": "49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools.", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Data APIs for property, jobs and filings | Daemon Data"}]}]}</script>
 <script defer src="/assets/site.js?v=c7c41cbed8"></script>
 </head>
 <body class="home">
@@ -60,7 +66,7 @@
 <ol class="steps"><li><b>Open the source on Apify.</b> That is where our tools run. A free account comes with $5 of usage a month.</li>
 <li><b>Choose what you want</b> and set the most you are ready to spend. The run stops there.</li>
 <li><b>Download Excel, CSV or JSON,</b> or have new rows sent every day to Google Sheets or your own database.</li></ol></div>
-<div><div class="tabs code" data-tabs><div role="tablist" aria-label="Ways to call it"><button type="button" role="tab" id="home-t0" aria-controls="home-p0" aria-selected="true">From code</button><button type="button" role="tab" id="home-t1" aria-controls="home-p1" aria-selected="false" tabindex=-1>From an AI assistant</button></div><div role="tabpanel" id="home-p0" aria-labelledby="home-t0"><h3 class="nojs">From code</h3><pre><code>curl -X POST "https://api.apify.com/v2/acts/data_daemon~dubai-rent-contracts/run-sync-get-dataset-items?format=csv" \
+<div><div class="tabs code" data-tabs><div role="tablist" aria-label="Ways to call it"><button type="button" role="tab" id="home-t0" aria-controls="home-p0" aria-selected="true">From code</button><button type="button" role="tab" id="home-t1" aria-controls="home-p1" aria-selected="false" tabindex=-1>From an AI assistant</button></div><div role="tabpanel" id="home-p0" aria-labelledby="home-t0"><h3 class="nojs">From code</h3><pre><code>curl -X POST "https://api.apify.com/v2/actors/data_daemon~dubai-rent-contracts/run-sync-get-dataset-items?format=csv" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"areas": ["Business Bay"], "maxItems": 100}'</code></pre></div><div role="tabpanel" id="home-p1" aria-labelledby="home-t1"><h3 class="nojs">From an AI assistant</h3><p>Add this address to Claude, ChatGPT or Cursor and ask in plain words.</p><pre><code>https://mcp.apify.com/?tools=data_daemon/dubai-rent-contracts</code></pre><p>“What did flats in Dubai Marina rent for last week?”</p></div></div>
@@ -71,6 +77,6 @@
 <footer class="foot"><div class="wrap"><div class="cols"><p class="who"><img src="/assets/ghost.svg" width="44" height="44" alt=""><span>Daemon Data runs hosted data tools on <a href="https://apify.com/data_daemon">Apify Store</a> under the name data_daemon. We are not affiliated with the sites the data comes from.</span></p>
 <nav aria-label="More pages"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property data</a><a href="/tools/dubai-rent-checker/">Dubai rent checker</a><a href="/tools/ipo-gmp-vs-listing-gain/">IPO premium explorer</a></nav>
 <nav aria-label="Help"><a href="/docs/">How to use it</a><a href="/guides/">Guides</a><a href="https://github.com/datadmon/apify-data-actors-examples">Code on GitHub</a><a href="/about/">About and contact</a></nav></div>
-<p class="small">Prices checked 22 December 2026. This page last changed 23 December 2026. Older measurements keep their own dates. <a href="/llms.txt">Plain text for AI assistants</a></p></div></footer>
+<p class="small">Prices checked 24 December 2026. This page last changed 24 December 2026. Older measurements keep their own dates. <a href="https://datadmon.github.io/index.md">This page as Markdown</a>, <a href="/feed.xml">feed of changes</a>, <a href="/llms.txt">site list for AI assistants</a>.</p></div></footer>
 </body>
 </html>

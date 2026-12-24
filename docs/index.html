@@ -3,25 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to call any Daemon Data API | Daemon Data</title>
-<meta name="description" content="One HTTP call, a Python or Node.js snippet, an n8n node, or an MCP connector: the four ways to get records out of a Daemon Data API on Apify.">
+<title>How to call a data API on Apify: HTTP, Python, MCP | Daemon Data</title>
+<meta name="description" content="Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules.">
 <link rel="canonical" href="https://datadmon.github.io/docs/">
-<meta property="og:title" content="How to call any Daemon Data API | Daemon Data">
-<meta property="og:description" content="One HTTP call, a Python or Node.js snippet, an n8n node, or an MCP connector: the four ways to get records out of a Daemon Data API on Apify.">
+<meta property="og:title" content="How to call a data API on Apify: HTTP, Python, MCP | Daemon Data">
+<meta property="og:description" content="Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules.">
 <meta property="og:url" content="https://datadmon.github.io/docs/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Daemon Data">
 <meta property="og:image" content="https://datadmon.github.io/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#1e1749">
+<link rel="alternate" type="text/markdown" href="https://datadmon.github.io/docs/index.md" title="This page as Markdown">
+<link rel="alternate" type="application/atom+xml" href="https://datadmon.github.io/feed.xml" title="Changed pages">
 <link rel="alternate" type="text/plain" href="https://datadmon.github.io/llms.txt" title="llms.txt">
+<link rel="ai-catalog" href="https://datadmon.github.io/.well-known/ai-catalog.json">
+<link rel="ard" href="https://datadmon.github.io/.well-known/ard.json">
 <link rel="icon" href="/assets/ghost.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=75b999d9b9">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "WebSite", "@id": "https://datadmon.github.io/#website", "url": "https://datadmon.github.io", "name": "Daemon Data", "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "WebPage", "@id": "https://datadmon.github.io/docs/", "url": "https://datadmon.github.io/docs/", "name": "How to call any Daemon Data API", "description": "One HTTP call, a Python or Node.js snippet, an n8n node, or an MCP connector: the four ways to get records out of a Daemon Data API on Apify.", "dateModified": "2026-12-22", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "How to use it"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css?v=4d2e24b243">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "WebSite", "@id": "https://datadmon.github.io/#website", "url": "https://datadmon.github.io", "name": "Daemon Data", "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "WebPage", "@id": "https://datadmon.github.io/docs/", "url": "https://datadmon.github.io/docs/", "name": "How to call a data API on Apify: HTTP, Python, MCP", "description": "Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules.", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "How to use it"}]}]}</script>
 <script defer src="/assets/site.js?v=c7c41cbed8"></script>
 </head>
 <body>
@@ -44,24 +50,28 @@
 <h2 id="set-a-limit">Set a limit</h2>
 <p>You decide what a run may cost. In the form it is <strong>Maximum cost per run</strong>; in a call it is <code>maxTotalChargeUsd</code>. The run stops cleanly there and says so.</p>
 <p>Two numbers are easy to mix up. The field in the input (<code>maxItems</code>, <code>maxJobs</code>, <code>maxEvents</code> or <code>maxJobsPerSite</code>) limits how many rows are read and charged. <code>limit=50</code> in the address only shortens the answer you get back; the run can still read, and charge, more.</p>
-<p>Rows left out by your filters, as duplicates or by only-new mode are not charged.</p>
+<p><a id="what-you-pay-for"></a></p>
+<h2 id="what-you-pay-for">What you pay for</h2>
+<p>Each tool has a price per row, or per minute of audio, per block of text or per run of your code. You pay for the rows you receive. Rows left out by your filters, as duplicates or by only-new mode are free, and so is the computing time. Most tools add a start fee of about a tenth of a cent for each run and gigabyte of memory.</p>
+<p>The prices on this site are the list prices of Apify’s Free and Starter plans. Most fall by 15% on Scale and by 30% on Business. Apify bills your account, not us.</p>
 <p><a id="one-http-call-synchronous"></a></p>
 <h2 id="one-call">One call</h2>
 <p>Your token is under <a href="https://console.apify.com/account/integrations">API &amp; Integrations</a> in the Apify Console. Keep it in a variable and out of addresses. This call starts a run, waits for it and returns the rows:</p>
-<pre><code class="language-bash">curl -X POST &quot;https://api.apify.com/v2/acts/data_daemon~iimjobs-jobs-scraper/run-sync-get-dataset-items?clean=1&amp;maxTotalChargeUsd=0.30&quot; \
+<pre><code class="language-bash">curl -X POST &quot;https://api.apify.com/v2/actors/data_daemon~iimjobs-jobs-scraper/run-sync-get-dataset-items?clean=1&amp;maxTotalChargeUsd=0.30&quot; \
   -H &quot;Authorization: Bearer $APIFY_TOKEN&quot; \
   -H &quot;Content-Type: application/json&quot; \
   -d '{&quot;queries&quot;: [&quot;product manager&quot;], &quot;locations&quot;: [&quot;Bangalore&quot;], &quot;postedWithinDays&quot;: 7, &quot;maxJobsPerQuery&quot;: 50}'
 </code></pre>
 <p>Add <code>format=csv</code> for CSV. The id of a tool is <code>data_daemon~</code> and its name, as in its address on Apify.</p>
-<p>The <a href="https://docs.apify.com/api/v2/actor-run-sync-get-dataset-items-post">synchronous call</a> waits up to 300 seconds. For a big export, start the run with <code>POST /v2/acts/{id}/runs</code>, ask <code>GET /v2/actor-runs/{runId}</code> until <code>status</code> is <code>SUCCEEDED</code>, then read <code>GET /v2/datasets/{defaultDatasetId}/items</code>. Scripts that do this: <a href="https://github.com/datadmon/apify-data-actors-examples/blob/main/examples/run-sync/run_sync.py">Python</a>, <a href="https://github.com/datadmon/apify-data-actors-examples/blob/main/examples/run-sync/run_sync.mjs">Node.js</a>, <a href="https://github.com/datadmon/apify-data-actors-examples/blob/main/examples/run-sync/curl.sh">curl</a>.</p>
+<p>The <a href="https://docs.apify.com/api/v2/actor-run-sync-get-dataset-items-post">synchronous call</a> waits up to 300 seconds. For a big export, start the run with <code>POST /v2/actors/{id}/runs</code>, ask <code>GET /v2/actor-runs/{runId}</code> until <code>status</code> is <code>SUCCEEDED</code>, then read <code>GET /v2/datasets/{defaultDatasetId}/items</code>. Scripts that do this: <a href="https://github.com/datadmon/apify-data-actors-examples/blob/main/examples/run-sync/run_sync.py">Python</a>, <a href="https://github.com/datadmon/apify-data-actors-examples/blob/main/examples/run-sync/run_sync.mjs">Node.js</a>, <a href="https://github.com/datadmon/apify-data-actors-examples/blob/main/examples/run-sync/curl.sh">curl</a>.</p>
 <h2 id="python-and-nodejs">Python and Node.js</h2>
-<pre><code class="language-python">import os
+<pre><code class="language-python"># pip install &quot;apify-client&gt;=3&quot;   (Python 3.11 or newer)
+import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ[&quot;APIFY_TOKEN&quot;])
 run = client.actor(&quot;data_daemon/india-ipo-tracker&quot;).call(run_input={&quot;reports&quot;: [&quot;gmp&quot;, &quot;subscription&quot;], &quot;category&quot;: &quot;all&quot;})
-rows = list(client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items())
+rows = list(client.dataset(run.default_dataset_id).iterate_items())
 </code></pre>
 <pre><code class="language-javascript">import { ApifyClient } from 'apify-client';
 
@@ -69,7 +79,7 @@ const client = new ApifyClient({ token: process.env.APIFY_TOKEN });
 const run = await client.actor('data_daemon/dubai-property-transactions').call({ transactionGroup: 'sales', daysBack: 7, maxItems: 2000 });
 const { items } = await client.dataset(run.defaultDatasetId).listItems();
 </code></pre>
-<p>There is one file per source, with a tested input, in the <a href="https://github.com/datadmon/apify-data-actors-examples">examples on GitHub</a>.</p>
+<p>There is a file for each source, with an input checked against its form, in the <a href="https://github.com/datadmon/apify-data-actors-examples">examples on GitHub</a>.</p>
 <p><a id="schedules-and-daily-feeds"></a></p>
 <h2 id="new-rows-every-day">New rows every day</h2>
 <p>Save your input as a task on Apify, give it a schedule, and connect Google Sheets, Slack, e-mail or a webhook under <strong>Integrations</strong>.</p>
@@ -80,15 +90,17 @@ const { items } = await client.dataset(run.defaultDatasetId).listItems();
 <p>Use their Apify module with the tool’s id or your saved task. Start the run, then fetch the rows on “run finished”: a synchronous call ends after 300 seconds, and some platforms cut a step at 30. There is an n8n workflow for each source on GitHub, and one that sends <a href="https://github.com/datadmon/apify-data-actors-examples/blob/main/n8n/iimjobs-new-jobs-to-google-sheets-and-slack.json">new jobs to Google Sheets and Slack</a>.</p>
 <p><a id="ai-assistants-and-agents-mcp"></a></p>
 <h2 id="ai-assistants">AI assistants</h2>
-<p>Claude, ChatGPT, Cursor and VS Code can call the tools through Apify’s MCP server. Add a remote server with this address and header:</p>
+<p>Claude, ChatGPT, Cursor, VS Code and other agents can call the tools through Apify’s MCP server. The page of each tool has the settings ready to paste. The address is always built the same way:</p>
 <pre><code class="language-text">https://mcp.apify.com/?tools=data_daemon/india-ipo-tracker
-Authorization: Bearer YOUR_APIFY_TOKEN
 </code></pre>
-<p>Separate several tools with commas. Then ask: “Which IPOs are open today, and what is their premium?” The assistant fills in the input and runs the tool at the same price. For your agent’s notes, each listing is also there as plain text at <code>https://apify.com/data_daemon/&lt;name&gt;.md</code>, and this site as <a href="/llms.txt">llms.txt</a>.</p></div>
+<p>When you connect for the first time, your client opens Apify and asks you to sign in. Where that is not possible, send your token in a header, <code>Authorization: Bearer YOUR_APIFY_TOKEN</code>. In Claude Code that is one command:</p>
+<pre><code class="language-bash">claude mcp add --transport http india-ipo-tracker &quot;https://mcp.apify.com/?tools=data_daemon/india-ipo-tracker&quot; --header &quot;Authorization: Bearer $APIFY_TOKEN&quot;
+</code></pre>
+<p>Separate several tools with commas. Then ask: “Which IPOs are open today, and what is their premium?” The assistant fills in the input and runs the tool at the same price. Every page here is also there as Markdown: add <code>index.md</code> to its address. <a href="/llms.txt">llms.txt</a> lists them all, and the listing of a tool on Apify is plain text at <code>https://apify.com/data_daemon/&lt;name&gt;.md</code>.</p></div>
 </main>
 <footer class="foot"><div class="wrap"><div class="cols"><p class="who"><img src="/assets/ghost.svg" width="44" height="44" alt=""><span>Daemon Data runs hosted data tools on <a href="https://apify.com/data_daemon">Apify Store</a> under the name data_daemon. We are not affiliated with the sites the data comes from.</span></p>
 <nav aria-label="More pages"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property data</a><a href="/tools/dubai-rent-checker/">Dubai rent checker</a><a href="/tools/ipo-gmp-vs-listing-gain/">IPO premium explorer</a></nav>
 <nav aria-label="Help"><a href="/docs/">How to use it</a><a href="/guides/">Guides</a><a href="https://github.com/datadmon/apify-data-actors-examples">Code on GitHub</a><a href="/about/">About and contact</a></nav></div>
-<p class="small">Prices checked 22 December 2026. This page last changed 22 December 2026. Older measurements keep their own dates. <a href="/llms.txt">Plain text for AI assistants</a></p></div></footer>
+<p class="small">Prices checked 24 December 2026. This page last changed 24 December 2026. Older measurements keep their own dates. <a href="https://datadmon.github.io/docs/index.md">This page as Markdown</a>, <a href="/feed.xml">feed of changes</a>, <a href="/llms.txt">site list for AI assistants</a>.</p></div></footer>
 </body>
 </html>

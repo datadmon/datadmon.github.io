@@ -30,3 +30,7 @@ Allow: /
 
 Sitemap: https://datadmon.github.io/sitemap.xml
 Sitemap: https://datadmon.github.io/sitemap.txt
+Sitemap: https://datadmon.github.io/feed.xml
+
+# What an AI agent can use here (Agentic Resource Discovery, https://agenticresourcediscovery.org/spec/)
+Agentmap: https://datadmon.github.io/.well-known/ard.json
