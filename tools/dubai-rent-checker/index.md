@@ -206,6 +206,7 @@ Rents on new flat leases fell by about 11% between January and December 2026, wh
 - [Rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (CSV, 8,049 rows from 453,532 contracts, new and renewed leases apart)
 - [Rent index by month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-index.csv) (CSV, January = 100)
 - [Sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (CSV, 1,512 rows from 125,405 sales, price per square metre included)
+- [Area names in the two registers](https://datadmon.github.io/data/dubai-2026/dubai-area-names-sales-and-rents.csv) (CSV, 110 areas: Dubai Marina is Marsa Dubai in the rent register, JVC is Al Barsha South Fourth)
 
 [How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md). They hold medians, no single contract. December runs to the 21st (rents) and the 22nd (sales).
 

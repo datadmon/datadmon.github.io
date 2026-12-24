@@ -1895,7 +1895,7 @@ toDate	End of the range (included), YYYY-MM-DD. Defaults to today (UTC).
 daysBack	Used when From date is empty: the last N days up to To date (or today), both ends included, so N=1 covers yesterday and today. Dubai registers about 5,000 rent contract rows per working day (about 25,000-30,000 a week, Nov 2026). For a daily scheduled feed use 2 with Only new contracts on.	
 dateType	Which contract date the range applies to. registrationDate (default) gives a clean daily feed of newly registered contracts; startDate finds leases starting in the range; endDate finds leases expiring in the range (renewal and churn prospecting).	
 contractVersion	Filter by Ejari contract version. About 45% of registrations are new leases and 55% renewals (Nov 2026).	
-usage	Filter by property usage: about 76% residential, 23% commercial (Nov 2026).	
+usage	Filter by property usage: about 76% residential, 24% commercial (Nov 2026).	
 freehold	Freehold areas are where foreigners can own property (Dubai Marina, Downtown, JVC...).	
 areas	Official DLD area names, e.g. Business Bay, Al Barsha South Fourth, Marsa Dubai (Dubai Marina), Burj Khalifa (Downtown). Each area is fetched with its own query. Leave empty for all of Dubai. Unknown names are skipped with a suggestion in the run status.	
 propertySubTypes	Keep only these sub-types, e.g. Flat, Villa, Office, Shop, Warehouse, Labor Camps, Hotel apartments. Leave empty for all. Filtered-out rows are not charged.	
@@ -1925,6 +1925,10 @@ JVC Dubai Rents: Ejari Contracts of the Last 7 Days (JSON)
 Dubai New Residential Leases 2026: Ejari Rent Contracts (JSON)
 Business Bay Rents 2026: Ejari Rent Contracts, Dubai (JSON)
 Dubai Rents November 2026: Every Ejari Contract, Quote & Export
+
+Questions
+How do I join rents with sales by area?
+The two DLD registers use different names for many communities. Matched through the projects both registers name, on the rows of 2026:
 
 When something else fits better
 
@@ -9627,6 +9631,37 @@ No form, no account. Read on 9 November 2026 from the Dubai Land Department’s 
 
 
 **The whole of 2026 as medians.** [Rents by area, size and month](/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (8,049 rows from 453,532 Ejari contracts) and [sale prices by area and month](/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (1,512 rows from 125,405 sales), free to use with a link. [How the tables are made](/data/dubai-2026/README.md).
+
+### The same area under two names
+
+Dubai Marina is "Marsa Dubai" in the rent register, Jumeirah Village Circle is "Al Barsha South Fourth". Matched through the projects that both registers name, on the rows of 2026:
+
+| Community | Sales register | Rent register |
+|---|---|---|
+| Jumeirah Village Circle (JVC) | JUMEIRAH VILLAGE CIRCLE | Al Barsha South Fourth |
+| Jumeirah Village Triangle (JVT) | JUMEIRAH VILLAGE TRIANGLE | Al Barsha South Fifth |
+| Dubai Marina, JBR | DUBAI MARINA | Marsa Dubai |
+| Jumeirah Lakes Towers (JLT) | JUMEIRAH LAKES TOWERS | Al Thanyah Fifth |
+| Dubai Creek Harbour | DUBAI CREEK HARBOUR | Al Khairan First |
+| Dubai Hills | DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid |
+| Arjan | ARJAN | Al Barshaa South Third |
+| Majan | MAJAN | Wadi Al Safa 3 |
+| Dubailand Residence Complex | DUBAI LAND RESIDENCE COMPLEX | Wadi Al Safa 5 |
+| Dubai Sports City | DUBAI SPORTS CITY | Al Hebiah Fourth |
+| Motor City | MOTOR CITY | Al Hebiah First |
+| Damac Hills | DAMAC HILLS | Al Hebiah Third |
+| Dubai Studio City | DUBAI STUDIO CITY | Al Hebiah Second |
+| Dubai Production City (IMPZ) | DUBAI PRODUCTION CITY | Me'Aisem First |
+| Dubai Science Park | DUBAI SCIENCE PARK | Al Barshaa South Second |
+| Dubai Silicon Oasis | SILICON OASIS | Nadd Hessa |
+| International City, phase 1 | INTERNATIONAL CITY PH 1 | Al Warsan First |
+| International City, phases 2 and 3 | INTERNATIONAL CITY PH 2 & 3 | Warsan Fourth |
+| Al Furjan | AL FURJAN | Jabal Ali First |
+| Dubai South | DUBAI SOUTH | Madinat Al Mataar |
+| Meydan One | MEYDAN ONE | Al Merkadh |
+| Al Jaddaf waterfront | JADDAF WATERFRONT | Al Jadaf |
+
+All 110 matched areas are in [one CSV](/data/dubai-2026/dubai-area-names-sales-and-rents.csv), 75 of them with two names.
 
 ## New rows every day
 

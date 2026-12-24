@@ -105,6 +105,37 @@ No form, no account. Read on 9 November 2026 from the Dubai Land Department’s 
 
 **The whole of 2026 as medians.** [Rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (8,049 rows from 453,532 Ejari contracts) and [sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (1,512 rows from 125,405 sales), free to use with a link. [How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md).
 
+### The same area under two names
+
+Dubai Marina is "Marsa Dubai" in the rent register, Jumeirah Village Circle is "Al Barsha South Fourth". Matched through the projects that both registers name, on the rows of 2026:
+
+| Community | Sales register | Rent register |
+|---|---|---|
+| Jumeirah Village Circle (JVC) | JUMEIRAH VILLAGE CIRCLE | Al Barsha South Fourth |
+| Jumeirah Village Triangle (JVT) | JUMEIRAH VILLAGE TRIANGLE | Al Barsha South Fifth |
+| Dubai Marina, JBR | DUBAI MARINA | Marsa Dubai |
+| Jumeirah Lakes Towers (JLT) | JUMEIRAH LAKES TOWERS | Al Thanyah Fifth |
+| Dubai Creek Harbour | DUBAI CREEK HARBOUR | Al Khairan First |
+| Dubai Hills | DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid |
+| Arjan | ARJAN | Al Barshaa South Third |
+| Majan | MAJAN | Wadi Al Safa 3 |
+| Dubailand Residence Complex | DUBAI LAND RESIDENCE COMPLEX | Wadi Al Safa 5 |
+| Dubai Sports City | DUBAI SPORTS CITY | Al Hebiah Fourth |
+| Motor City | MOTOR CITY | Al Hebiah First |
+| Damac Hills | DAMAC HILLS | Al Hebiah Third |
+| Dubai Studio City | DUBAI STUDIO CITY | Al Hebiah Second |
+| Dubai Production City (IMPZ) | DUBAI PRODUCTION CITY | Me'Aisem First |
+| Dubai Science Park | DUBAI SCIENCE PARK | Al Barshaa South Second |
+| Dubai Silicon Oasis | SILICON OASIS | Nadd Hessa |
+| International City, phase 1 | INTERNATIONAL CITY PH 1 | Al Warsan First |
+| International City, phases 2 and 3 | INTERNATIONAL CITY PH 2 & 3 | Warsan Fourth |
+| Al Furjan | AL FURJAN | Jabal Ali First |
+| Dubai South | DUBAI SOUTH | Madinat Al Mataar |
+| Meydan One | MEYDAN ONE | Al Merkadh |
+| Al Jaddaf waterfront | JADDAF WATERFRONT | Al Jadaf |
+
+All 110 matched areas are in [one CSV](https://datadmon.github.io/data/dubai-2026/dubai-area-names-sales-and-rents.csv), 75 of them with two names.
+
 ## New rows every day
 
 Turn on `onlyNew` and give the feed a name. Each run then delivers, and charges, only what it has not sent you before.

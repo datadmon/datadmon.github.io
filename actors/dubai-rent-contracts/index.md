@@ -135,7 +135,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/dubai
 | `daysBack` | Used when **From date** is empty: the last N days up to **To date** (or today), both ends included, so N=1 covers yesterday and today. Dubai registers about 5,000 rent contract rows per working day (about 25,000-30,000 a week, Nov 2026). For a daily scheduled feed use 2 with **Only new contracts** on. |
 | `dateType` | Which contract date the range applies to. `registrationDate` (default) gives a clean daily feed of newly registered contracts; `startDate` finds leases starting in the range; `endDate` finds leases expiring in the range (renewal and churn prospecting). |
 | `contractVersion` | Filter by Ejari contract version. About 45% of registrations are new leases and 55% renewals (Nov 2026). |
-| `usage` | Filter by property usage: about 76% residential, 23% commercial (Nov 2026). |
+| `usage` | Filter by property usage: about 76% residential, 24% commercial (Nov 2026). |
 | `freehold` | Freehold areas are where foreigners can own property (Dubai Marina, Downtown, JVC...). |
 | `areas` | Official DLD area names, e.g. `Business Bay`, `Al Barsha South Fourth`, `Marsa Dubai` (Dubai Marina), `Burj Khalifa` (Downtown). Each area is fetched with its own query. Leave empty for all of Dubai. Unknown names are skipped with a suggestion in the run status. |
 | `propertySubTypes` | Keep only these sub-types, e.g. `Flat`, `Villa`, `Office`, `Shop`, `Warehouse`, `Labor Camps`, `Hotel apartments`. Leave empty for all. Filtered-out rows are not charged. |
@@ -172,6 +172,12 @@ Rows left out by your filters or by only-new mode are free.
 - [Dubai New Residential Leases 2026: Ejari Rent Contracts (JSON)](https://apify.com/data_daemon/dubai-rent-contracts/examples/dubai-new-residential-leases-2026-ejari-rent-contracts-json)
 - [Business Bay Rents 2026: Ejari Rent Contracts, Dubai (JSON)](https://apify.com/data_daemon/dubai-rent-contracts/examples/business-bay-rents-2026-ejari-rent-contracts-json)
 - [Dubai Rents November 2026: Every Ejari Contract, Quote & Export](https://apify.com/data_daemon/dubai-rent-contracts/examples/dubai-rents-november-2026-ejari-contracts-quote-export)
+
+## Questions
+
+### How do I join rents with sales by area?
+
+The two DLD registers use different names for many communities. Matched through the projects both registers name, on the rows of 2026:
 
 ## When something else fits better
 

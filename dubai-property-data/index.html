@@ -27,7 +27,7 @@
 <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=4d2e24b243">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "WebPage", "@id": "https://datadmon.github.io/dubai-property-data/", "url": "https://datadmon.github.io/dubai-property-data/", "name": "Dubai Property Data API: DLD sales, Ejari rents and the project register", "description": "Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows.", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "publisher": {"@id": "https://datadmon.github.io/#org"}, "about": [{"@id": "https://datadmon.github.io/actors/dubai-property-transactions/#app"}, {"@id": "https://datadmon.github.io/actors/dubai-rent-contracts/#app"}, {"@id": "https://datadmon.github.io/actors/dubai-real-estate-projects/#app"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Dubai Property Data API"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/dubai-property-data/#dataset-dld-projects-active", "name": "Active building projects in Dubai, all 601, November 2026", "description": "All 601 active building projects in the register of the Dubai Land Department on 9 November 2026, one row per project: developer, status, reported building progress, planned completion, value and number of units. Output of the Actor data_daemon/dubai-real-estate-projects.", "url": "https://datadmon.github.io/dubai-property-data/#free-sample-files", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-11-09", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-11-09", "variableMeasured": ["projectNumber", "developer", "percentCompleted", "endDate", "totalUnits"], "usageInfo": "https://datadmon.github.io/data/dubai/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai/dld-projects-active.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://datadmon.github.io/data/dubai/dld-projects-active.json"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/dubai-property-data/#dataset-dld-sales-sample-500", "name": "Registered property sales in Dubai, sample of 500, November 2026", "description": "The 500 newest property sales registered with the Dubai Land Department from 2 to 9 November 2026: date, value in AED, price per square metre, area, project, property type, size, off-plan and freehold. No buyer or seller names. Output of the Actor data_daemon/dubai-property-transactions.", "url": "https://datadmon.github.io/dubai-property-data/#free-sample-files", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-11-02/2026-11-09", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-11-09", "variableMeasured": ["transactionDate", "transactionValueAed", "area", "pricePerSqmAed"], "usageInfo": "https://datadmon.github.io/data/dubai/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai/dld-sales-sample-500.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://datadmon.github.io/data/dubai/dld-sales-sample-500.json"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/tools/dubai-rent-checker/#dataset-dubai-rents-2026-by-area-size-month", "name": "Dubai rents 2026: median Ejari rent of flats by area, size and month", "description": "Median, lower and upper quarter of the yearly rent of flats in Dubai for every month of 2026, by official area, size band and new or renewed lease. 8,049 rows, each from 15 contracts or more, computed by Daemon Data from 453,532 contracts registered in Ejari up to 21 December 2026. No single contract is in the file.", "url": "https://datadmon.github.io/tools/dubai-rent-checker/#tables", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-01-01/2026-12-21", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-12-21", "variableMeasured": ["contracts", "median_rent_aed_year", "lower_quarter_aed", "upper_quarter_aed"], "usageInfo": "https://datadmon.github.io/data/dubai-2026/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/tools/dubai-rent-checker/#dataset-dubai-sales-2026-by-area-month", "name": "Dubai property prices 2026: median sale price and price per square metre by area and month", "description": "Median price and price per square metre of flats and villas sold in Dubai for every month of 2026, by official area, off-plan and ready apart. 1,512 rows, each from 10 sales or more, computed by Daemon Data from 125,405 sales registered with the Dubai Land Department up to 22 December 2026.", "url": "https://datadmon.github.io/tools/dubai-rent-checker/#tables", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-01-01/2026-12-22", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-12-22", "variableMeasured": ["sales", "median_price_aed", "median_aed_per_sqm"], "usageInfo": "https://datadmon.github.io/data/dubai-2026/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/dubai-property-data/#dataset-ejari-rent-contracts-sample-500", "name": "Registered Ejari rent contracts in Dubai, sample of 500, November 2026", "description": "The 500 newest Ejari rent contracts registered with the Dubai Land Department, all of 9 November 2026, one row per contract: registration date, lease start and end, annual rent in AED, size, area, property type, new lease or renewal. No tenant or landlord names. Output of the Actor data_daemon/dubai-rent-contracts.", "url": "https://datadmon.github.io/dubai-property-data/#free-sample-files", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-11-09", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-11-09", "variableMeasured": ["registrationDate", "annualAmountAed", "area", "version"], "usageInfo": "https://datadmon.github.io/data/dubai/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.json"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "WebPage", "@id": "https://datadmon.github.io/dubai-property-data/", "url": "https://datadmon.github.io/dubai-property-data/", "name": "Dubai Property Data API: DLD sales, Ejari rents and the project register", "description": "Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows.", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "publisher": {"@id": "https://datadmon.github.io/#org"}, "about": [{"@id": "https://datadmon.github.io/actors/dubai-property-transactions/#app"}, {"@id": "https://datadmon.github.io/actors/dubai-rent-contracts/#app"}, {"@id": "https://datadmon.github.io/actors/dubai-real-estate-projects/#app"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Dubai Property Data API"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/dubai-property-data/#dataset-dld-projects-active", "name": "Active building projects in Dubai, all 601, November 2026", "description": "All 601 active building projects in the register of the Dubai Land Department on 9 November 2026, one row per project: developer, status, reported building progress, planned completion, value and number of units. Output of the Actor data_daemon/dubai-real-estate-projects.", "url": "https://datadmon.github.io/dubai-property-data/#free-sample-files", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-11-09", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-11-09", "variableMeasured": ["projectNumber", "developer", "percentCompleted", "endDate", "totalUnits"], "usageInfo": "https://datadmon.github.io/data/dubai/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai/dld-projects-active.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://datadmon.github.io/data/dubai/dld-projects-active.json"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/dubai-property-data/#dataset-dld-sales-sample-500", "name": "Registered property sales in Dubai, sample of 500, November 2026", "description": "The 500 newest property sales registered with the Dubai Land Department from 2 to 9 November 2026: date, value in AED, price per square metre, area, project, property type, size, off-plan and freehold. No buyer or seller names. Output of the Actor data_daemon/dubai-property-transactions.", "url": "https://datadmon.github.io/dubai-property-data/#free-sample-files", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-11-02/2026-11-09", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-11-09", "variableMeasured": ["transactionDate", "transactionValueAed", "area", "pricePerSqmAed"], "usageInfo": "https://datadmon.github.io/data/dubai/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai/dld-sales-sample-500.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://datadmon.github.io/data/dubai/dld-sales-sample-500.json"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/dubai-property-data/#dataset-dubai-area-names-sales-and-rents", "name": "Dubai area names: which area of the sales register is which area of the Ejari rent register", "description": "The Dubai Land Department names many communities differently in its sales and rent registers: Dubai Marina is Marsa Dubai, Jumeirah Village Circle is Al Barsha South Fourth. 110 areas matched by Daemon Data through the projects both registers name, with the number of rows behind each match.", "url": "https://datadmon.github.io/dubai-property-data/", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-01-01/2026-12-22", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-12-22", "variableMeasured": ["sales_register_area", "rent_register_area", "same_name", "rent_rows_matched"], "usageInfo": "https://datadmon.github.io/data/dubai-2026/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai-2026/dubai-area-names-sales-and-rents.csv"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/tools/dubai-rent-checker/#dataset-dubai-rents-2026-by-area-size-month", "name": "Dubai rents 2026: median Ejari rent of flats by area, size and month", "description": "Median, lower and upper quarter of the yearly rent of flats in Dubai for every month of 2026, by official area, size band and new or renewed lease. 8,049 rows, each from 15 contracts or more, computed by Daemon Data from 453,532 contracts registered in Ejari up to 21 December 2026. No single contract is in the file.", "url": "https://datadmon.github.io/tools/dubai-rent-checker/#tables", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-01-01/2026-12-21", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-12-21", "variableMeasured": ["contracts", "median_rent_aed_year", "lower_quarter_aed", "upper_quarter_aed"], "usageInfo": "https://datadmon.github.io/data/dubai-2026/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/tools/dubai-rent-checker/#dataset-dubai-sales-2026-by-area-month", "name": "Dubai property prices 2026: median sale price and price per square metre by area and month", "description": "Median price and price per square metre of flats and villas sold in Dubai for every month of 2026, by official area, off-plan and ready apart. 1,512 rows, each from 10 sales or more, computed by Daemon Data from 125,405 sales registered with the Dubai Land Department up to 22 December 2026.", "url": "https://datadmon.github.io/tools/dubai-rent-checker/#tables", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-01-01/2026-12-22", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-12-22", "variableMeasured": ["sales", "median_price_aed", "median_aed_per_sqm"], "usageInfo": "https://datadmon.github.io/data/dubai-2026/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv"}]}, {"@type": "Dataset", "@id": "https://datadmon.github.io/dubai-property-data/#dataset-ejari-rent-contracts-sample-500", "name": "Registered Ejari rent contracts in Dubai, sample of 500, November 2026", "description": "The 500 newest Ejari rent contracts registered with the Dubai Land Department, all of 9 November 2026, one row per contract: registration date, lease start and end, annual rent in AED, size, area, property type, new lease or renewal. No tenant or landlord names. Output of the Actor data_daemon/dubai-rent-contracts.", "url": "https://datadmon.github.io/dubai-property-data/#free-sample-files", "creator": {"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "url": "https://datadmon.github.io"}, "isBasedOn": "https://dubailand.gov.ae/en/open-data/real-estate-data/", "isAccessibleForFree": true, "temporalCoverage": "2026-11-09", "spatialCoverage": [{"@type": "Place", "name": "Dubai"}], "dateModified": "2026-11-09", "variableMeasured": ["registrationDate", "annualAmountAed", "area", "version"], "usageInfo": "https://datadmon.github.io/data/dubai/README.md", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.json"}]}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an official DLD API?", "acceptedAnswer": {"@type": "Answer", "text": "The Dubai Land Department has a real-estate data page and the official Data.Dubai portal offers files. Our tools read the department’s gateway and return typed rows."}}, {"@type": "Question", "name": "How fresh is the data?", "acceptedAnswer": {"@type": "Answer", "text": "The department adds and corrects records after registration. A daily feed with daysBack: 2 checks today and the two days before. Later corrections need a wider check."}}, {"@type": "Question", "name": "How far back does it go?", "acceptedAnswer": {"@type": "Answer", "text": "On 9 and 30 November 2026 a query for 2025 returned no Dubai records, neither by transaction date nor by registration date. Lease start and end dates can lie outside the year. The project register has its own approval, start and completion dates. Our tools do not read the historical files on Data.Dubai."}}, {"@type": "Question", "name": "How much is a full month, and how much is a year?", "acceptedAnswer": {"@type": "Answer", "text": "The 17,562 transaction rows of October 2026 cost {COST:dubai-property-transactions:17562}, the 11,902 sales alone {COST:dubai-property-transactions:11902}. The year so far is in the table at the top."}}, {"@type": "Question", "name": "Why can one Ejari contract appear as many rows?", "acceptedAnswer": {"@type": "Answer", "text": "A contract for a building or a labour camp is published as one row per unit, each with the whole contract’s rent. Every row carries unitsInContract; oneRowPerContract: true merges them and you pay per contract."}}, {"@type": "Question", "name": "Is there personal data?", "acceptedAnswer": {"@type": "Answer", "text": "No. The registers hold no names of owners, buyers, tenants or landlords, no contract numbers and no contact details. Developer records carry the business phone or website when the department publishes it."}}, {"@type": "Question", "name": "How do I get an invoice, and where do I ask for help?", "acceptedAnswer": {"@type": "Answer", "text": "Apify bills your account and issues the invoice; we never see card details. Ask questions in the Issues tab of the tool on Apify, with the input you used. They are usually answered within a day."}}]}</script>
 <script defer src="/assets/site.js?v=a556647d81"></script>
 </head>
@@ -60,6 +60,130 @@
 <div class="scroller" tabindex="0" role="region" aria-label="Sample files"><table><thead><tr><th scope="col">File</th><th scope="col" class="num">Rows</th><th scope="col" class="num">Size</th><th scope="col">Download</th></tr></thead><tbody><tr><th scope="row">All active projects in the register</th><td class="num">601</td><td class="num">484 KB</td><td><a href="/data/dubai/dld-projects-active.csv" download>CSV</a> or <a href="/data/dubai/dld-projects-active.json" download>JSON</a></td></tr><tr><th scope="row">Property sales, 2 to 9 November 2026</th><td class="num">500</td><td class="num">398 KB</td><td><a href="/data/dubai/dld-sales-sample-500.csv" download>CSV</a> or <a href="/data/dubai/dld-sales-sample-500.json" download>JSON</a></td></tr><tr><th scope="row">Rent contracts, registered 9 November 2026</th><td class="num">500</td><td class="num">343 KB</td><td><a href="/data/dubai/ejari-rent-contracts-sample-500.csv" download>CSV</a> or <a href="/data/dubai/ejari-rent-contracts-sample-500.json" download>JSON</a></td></tr></tbody></table></div>
 
 <p><strong>The whole of 2026 as medians.</strong> <a href="/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv">Rents by area, size and month</a> (8,049 rows from 453,532 Ejari contracts) and <a href="/data/dubai-2026/dubai-sales-2026-by-area-month.csv">sale prices by area and month</a> (1,512 rows from 125,405 sales), free to use with a link. <a href="/data/dubai-2026/README.md">How the tables are made</a>.</p>
+<h3 id="the-same-area-under-two-names">The same area under two names</h3>
+<p>Dubai Marina is "Marsa Dubai" in the rent register, Jumeirah Village Circle is "Al Barsha South Fourth". Matched through the projects that both registers name, on the rows of 2026:</p>
+<div class="scroller" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Community</th>
+<th>Sales register</th>
+<th>Rent register</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jumeirah Village Circle (JVC)</td>
+<td>JUMEIRAH VILLAGE CIRCLE</td>
+<td>Al Barsha South Fourth</td>
+</tr>
+<tr>
+<td>Jumeirah Village Triangle (JVT)</td>
+<td>JUMEIRAH VILLAGE TRIANGLE</td>
+<td>Al Barsha South Fifth</td>
+</tr>
+<tr>
+<td>Dubai Marina, JBR</td>
+<td>DUBAI MARINA</td>
+<td>Marsa Dubai</td>
+</tr>
+<tr>
+<td>Jumeirah Lakes Towers (JLT)</td>
+<td>JUMEIRAH LAKES TOWERS</td>
+<td>Al Thanyah Fifth</td>
+</tr>
+<tr>
+<td>Dubai Creek Harbour</td>
+<td>DUBAI CREEK HARBOUR</td>
+<td>Al Khairan First</td>
+</tr>
+<tr>
+<td>Dubai Hills</td>
+<td>DUBAI HILLS</td>
+<td>Hadaeq Sheikh Mohammed Bin Rashid</td>
+</tr>
+<tr>
+<td>Arjan</td>
+<td>ARJAN</td>
+<td>Al Barshaa South Third</td>
+</tr>
+<tr>
+<td>Majan</td>
+<td>MAJAN</td>
+<td>Wadi Al Safa 3</td>
+</tr>
+<tr>
+<td>Dubailand Residence Complex</td>
+<td>DUBAI LAND RESIDENCE COMPLEX</td>
+<td>Wadi Al Safa 5</td>
+</tr>
+<tr>
+<td>Dubai Sports City</td>
+<td>DUBAI SPORTS CITY</td>
+<td>Al Hebiah Fourth</td>
+</tr>
+<tr>
+<td>Motor City</td>
+<td>MOTOR CITY</td>
+<td>Al Hebiah First</td>
+</tr>
+<tr>
+<td>Damac Hills</td>
+<td>DAMAC HILLS</td>
+<td>Al Hebiah Third</td>
+</tr>
+<tr>
+<td>Dubai Studio City</td>
+<td>DUBAI STUDIO CITY</td>
+<td>Al Hebiah Second</td>
+</tr>
+<tr>
+<td>Dubai Production City (IMPZ)</td>
+<td>DUBAI PRODUCTION CITY</td>
+<td>Me'Aisem First</td>
+</tr>
+<tr>
+<td>Dubai Science Park</td>
+<td>DUBAI SCIENCE PARK</td>
+<td>Al Barshaa South Second</td>
+</tr>
+<tr>
+<td>Dubai Silicon Oasis</td>
+<td>SILICON OASIS</td>
+<td>Nadd Hessa</td>
+</tr>
+<tr>
+<td>International City, phase 1</td>
+<td>INTERNATIONAL CITY PH 1</td>
+<td>Al Warsan First</td>
+</tr>
+<tr>
+<td>International City, phases 2 and 3</td>
+<td>INTERNATIONAL CITY PH 2 &amp; 3</td>
+<td>Warsan Fourth</td>
+</tr>
+<tr>
+<td>Al Furjan</td>
+<td>AL FURJAN</td>
+<td>Jabal Ali First</td>
+</tr>
+<tr>
+<td>Dubai South</td>
+<td>DUBAI SOUTH</td>
+<td>Madinat Al Mataar</td>
+</tr>
+<tr>
+<td>Meydan One</td>
+<td>MEYDAN ONE</td>
+<td>Al Merkadh</td>
+</tr>
+<tr>
+<td>Al Jaddaf waterfront</td>
+<td>JADDAF WATERFRONT</td>
+<td>Al Jadaf</td>
+</tr>
+</tbody>
+</table></div>
+<p>All 110 matched areas are in <a href="/data/dubai-2026/dubai-area-names-sales-and-rents.csv">one CSV</a>, 75 of them with two names.</p>
 <h2 id="new-rows-every-day">New rows every day</h2>
 <p>Turn on <code>onlyNew</code> and give the feed a name. Each run then delivers, and charges, only what it has not sent you before.</p>
 <div class="scroller" tabindex="0" role="region" aria-label="Table"><table>

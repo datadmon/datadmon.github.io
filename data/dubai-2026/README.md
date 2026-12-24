@@ -9,6 +9,7 @@ Free to use, also commercially. Please name the source: "Daemon Data, from Dubai
 | `dubai-rents-2026-by-area-size-month.csv` | 8,049 | yearly rent of flats: median, lower and upper quarter for each month, area, size band and kind of lease; 102 areas, 453,532 contracts, 15 or more in every row | 21 December 2026 |
 | `dubai-rents-2026-index.csv` | 12 | rent index for flats, January 2026 = 100, new and renewed leases apart | 21 December 2026 |
 | `dubai-sales-2026-by-area-month.csv` | 1,512 | flats and villas sold: median price and price per square metre for each month and area, off-plan and ready apart; 116 areas, 125,405 sales, 10 or more in every row | 22 December 2026 |
+| `dubai-area-names-sales-and-rents.csv` | 110 | which area of the sales register is which area of the rent register, matched through the projects that both name; 75 of the 110 have two names. Areas with fewer than 30 matched rent rows are left out | 22 December 2026 |
 
 December is not complete in any file.
 
