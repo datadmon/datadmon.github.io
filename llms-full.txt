@@ -74,7 +74,7 @@ Every page of this site has a Markdown version: add `index.md` to its address. C
 - [Dubai rent checker](https://datadmon.github.io/tools/dubai-rent-checker/index.md): Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up.
 - [IPO premium explorer](https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/index.md): How accurate is IPO GMP? Explore 303 Indian listings in 2026: last GMP vs actual listing gain, accuracy by band, filters and free CSV/JSON.
 - [Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them](https://datadmon.github.io/guides/dubai-land-department-transactions-json/index.md): Dubai registered 11,902 property sales in October 2026. What a row of the Land Department register holds, a free quote for any export and a daily feed.
-- [Dubai rent prices by area, November 2026: what 57,121 Ejari flat contracts show](https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/index.md): Median rents of new and renewed flat leases in the 20 busiest areas of Dubai, by flat size, from 57,121 Ejari contracts registered in November 2026.
+- [Dubai rent prices by area, November 2026: what 50,689 Ejari flat contracts show](https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/index.md): Median rents of new and renewed flat leases in the 20 busiest areas of Dubai, by flat size, from 50,689 Ejari contracts registered in November 2026.
 - [Asking prices per m² in Madrid, Valencia and Seville, by neighbourhood (December 2026)](https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/index.md): Median asking price per m² in 250 neighbourhoods, from 30,234 homes on Idealista in Madrid, Valencia and Seville on 22 December 2026. Free CSV.
 - [How to export IIMJobs and Hirist jobs and keep a daily feed](https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/index.md): Export every job on IIMJobs and Hirist, continue after a limit without paying for a job twice, and start a daily feed. 1,000 jobs cost $5.
 - [How to get new IIMJobs postings in Google Sheets every morning](https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/index.md): Send IIMJobs listings to Google Sheets and Slack with n8n. Keep your trial exclusions, avoid overlapping schedules and check each run for missing jobs.
@@ -1778,13 +1778,13 @@ Source: https://datadmon.github.io/actors/dubai-rent-contracts/
 
 Dubai rent contracts API
 Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.
-From 1 January to 22 December 2026 Ejari registered 1,131,084 rent rows: 45% new leases, the rest renewals.
-Counted in our copy of the register; a contract for several units has one row per unit. The table leaves those contracts out. 40 of our 40 checks from 8 November to 24 December 2026 returned rows.
+From 1 January to 22 December 2026 Ejari registered 1,058,244 rent rows, each lease counted once: 43% new leases, the rest renewals.
+Counted in our copy of the register; a contract for several units has one row per unit. The table leaves those contracts out. Corrected on 24 December 2026: the register prints a lease once for every project on the same plot, up to 12 times. This count now takes each lease once. 40 of our 40 checks from 8 November to 24 December 2026 returned rows.
 Flat, median rent a year	New lease	Renewal	
-Jan to Mar	AED 72,000	AED 58,000	
-Apr to Jun	AED 70,000	AED 59,850	
-Jul to Sep	AED 70,000	AED 60,900	
-1 Oct to 22 Dec	AED 70,000	AED 60,000	
+Jan to Mar	AED 69,000	AED 57,330	
+Apr to Jun	AED 65,000	AED 58,000	
+Jul to Sep	AED 66,000	AED 60,000	
+1 Oct to 22 Dec	AED 65,000	AED 60,000	
 Registered	Area	Type	Lease	Size	Rent a year	
 15 Dec 2026	Al Barsha South Fourth	Flat	Renewed	73 sqm	AED 80,000	
 15 Dec 2026	Jabal Ali First	Flat	New	60 sqm	AED 39,700	
@@ -1797,7 +1797,7 @@ Six real rows, read on 22 December 2026.
 How many rent rows?Open on ApifyThe free $5 a month on Apify covers about 2,500 rent rows.
 List price, checked 24 December 2026. What is charged
 Measured on 8 Nov 2026
-From 1 to 6 Nov 2026 Ejari registered 19,436 rent contracts (24,631 unit rows: 392 multi-unit contracts repeat their full amount on 5,587 rows). Of the 19,044 single-unit contracts, 53% were renewals and 76% residential. The median annual rent of 12,988 single-unit residential flats was AED 64,240; Marsa Dubai (Dubai Marina) AED 115,000 and Business Bay AED 90,000.
+From 1 to 6 Nov 2026 Ejari registered 17,857 rent contracts (24,631 rows: 392 multi-unit contracts repeat their full amount on 5,587 rows, and a lease is printed once for every project on its plot). Of the 17,465 single-unit contracts, 55% were renewals and 75% residential. The median annual rent of 11,552 single-unit residential flats was AED 61,000; Marsa Dubai (Dubai Marina) AED 115,000 and Business Bay AED 90,000.
 
 Taking a lot of rows? The Dubai property data page has the cost of full exports, a free quote and sample files of 500 rows. It covers Dubai property sales and Dubai building projects too.
 
@@ -1817,7 +1817,7 @@ annualAmountAed	41000
 contractAmountAed	41000	
 sizeSqm	55.76	
 
-All 30 fields
+All 31 fields
 registrationDate
 registrationDateTime
 startDate
@@ -1833,6 +1833,7 @@ unitsInContract
 multiUnitContract
 area
 project
+projects
 masterProject
 propertyType
 propertySubType
@@ -1896,7 +1897,7 @@ usage	Filter by property usage: about 76% residential, 23% commercial (Nov 2026)
 freehold	Freehold areas are where foreigners can own property (Dubai Marina, Downtown, JVC...).	
 areas	Official DLD area names, e.g. Business Bay, Al Barsha South Fourth, Marsa Dubai (Dubai Marina), Burj Khalifa (Downtown). Each area is fetched with its own query. Leave empty for all of Dubai. Unknown names are skipped with a suggestion in the run status.	
 propertySubTypes	Keep only these sub-types, e.g. Flat, Villa, Office, Shop, Warehouse, Labor Camps, Hotel apartments. Leave empty for all. Filtered-out rows are not charged.	
-oneRowPerContract	DLD lists a contract that covers several units (a building, a labour camp) as one row per unit, and every row repeats the whole contract's amount. On: such contracts are merged into one row with unitsInContract, the total sizeSqm and the sub-types, so rent totals are not inflated and you pay per contract (Nov 1-6 2026: 24,631 rows = 19,436 contracts). Off (default): one row per unit, as DLD publishes it.	
+oneRowPerContract	DLD lists a contract that covers several units (a building, a labour camp) as one row per unit, and every row repeats the whole contract's amount. The register also prints a lease once for every project on the same plot, for example 12 rows for one Creek Beach lease; only the project name differs. On: a contract with several units is merged into one row with unitsInContract, the total sizeSqm and the sub-types, so rent totals are not inflated and you pay per contract (Nov 1-6 2026: 24,631 rows = 19,436 contracts). The copies of a lease are merged too: you pay once, and projects lists the names. Off (default): every row as DLD publishes it.	
 sort	Order by registration time. With Max items set, newestFirst returns the latest contracts.	
 includeArabic	Add an arabic object with the Arabic area, project, property type and landmark names.	
 maxItems	Maximum rows to save (0 = everything in range). Each saved row is one charged event; 200 is used when the field is left out, which keeps a first try cheap. For a large pull set Maximum cost per run in the run options: Apify lowers a run's maximum to what is left of your account's monthly usage limit (Billing > Limits), and with 0 here and Only new contracts off, a run whose maximum pays for fewer rows than the range holds (not checked with One row per contract or Property sub-types), or whose timeout is too short for the range, is refused before its first row (nothing saved or charged). Free quote only below counts the rows and their cost first, for free.	
@@ -7035,7 +7036,7 @@ previouslyDeliveredOn
 OpenAPI definition
 
 Good to know
-A feed, not a search form. The portal shows 24 tenders a page in Arabic and has no RSS, export or API for suppliers without an account.
+A feed, not a search form. The portal shows 24 tenders a page in Arabic and has no RSS or export; its official tender API needs an Etimad account and charges 2.50 or 4.50 per tender.
 Searchable in English. Tender type, status, region and the main activity groups come with English translations next to the Arabic originals (tenderTypeEn, statusEn, regionEn), and filters accept English names (regions: ["Riyadh"], activities: ["IT"], tenderTypes: ["public"]). Tender names, agencies and purposes stay exactly as the agency published them (Arabic, sometimes English).
 Award results with prices. With includeDetails, awarded tenders carry every bidder's financial offer and technical result, the awarded supplier and the award value: the data a competitor analysis needs.
 Both calendars. Deadlines come as Gregorian timestamps (submissionDeadline) and Hijri dates (submissionDeadlineHijri), plus daysRemaining.
@@ -8569,11 +8570,13 @@ On 30 November 2026 the register returned nothing for 2025 dates, so the tool ta
 
 ---
 
-# Dubai rent prices by area, November 2026: what 57,121 Ejari flat contracts show
+# Dubai rent prices by area, November 2026: what 50,689 Ejari flat contracts show
 
 Source: https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/
 
-A new flat lease registered in Dubai in November 2026 cost **AED 70,000** a year at the median, a renewal **AED 60,000**. These are signed rents from Ejari, the Dubai Land Department’s tenancy register. Listing portals show asking rents.
+A new flat lease registered in Dubai in November 2026 cost **AED 65,000** a year at the median, a renewal about **AED 59,500**. These are signed rents from Ejari, the Dubai Land Department’s tenancy register. Listing portals show asking rents.
+
+**Corrected on 24 December 2026:** the register prints a lease once for every project on the same plot, up to 12 times. This page now counts each lease once. The median new lease is AED 65,000, not AED 70,000. In Downtown it is AED 135,000, not AED 165,000.
 
 For your own flat, use the free [Dubai rent checker](/tools/dubai-rent-checker/). It compares your rent with contracts from October to 21 December 2026.
 
@@ -8583,22 +8586,22 @@ For your own flat, use the free [Dubai rent checker](/tools/dubai-rent-checker/)
 
 | Contracts for one flat | November 2026 | October 2026 |
 |---|---:|---:|
-| Registered | 57,121 | 66,846 |
-| Median rent, all | AED 65,000 | AED 65,000 |
-| Median rent, new leases | AED 70,000 | AED 70,000 |
-| Median rent, renewals | AED 60,000 | n/a |
+| Registered | 50,689 | 58,705 |
+| Median rent, all | AED 61,800 | AED 62,000 |
+| Median rent, new leases | AED 65,000 | AED 65,000 |
+| Median rent, renewals | AED 59,502 | n/a |
 
-New leases were 45% of the November contracts: 25,574 new, 31,547 renewed. Increases on renewal are capped by reference to RERA’s rental index. A new lease is agreed at the going rent.
+New leases were 42% of the November contracts: 21,257 new, 29,432 renewed. Increases on renewal are capped by reference to RERA’s rental index. A new lease is agreed at the going rent.
 
 ## New leases by size
 
 | Size | New leases | Median rent, AED a year |
 |---|---:|---:|
-| under 50 sqm (mostly studios) | 5,764 | 44,875 |
-| 50 to 80 sqm | 8,775 | 65,000 |
-| 80 to 120 sqm | 6,790 | 85,000 |
-| 120 to 180 sqm | 3,275 | 122,000 |
-| 180 sqm and more | 969 | 170,000 |
+| under 50 sqm (mostly studios) | 5,184 | 44,000 |
+| 50 to 80 sqm | 7,180 | 61,000 |
+| 80 to 120 sqm | 5,303 | 80,000 |
+| 120 to 180 sqm | 2,700 | 115,000 |
+| 180 sqm and more | 890 | 160,000 |
 
 ## Flat rents in the 20 busiest areas, November 2026
 
@@ -8606,47 +8609,47 @@ Median rents in AED a year, busiest area first. The rent per sqm covers new leas
 
 | Area | New lease | Renewal | Per sqm | New lease, October | Contracts | Share new |
 |---|---:|---:|---:|---:|---:|---:|
-| Al Barsha South Fourth (JVC) | 63,000 | 60,325 | 972 | 60,000 | 3,290 | 61% |
-| Al Khairan First | 113,000 | 130,000 | 1,295 | 115,000 | 2,875 | 70% |
-| Al Warsan First | 40,000 | 37,500 | 634 | 40,000 | 2,410 | 35% |
-| Business Bay | 85,000 | 96,000 | 1,221 | 85,000 | 2,387 | 68% |
-| Burj Khalifa (Downtown) | 165,000 | 152,000 | 1,587 | 165,000 | 2,314 | 62% |
-| Jabal Ali First | 63,000 | 60,500 | 837 | 60,000 | 2,254 | 36% |
-| Marsa Dubai (Dubai Marina) | 115,000 | 118,000 | 1,111 | 115,000 | 1,841 | 56% |
+| Al Barsha South Fourth (JVC) | 63,000 | 60,000 | 952 | 62,000 | 2,803 | 60% |
+| Al Warsan First | 40,000 | 37,400 | 634 | 40,000 | 2,407 | 35% |
+| Jabal Ali First | 62,547 | 60,000 | 835 | 60,000 | 2,190 | 36% |
+| Business Bay | 87,000 | 95,000 | 1,222 | 85,000 | 1,849 | 66% |
+| Marsa Dubai (Dubai Marina) | 115,000 | 118,362 | 1,107 | 115,000 | 1,828 | 56% |
 | Al Nahda Second | 55,000 | 52,000 | 590 | 57,000 | 1,383 | 25% |
-| Nadd Hessa | 55,000 | 52,000 | 746 | 55,000 | 1,372 | 37% |
-| Me'Aisem First | 64,280 | 54,000 | 972 | 65,000 | 1,362 | 62% |
-| Al Barshaa South Third | 65,000 | 62,000 | 886 | 58,000 | 1,294 | 49% |
-| Al Merkadh | 70,000 | 77,000 | 1,376 | 70,000 | 1,212 | 66% |
+| Nadd Hessa | 55,000 | 52,500 | 742 | 55,000 | 1,344 | 37% |
+| Al Barshaa South Third | 65,000 | 62,000 | 883 | 58,000 | 1,275 | 49% |
+| Al Merkadh | 70,000 | 77,000 | 1,379 | 70,000 | 1,196 | 67% |
 | Al Barsha First | 75,000 | 77,000 | 877 | 72,500 | 1,124 | 33% |
 | Al Mararr | 40,000 | 32,000 | 571 | 45,000 | 1,120 | 76% |
 | Warsan Fourth | 48,000 | 44,000 | 718 | 49,000 | 1,034 | 42% |
 | Al Murqabat | 68,000 | 72,745 | 803 | 60,000 | 1,027 | 25% |
 | Al Karama | 72,000 | 63,000 | 733 | 66,000 | 1,021 | 26% |
-| Al Jadaf | 70,000 | 74,368 | 919 | 75,000 | 940 | 53% |
+| Burj Khalifa (Downtown) | 135,000 | 130,000 | 1,346 | 130,000 | 1,006 | 59% |
 | Al Nahda First | 59,325 | 57,500 | 582 | 64,824 | 937 | 28% |
 | Al Qusais | 53,500 | 45,000 | 614 | 53,000 | 935 | 20% |
+| Al Jadaf | 70,000 | 74,118 | 912 | 72,000 | 916 | 52% |
+| Mankhool | 75,000 | 78,540 | 772 | 77,000 | 907 | 23% |
+| Al Warqa First | 60,000 | 55,000 | 626 | 56,977 | 841 | 23% |
 
-- **Downtown is the dearest of the busy areas**: AED 165,000 for a new lease, AED 1,587 per sqm.
-- **JVC has the most contracts.** Its new leases rose from AED 60,000 in October to AED 63,000.
-- **In Business Bay, Al Khairan First, Al Merkadh and Dubai Marina renewals cost more than new leases.** The two groups may hold different flats, so compare by size first.
-- **In Al Nahda, Al Qusais, Al Karama and Al Murqabat** about three in four contracts are renewals.
+- **Downtown is the dearest of the busy areas**: AED 135,000 for a new lease. Per sqm Al Merkadh is slightly higher, AED 1,379 against AED 1,346.
+- **JVC has the most contracts.** Its new leases rose from AED 62,000 in October to AED 63,000.
+- **In Business Bay, Al Merkadh and Dubai Marina renewals cost more than new leases.** So they do in Al Barsha First, Al Murqabat, Al Jadaf and Mankhool. The two groups may hold different flats, so compare by size first.
+- **In Al Nahda, Al Qusais, Al Karama, Al Murqabat, Mankhool and Al Warqa First** about three in four contracts are renewals.
 
 One month against another is not a trend: a median also moves when the mix of flats does.
 
 ## How the numbers were made
 
-We read every contract registered in October and November 2026, on 9 December: 100,235 rows for November and 111,995 for October. We kept the flats that are let as one unit and state a yearly rent. Contracts for several units repeat the whole sum on each row, so they are out.
+We read every contract registered in October and November 2026: the days up to 11 November on 18 November, the later days on 8 December. That is 100,235 rows for November and 111,995 for October. Rows that differ only in the project name are one lease and count once; that leaves 93,198 and 103,263 rows. We kept the flats that are let as one unit and state a yearly rent. Contracts for several units repeat the whole sum on each row, so they are out.
 
 - The month is the month of registration. The lease can start later.
 - Areas carry the department’s official names. Al Barsha South Fourth is Jumeirah Village Circle, Marsa Dubai is Dubai Marina, Burj Khalifa is Downtown.
-- Our [October article](https://dev.to/daemondata/what-dubai-tenants-actually-pay-95572-ejari-rent-contracts-registered-in-october-2026-by-area-2nkd) used an earlier read of 9 November: 66,525 contracts instead of 66,846, with the same medians.
+- Our [October article](https://dev.to/daemondata/what-dubai-tenants-actually-pay-95572-ejari-rent-contracts-registered-in-october-2026-by-area-2nkd) used an earlier read of 9 November. With each lease counted once, that read has 58,721 flat contracts instead of 58,705, with the same medians.
 
 ## Get the same contracts
 
 [Dubai rent contracts](https://apify.com/data_daemon/dubai-rent-contracts) returns them as Excel, CSV or JSON, with dates, rent, size, area, type, new or renewed, and the nearest metro. You need no registration with the department. Data.Dubai is the official route inside the UAE. The department’s gateway answered for the current year only when we checked on 30 November 2026.
 
-Ask for a free quote first, then export with a limit. This script does both for new leases in Dubai Marina. On 11 December 2026 the quote said at most 1,106 rows and $2.22; the export saved 1,027 rows, median AED 115,000.
+Ask for a free quote first, then export with a limit. This script does both for new leases in Dubai Marina. On 11 December 2026 the quote said at most 1,106 rows and $2.22; the export saved 1,027 rows, median AED 115,000. An export holds the register’s rows, so a few leases are in it more than once: counted once each, as on this page, Dubai Marina has 1,020 new leases, with the same median.
 
 ```python
 import os, statistics, requests
@@ -9553,56 +9556,57 @@ Rents
 All rents of 20261,080,729 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	1,080,729	$2,161	
+	1,080,729	$1,513on Business	
 New home leases of 2026359,843 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "contractVersion": "new", "usage": "residential", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	359,843	$720	
+	359,843	$612on Scale	
 Commercial rents of 2026241,809 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "usage": "commercial", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	241,809	$484	
+	241,809	$411on Scale	
 All rents of November 2026100,166 rowsFree quote input
 {"fromDate": "2026-11-01", "toDate": "2026-11-30", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	100,166	$200	
+	100,166	$170on Scale	
 Business Bay rents of 202651,298 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "areas": ["Business Bay"], "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	51,298	$103	
+	51,298	$87on Scale	
 Sales	
 Sales, mortgages and gifts of 2026up to 201,603 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 201,603	up to $403	
+	up to 201,603	up to $343on Scale	
 Sales of 2026up to 147,673 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 147,673	up to $295	
+	up to 147,673	up to $251on Scale	
 Off-plan sales of 2026up to 98,466 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "offplan", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 98,466	up to $197	
+	up to 98,466	up to $167on Scale	
 Ready sales of 2026up to 49,207 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "ready", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 49,207	up to $98	
+	up to 49,207	up to $98on Starter	
 Mortgages of 2026up to 44,767 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "mortgages", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 44,767	up to $90	
+	up to 44,767	up to $90on Starter	
 Sales, mortgages and gifts of November 2026up to 21,313 rowsFree quote input
 {"fromDate": "2026-11-01", "toDate": "2026-11-30", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 21,313	up to $43	
+	up to 21,313	up to $43on Starter	
 Abu Dhabi	
 Abu Dhabi sales of 202629,758 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}
 Paste it on Abu Dhabi property sales. It returns the count and the price, and charges nothing.
-	29,758	$60	
-Quotes of 8 December 2026 at the list price of today. “2026” runs from 1 January to 8 December. “Up to” means the count includes a few days around the range, so the file is smaller.
+	29,758	$60on Starter	
+Quotes of 8 December 2026, priced on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. Apify’s prices, read 24 December 2026.
+“2026” runs from 1 January to 8 December. “Up to” means the count includes a few days around the range, so the file is smaller.
 
-Two things to know before a big order. On 30 November 2026 the Dubai register answered for 2026 only: 2025 dates came back empty, so plan a full-year export before the year changes. Abu Dhabi has sales back to January 2019.
+Two things to know before a big order. The Dubai register itself answers for the current year only. Our two Dubai tools keep 2026 after New Year, from a copy we store. Abu Dhabi has sales back to January 2019.
 
 <a id="free-sample-quote-your-slice-set-the-cap-export"></a><a id="sample-quote-then-export-with-a-spending-cap"></a>
 
@@ -9620,7 +9624,7 @@ No form, no account. Read on 9 November 2026 from the Dubai Land Department’s 
 
 
 
-**The whole of 2026 as medians.** [Rents by area, size and month](/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (8,267 rows from 517,584 Ejari contracts) and [sale prices by area and month](/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (1,512 rows from 125,405 sales), free to use with a link. [How the tables are made](/data/dubai-2026/README.md).
+**The whole of 2026 as medians.** [Rents by area, size and month](/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (8,049 rows from 453,532 Ejari contracts) and [sale prices by area and month](/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (1,512 rows from 125,405 sales), free to use with a link. [How the tables are made](/data/dubai-2026/README.md).
 
 ## New rows every day
 
@@ -9643,7 +9647,7 @@ For a whole year of sales, this [archive script](https://dev.to/daemondata/dubai
 
 ## What to watch for in the rows
 
-- **One building, many rows.** A rent contract for several units has one row per unit, and each repeats the whole amount. Set `oneRowPerContract` to merge them: October 2026 had 112,045 unit rows and 95,572 after merging.
+- **One building, many rows.** A rent contract for several units has one row per unit, and each repeats the whole amount. Set `oneRowPerContract` to merge them: October 2026 had 112,045 rows and about 87,300 after merging.
 - **Registration is not move-in.** Rents are picked by registration date. Of 5,511 rows registered for Business Bay in October 2026, 1,496 have a lease that starts in another month. Use `"dateType": "startDate"` if you need that instead.
 - **The quote can be high.** For sales it reads a few extra days around your range. The October 2026 quote allowed 23,904 rows; the export saved 17,562.
 - **Two sales can share a number.** The 11,902 October sales have 11,900 transaction numbers. Do not remove duplicates by number alone.
