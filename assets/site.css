@@ -190,6 +190,14 @@ html:not(.js) .hero .live{padding-top:56px}html:not(.js) .code [role=tablist],ht
 .source>.head{grid-area:head;display:flex;gap:22px;align-items:center}
 .head .logo{border-radius:16px;width:88px;height:88px}.head p{margin:.5em 0 0;font-size:1.25rem;line-height:1.45;color:var(--soft);max-width:36em}
 .source>.rows{grid-area:rows;min-width:0}.source>.main{grid-area:main;min-width:0}.source>.main>:first-child{margin-top:0}.source>.buy{grid-area:buy}
+.source.counted{grid-template-areas:"head head" "own own" "rows buy" "main buy";grid-template-rows:auto auto auto 1fr;row-gap:32px}
+.own{grid-area:own;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px 48px;align-items:start;border-left:5px solid var(--cyan);padding:2px 0 2px 20px;min-width:0}
+.own.alone{grid-template-columns:minmax(0,46em)}.own>*{min-width:0}
+.own .say{font-size:1.25rem;line-height:1.42;margin:0 0 .45em}.own .small{margin:0}
+.own table{border-collapse:collapse;width:100%;font-size:1.04rem;line-height:1.35}
+.own th,.own td{text-align:left;font-weight:400;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+.own thead th{font-weight:600;color:var(--soft);border-bottom:2px solid var(--ink);padding-top:2px;white-space:normal;vertical-align:bottom}
+.own .num{text-align:right;padding:8px 0 8px 14px}.own tr:last-child td{border-bottom:0}
 .buy>div{position:sticky;top:20px;background:var(--tint);border-radius:14px;padding:24px}
 .buy .big{font:700 1.5rem/1.25 var(--display);letter-spacing:-.02em;margin:0 0 14px}
 .buy .btn{display:block;text-align:center;margin:18px 0 14px}
@@ -264,7 +272,7 @@ p:has(>a[id]:only-child:empty){margin:0}
 .source{grid-template-columns:minmax(0,1fr) 280px;column-gap:32px}}
 @media (max-width:900px){.top nav{display:none}.menu{display:block}.menu[open] nav{display:flex}
 .duo,.tool{grid-template-columns:minmax(0,1fr)}.duo.bulk>div:first-child{display:grid;grid-template-columns:1fr auto;column-gap:20px}.duo.bulk h2{grid-column:1/-1}.deliver{width:min(34vw,230px);margin:0;grid-column:2;grid-row:2}
-.source{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "rows" "buy" "main";grid-template-rows:none}.buy>div{position:static}
+.source{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "rows" "buy" "main";grid-template-rows:none}.source.counted{grid-template-areas:"head" "own" "rows" "buy" "main";grid-template-rows:none}.own{grid-template-columns:minmax(0,1fr)}.buy>div{position:static}
 .guide{grid-template-columns:minmax(0,1fr)}.side{grid-row:2}.side>div{position:static}.contents{display:none}
 .findings{grid-template-columns:1fr}}
 @media (min-width:641px){.source .sheet td:first-child:not(.k){min-width:8.4em}}
@@ -291,6 +299,8 @@ body{font-size:1.09rem}
 .chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding-inline:18px;scrollbar-width:none}.chips button{white-space:nowrap}
 .findings a{grid-template-columns:1fr;gap:6px}.findings b{grid-row:auto}
 .source>.head{align-items:flex-start;gap:16px}.head .logo{width:60px;height:60px;border-radius:12px}.head p{font-size:1.15rem}
+.main td:first-child code{white-space:nowrap}.main td{overflow-wrap:anywhere}
+.own{padding-left:14px}.own .say{font-size:1.17rem}.own table{font-size:1rem}.own th,.own td{padding-right:10px}.own .num{padding-left:10px;padding-right:0}
 .lost{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:no-preference){.ghost{animation:peek .9s cubic-bezier(.2,.9,.25,1.15) both .15s}
 @keyframes peek{from{transform:translateY(-52%)}to{transform:translateY(-87.700%)}}}

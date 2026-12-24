@@ -66,13 +66,14 @@ const RentChecker = (() => {
     const data = JSON.parse(document.getElementById('rc-data').textContent);
     const form = document.getElementById('rc-form'); const out = document.getElementById('rc-out');
     form.querySelector('fieldset').disabled = false;
-    const q = new URLSearchParams(location.hash.length > 1 ? location.hash.slice(1) : location.search); /* /#area=... or the form on the home page (?area=...) */
-    for (const k of ['area', 'size', 'unit', 'rent']) if (q.get(k) && form.elements[k]) form.elements[k].value = q.get(k);
+    const read = (text) => { const q = new URLSearchParams(text); for (const k of ['area', 'size', 'unit', 'rent']) if (q.get(k) && form.elements[k]) form.elements[k].value = q.get(k); return q.has('area'); };
+    read(location.hash.startsWith('#area=') ? location.hash.slice(1) : location.search); /* #area=... from the table below, or the form on the home page (?area=...) */
     const update = () => {
       const f = form.elements; const input = { area: f.area.value, size: Number(f.size.value), unit: f.unit.value, rent: Number(f.rent.value) };
       out.innerHTML = html(check(data, input), data.meta);
     };
     form.addEventListener('input', update); form.addEventListener('submit', (e) => { e.preventDefault(); update(); }); update();
+    window.addEventListener('hashchange', () => { if (location.hash.startsWith('#area=') && read(location.hash.slice(1))) { update(); form.scrollIntoView({ block: 'center' }); } });
     const table = document.querySelector('.rc-areas'); const all = table && table.querySelector('.rc-all');
     if (all) { table.classList.add('short'); all.hidden = false; all.addEventListener('click', () => { table.classList.remove('short'); all.remove(); }); }
   }

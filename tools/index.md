@@ -1,0 +1,35 @@
+---
+title: "Free data tools: Dubai rents, IPO premium, samples | Daemon Data"
+description: "Free and without an account: compare a Dubai rent with registered contracts, see how well the IPO grey market premium predicts, download CSV samples."
+url: https://datadmon.github.io/tools/
+updated: 2026-12-22
+publisher: Daemon Data
+---
+
+# Free tools
+
+No account, no form. They run on the same data we sell.
+
+## Dubai rent checker
+
+Type your area, flat size and rent. See what new tenants and renewers signed for, from 575,240 registered contracts of 2026.
+
+[Check a rent](https://datadmon.github.io/tools/dubai-rent-checker/)
+
+## IPO premium explorer
+
+Does the grey market premium tell you how an Indian IPO will open? In 303 listings of 2026 it missed by 8.6 points on average, and 69% came within ten points. Filter the listings and download them.
+
+[Open the explorer](https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/)
+
+Across: last premium. Up: real opening gain. Each dot is one listing, snapshot of 6 November 2026.
+
+## Sample files from Dubai
+
+Real output of our tools, to open in Excel before you spend anything. [What the columns mean and when they were read](https://datadmon.github.io/data/dubai/README.md).
+
+| File | Rows | Size | Download |
+|---|---|---|---|
+| All active projects in the register | 601 | 484 KB | [CSV](https://datadmon.github.io/data/dubai/dld-projects-active.csv) or [JSON](https://datadmon.github.io/data/dubai/dld-projects-active.json) |
+| Property sales, 2 to 9 November 2026 | 500 | 398 KB | [CSV](https://datadmon.github.io/data/dubai/dld-sales-sample-500.csv) or [JSON](https://datadmon.github.io/data/dubai/dld-sales-sample-500.json) |
+| Rent contracts, registered 9 November 2026 | 500 | 343 KB | [CSV](https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.csv) or [JSON](https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.json) |
