@@ -1229,7 +1229,7 @@ Company found	$0.0006	One company name resolved to a domain at or above your con
 Actor Start	$0.001	Each run, per GB of memory	
 
 Ready-made examples
-Company Name to Official Domain, Website & LinkedIn in Bulk
+Company name to domain API: names in, official websites out
 Domain to LinkedIn Company Page & Social Links in Bulk
 
 Questions
@@ -4340,8 +4340,8 @@ IPO detail page	$0.015	One full IPO detail record (price band, lot size, timetab
 
 Ready-made examples
 Live IPO GMP today (mainboard and SME)
-Live IPO subscription status (QIB, NII, Retail)
-Upcoming IPO calendar India
+IPO subscription status API: QIB, NII and retail (JSON)
+Upcoming IPO calendar API for India (mainboard and SME)
 SME IPO GMP today (grey market premium list)
 IPO GMP vs listing price tracker (GMP accuracy history)
 IPO GMP history, day by day, for every live Indian IPO (JSON)
@@ -4350,7 +4350,7 @@ When something else fits better
 
 This does not give you: non-Indian IPOs; secondary-market prices (use Tickertape).
 
-Broker APIs. Official IPO calendar and some subscription figures. No grey market premium; one broker's view.
+Broker APIs. Official IPO calendar and some subscription figures. One broker's view.
 IPO tracking websites. GMP and subscription pages for people. No JSON, no stable key across reports, no schedule.
 BSE and NSE websites. Official bid data while an issue is open. No GMP; bot protection; no history joined to listing results.
 
@@ -6121,7 +6121,7 @@ Ready-made examples
 Up to 300 open jobs on Oracle's career site
 JPMorgan Chase jobs in India posted this week (Oracle HCM)
 Weekly hiring tracker: JPMorgan, Kotak, DTCC (Oracle HCM)
-Oracle and Marriott jobs from the past 7 days
+Oracle Recruiting Cloud jobs API: many career sites at once
 
 Questions
 How much does it cost to scrape an Oracle career site?
@@ -8640,7 +8640,7 @@ We read every contract registered in October and November 2026, on 9 December: 1
 
 - The month is the month of registration. The lease can start later.
 - Areas carry the department’s official names. Al Barsha South Fourth is Jumeirah Village Circle, Marsa Dubai is Dubai Marina, Burj Khalifa is Downtown.
-- Our [October article](https://dev.to/datadaemon/what-dubai-tenants-actually-pay-95572-ejari-rent-contracts-registered-in-october-2026-by-area-2nkd) used an earlier read of 9 November: 66,525 contracts instead of 66,846, with the same medians.
+- Our [October article](https://dev.to/daemondata/what-dubai-tenants-actually-pay-95572-ejari-rent-contracts-registered-in-october-2026-by-area-2nkd) used an earlier read of 9 November: 66,525 contracts instead of 66,846, with the same medians.
 
 ## Get the same contracts
 
@@ -9237,6 +9237,8 @@ Source: https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/
 
 The **grey market premium (GMP)** is what dealers pay above the issue price before an Indian IPO lists. It is unofficial. For the 294 IPOs listed from 2 January to 28 October 2026 it missed the real opening gain by **8.6 percentage points** on average.
 
+**For regulated firms:** on 16 December 2026 SEBI advised stock exchanges, registered intermediaries and other regulated entities not to publish GMP and not to associate with websites or third parties that provide it, including through links and feeds ([advisory](https://www.sebi.gov.in/legal/advisory-guidance/dec-2026/advisory-on-publication-and-dissemination-of-information-relating-to-grey-market-premium_106308.html)).
+
 {SHEET:india-ipo-tracker}
 
 See it for yourself in the free [IPO premium explorer](/tools/ipo-gmp-vs-listing-gain/), a snapshot of 6 November 2026 that you can filter and download.
@@ -9251,7 +9253,7 @@ See it for yourself in the free [IPO premium explorer](/tools/ipo-gmp-vs-listing
 
 ## How accurate is GMP?
 
-Of the 294 IPOs, 69% opened within 10 points of their last GMP. The average miss was 7.0 points on the mainboard and 9.6 for SME issues. No IPO with a GMP above 25% opened below its issue price. [Method and bands](https://dev.to/datadaemon/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg).
+Of the 294 IPOs, 69% opened within 10 points of their last GMP. The average miss was 7.0 points on the mainboard and 9.6 for SME issues. No IPO with a GMP above 25% opened below its issue price. [Method and bands](https://dev.to/daemondata/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg).
 
 ## Get the reports
 
@@ -9325,7 +9327,7 @@ Source: https://datadmon.github.io/guides/india-job-boards-data-compared/
 | Date | exact time | exact time | exact time, reposts refresh it | day |
 | Apply link | board | board | employer’s site if syndicated | board |
 
-**Salary is rare.** Of one day’s new jobs, to 28 October 2026, IIMJobs showed a salary on 20%, Hirist on 6% and foundit on 2%. Apna, a board for frontline work, showed one on every job. [All five boards in one day](https://dev.to/datadaemon/one-day-of-indian-job-postings-5600-new-jobs-on-five-boards-and-how-many-show-the-salary-10nk).
+**Salary is rare.** Of one day’s new jobs, to 28 October 2026, IIMJobs showed a salary on 20%, Hirist on 6% and foundit on 2%. Apna, a board for frontline work, showed one on every job. [All five boards in one day](https://dev.to/daemondata/one-day-of-indian-job-postings-5600-new-jobs-on-five-boards-and-how-many-show-the-salary-10nk).
 
 ## Do more boards bring more jobs?
 
@@ -9463,7 +9465,7 @@ Several employers go in one list: a run on Oracle’s and Marriott’s sites fou
 
 **Is there a public API for Oracle Recruiting Cloud job postings?**
 
-In practice, yes: career sites load their jobs from open endpoints (`recruitingCEJobRequisitions`, `recruitingCEJobRequisitionDetails`, `recruitingCESites`). One trap: a wrong site number does not fail. On 29 October 2026 Ford’s address answered `CX_999` with the 915 jobs of its default site. Parameters and a Python script are in our article on the [Oracle Recruiting Cloud jobs API](https://dev.to/datadaemon/oracle-recruiting-cloud-jobs-api-the-public-json-endpoints-behind-every-oracle-hcm-career-site-5eal).
+In practice, yes: career sites load their jobs from open endpoints (`recruitingCEJobRequisitions`, `recruitingCEJobRequisitionDetails`, `recruitingCESites`). One trap: a wrong site number does not fail. On 29 October 2026 Ford’s address answered `CX_999` with the 915 jobs of its default site. Parameters and a Python script are in our article on the [Oracle Recruiting Cloud jobs API](https://dev.to/daemondata/oracle-recruiting-cloud-jobs-api-the-public-json-endpoints-behind-every-oracle-hcm-career-site-5eal).
 
 **Does this work for Taleo, Workday, Greenhouse or SuccessFactors sites?**
 
@@ -9637,7 +9639,7 @@ The same input works for rents; call that feed `ejari-daily`. Building projects 
 
 Counted on 9 November 2026. A feed looks at today and the two days before it (UTC). Start it first, then end your older export one day before its window, so you do not pay for the overlap. Keep the same filters and name on every run. It remembers rows for 120 days, project records for 400.
 
-For a whole year of sales, this [archive script](https://dev.to/datadaemon/dubais-2026-property-transactions-leave-dlds-open-data-on-31-december-how-to-keep-a-full-copy-in-13gd) orders one run a month and picks up where it stopped without paying twice.
+For a whole year of sales, this [archive script](https://dev.to/daemondata/dubais-2026-property-transactions-leave-dlds-open-data-on-31-december-how-to-keep-a-full-copy-in-13gd) orders one run a month and picks up where it stopped without paying twice.
 
 ## What to watch for in the rows
 

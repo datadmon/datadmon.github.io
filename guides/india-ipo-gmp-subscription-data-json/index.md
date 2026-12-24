@@ -12,6 +12,8 @@ Written 21 October 2026. Every number carries the date it was measured.
 
 The **grey market premium (GMP)** is what dealers pay above the issue price before an Indian IPO lists. It is unofficial. For the 294 IPOs listed from 2 January to 28 October 2026 it missed the real opening gain by **8.6 percentage points** on average.
 
+**For regulated firms:** on 16 December 2026 SEBI advised stock exchanges, registered intermediaries and other regulated entities not to publish GMP and not to associate with websites or third parties that provide it, including through links and feeds ([advisory](https://www.sebi.gov.in/legal/advisory-guidance/dec-2026/advisory-on-publication-and-dissemination-of-information-relating-to-grey-market-premium_106308.html)).
+
 | IPO | Market | Status | Opens | Issue price | GMP |
 |---|---|---|---|---|---|
 | Conceptia Technologies | SME | Upcoming | 28 Dec 2026 | ₹81 | +24.7% |
@@ -35,7 +37,7 @@ See it for yourself in the free [IPO premium explorer](https://datadmon.github.i
 
 ## How accurate is GMP?
 
-Of the 294 IPOs, 69% opened within 10 points of their last GMP. The average miss was 7.0 points on the mainboard and 9.6 for SME issues. No IPO with a GMP above 25% opened below its issue price. [Method and bands](https://dev.to/datadaemon/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg).
+Of the 294 IPOs, 69% opened within 10 points of their last GMP. The average miss was 7.0 points on the mainboard and 9.6 for SME issues. No IPO with a GMP above 25% opened below its issue price. [Method and bands](https://dev.to/daemondata/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg).
 
 ## Get the reports
 

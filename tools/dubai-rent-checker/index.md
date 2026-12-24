@@ -118,7 +118,7 @@ The checker compares by area and size only. Age, floor, view, furniture, parking
 - Areas are the Land Department's official ones; the everyday names were matched by the projects in the contracts. An official area can hold more than one community.
 - These are past contracts, not a valuation or legal advice. The checker runs in your browser and sends nothing.
 
-## Free tables: every area, every month of 2026
+## Free tables: 102 areas, every month of 2026
 
 New leases of flats fell by about 13% between January and December 2026, while renewals rose by 2%. The files behind that, free to use with a link to this page:
 

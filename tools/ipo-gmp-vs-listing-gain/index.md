@@ -361,7 +361,7 @@ Source: [InvestorGain’s GMP Performance Tracker, report 377](https://www.inves
 
 ### Source checks and how to cite this
 
-All 294 overlapping rows from the October 28 study retain the same GMP, issue price, listing price, gain, category and listing date. [Read the original study](https://dev.to/datadaemon/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg). 9 later listings were added. The November 6 Actor fix (0.1.22) corrected the separate live-GMP report 331; this dataset uses report 377’s exact GMP column.
+All 294 overlapping rows from the October 28 study retain the same GMP, issue price, listing price, gain, category and listing date. [Read the original study](https://dev.to/daemondata/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg). 9 later listings were added. The November 6 Actor fix (0.1.22) corrected the separate live-GMP report 331; this dataset uses report 377’s exact GMP column.
 
 † 2 warnings about source estimates are kept in the downloads: Propshare Celestia: Source estimated price missing; metrics use GMP and listing prices; Raajmarg Infra Investment Trust: Source estimated price differs from issue price plus GMP; metrics use GMP and listing prices. All other 301 rows pass that check. Estimated prices are not used to calculate accuracy.
 

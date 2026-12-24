@@ -94,7 +94,7 @@ We read every contract registered in October and November 2026, on 9 December: 1
 
 - The month is the month of registration. The lease can start later.
 - Areas carry the department’s official names. Al Barsha South Fourth is Jumeirah Village Circle, Marsa Dubai is Dubai Marina, Burj Khalifa is Downtown.
-- Our [October article](https://dev.to/datadaemon/what-dubai-tenants-actually-pay-95572-ejari-rent-contracts-registered-in-october-2026-by-area-2nkd) used an earlier read of 9 November: 66,525 contracts instead of 66,846, with the same medians.
+- Our [October article](https://dev.to/daemondata/what-dubai-tenants-actually-pay-95572-ejari-rent-contracts-registered-in-october-2026-by-area-2nkd) used an earlier read of 9 November: 66,525 contracts instead of 66,846, with the same medians.
 
 ## Get the same contracts
 

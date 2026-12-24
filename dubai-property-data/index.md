@@ -120,7 +120,7 @@ The same input works for rents; call that feed `ejari-daily`. Building projects 
 
 Counted on 9 November 2026. A feed looks at today and the two days before it (UTC). Start it first, then end your older export one day before its window, so you do not pay for the overlap. Keep the same filters and name on every run. It remembers rows for 120 days, project records for 400.
 
-For a whole year of sales, this [archive script](https://dev.to/datadaemon/dubais-2026-property-transactions-leave-dlds-open-data-on-31-december-how-to-keep-a-full-copy-in-13gd) orders one run a month and picks up where it stopped without paying twice.
+For a whole year of sales, this [archive script](https://dev.to/daemondata/dubais-2026-property-transactions-leave-dlds-open-data-on-31-december-how-to-keep-a-full-copy-in-13gd) orders one run a month and picks up where it stopped without paying twice.
 
 ## What to watch for in the rows
 

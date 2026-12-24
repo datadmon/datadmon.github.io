@@ -72,6 +72,8 @@ Save your input as a task on Apify, give it a schedule, and connect Google Sheet
 
 Most job boards, the Dubai registers and the Gazette have an only-new mode. Each run remembers what it delivered, in your own account, and the next one returns and charges only what you have not had. [A complete daily loop](https://github.com/datadmon/apify-data-actors-examples/tree/main/examples/only-new-jobs) in Python and Node.js.
 
+Four sources have a free client of ours that needs no account: [NSE filings](https://github.com/datadmon/nse-corporate-announcements-api), [Oracle career sites](https://github.com/datadmon/oracle-recruiting-cloud-jobs-api), [Idealista](https://github.com/datadmon/idealista-api-python) and [US county tax deed auctions](https://github.com/datadmon/county-tax-deed-auctions-api). Each says when the free script is enough.
+
 Three templates run on GitHub’s own schedule, from a copy in your account: [India job alerts](https://github.com/datadmon/india-job-alerts) to Slack, Telegram or Discord, a [UK insolvency monitor](https://github.com/datadmon/uk-insolvency-monitor) for your list of companies, and a daily [India IPO premium table](https://github.com/datadmon/india-ipo-gmp-tracker).
 
 ## n8n, Make and Zapier

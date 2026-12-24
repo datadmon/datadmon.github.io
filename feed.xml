@@ -6,8 +6,56 @@
   <link rel="self" type="application/atom+xml" href="https://datadmon.github.io/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-  <updated>2026-12-24T12:32:39+09:00</updated>
+  <updated>2026-12-24T13:14:51+09:00</updated>
   <author><name>Daemon Data</name><uri>https://datadmon.github.io/</uri></author>
+  <entry>
+    <title>India IPO GMP and subscription data as JSON</title>
+    <id>https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md"/>
+    <updated>2026-12-24T13:14:51+09:00</updated>
+    <summary>What grey market premium and QIB, NII and retail subscription mean for Indian IPOs, how often they change, and how to get them. 1,000 report rows cost $5.</summary>
+  </entry>
+  <entry>
+    <title>How to call a data API on Apify: HTTP, Python, MCP</title>
+    <id>https://datadmon.github.io/docs/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/docs/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/docs/index.md"/>
+    <updated>2026-12-24T13:13:19+09:00</updated>
+    <summary>Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules.</summary>
+  </entry>
+  <entry>
+    <title>Oracle Recruiting Cloud API: career site jobs</title>
+    <id>https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/index.md"/>
+    <updated>2026-12-24T13:13:11+09:00</updated>
+    <summary>Every open job on an employer&#x27;s Oracle career site: title, places, date, full description. Read live at each run. 1,000 jobs cost $5.</summary>
+  </entry>
+  <entry>
+    <title>India IPO API: live GMP, subscription, listings</title>
+    <id>https://datadmon.github.io/actors/india-ipo-tracker/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-ipo-tracker/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-ipo-tracker/index.md"/>
+    <updated>2026-12-24T13:13:07+09:00</updated>
+    <summary>Indian IPOs: grey market premium, subscription by investor group, dates, listing gain. Read live at each run. 1,000 report rows cost $5.</summary>
+  </entry>
+  <entry>
+    <title>Company name to website API: domains, LinkedIn</title>
+    <id>https://datadmon.github.io/actors/company-domain-finder/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/company-domain-finder/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/company-domain-finder/index.md"/>
+    <updated>2026-12-24T13:13:03+09:00</updated>
+    <summary>Company names in, official websites out, with a confidence score and social links. Checked live at each run. 1,000 companies found cost $0.60.</summary>
+  </entry>
+  <entry>
+    <title>Dubai rent checker 2026: signed rents by area and size</title>
+    <id>https://datadmon.github.io/tools/dubai-rent-checker/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/dubai-rent-checker/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/dubai-rent-checker/index.md"/>
+    <updated>2026-12-24T12:39:20+09:00</updated>
+    <summary>Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up.</summary>
+  </entry>
   <entry>
     <title>Free data tools: Dubai rents, IPO premium, samples</title>
     <id>https://datadmon.github.io/tools/</id>
@@ -23,14 +71,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/dubai-property-data/index.md"/>
     <updated>2026-12-24T12:32:39+09:00</updated>
     <summary>Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows.</summary>
-  </entry>
-  <entry>
-    <title>Dubai rent checker 2026: signed rents by area and size</title>
-    <id>https://datadmon.github.io/tools/dubai-rent-checker/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/dubai-rent-checker/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/dubai-rent-checker/index.md"/>
-    <updated>2026-12-24T12:31:13+09:00</updated>
-    <summary>Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up.</summary>
   </entry>
   <entry>
     <title>Price per m² in Madrid, Valencia and Seville, 2026</title>
@@ -73,14 +113,6 @@
     <summary>Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. The source has been down since 17 December 2026. 1,000 sales cost $2.</summary>
   </entry>
   <entry>
-    <title>How to call a data API on Apify: HTTP, Python, MCP</title>
-    <id>https://datadmon.github.io/docs/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/docs/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/docs/index.md"/>
-    <updated>2026-12-24T11:55:17+09:00</updated>
-    <summary>Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules.</summary>
-  </entry>
-  <entry>
     <title>SpyFu data API: SEO and ad figures by domain</title>
     <id>https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/"/>
@@ -103,14 +135,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-new-company-registrations/index.md"/>
     <updated>2026-12-24T11:55:14+09:00</updated>
     <summary>New Indian companies: name, CIN, type, state, activity, capital, registered office. New names every working day. 1,000 companies cost $3.</summary>
-  </entry>
-  <entry>
-    <title>India IPO API: live GMP, subscription, listings</title>
-    <id>https://datadmon.github.io/actors/india-ipo-tracker/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-ipo-tracker/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-ipo-tracker/index.md"/>
-    <updated>2026-12-24T11:55:14+09:00</updated>
-    <summary>Indian IPOs: grey market premium, subscription by investor group, dates, listing gain. Read live at each run. 1,000 report rows cost $5.</summary>
   </entry>
   <entry>
     <title>ImmoScout24 listings API: homes in Germany</title>
@@ -233,14 +257,6 @@
     <summary>Homes in Poland, Romania and Portugal: price, price per m², size, rooms and address. Read live at each run. 1,000 listings cost $1.</summary>
   </entry>
   <entry>
-    <title>Oracle Recruiting Cloud API: career site jobs</title>
-    <id>https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/index.md"/>
-    <updated>2026-12-24T11:29:01+09:00</updated>
-    <summary>Every open job on an employer&#x27;s Oracle career site: title, places, date, full description. Read live at each run. 1,000 jobs cost $5.</summary>
-  </entry>
-  <entry>
     <title>NSE announcements API: filings, results, deals</title>
     <id>https://datadmon.github.io/actors/nse-corporate-announcements/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/nse-corporate-announcements/"/>
@@ -327,14 +343,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/cutshort-jobs-scraper/index.md"/>
     <updated>2026-12-24T11:29:00+09:00</updated>
     <summary>Cutshort startup jobs in India: salary range, remote policy, skills, company size and stage. Read live at each run. 1,000 jobs cost $0.80.</summary>
-  </entry>
-  <entry>
-    <title>Company name to website API: domains, LinkedIn</title>
-    <id>https://datadmon.github.io/actors/company-domain-finder/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/company-domain-finder/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/company-domain-finder/index.md"/>
-    <updated>2026-12-24T11:29:00+09:00</updated>
-    <summary>Company names in, official websites out, with a confidence score and social links. Checked live at each run. 1,000 companies found cost $0.60.</summary>
   </entry>
   <entry>
     <title>Career site jobs API: Workday, Greenhouse, Lever</title>
@@ -455,14 +463,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/oracle-recruiting-cloud-career-sites-export/index.md"/>
     <updated>2026-12-24T10:49:17+09:00</updated>
     <summary>How to recognise an Oracle Recruiting Cloud career site and export its jobs. One bank listed 16,521 in October 2026. 1,000 jobs cost $5.</summary>
-  </entry>
-  <entry>
-    <title>India IPO GMP and subscription data as JSON</title>
-    <id>https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md"/>
-    <updated>2026-12-24T10:49:17+09:00</updated>
-    <summary>What grey market premium and QIB, NII and retail subscription mean for Indian IPOs, how often they change, and how to get them. 1,000 report rows cost $5.</summary>
   </entry>
   <entry>
     <title>New IIMJobs jobs in Google Sheets daily</title>

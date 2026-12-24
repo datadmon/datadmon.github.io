@@ -34,7 +34,7 @@ Written 21 October 2026, checked 22 October 2026. Every number carries the date 
 | Date | exact time | exact time | exact time, reposts refresh it | day |
 | Apply link | board | board | employer’s site if syndicated | board |
 
-**Salary is rare.** Of one day’s new jobs, to 28 October 2026, IIMJobs showed a salary on 20%, Hirist on 6% and foundit on 2%. Apna, a board for frontline work, showed one on every job. [All five boards in one day](https://dev.to/datadaemon/one-day-of-indian-job-postings-5600-new-jobs-on-five-boards-and-how-many-show-the-salary-10nk).
+**Salary is rare.** Of one day’s new jobs, to 28 October 2026, IIMJobs showed a salary on 20%, Hirist on 6% and foundit on 2%. Apna, a board for frontline work, showed one on every job. [All five boards in one day](https://dev.to/daemondata/one-day-of-indian-job-postings-5600-new-jobs-on-five-boards-and-how-many-show-the-salary-10nk).
 
 ## Do more boards bring more jobs?
 

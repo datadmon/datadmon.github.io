@@ -156,8 +156,8 @@ Rows left out by your filters are free.
 ## Ready-made examples
 
 - [Live IPO GMP today (mainboard and SME)](https://apify.com/data_daemon/india-ipo-tracker/examples/live-ipo-gmp-today)
-- [Live IPO subscription status (QIB, NII, Retail)](https://apify.com/data_daemon/india-ipo-tracker/examples/ipo-subscription-status-live)
-- [Upcoming IPO calendar India](https://apify.com/data_daemon/india-ipo-tracker/examples/upcoming-ipo-calendar-india)
+- [IPO subscription status API: QIB, NII and retail (JSON)](https://apify.com/data_daemon/india-ipo-tracker/examples/ipo-subscription-status-live)
+- [Upcoming IPO calendar API for India (mainboard and SME)](https://apify.com/data_daemon/india-ipo-tracker/examples/upcoming-ipo-calendar-india)
 - [SME IPO GMP today (grey market premium list)](https://apify.com/data_daemon/india-ipo-tracker/examples/sme-ipo-gmp-today)
 - [IPO GMP vs listing price tracker (GMP accuracy history)](https://apify.com/data_daemon/india-ipo-tracker/examples/ipo-gmp-vs-listing-price-tracker)
 - [IPO GMP history, day by day, for every live Indian IPO (JSON)](https://apify.com/data_daemon/india-ipo-tracker/examples/ipo-gmp-history-day-by-day-json)
@@ -166,7 +166,7 @@ Rows left out by your filters are free.
 
 This does not give you: non-Indian IPOs; secondary-market prices (use Tickertape).
 
-- **Broker APIs.** Official IPO calendar and some subscription figures. No grey market premium; one broker's view.
+- **Broker APIs.** Official IPO calendar and some subscription figures. One broker's view.
 - **IPO tracking websites.** GMP and subscription pages for people. No JSON, no stable key across reports, no schedule.
 - **BSE and NSE websites.** Official bid data while an issue is open. No GMP; bot protection; no history joined to listing results.
 

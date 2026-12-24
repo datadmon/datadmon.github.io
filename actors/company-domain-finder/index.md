@@ -143,7 +143,7 @@ Rows left out by your filters are free.
 
 ## Ready-made examples
 
-- [Company Name to Official Domain, Website & LinkedIn in Bulk](https://apify.com/data_daemon/company-domain-finder/examples/company-name-to-domain-website-linkedin-bulk)
+- [Company name to domain API: names in, official websites out](https://apify.com/data_daemon/company-domain-finder/examples/company-name-to-domain-website-linkedin-bulk)
 - [Domain to LinkedIn Company Page & Social Links in Bulk](https://apify.com/data_daemon/company-domain-finder/examples/domain-to-linkedin-company-url-social-links-api)
 
 ## Questions

@@ -86,7 +86,7 @@
 </code></pre>
 <p>The same input works for rents; call that feed <code>ejari-daily</code>. Building projects take <code>{"status":"all","maxItems":0,"onlyNew":true,"stateName":"register-watch"}</code> and return only projects that are new or changed.</p>
 <p>Counted on 9 November 2026. A feed looks at today and the two days before it (UTC). Start it first, then end your older export one day before its window, so you do not pay for the overlap. Keep the same filters and name on every run. It remembers rows for 120 days, project records for 400.</p>
-<p>For a whole year of sales, this <a href="https://dev.to/datadaemon/dubais-2026-property-transactions-leave-dlds-open-data-on-31-december-how-to-keep-a-full-copy-in-13gd">archive script</a> orders one run a month and picks up where it stopped without paying twice.</p>
+<p>For a whole year of sales, this <a href="https://dev.to/daemondata/dubais-2026-property-transactions-leave-dlds-open-data-on-31-december-how-to-keep-a-full-copy-in-13gd">archive script</a> orders one run a month and picks up where it stopped without paying twice.</p>
 <h2 id="what-to-watch-for-in-the-rows">What to watch for in the rows</h2>
 <ul>
 <li><strong>One building, many rows.</strong> A rent contract for several units has one row per unit, and each repeats the whole amount. Set <code>oneRowPerContract</code> to merge them: October 2026 had 112,045 unit rows and 95,572 after merging.</li>

@@ -71,7 +71,7 @@ Several employers go in one list: a run on Oracle’s and Marriott’s sites fou
 
 ### Is there a public API for Oracle Recruiting Cloud job postings?
 
-In practice, yes: career sites load their jobs from open endpoints (`recruitingCEJobRequisitions`, `recruitingCEJobRequisitionDetails`, `recruitingCESites`). One trap: a wrong site number does not fail. On 29 October 2026 Ford’s address answered `CX_999` with the 915 jobs of its default site. Parameters and a Python script are in our article on the [Oracle Recruiting Cloud jobs API](https://dev.to/datadaemon/oracle-recruiting-cloud-jobs-api-the-public-json-endpoints-behind-every-oracle-hcm-career-site-5eal).
+In practice, yes: career sites load their jobs from open endpoints (`recruitingCEJobRequisitions`, `recruitingCEJobRequisitionDetails`, `recruitingCESites`). One trap: a wrong site number does not fail. On 29 October 2026 Ford’s address answered `CX_999` with the 915 jobs of its default site. Parameters and a Python script are in our article on the [Oracle Recruiting Cloud jobs API](https://dev.to/daemondata/oracle-recruiting-cloud-jobs-api-the-public-json-endpoints-behind-every-oracle-hcm-career-site-5eal).
 
 ### Does this work for Taleo, Workday, Greenhouse or SuccessFactors sites?
 

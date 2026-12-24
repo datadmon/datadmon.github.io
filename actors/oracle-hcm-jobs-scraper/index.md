@@ -158,7 +158,7 @@ Rows left out by your filters or by only-new mode are free.
 - [Up to 300 open jobs on Oracle's career site](https://apify.com/data_daemon/oracle-hcm-jobs-scraper/examples/all-open-jobs-oracle-careers)
 - [JPMorgan Chase jobs in India posted this week (Oracle HCM)](https://apify.com/data_daemon/oracle-hcm-jobs-scraper/examples/jpmorgan-chase-jobs-india-this-week)
 - [Weekly hiring tracker: JPMorgan, Kotak, DTCC (Oracle HCM)](https://apify.com/data_daemon/oracle-hcm-jobs-scraper/examples/hiring-tracker-jpmorgan-kotak-dtcc)
-- [Oracle and Marriott jobs from the past 7 days](https://apify.com/data_daemon/oracle-hcm-jobs-scraper/examples/oracle-recruiting-cloud-jobs-api-multi-site)
+- [Oracle Recruiting Cloud jobs API: many career sites at once](https://apify.com/data_daemon/oracle-hcm-jobs-scraper/examples/oracle-recruiting-cloud-jobs-api-multi-site)
 
 ## Questions
 
