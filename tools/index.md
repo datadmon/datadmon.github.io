@@ -12,7 +12,7 @@ No account, no form. They run on the same data we sell.
 
 ## Dubai rent checker
 
-Type your area, flat size and rent. See what new tenants and renewers signed for, from 575,240 registered contracts of 2026. [Medians for every area and month](https://datadmon.github.io/tools/dubai-rent-checker/#tables) are there as free CSV files.
+Type your area, flat size and rent. See what new tenants and renewers signed for, from 512,568 registered contracts of 2026. [Medians for every area and month](https://datadmon.github.io/tools/dubai-rent-checker/#tables) are there as free CSV files.
 
 [Check a rent](https://datadmon.github.io/tools/dubai-rent-checker/)
 

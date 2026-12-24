@@ -65,7 +65,7 @@ The Etimad portal listed **291,416 tenders** in total. On 9 Nov 2026 the last-tw
 
 ## Good to know
 
-- **A feed, not a search form.** The portal shows 24 tenders a page in Arabic and has no RSS, export or API for suppliers without an account.
+- **A feed, not a search form.** The portal shows 24 tenders a page in Arabic and has no RSS or export; its official tender API needs an Etimad account and charges 2.50 or 4.50 per tender.
 - **Searchable in English.** Tender type, status, region and the main activity groups come with English translations next to the Arabic originals (`tenderTypeEn`, `statusEn`, `regionEn`), and filters accept English names (`regions: ["Riyadh"]`, `activities: ["IT"]`, `tenderTypes: ["public"]`). Tender names, agencies and purposes stay exactly as the agency published them (Arabic, sometimes English).
 - **Award results with prices.** With `includeDetails`, awarded tenders carry every bidder's financial offer and technical result, the awarded supplier and the award value: the data a competitor analysis needs.
 - **Both calendars.** Deadlines come as Gregorian timestamps (`submissionDeadline`) and Hijri dates (`submissionDeadlineHijri`), plus `daysRemaining`.

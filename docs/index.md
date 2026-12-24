@@ -29,6 +29,15 @@ Each tool has a price per row, or per minute of audio, per block of text or per 
 
 The prices on this site are the list prices of Apify’s Free and Starter plans. Most fall by 15% on Scale and by 30% on Business. Apify bills your account, not us.
 
+| Apify plan | A month | Most you can spend a month | Our prices |
+|---|---|---|---|
+| Free | $0 | $5 | list price |
+| Starter | $19, all usable | $100 | list price |
+| Scale | $199, all usable | $1,000 | mostly 15% less |
+| Business | $999, all usable | $5,000 | mostly 30% less |
+
+The limit starts at the plan’s own amount. Raise it under **Billing, Limits** before a run that costs more. A job above $100 needs Scale, where it is cheaper too: 100,000 rows of Dubai rents are $200 at the list price and $170 on Scale. Read on [Apify’s price page](https://apify.com/pricing) on 24 December 2026.
+
 ## One call
 
 Your token is under [API & Integrations](https://console.apify.com/account/integrations) in the Apify Console. Keep it in a variable and out of addresses. This call starts a run, waits for it and returns the rows:

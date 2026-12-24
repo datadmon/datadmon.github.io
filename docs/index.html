@@ -28,7 +28,7 @@
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=4d2e24b243">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "WebSite", "@id": "https://datadmon.github.io/#website", "url": "https://datadmon.github.io", "name": "Daemon Data", "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "WebPage", "@id": "https://datadmon.github.io/docs/", "url": "https://datadmon.github.io/docs/", "name": "How to call a data API on Apify: HTTP, Python, MCP", "description": "Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules.", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "How to use it"}]}]}</script>
-<script defer src="/assets/site.js?v=c7c41cbed8"></script>
+<script defer src="/assets/site.js?v=a556647d81"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -54,6 +54,43 @@
 <h2 id="what-you-pay-for">What you pay for</h2>
 <p>Each tool has a price per row, or per minute of audio, per block of text or per run of your code. You pay for the rows you receive. Rows left out by your filters, as duplicates or by only-new mode are free, and so is the computing time. Most tools add a start fee of about a tenth of a cent for each run and gigabyte of memory.</p>
 <p>The prices on this site are the list prices of Apify’s Free and Starter plans. Most fall by 15% on Scale and by 30% on Business. Apify bills your account, not us.</p>
+<div class="scroller" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Apify plan</th>
+<th style="text-align: right;">A month</th>
+<th style="text-align: right;">Most you can spend a month</th>
+<th>Our prices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free</td>
+<td style="text-align: right;">$0</td>
+<td style="text-align: right;">$5</td>
+<td>list price</td>
+</tr>
+<tr>
+<td>Starter</td>
+<td style="text-align: right;">$19, all usable</td>
+<td style="text-align: right;">$100</td>
+<td>list price</td>
+</tr>
+<tr>
+<td>Scale</td>
+<td style="text-align: right;">$199, all usable</td>
+<td style="text-align: right;">$1,000</td>
+<td>mostly 15% less</td>
+</tr>
+<tr>
+<td>Business</td>
+<td style="text-align: right;">$999, all usable</td>
+<td style="text-align: right;">$5,000</td>
+<td>mostly 30% less</td>
+</tr>
+</tbody>
+</table></div>
+<p>The limit starts at the plan’s own amount. Raise it under <strong>Billing, Limits</strong> before a run that costs more. A job above $100 needs Scale, where it is cheaper too: 100,000 rows of Dubai rents are $200 at the list price and $170 on Scale. Read on <a href="https://apify.com/pricing">Apify’s price page</a> on 24 December 2026.</p>
 <p><a id="one-http-call-synchronous"></a></p>
 <h2 id="one-call">One call</h2>
 <p>Your token is under <a href="https://console.apify.com/account/integrations">API &amp; Integrations</a> in the Apify Console. Keep it in a variable and out of addresses. This call starts a run, waits for it and returns the rows:</p>

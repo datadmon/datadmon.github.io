@@ -6,8 +6,80 @@
   <link rel="self" type="application/atom+xml" href="https://datadmon.github.io/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-  <updated>2026-12-24T13:14:51+09:00</updated>
+  <updated>2026-12-24T14:42:00+09:00</updated>
   <author><name>Daemon Data</name><uri>https://datadmon.github.io/</uri></author>
+  <entry>
+    <title>Dubai rent checker 2026: signed rents by area and size</title>
+    <id>https://datadmon.github.io/tools/dubai-rent-checker/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/dubai-rent-checker/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/dubai-rent-checker/index.md"/>
+    <updated>2026-12-24T14:42:00+09:00</updated>
+    <summary>Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up.</summary>
+  </entry>
+  <entry>
+    <title>Data guides: Dubai rents, job boards, IPOs, petitions</title>
+    <id>https://datadmon.github.io/guides/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/index.md"/>
+    <updated>2026-12-24T14:40:53+09:00</updated>
+    <summary>What each source says and how to get it: Dubai rents and sales, prices per m² in Spain, Indian IPOs and job boards, UK petitions. Every figure is dated.</summary>
+  </entry>
+  <entry>
+    <title>Data APIs for property, jobs and filings</title>
+    <id>https://datadmon.github.io/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/index.md"/>
+    <updated>2026-12-24T14:40:53+09:00</updated>
+    <summary>49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools.</summary>
+  </entry>
+  <entry>
+    <title>Dubai property data API: DLD sales, Ejari rents</title>
+    <id>https://datadmon.github.io/dubai-property-data/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/dubai-property-data/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/dubai-property-data/index.md"/>
+    <updated>2026-12-24T14:40:52+09:00</updated>
+    <summary>Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows.</summary>
+  </entry>
+  <entry>
+    <title>Dubai rent prices by area, November 2026 (Ejari)</title>
+    <id>https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/index.md"/>
+    <updated>2026-12-24T14:40:44+09:00</updated>
+    <summary>Median rents of new and renewed flat leases in the 20 busiest areas of Dubai, by flat size, from 50,689 Ejari contracts registered in November 2026.</summary>
+  </entry>
+  <entry>
+    <title>Dubai rent contracts API: signed Ejari rents (DLD)</title>
+    <id>https://datadmon.github.io/actors/dubai-rent-contracts/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-rent-contracts/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-rent-contracts/index.md"/>
+    <updated>2026-12-24T14:40:33+09:00</updated>
+    <summary>Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.</summary>
+  </entry>
+  <entry>
+    <title>Free data tools: Dubai rents, IPO premium, samples</title>
+    <id>https://datadmon.github.io/tools/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/index.md"/>
+    <updated>2026-12-24T13:58:21+09:00</updated>
+    <summary>Free and without an account: compare a Dubai rent with registered contracts, see how well the IPO grey market premium predicts, download CSV samples.</summary>
+  </entry>
+  <entry>
+    <title>How to call a data API on Apify: HTTP, Python, MCP</title>
+    <id>https://datadmon.github.io/docs/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/docs/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/docs/index.md"/>
+    <updated>2026-12-24T13:58:21+09:00</updated>
+    <summary>Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules.</summary>
+  </entry>
+  <entry>
+    <title>Etimad tenders API: Saudi government tenders</title>
+    <id>https://datadmon.github.io/actors/saudi-etimad-tenders/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/saudi-etimad-tenders/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/saudi-etimad-tenders/index.md"/>
+    <updated>2026-12-24T13:58:19+09:00</updated>
+    <summary>Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3.</summary>
+  </entry>
   <entry>
     <title>India IPO GMP and subscription data as JSON</title>
     <id>https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/</id>
@@ -15,14 +87,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md"/>
     <updated>2026-12-24T13:14:51+09:00</updated>
     <summary>What grey market premium and QIB, NII and retail subscription mean for Indian IPOs, how often they change, and how to get them. 1,000 report rows cost $5.</summary>
-  </entry>
-  <entry>
-    <title>How to call a data API on Apify: HTTP, Python, MCP</title>
-    <id>https://datadmon.github.io/docs/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/docs/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/docs/index.md"/>
-    <updated>2026-12-24T13:13:19+09:00</updated>
-    <summary>Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules.</summary>
   </entry>
   <entry>
     <title>Oracle Recruiting Cloud API: career site jobs</title>
@@ -47,30 +111,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/company-domain-finder/index.md"/>
     <updated>2026-12-24T13:13:03+09:00</updated>
     <summary>Company names in, official websites out, with a confidence score and social links. Checked live at each run. 1,000 companies found cost $0.60.</summary>
-  </entry>
-  <entry>
-    <title>Dubai rent checker 2026: signed rents by area and size</title>
-    <id>https://datadmon.github.io/tools/dubai-rent-checker/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/dubai-rent-checker/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/dubai-rent-checker/index.md"/>
-    <updated>2026-12-24T12:39:20+09:00</updated>
-    <summary>Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up.</summary>
-  </entry>
-  <entry>
-    <title>Free data tools: Dubai rents, IPO premium, samples</title>
-    <id>https://datadmon.github.io/tools/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/index.md"/>
-    <updated>2026-12-24T12:32:39+09:00</updated>
-    <summary>Free and without an account: compare a Dubai rent with registered contracts, see how well the IPO grey market premium predicts, download CSV samples.</summary>
-  </entry>
-  <entry>
-    <title>Dubai property data API: DLD sales, Ejari rents</title>
-    <id>https://datadmon.github.io/dubai-property-data/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/dubai-property-data/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/dubai-property-data/index.md"/>
-    <updated>2026-12-24T12:32:39+09:00</updated>
-    <summary>Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows.</summary>
   </entry>
   <entry>
     <title>Price per m² in Madrid, Valencia and Seville, 2026</title>
@@ -119,14 +159,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/index.md"/>
     <updated>2026-12-24T11:55:15+09:00</updated>
     <summary>Search keywords, clicks, estimated ad budget and competitors for a list of domains, latest month. Read live at each run. 1,000 domains cost $3.</summary>
-  </entry>
-  <entry>
-    <title>Etimad tenders API: Saudi government tenders</title>
-    <id>https://datadmon.github.io/actors/saudi-etimad-tenders/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/saudi-etimad-tenders/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/saudi-etimad-tenders/index.md"/>
-    <updated>2026-12-24T11:55:14+09:00</updated>
-    <summary>Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3.</summary>
   </entry>
   <entry>
     <title>Newly registered companies in India API: MCA data</title>
@@ -409,14 +441,6 @@
     <summary>BSE filings as rows: announcements with PDF link, corporate actions, result dates, bulk deals. Read live. 1,000 filing rows cost $3.</summary>
   </entry>
   <entry>
-    <title>Dubai rent contracts API: signed Ejari rents (DLD)</title>
-    <id>https://datadmon.github.io/actors/dubai-rent-contracts/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-rent-contracts/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-rent-contracts/index.md"/>
-    <updated>2026-12-24T11:18:50+09:00</updated>
-    <summary>Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.</summary>
-  </entry>
-  <entry>
     <title>Dubai property transactions API: DLD sold prices</title>
     <id>https://datadmon.github.io/actors/dubai-property-transactions/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-property-transactions/"/>
@@ -463,29 +487,5 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/oracle-recruiting-cloud-career-sites-export/index.md"/>
     <updated>2026-12-24T10:49:17+09:00</updated>
     <summary>How to recognise an Oracle Recruiting Cloud career site and export its jobs. One bank listed 16,521 in October 2026. 1,000 jobs cost $5.</summary>
-  </entry>
-  <entry>
-    <title>New IIMJobs jobs in Google Sheets daily</title>
-    <id>https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/index.md"/>
-    <updated>2026-12-24T10:49:17+09:00</updated>
-    <summary>Send IIMJobs listings to Google Sheets and Slack with n8n. Keep your trial exclusions, avoid overlapping schedules and check each run for missing jobs.</summary>
-  </entry>
-  <entry>
-    <title>IIMJobs and Hirist daily job exports</title>
-    <id>https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/index.md"/>
-    <updated>2026-12-24T10:49:16+09:00</updated>
-    <summary>Export every job on IIMJobs and Hirist, continue after a limit without paying for a job twice, and start a daily feed. 1,000 jobs cost $5.</summary>
-  </entry>
-  <entry>
-    <title>Dubai Land Department transactions as JSON</title>
-    <id>https://datadmon.github.io/guides/dubai-land-department-transactions-json/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/dubai-land-department-transactions-json/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/dubai-land-department-transactions-json/index.md"/>
-    <updated>2026-12-24T10:49:14+09:00</updated>
-    <summary>Dubai registered 11,902 property sales in October 2026. What a row of the Land Department register holds, a free quote for any export and a daily feed.</summary>
   </entry>
 </feed>

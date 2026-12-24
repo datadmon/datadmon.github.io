@@ -6,7 +6,7 @@ Free to use, also commercially. Please name the source: "Daemon Data, from Dubai
 
 | File | Rows | What it is | Registered until |
 |---|---|---|---|
-| `dubai-rents-2026-by-area-size-month.csv` | 8,267 | yearly rent of flats: median, lower and upper quarter for each month, area, size band and kind of lease; 102 areas, 517,584 contracts, 15 or more in every row | 21 December 2026 |
+| `dubai-rents-2026-by-area-size-month.csv` | 8,049 | yearly rent of flats: median, lower and upper quarter for each month, area, size band and kind of lease; 102 areas, 453,532 contracts, 15 or more in every row | 21 December 2026 |
 | `dubai-rents-2026-index.csv` | 12 | rent index for flats, January 2026 = 100, new and renewed leases apart | 21 December 2026 |
 | `dubai-sales-2026-by-area-month.csv` | 1,512 | flats and villas sold: median price and price per square metre for each month and area, off-plan and ready apart; 116 areas, 125,405 sales, 10 or more in every row | 22 December 2026 |
 
@@ -14,13 +14,16 @@ December is not complete in any file.
 
 ## What the year looks like
 
-- **New leases of flats fell by about 13%** between January and December (index 100 to 87.4). Most of the fall came between March and June. A stricter comparison, the same building and the same size to 10 square metres, gives a fall of 16% between January/February and October to December.
-- **Renewed leases hardly moved**: index 100 to 102.1.
+- **Rents on new flat leases fell by about 11%** between January and December (index 100 to 89.4). Most of the fall came between March and June. In freehold communities the fall was about 12%, in the other areas about 4%. A stricter comparison, the same project and the same size to 10 square metres, gives a fall of 14% between January/February and October to December.
+- **Rents on renewed leases rose a little**: index 100 to 102.8.
+- The gateway has no 2025 contracts, so a seasonal part of the fall cannot be ruled out.
 
 ## How the numbers are made
 
 - Rents: contracts for one flat, for about one year (355 to 372 days), 15 to 600 square metres, AED 10,000 to 2,000,000 a year. The month is the month of registration in Ejari, not the start of the lease.
-- Index: only area and size-band pairs with 10 contracts or more in every month are used (471,853 contracts). Each pair's median is compared with its own January median; the changes are averaged with the number of contracts as weight.
+- One lease counts once. The register prints a lease once for every project on the same plot, for example 12 rows for one Creek Beach lease, with only the project name different. **Corrected on 24 December 2026:** the first version of these files, online for a few hours that day, counted the copies too and showed a fall of 13% for new leases.
+- Checked against the [official file with contract numbers](https://github.com/AIgnifics/aignifics-dxb-dld-datasets/releases) (state of 15 December 2026): for flat leases that start from April to September 2026 this rule gives 269,136 leases and the official file 266,623, a difference of 0.9%; with every copy it would be 303,625. One place is still too high: Remraam (Al Hebiah Fifth), where two projects carry the same name and about half of the leases count twice. Its middle rents do not change.
+- Index: only area and size-band pairs with 10 contracts or more in every month are used (410,453 contracts). Each pair's median is compared with its own January median; the changes are averaged with the number of contracts as weight.
 - Sales: transactions of the group "Sales" with one unit, flats and villas, AED 100,000 or more and 15 square metres or more. Mortgages and gifts are not included.
 - `area_dld` is the official DLD area. `area_name` is the everyday name where one community makes up most of it, matched from the projects in the contracts; an official area can hold more than one community.
 

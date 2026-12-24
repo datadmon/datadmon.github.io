@@ -64,24 +64,26 @@ You can check every line below yourself. A quote counts the rows, tells you the 
 | Export | Rows | Costs |
 |---|---|---|
 | Rents |  |  |
-| All rents of 2026 | 1,080,729 | $2,161 |
-| New home leases of 2026 | 359,843 | $720 |
-| Commercial rents of 2026 | 241,809 | $484 |
-| All rents of November 2026 | 100,166 | $200 |
-| Business Bay rents of 2026 | 51,298 | $103 |
+| All rents of 2026 | 1,080,729 | $1,513 on Business |
+| New home leases of 2026 | 359,843 | $612 on Scale |
+| Commercial rents of 2026 | 241,809 | $411 on Scale |
+| All rents of November 2026 | 100,166 | $170 on Scale |
+| Business Bay rents of 2026 | 51,298 | $87 on Scale |
 | Sales |  |  |
-| Sales, mortgages and gifts of 2026 | up to 201,603 | up to $403 |
-| Sales of 2026 | up to 147,673 | up to $295 |
-| Off-plan sales of 2026 | up to 98,466 | up to $197 |
-| Ready sales of 2026 | up to 49,207 | up to $98 |
-| Mortgages of 2026 | up to 44,767 | up to $90 |
-| Sales, mortgages and gifts of November 2026 | up to 21,313 | up to $43 |
+| Sales, mortgages and gifts of 2026 | up to 201,603 | up to $343 on Scale |
+| Sales of 2026 | up to 147,673 | up to $251 on Scale |
+| Off-plan sales of 2026 | up to 98,466 | up to $167 on Scale |
+| Ready sales of 2026 | up to 49,207 | up to $98 on Starter |
+| Mortgages of 2026 | up to 44,767 | up to $90 on Starter |
+| Sales, mortgages and gifts of November 2026 | up to 21,313 | up to $43 on Starter |
 | Abu Dhabi |  |  |
-| Abu Dhabi sales of 2026 | 29,758 | $60 |
+| Abu Dhabi sales of 2026 | 29,758 | $60 on Starter |
 
-Quotes of 8 December 2026 at the list price of today. “2026” runs from 1 January to 8 December. “Up to” means the count includes a few days around the range, so the file is smaller.
+Quotes of 8 December 2026, priced on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. [Apify’s prices](https://apify.com/pricing), read 24 December 2026.
 
-Two things to know before a big order. On 30 November 2026 the Dubai register answered for 2026 only: 2025 dates came back empty, so plan a full-year export before the year changes. Abu Dhabi has sales back to January 2019.
+“2026” runs from 1 January to 8 December. “Up to” means the count includes a few days around the range, so the file is smaller.
+
+Two things to know before a big order. The Dubai register itself answers for the current year only. Our two Dubai tools keep 2026 after New Year, from a copy we store. Abu Dhabi has sales back to January 2019.
 
 ## From sample to full file
 
@@ -101,7 +103,7 @@ No form, no account. Read on 9 November 2026 from the Dubai Land Department’s 
 | Property sales, 2 to 9 November 2026 | 500 | 398 KB | [CSV](https://datadmon.github.io/data/dubai/dld-sales-sample-500.csv) or [JSON](https://datadmon.github.io/data/dubai/dld-sales-sample-500.json) |
 | Rent contracts, registered 9 November 2026 | 500 | 343 KB | [CSV](https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.csv) or [JSON](https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.json) |
 
-**The whole of 2026 as medians.** [Rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (8,267 rows from 517,584 Ejari contracts) and [sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (1,512 rows from 125,405 sales), free to use with a link. [How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md).
+**The whole of 2026 as medians.** [Rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (8,049 rows from 453,532 Ejari contracts) and [sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (1,512 rows from 125,405 sales), free to use with a link. [How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md).
 
 ## New rows every day
 
@@ -124,7 +126,7 @@ For a whole year of sales, this [archive script](https://dev.to/daemondata/dubai
 
 ## What to watch for in the rows
 
-- **One building, many rows.** A rent contract for several units has one row per unit, and each repeats the whole amount. Set `oneRowPerContract` to merge them: October 2026 had 112,045 unit rows and 95,572 after merging.
+- **One building, many rows.** A rent contract for several units has one row per unit, and each repeats the whole amount. Set `oneRowPerContract` to merge them: October 2026 had 112,045 rows and about 87,300 after merging.
 - **Registration is not move-in.** Rents are picked by registration date. Of 5,511 rows registered for Business Bay in October 2026, 1,496 have a lease that starts in another month. Use `"dateType": "startDate"` if you need that instead.
 - **The quote can be high.** For sales it reads a few extra days around your range. The October 2026 quote allowed 23,904 rows; the export saved 17,562.
 - **Two sales can share a number.** The 11,902 October sales have 11,900 transaction numbers. Do not remove duplicates by number alone.

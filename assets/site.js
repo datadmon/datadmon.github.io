@@ -62,7 +62,7 @@
       const x = (100 * i) / (labels.length - 1);
       cross.style.left = `${x}%`;
       tip.textContent = '';
-      const month = document.createElement('b'); month.textContent = `${labels[i]} 2026`; tip.append(month);
+      const month = document.createElement('b'); month.textContent = /^\d{4}$/.test(labels[i]) ? labels[i] : `${labels[i]} 2026`; tip.append(month);
       series.forEach((s, n) => {
         cross.children[n].style.top = `${(100 * (high - s.values[i])) / (high - low)}%`;
         const row = document.createElement('div'); row.textContent = `${s.name} ${s.values[i].toFixed(1)}`; tip.append(row);
@@ -85,8 +85,12 @@
     const update = () => {
       const rows = Math.max(0, Math.floor(Number(field.value) || 0));
       out.textContent = '';
-      const sum = document.createElement('b'); sum.textContent = dollars(rows * Number(box.dataset.price) + (rows ? Number(box.dataset.start) : 0));
-      out.append('costs ', sum);
+      // The smallest Apify plan that can pay it: Free stops at $5 a month, Starter at $100, Scale at $1,000, Business at $5,000.
+      const at = (share) => rows * Number(box.dataset.price) * share + (rows ? Number(box.dataset.start) : 0);
+      const scale = Number(box.dataset.scale) || 1; const business = Number(box.dataset.business) || 1;
+      const [cost, plan] = at(1) <= 5 ? [at(1), ''] : at(1) <= 100 ? [at(1), ' on Apify Starter'] : at(scale) <= 1000 ? [at(scale), ' on Apify Scale'] : [at(business), ' on Apify Business'];
+      const sum = document.createElement('b'); sum.textContent = dollars(cost);
+      out.append('costs ', sum, plan);
     };
     box.hidden = false; field.addEventListener('input', update); update();
   }

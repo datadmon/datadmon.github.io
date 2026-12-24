@@ -14,7 +14,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-24T11:18:50+09:00",
+   "updatedAt": "2026-12-24T14:40:33+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-rent-contracts",
@@ -554,7 +554,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2026-12-24T11:55:14+09:00",
+   "updatedAt": "2026-12-24T13:58:19+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/saudi-etimad-tenders",

@@ -10,16 +10,16 @@ publisher: Daemon Data
 
 Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.
 
-From 1 January to 22 December 2026 Ejari registered **1,131,084 rent rows**: 45% new leases, the rest renewals.
+From 1 January to 22 December 2026 Ejari registered **1,058,244 rent rows**, each lease counted once: 43% new leases, the rest renewals.
 
-Counted in our copy of the register; a contract for several units has one row per unit. The table leaves those contracts out. 40 of our 40 checks from 8 November to 24 December 2026 returned rows.
+Counted in our copy of the register; a contract for several units has one row per unit. The table leaves those contracts out. Corrected on 24 December 2026: the register prints a lease once for every project on the same plot, up to 12 times. This count now takes each lease once. 40 of our 40 checks from 8 November to 24 December 2026 returned rows.
 
 | Flat, median rent a year | New lease | Renewal |
 |---|---|---|
-| Jan to Mar | AED 72,000 | AED 58,000 |
-| Apr to Jun | AED 70,000 | AED 59,850 |
-| Jul to Sep | AED 70,000 | AED 60,900 |
-| 1 Oct to 22 Dec | AED 70,000 | AED 60,000 |
+| Jan to Mar | AED 69,000 | AED 57,330 |
+| Apr to Jun | AED 65,000 | AED 58,000 |
+| Jul to Sep | AED 66,000 | AED 60,000 |
+| 1 Oct to 22 Dec | AED 65,000 | AED 60,000 |
 
 | Registered | Area | Type | Lease | Size | Rent a year |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ List price, checked 24 December 2026. [What is charged](https://datadmon.github.
 
 ## Measured on 8 Nov 2026
 
-From 1 to 6 Nov 2026 Ejari registered **19,436 rent contracts** (24,631 unit rows: 392 multi-unit contracts repeat their full amount on 5,587 rows). Of the 19,044 single-unit contracts, 53% were renewals and 76% residential. The median annual rent of 12,988 single-unit residential flats was **AED 64,240**; Marsa Dubai (Dubai Marina) AED 115,000 and Business Bay AED 90,000.
+From 1 to 6 Nov 2026 Ejari registered **17,857 rent contracts** (24,631 rows: 392 multi-unit contracts repeat their full amount on 5,587 rows, and a lease is printed once for every project on its plot). Of the 17,465 single-unit contracts, 55% were renewals and 75% residential. The median annual rent of 11,552 single-unit residential flats was **AED 61,000**; Marsa Dubai (Dubai Marina) AED 115,000 and Business Bay AED 90,000.
 
 Taking a lot of rows? The [Dubai property data page](https://datadmon.github.io/dubai-property-data/) has the cost of full exports, a free quote and [sample files](https://datadmon.github.io/dubai-property-data/#free-sample-files) of 500 rows. It covers [Dubai property sales](https://datadmon.github.io/actors/dubai-property-transactions/) and [Dubai building projects](https://datadmon.github.io/actors/dubai-real-estate-projects/) too.
 
@@ -63,9 +63,9 @@ Curious what the register says? The free [Dubai rent checker](https://datadmon.g
 | `contractAmountAed` | 41000 |
 | `sizeSqm` | 55.76 |
 
-### All 30 fields
+### All 31 fields
 
-`registrationDate`, `registrationDateTime`, `startDate`, `endDate`, `contractDays`, `version`, `isNewContract`, `annualAmountAed`, `contractAmountAed`, `sizeSqm`, `annualRentPerSqmAed`, `unitsInContract`, `multiUnitContract`, `area`, `project`, `masterProject`, `propertyType`, `propertySubType`, `usage`, `freehold`, `rooms`, `parking`, `nearestMetro`, `nearestMall`, `nearestLandmark`, `unitRows`, `propertySubTypes`, `arabic`, `source`, `scrapedAt`
+`registrationDate`, `registrationDateTime`, `startDate`, `endDate`, `contractDays`, `version`, `isNewContract`, `annualAmountAed`, `contractAmountAed`, `sizeSqm`, `annualRentPerSqmAed`, `unitsInContract`, `multiUnitContract`, `area`, `project`, `projects`, `masterProject`, `propertyType`, `propertySubType`, `usage`, `freehold`, `rooms`, `parking`, `nearestMetro`, `nearestMall`, `nearestLandmark`, `unitRows`, `propertySubTypes`, `arabic`, `source`, `scrapedAt`
 
 [OpenAPI definition](https://apify.com/data_daemon/dubai-rent-contracts/api/openapi)
 
@@ -139,7 +139,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/dubai
 | `freehold` | Freehold areas are where foreigners can own property (Dubai Marina, Downtown, JVC...). |
 | `areas` | Official DLD area names, e.g. `Business Bay`, `Al Barsha South Fourth`, `Marsa Dubai` (Dubai Marina), `Burj Khalifa` (Downtown). Each area is fetched with its own query. Leave empty for all of Dubai. Unknown names are skipped with a suggestion in the run status. |
 | `propertySubTypes` | Keep only these sub-types, e.g. `Flat`, `Villa`, `Office`, `Shop`, `Warehouse`, `Labor Camps`, `Hotel apartments`. Leave empty for all. Filtered-out rows are not charged. |
-| `oneRowPerContract` | DLD lists a contract that covers several units (a building, a labour camp) as one row per unit, and every row repeats the whole contract's amount. On: such contracts are merged into one row with `unitsInContract`, the total `sizeSqm` and the sub-types, so rent totals are not inflated and you pay per contract (Nov 1-6 2026: 24,631 rows = 19,436 contracts). Off (default): one row per unit, as DLD publishes it. |
+| `oneRowPerContract` | DLD lists a contract that covers several units (a building, a labour camp) as one row per unit, and every row repeats the whole contract's amount. The register also prints a lease once for every project on the same plot, for example 12 rows for one Creek Beach lease; only the project name differs. On: a contract with several units is merged into one row with `unitsInContract`, the total `sizeSqm` and the sub-types, so rent totals are not inflated and you pay per contract (Nov 1-6 2026: 24,631 rows = 19,436 contracts). The copies of a lease are merged too: you pay once, and `projects` lists the names. Off (default): every row as DLD publishes it. |
 | `sort` | Order by registration time. With **Max items** set, `newestFirst` returns the latest contracts. |
 | `includeArabic` | Add an `arabic` object with the Arabic area, project, property type and landmark names. |
 | `maxItems` | Maximum rows to save (0 = everything in range). Each saved row is one charged event; 200 is used when the field is left out, which keeps a first try cheap. For a large pull set **Maximum cost per run** in the run options: Apify lowers a run's maximum to what is left of your account's monthly usage limit (Billing > Limits), and with 0 here and **Only new contracts** off, a run whose maximum pays for fewer rows than the range holds (not checked with **One row per contract** or **Property sub-types**), or whose timeout is too short for the range, is refused before its first row (nothing saved or charged). **Free quote only** below counts the rows and their cost first, for free. |
