@@ -5,7 +5,7 @@ description: "Get rows from public sources with the data_daemon tools on Apify: 
 
 # Daemon Data tools on Apify
 
-The publisher of this skill, Daemon Data, also publishes the tools it lists. They run on Apify in the user's own account, and Apify bills that account by the row. Prices were read from Apify on 24 December 2026.
+The publisher of this skill, Daemon Data, also publishes the tools it lists. They run on Apify in the user's own account, and Apify bills that account by the row. Prices were read from Apify on 25 December 2026.
 
 ## How a tool is called
 

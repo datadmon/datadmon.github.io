@@ -36,7 +36,7 @@ Six real rows, read on 22 December 2026.
 
 The free $5 a month on Apify covers about 5,000 listings.
 
-List price, checked 24 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 

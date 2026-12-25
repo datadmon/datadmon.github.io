@@ -2,7 +2,7 @@
 title: "Idealista listings API: Spain, Italy and Portugal | Daemon Data"
 description: "Idealista homes for sale and rent: price, price cuts, size, floor, coordinates. Whole cities, read live at each run. 1,000 listings cost $0.50."
 url: https://datadmon.github.io/actors/idealista-scraper/
-updated: 2026-12-24
+updated: 2026-12-25
 publisher: Daemon Data
 ---
 
@@ -37,7 +37,7 @@ Six real rows, read on 22 December 2026.
 
 The free $5 a month on Apify covers about 10,000 listings.
 
-List price, checked 24 December 2026. The same on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 25 December 2026. The same on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 
@@ -166,6 +166,7 @@ Rows left out by your filters or by only-new mode are free.
 
 - [Idealista Madrid: flats for sale published this week (JSON)](https://apify.com/data_daemon/idealista-scraper/examples/idealista-api-madrid-flats-for-sale-new-this-week-json)
 - [Idealista.it Milan: rentals of the last 48 hours with features](https://apify.com/data_daemon/idealista-scraper/examples/idealista-it-milan-apartments-for-rent-last-48-hours-json)
+- [Idealista Portugal API: Lisbon homes for sale, new this week](https://apify.com/data_daemon/idealista-scraper/examples/idealista-portugal-api-lisbon-homes-for-sale-this-week-json)
 
 ## When something else fits better
 

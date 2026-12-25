@@ -40,7 +40,7 @@ The boards it searches charge their own price per job, plus a small start fee ea
 
 [Open on Apify](https://apify.com/data_daemon/india-jobs-feed)
 
-Listing and fields checked 24 December 2026.
+Listing and fields checked 25 December 2026.
 
 ## The ten boards behind it
 

@@ -50,7 +50,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-24T15:43:59+09:00",
+   "updatedAt": "2026-12-25T11:09:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-property-transactions",
@@ -194,7 +194,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-24T11:55:14+09:00",
+   "updatedAt": "2026-12-25T11:09:12+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/idealista-scraper",
@@ -338,7 +338,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-24T11:29:01+09:00",
+   "updatedAt": "2026-12-25T11:09:13+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/otodom-storia-imovirtual-scraper",
@@ -482,7 +482,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2026-12-24T11:24:11+09:00",
+   "updatedAt": "2026-12-25T11:09:12+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/india-company-data",
@@ -1598,7 +1598,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-24T11:24:11+09:00",
+   "updatedAt": "2026-12-25T11:09:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/elevenlabs-text-to-speech-api",

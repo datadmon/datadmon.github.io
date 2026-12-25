@@ -1,6 +1,6 @@
 # Daemon Data
 
-> 49 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 24 December 2026; measured figures keep their own dates.
+> 49 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 25 December 2026; measured figures keep their own dates.
 
 Every page of this site has a Markdown version: add `index.md` to its address. Call a tool by HTTP (`POST https://api.apify.com/v2/actors/data_daemon~<name>/run-sync-get-dataset-items`, header `Authorization: Bearer <APIFY_TOKEN>`) or by MCP (`https://mcp.apify.com/?tools=data_daemon/<name>`). `maxTotalChargeUsd` limits what a run may cost.
 

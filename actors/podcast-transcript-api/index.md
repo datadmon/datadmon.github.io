@@ -26,7 +26,7 @@ One real row, read on 22 December 2026.
 
 The free $5 a month on Apify covers about 2,000 audio minutes.
 
-List price, checked 24 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 

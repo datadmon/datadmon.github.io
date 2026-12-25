@@ -2,7 +2,7 @@
 title: "ElevenLabs text to speech API: whole datasets | Daemon Data"
 description: "Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2."
 url: https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/
-updated: 2026-12-24
+updated: 2026-12-25
 publisher: Daemon Data
 ---
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 The free $5 a month on Apify covers about 2,500,000 characters.
 
-List price, checked 24 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -159,11 +159,6 @@ You pay for the text it speaks, in blocks of 1,000 characters. The computing tim
 | 1,000 characters spoken | $0.002 | Charged per 1,000 characters spoken with your own ElevenLabs key, before the MP3 is saved; the run's total is rounded up once. A failed or skipped text is not charged, unless its charge was already confirmed when the run was interrupted or its storage failed, or could not be confirmed: that text is not delivered and may have been charged. ElevenLabs bills its credits to your account separately. |
 | Voice listed | $0.0005 | One voice from the ElevenLabs Voice Library search (or your own voices) in the dataset, charged before the rows are saved. A preview link is included only when ElevenLabs provides one. The search uses no ElevenLabs credits. |
 | Actor Start | $0.001 | Each run, per GB of memory |
-
-## Ready-made examples
-
-- [ElevenLabs Narrator Voices: Voice IDs and Previews as JSON](https://apify.com/data_daemon/elevenlabs-text-to-speech-api/examples/elevenlabs-narrator-voices-voice-library-preview-json)
-- [ElevenLabs Voice ID List: 20 Trending Voice Library Voices](https://apify.com/data_daemon/elevenlabs-text-to-speech-api/examples/elevenlabs-trending-voices-voice-id-list-json)
 
 ## Questions
 

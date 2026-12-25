@@ -36,7 +36,7 @@ Six real rows, read on 15 December 2026.
 
 The free $5 a month on Apify covers about 1,666 tenders.
 
-List price, checked 24 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 9 Nov 2026
 

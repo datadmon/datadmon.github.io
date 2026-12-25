@@ -2,7 +2,7 @@
 title: "Dubai rent checker 2026: signed rents by area and size | Daemon Data"
 description: "Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up."
 url: https://datadmon.github.io/tools/dubai-rent-checker/
-updated: 2026-12-24
+updated: 2026-12-25
 publisher: Daemon Data
 ---
 
@@ -208,7 +208,7 @@ Rents on new flat leases fell by about 11% between January and December 2026, wh
 - [Sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (CSV, 1,512 rows from 125,405 sales, price per square metre included)
 - [Area names in the two registers](https://datadmon.github.io/data/dubai-2026/dubai-area-names-sales-and-rents.csv) (CSV, 110 areas: Dubai Marina is Marsa Dubai in the rent register, JVC is Al Barsha South Fourth)
 
-[How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md). They hold medians, no single contract. December runs to the 21st (rents) and the 22nd (sales).
+[How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md). They hold medians, no single contract. December runs to the 21st (rents) and the 22nd (sales). All tables, with the years since 2012, are also [one dataset on Hugging Face](https://huggingface.co/datasets/daemondata/dubai-ejari-rents-and-property-prices), under the CC BY 4.0 licence.
 
 ## Take the contracts home
 

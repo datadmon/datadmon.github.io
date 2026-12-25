@@ -20,7 +20,7 @@ From start to result our daily pandas example took **8 seconds** at the median; 
 
 The free $5 a month on Apify covers about 2,500 runs.
 
-List price, checked 24 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 

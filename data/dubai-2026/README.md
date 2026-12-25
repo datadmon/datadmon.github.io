@@ -2,7 +2,7 @@
 
 Medians by area and month, computed by Daemon Data from the **open data of the Dubai Land Department (DLD)**: the Ejari rent contracts and the sales register, read day by day during 2026 through the DLD's open-data gateway. The files hold medians only. No single contract or sale is in them, and no names.
 
-Free to use, also commercially. Please name the source: "Daemon Data, from Dubai Land Department open data", with a link to https://datadmon.github.io/tools/dubai-rent-checker/
+Free to use, also commercially (licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Please name the source: "Daemon Data, from Dubai Land Department open data", with a link to https://datadmon.github.io/tools/dubai-rent-checker/
 
 | File | Rows | What it is | Registered until |
 |---|---|---|---|

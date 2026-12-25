@@ -2,7 +2,7 @@
 title: "Otodom, Storia and Imovirtual API: home listings | Daemon Data"
 description: "Homes in Poland, Romania and Portugal: price, price per m², size, rooms and address. Read live at each run. 1,000 listings cost $1."
 url: https://datadmon.github.io/actors/otodom-storia-imovirtual-scraper/
-updated: 2026-12-24
+updated: 2026-12-25
 publisher: Daemon Data
 ---
 
@@ -36,7 +36,7 @@ Six real rows, read on 22 December 2026.
 
 The free $5 a month on Apify covers about 5,000 listings.
 
-List price, checked 24 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 
@@ -158,6 +158,10 @@ Rows left out by your filters or by only-new mode are free.
 | Listing | $0.001 | One property listing saved, with the fields of the results page. |
 | Listing with details | $0.002 | One property listing saved with the fields of its own page (description, coordinates, year built...). Charged instead of Listing. |
 | Actor start | $0.001 | Each run, per GB of memory |
+
+## Ready-made examples
+
+- [Storia.ro API: Bucharest flats for sale, price per m² (JSON)](https://apify.com/data_daemon/otodom-storia-imovirtual-scraper/examples/storia-ro-api-bucharest-flats-for-sale-price-per-m2-json)
 
 ## When something else fits better
 

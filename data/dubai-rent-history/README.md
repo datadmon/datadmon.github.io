@@ -2,7 +2,7 @@
 
 What tenants in Dubai signed for, year by year: the middle yearly rent of studios and flats with one to five bedrooms in 134 official areas, new and renewed leases apart. Computed by Daemon Data from the **open data of the Dubai Land Department (DLD)**, the Ejari rent register as it stood on 15 December 2026. The files hold medians only. No single contract is in them, and no names.
 
-Free to use, also commercially. Please name the source: "Daemon Data, from Dubai Land Department open data", with a link to https://datadmon.github.io/tools/dubai-rent-checker/#history
+Free to use, also commercially (licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Please name the source: "Daemon Data, from Dubai Land Department open data", with a link to https://datadmon.github.io/tools/dubai-rent-checker/#history
 
 | File | Rows | What it is |
 |---|---|---|
