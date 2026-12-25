@@ -2,7 +2,7 @@
 title: "Dubai real estate projects API: the DLD register | Daemon Data"
 description: "Dubai developments: developer, status, percent complete, units, escrow account, dates. Read from the register at each run. 1,000 projects cost $5."
 url: https://datadmon.github.io/actors/dubai-real-estate-projects/
-updated: 2026-12-24
+updated: 2026-12-25
 publisher: Daemon Data
 ---
 
@@ -184,7 +184,7 @@ Rows left out by your filters or by only-new mode are free.
 
 ### Can I export older project years?
 
-This Actor reads the current-year views the public gateway makes available. A project from an earlier year can appear through a date in the current year. A date filter cannot recover a project missing from every view. Save the snapshots you need before the year changes.
+This Actor reads the current-year views the public gateway makes available. A project from an earlier year can appear through a date in the current year. A date filter cannot recover a project missing from every view. When the year changes, projects without a date in the new year drop out of the views, so keep a snapshot of the projects you follow.
 
 ### What should I do if a run stops?
 

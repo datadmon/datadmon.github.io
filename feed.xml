@@ -6,15 +6,63 @@
   <link rel="self" type="application/atom+xml" href="https://datadmon.github.io/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-  <updated>2026-12-25T11:09:15+09:00</updated>
+  <updated>2026-12-25T12:10:57+09:00</updated>
   <author><name>Daemon Data</name><uri>https://datadmon.github.io/</uri></author>
   <entry>
     <title>Dubai rent checker 2026: signed rents by area and size</title>
     <id>https://datadmon.github.io/tools/dubai-rent-checker/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/dubai-rent-checker/"/>
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/dubai-rent-checker/index.md"/>
-    <updated>2026-12-25T11:09:15+09:00</updated>
+    <updated>2026-12-25T12:10:57+09:00</updated>
     <summary>Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up.</summary>
+  </entry>
+  <entry>
+    <title>Data APIs for property, jobs and filings</title>
+    <id>https://datadmon.github.io/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/index.md"/>
+    <updated>2026-12-25T12:10:55+09:00</updated>
+    <summary>49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools.</summary>
+  </entry>
+  <entry>
+    <title>Dubai property data API: DLD sales, Ejari rents</title>
+    <id>https://datadmon.github.io/dubai-property-data/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/dubai-property-data/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/dubai-property-data/index.md"/>
+    <updated>2026-12-25T12:10:54+09:00</updated>
+    <summary>Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows.</summary>
+  </entry>
+  <entry>
+    <title>Dubai Land Department transactions as JSON</title>
+    <id>https://datadmon.github.io/guides/dubai-land-department-transactions-json/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/dubai-land-department-transactions-json/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/dubai-land-department-transactions-json/index.md"/>
+    <updated>2026-12-25T12:10:50+09:00</updated>
+    <summary>Dubai registered 11,902 property sales in October 2026. What a row of the Land Department register holds, a free quote for any export and a daily feed.</summary>
+  </entry>
+  <entry>
+    <title>Dubai rent contracts API: signed Ejari rents (DLD)</title>
+    <id>https://datadmon.github.io/actors/dubai-rent-contracts/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-rent-contracts/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-rent-contracts/index.md"/>
+    <updated>2026-12-25T12:10:40+09:00</updated>
+    <summary>Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.</summary>
+  </entry>
+  <entry>
+    <title>Dubai real estate projects API: the DLD register</title>
+    <id>https://datadmon.github.io/actors/dubai-real-estate-projects/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-real-estate-projects/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-real-estate-projects/index.md"/>
+    <updated>2026-12-25T12:10:40+09:00</updated>
+    <summary>Dubai developments: developer, status, percent complete, units, escrow account, dates. Read from the register at each run. 1,000 projects cost $5.</summary>
+  </entry>
+  <entry>
+    <title>Dubai property transactions API: DLD sold prices</title>
+    <id>https://datadmon.github.io/actors/dubai-property-transactions/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-property-transactions/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-property-transactions/index.md"/>
+    <updated>2026-12-25T12:10:40+09:00</updated>
+    <summary>Registered Dubai sales, mortgages and gifts: price, price per sqm, area, project. The register grows every working day. 1,000 transactions cost $2.</summary>
   </entry>
   <entry>
     <title>Otodom, Storia and Imovirtual API: home listings</title>
@@ -49,30 +97,6 @@
     <summary>Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2.</summary>
   </entry>
   <entry>
-    <title>Dubai property transactions API: DLD sold prices</title>
-    <id>https://datadmon.github.io/actors/dubai-property-transactions/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-property-transactions/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-property-transactions/index.md"/>
-    <updated>2026-12-25T11:09:11+09:00</updated>
-    <summary>Registered Dubai sales, mortgages and gifts: price, price per sqm, area, project. The register grows every working day. 1,000 transactions cost $2.</summary>
-  </entry>
-  <entry>
-    <title>Dubai property data API: DLD sales, Ejari rents</title>
-    <id>https://datadmon.github.io/dubai-property-data/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/dubai-property-data/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/dubai-property-data/index.md"/>
-    <updated>2026-12-24T16:09:57+09:00</updated>
-    <summary>Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows.</summary>
-  </entry>
-  <entry>
-    <title>Dubai rent contracts API: signed Ejari rents (DLD)</title>
-    <id>https://datadmon.github.io/actors/dubai-rent-contracts/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-rent-contracts/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-rent-contracts/index.md"/>
-    <updated>2026-12-24T16:09:48+09:00</updated>
-    <summary>Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.</summary>
-  </entry>
-  <entry>
     <title>Abu Dhabi property transactions API: ADREC sales</title>
     <id>https://datadmon.github.io/actors/abu-dhabi-property-transactions/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/abu-dhabi-property-transactions/"/>
@@ -87,14 +111,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/index.md"/>
     <updated>2026-12-24T14:40:53+09:00</updated>
     <summary>What each source says and how to get it: Dubai rents and sales, prices per m² in Spain, Indian IPOs and job boards, UK petitions. Every figure is dated.</summary>
-  </entry>
-  <entry>
-    <title>Data APIs for property, jobs and filings</title>
-    <id>https://datadmon.github.io/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/index.md"/>
-    <updated>2026-12-24T14:40:53+09:00</updated>
-    <summary>49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools.</summary>
   </entry>
   <entry>
     <title>Dubai rent prices by area, November 2026 (Ejari)</title>
@@ -457,14 +473,6 @@
     <summary>Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4.</summary>
   </entry>
   <entry>
-    <title>Dubai real estate projects API: the DLD register</title>
-    <id>https://datadmon.github.io/actors/dubai-real-estate-projects/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-real-estate-projects/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-real-estate-projects/index.md"/>
-    <updated>2026-12-24T11:13:37+09:00</updated>
-    <summary>Dubai developments: developer, status, percent complete, units, escrow account, dates. Read from the register at each run. 1,000 projects cost $5.</summary>
-  </entry>
-  <entry>
     <title>ChatGPT product feed API: Google Merchant to CSV</title>
     <id>https://datadmon.github.io/actors/chatgpt-product-feed-generator/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/chatgpt-product-feed-generator/"/>
@@ -479,13 +487,5 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/uk-winding-up-petitions-daily-feed/index.md"/>
     <updated>2026-12-24T10:49:17+09:00</updated>
     <summary>The Gazette published 138 winding-up petitions in one week of October 2026. Which notice codes to use, what a row holds, and how to read them daily.</summary>
-  </entry>
-  <entry>
-    <title>Oracle Recruiting Cloud jobs export as JSON</title>
-    <id>https://datadmon.github.io/guides/oracle-recruiting-cloud-career-sites-export/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/oracle-recruiting-cloud-career-sites-export/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/oracle-recruiting-cloud-career-sites-export/index.md"/>
-    <updated>2026-12-24T10:49:17+09:00</updated>
-    <summary>How to recognise an Oracle Recruiting Cloud career site and export its jobs. One bank listed 16,521 in October 2026. 1,000 jobs cost $5.</summary>
   </entry>
 </feed>

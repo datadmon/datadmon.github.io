@@ -14,7 +14,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-24T16:09:48+09:00",
+   "updatedAt": "2026-12-25T12:10:40+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-rent-contracts",
@@ -50,7 +50,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-25T11:09:11+09:00",
+   "updatedAt": "2026-12-25T12:10:40+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-property-transactions",
@@ -158,7 +158,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-24T11:13:37+09:00",
+   "updatedAt": "2026-12-25T12:10:40+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-real-estate-projects",

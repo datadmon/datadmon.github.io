@@ -12,7 +12,7 @@ Asking rents are what landlords hope for. These are the rents in contracts regis
 
 ## Rents on new leases fell. Renewals did not.
 
-For flats in the same area and size band, a new lease was **10.6% cheaper** in December than in January. Renewals were **2.8% higher**. The gap between the two has narrowed from about 18% to about 7%.
+For flats in the same area and size band, a new lease was **10.6% cheaper** in December 2026 than in January 2026. Renewals were **2.8% higher**. The gap between the two has narrowed from about 18% to about 7%.
 
 ### Show the numbers
 
@@ -180,7 +180,7 @@ For the same area and number of bedrooms, a new lease in 2026 cost about 63% mor
 
 ### Is it cheaper to renew or to move?
 
-In January and February a new lease cost about 18% more than a renewal for the same area and size. In October to December the difference was about 7%. In Downtown Dubai, Dubai Marina and Jumeirah Lakes Towers it was close to zero. Moving costs, agency fee and deposit come on top.
+In January and February 2026 a new lease cost about 18% more than a renewal for the same area and size. In October to December 2026 the difference was about 7%. In Downtown Dubai, Dubai Marina and Jumeirah Lakes Towers it was close to zero. Moving costs, agency fee and deposit come on top.
 
 ### Can my landlord raise the rent when I renew?
 

@@ -2,7 +2,7 @@
 title: "Dubai Land Department transactions as JSON | Daemon Data"
 description: "Dubai registered 11,902 property sales in October 2026. What a row of the Land Department register holds, a free quote for any export and a daily feed."
 url: https://datadmon.github.io/guides/dubai-land-department-transactions-json/
-updated: 2026-12-24
+updated: 2026-12-25
 publisher: Daemon Data
 ---
 
@@ -93,7 +93,7 @@ No, neither names nor contact details.
 
 ### How far back can I go?
 
-On 30 November 2026 the register returned nothing for 2025 dates, so the tool takes the current Dubai year only. Check again when the year changes. An empty answer outside that range does not mean there were no sales.
+To 1 January 2026. The register itself answers for the current year only: on 30 November 2026 it returned nothing for 2025 dates. Our tool also holds a stored copy of 2026. An empty answer for an earlier date does not mean there were no sales.
 
 ## Get these rows
 

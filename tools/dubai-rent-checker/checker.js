@@ -58,7 +58,7 @@ const RentChecker = (() => {
     const { start: was, end: is } = r.cell;
     if (was && is) {
       const c = 100 * (is / was - 1);
-      h += `<p>New leases of this size here: ${aed(was)} in January and February, ${aed(is)} in November and December${Math.abs(c) < 0.5 ? ' (no change)' : ` (${c > 0 ? 'up' : 'down'} ${pct(c)})`}.</p>`;
+      h += `<p>New leases of this size here: ${aed(was)} in January and February 2026, ${aed(is)} in November and December 2026${Math.abs(c) < 0.5 ? ' (no change)' : ` (${c > 0 ? 'up' : 'down'} ${pct(c)})`}.</p>`;
     }
     return h + `<p class="meta">Contracts registered in Ejari from 1 October to ${meta.lastText}. Building, floor, view, furniture and condition are not in the comparison.</p>`;
   }

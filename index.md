@@ -2,7 +2,7 @@
 title: "Data APIs for property, jobs and filings | Daemon Data"
 description: "49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools."
 url: https://datadmon.github.io/
-updated: 2026-12-24
+updated: 2026-12-25
 publisher: Daemon Data
 ---
 
@@ -102,7 +102,7 @@ New companies in India, read on 22 December 2026
 
 ## Need the whole register?
 
-Sales of a whole year come in one run, rents one month at a time. Ask for a quote first: it counts the rows, tells you the price and costs nothing. Then set your limit and run it.
+Take Dubai sales and rents one month at a time. Ask for a quote first: it counts the rows, tells you the price and costs nothing. Then set your limit and run it.
 
 | What you take | Rows | Costs |
 |---|---|---|
@@ -123,7 +123,7 @@ Not asking prices. The rents in 512,568 contracts registered in 2026, by area an
 
 ## Rents on new leases fell. Renewals did not.
 
-Same area, same size: a new lease signed in December cost 10.6% less than in January, a renewal 2.8% more.
+Same area, same size: a new lease signed in December 2026 cost 10.6% less than in January 2026, a renewal 2.8% more.
 
 [See the change in your area](https://datadmon.github.io/tools/dubai-rent-checker/#areas)
 

@@ -2,7 +2,7 @@
 title: "Dubai property data API: DLD sales, Ejari rents | Daemon Data"
 description: "Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows."
 url: https://datadmon.github.io/dubai-property-data/
-updated: 2026-12-24
+updated: 2026-12-25
 publisher: Daemon Data
 ---
 
@@ -176,11 +176,11 @@ The department adds and corrects records after registration. A daily feed with `
 
 ### How far back does it go?
 
-On 9 and 30 November 2026 a query for 2025 returned no Dubai records, neither by transaction date nor by registration date. Lease start and end dates can lie outside the year. The project register has its own approval, start and completion dates. Our tools do not read the historical files on Data.Dubai.
+Sales and rents go back to 1 January 2026, and we store a copy of that year. On 9 and 30 November 2026 a query for 2025 returned no Dubai records, neither by transaction date nor by registration date. Lease start and end dates can lie outside the year. The project register lists only projects with a date in the current year. Our tools do not read the historical files on Data.Dubai.
 
 ### How much is a full month, and how much is a year?
 
-The 17,562 transaction rows of October 2026 cost $35, the 11,902 sales alone $24. The year so far is in the table at the top.
+The 17,562 transaction rows of October 2026 cost $35, the 11,902 sales alone $24. The table at the top has 1 January to 8 December 2026.
 
 ### Why can one Ejari contract appear as many rows?
 
