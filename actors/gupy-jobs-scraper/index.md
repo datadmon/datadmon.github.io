@@ -2,7 +2,7 @@
 title: "Gupy API: vagas and jobs in Brazil as JSON | Daemon Data"
 description: "Brazilian vacancies: company, city, state, contract type, workplace, full description. Read live at each run. 1,000 jobs cost $0.80."
 url: https://datadmon.github.io/actors/gupy-jobs-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,9 +33,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/gupy-jobs-scraper)
 
-The free $5 a month on Apify covers about 6,250 jobs.
+A full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 30 Oct 2026
 
@@ -142,12 +142,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/gupy-
 
 Rows left out by your filters or by only-new mode are free.
 
-| Jobs | Cost with one start |
+| Jobs | List fees with one start unit |
 |---|---|
-| 100 | $0.08 |
-| 1,000 | $0.80 |
-| 10,000 | $8 |
-| 100,000 | $80 |
+| 100 | $0.081 |
+| 1,000 | $0.801 |
+| 10,000 | $8.001 |
+| 100,000 | $80.001 |
 
 ### What is charged, and when
 

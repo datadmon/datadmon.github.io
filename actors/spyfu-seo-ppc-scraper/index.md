@@ -2,7 +2,7 @@
 title: "SpyFu data API: SEO and ad figures by domain | Daemon Data"
 description: "Search keywords, clicks, estimated ad budget and competitors for a list of domains, latest month. Read live at each run. 1,000 domains cost $3."
 url: https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -26,9 +26,9 @@ Three real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/spyfu-seo-ppc-scraper)
 
-The free $5 a month on Apify covers about 1,666 domains.
+A full $5 Apify credit covers up to 1,666 domains with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Which domains need another look?
 
@@ -125,12 +125,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/spyfu
 
 Rows left out by your filters are free.
 
-| Domains | Cost with one start |
+| Domains | List fees with one start unit |
 |---|---|
-| 100 | $0.30 |
-| 1,000 | $3 |
-| 10,000 | $30 |
-| 100,000 | $300 |
+| 100 | $0.301 |
+| 1,000 | $3.001 |
+| 10,000 | $30.001 |
+| 100,000 | $300.001 |
 
 ### What is charged, and when
 
@@ -143,7 +143,6 @@ Rows left out by your filters are free.
 ## Ready-made examples
 
 - [SpyFu Domain Overview: SEO Clicks & Google Ads Budget in Bulk](https://apify.com/data_daemon/spyfu-seo-ppc-scraper/examples/spyfu-domain-overview-seo-google-ads-budget-bulk)
-- [SpyFu Report: Competitors, Top Keywords & Monthly History](https://apify.com/data_daemon/spyfu-seo-ppc-scraper/examples/spyfu-competitors-top-keywords-monthly-history-report)
 
 ## Questions
 

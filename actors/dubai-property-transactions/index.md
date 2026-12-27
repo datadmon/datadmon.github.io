@@ -2,7 +2,7 @@
 title: "Dubai property transactions API: DLD sold prices | Daemon Data"
 description: "Registered Dubai sales, mortgages and gifts: price, price per sqm, area, project. The register grows every working day. 1,000 transactions cost $2."
 url: https://datadmon.github.io/actors/dubai-property-transactions/
-updated: 2026-12-25
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -36,19 +36,15 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/dubai-property-transactions)
 
-The free $5 a month on Apify covers about 2,500 transactions.
+A full $5 Apify credit covers up to 2,500 transactions at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 
 In the week to 18 Oct 2026 the register recorded about **4,100 transactions**: 2,600 sales (1,650 off-plan, 950 ready), 1,300 mortgages and 160 gifts; about 2,500 of the sales were residential and 220 were land plots. On 21 Oct 2026 the last-24-hours example returned 1,000 transactions in 6 seconds.
 
-Taking a lot of rows? The [Dubai property data page](https://datadmon.github.io/dubai-property-data/) has the cost of full exports, a free quote and [sample files](https://datadmon.github.io/dubai-property-data/#free-sample-files) of 500 rows. It covers [Dubai rent contracts](https://datadmon.github.io/actors/dubai-rent-contracts/) and [Dubai building projects](https://datadmon.github.io/actors/dubai-real-estate-projects/) too.
-
-## Dubai and Abu Dhabi in one file
-
-Get the [Abu Dhabi sales](https://datadmon.github.io/actors/abu-dhabi-property-transactions/) too. A [Python example](https://github.com/datadmon/apify-data-actors-examples/tree/main/examples/uae-property-sales) turns both exports into one CSV. It keeps each sale, leaves out mortgages and gifts, and puts Dubai’s actual area and Abu Dhabi’s sold area in one column. It runs on the sample files first, offline.
+[Plan a 2026 export](https://datadmon.github.io/dubai-property-data/#sales-planner) by month and transaction group, then check your free quote against a budget. The [500-row sample files](https://datadmon.github.io/dubai-property-data/#free-sample-files) also cover [Dubai rent contracts](https://datadmon.github.io/actors/dubai-rent-contracts/) and [Dubai building projects](https://datadmon.github.io/actors/dubai-real-estate-projects/).
 
 ## What is in a row
 
@@ -132,9 +128,9 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/dubai
 
 | Field | What it does |
 |---|---|
-| `fromDate` | Start of the range, `YYYY-MM-DD`, matched against each row's `transactionDate`. Empty = **Days back** is used. DLD serves the current calendar year only: dates before 1 January return no rows (checked 30 Nov 2026), so 2026 rows can be read here until 31 December 2026. For the year, run one month at a time: a whole-year range is slow and can reach the run's time limit. A second export of the same dates charges every row again. |
+| `fromDate` | Start of the range, `YYYY-MM-DD` (DD/MM/YYYY also accepted), matched against each row's `transactionDate`. Leave empty to use **Days back** instead, so a scheduled run never needs a date edit. An invalid date is ignored with a warning. DLD’s live register covers this calendar year. In 2027 this build can also read our saved 2026 transactions from 1 January to 22 December. For the year, run one month at a time: a whole-year range is slow and can reach the run's time limit. If a run stops before the end, resurrect it: it goes on from where it stopped and charges no saved row twice. A new export of the same dates starts from the first row and charges for every row again. |
 | `toDate` | End of the range (included), `YYYY-MM-DD`. Defaults to today (UTC). |
-| `daysBack` | Used when **From date** is empty: the last N days up to **To date** or today. Both ends count, so 1 covers yesterday and today. Default 7, from 1 to 365; other values are set to the nearest limit. For a daily feed use 2 with **Only new transactions** on: late registrations are caught and rows already delivered are skipped. A working day has about 600-1,000 transactions, a weekend few or none. |
+| `daysBack` | Used when **From date** is empty: fetch the last N days up to **To date** (or today). Both ends are included, so N=1 covers yesterday and today. Default 7, minimum 1, maximum 365; values outside that range are clamped. For a daily scheduled feed use 2 with **Only new transactions** on: late registrations are caught, and the feed skips the rows its earlier runs delivered (while their transaction date is within the last 120 days). All transactions run about 600-1,000 rows per working day; DLD registers little or nothing on weekends. |
 | `transactionGroup` | Filter by DLD transaction group: `all`, `sales`, `mortgages` or `gifts`. Weekly volume in Oct 2026: all about 4,000 rows ($8.00), sales about 2,600 ($5.20), mortgages about 1,300 ($2.60), gifts about 160 ($0.32), at $0.002 a row. |
 | `offPlan` | Off-plan (developer pre-registration) vs completed properties: `all`, `offplan` or `ready`. Of about 2,600 weekly sales, roughly 1,650 are off-plan and 950 ready. |
 | `freehold` | Freehold vs non-freehold tenure: `all`, `freehold` or `nonfreehold`. |
@@ -142,18 +138,18 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/dubai
 | `propertyType` | Property type: `all`, `unit` (apartments and villa units), `building` or `land`. Land plots are about 220 of the 2,600 weekly sales. |
 | `includeArabic` | Add an `arabic` object with the Arabic names for area, project, procedure etc. No extra charge. |
 | `maxItems` | Stop after this many transactions (0 = no row cap). Each transaction costs $0.002 on the Apify Free and Starter plans, so 100 = $0.20, 200 (used when the field is left out) = $0.40 and 2,000 = $4.00. A typical week has 3,000-6,000 transactions. Without a maximum cost per run, Apify stops a run at what is left of your account's monthly usage limit. |
-| `estimateOnly` | Counts the rows of this job at the DLD gateway and their cost at your plan's price, then stops: nothing is saved or charged, and dates before 1 January of the current year are not available and are left out. An upper bound; with **Date filter** `dldBusinessDay` it is the gateway's own count for the range. The counts are the gateway's at that moment, so a run made later can return a different number of rows. A misspelt field name in JSON starts a normal, charged run. |
-| `onlyNew` | For scheduled feeds: skips transactions that an earlier run with this option, the same **Feed state name** and the same filters delivered, so overlapping dates are not charged again. It remembers rows whose transaction date is within the last 120 days. A run whose range reaches more than 120 days back into the current year is refused before its first row, with nothing charged: export older dates with this off. Use it daily with **Days back** 2-3, one run at a time. |
+| `estimateOnly` | Free quote. Counts the rows of this job in the live register or our 2026 copy and their cost at your plan's price, then stops: nothing is saved to the dataset and nothing is charged. In JSON the field name is case-sensitive, `estimateOnly`: a misspelt name is ignored and the run is a normal, charged export. Costs are rounded up to the cent, and only the figure given as the maximum cost to set is a limit (the comparison figure is not). The quote is in the run's status message, in the `ESTIMATE` record of the run's key-value store and in the **Daily feed and back-fill** tab of Output, with the same input ready to run. In the default date mode the figure is an upper bound ("at most": the rows the run reads, of which it keeps those dated in your range); with **Date filter** `dldBusinessDay` it is the gateway's own count for the range. A range of more than 31 days also gets a count per calendar month, for running it month by month. The counts are the gateway's at that moment, so a run made later can return a different number of rows. Turn it off to run the job. Check the quote for uncovered dates. In 2027 this build can read our saved 2026 records from 1 January to 22 December. |
+| `onlyNew` | For scheduled feeds: skip transactions an earlier only-new run of the same feed delivered, so overlapping date windows are not charged again while the memory holds the row. The memory is kept per **Feed state name** and filter combination in the named key-value store `dubai-dld-only-new` and holds a row while its transaction date is within the last 120 days: a row with an older transaction date would be delivered and charged again on every run, so a run with this option whose range reaches more than 120 days back into the current year is refused before its first row (nothing saved or charged): export dates older than 120 days without this option. Another feed name or changed filters also deliver and charge a row again. Without this option a run for dates you already pulled charges their rows again. Recommended schedule: daily with **Days back** 2-3 and this on. Don't run two only-new runs of the same feed at the same time. |
 | `stateName` | Name of your only-new feed, e.g. `dubai-sales-daily`. Separate names keep separate memories. Ignored unless **Only new transactions** is on. |
 | `sort` | Sort order by DLD transaction number: `TRANSACTION_NUMBER_ASC` or `TRANSACTION_NUMBER_DESC`. Matters only when `maxItems` cuts the range short. |
-| `dateFilter` | `transactionDate` (default) keeps rows whose `transactionDate` is in your range, weekends included, so back-to-back ranges do not overlap. `dldBusinessDay` passes the dates to the DLD gateway, which files each transaction under a working day (cut-off around 15:15, Fridays 11:45) and returns 0 rows for a weekend-only range; versions before 0.2 always worked this way. |
+| `dateFilter` | `transactionDate` (default) keeps rows whose `transactionDate` falls in your range, weekends included: each row has one date, so back-to-back ranges do not overlap (the query is widened by 4 days before and 7 after to find the rows). `dldBusinessDay` passes the dates straight to the DLD gateway, which files each transaction under a working day (cut-off around 15:15, Fridays 11:45) and returns 0 rows for a weekend-only range; versions before 0.2 always worked this way. |
 | `areaId` | Advanced: DLD internal area id, passed through to the gateway. The transactions feed returns areaId 0 on every row and, as of October 2026, 0 rows for any id sent here, so ids cannot be looked up from the output and this filter is not usable. Leave empty and filter on the `area` name in the results. |
 
 ## Price
 
 Rows left out by your filters or by only-new mode are free.
 
-| Transactions | Cost |
+| Transactions | List fees |
 |---|---|
 | 100 | $0.20 |
 | 1,000 | $2 |
@@ -173,6 +169,10 @@ Rows left out by your filters or by only-new mode are free.
 - [Dubai mortgages over 8 calendar dates (DLD)](https://apify.com/data_daemon/dubai-property-transactions/examples/dubai-mortgages-registered)
 - [Dubai ready property sales over 8 calendar dates (DLD)](https://apify.com/data_daemon/dubai-property-transactions/examples/dubai-ready-property-sales-last-7-days)
 - [Dubai DLD transactions dated yesterday or today](https://apify.com/data_daemon/dubai-property-transactions/examples/dld-transactions-last-24-hours-json)
+
+## Compare sales across the two registers
+
+The [Python example](https://github.com/datadmon/apify-data-actors-examples/tree/main/examples/uae-property-sales) combines this export with [Abu Dhabi sales](https://datadmon.github.io/actors/abu-dhabi-property-transactions/) in one CSV. It preserves each register’s original date and source row, excludes mortgages and gifts, and places Dubai’s actual area and Abu Dhabi’s sold area in one column. The five sample records run offline and produce three sales.
 
 ## When something else fits better
 

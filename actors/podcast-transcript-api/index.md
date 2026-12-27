@@ -2,7 +2,7 @@
 title: "Podcast transcript API: episodes to text and SRT | Daemon Data"
 description: "A show name, RSS feed or audio link in, text with timestamps and SRT out. Made when you ask, no API key. 1,000 audio minutes cost $2.50."
 url: https://datadmon.github.io/actors/podcast-transcript-api/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -24,9 +24,9 @@ One real row, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/podcast-transcript-api)
 
-The free $5 a month on Apify covers about 2,000 audio minutes.
+A full $5 Apify credit covers up to 1,999 audio minutes with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -130,12 +130,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/podca
 
 You pay for the minutes of audio it turns into text. The computing time is included.
 
-| Audio minutes | Cost with one start |
+| Audio minutes | List fees with one start unit |
 |---|---|
-| 100 | $0.25 |
-| 1,000 | $2.50 |
-| 10,000 | $25 |
-| 100,000 | $250 |
+| 100 | $0.251 |
+| 1,000 | $2.501 |
+| 10,000 | $25.001 |
+| 100,000 | $250.001 |
 
 ### What is charged, and when
 

@@ -2,7 +2,7 @@
 title: "ElevenLabs text to speech API: whole datasets | Daemon Data"
 description: "Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2."
 url: https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/
-updated: 2026-12-25
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,9 +33,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/elevenlabs-text-to-speech-api)
 
-The free $5 a month on Apify covers about 2,500,000 characters.
+A full $5 Apify credit covers up to 2,499,000 characters with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -145,12 +145,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/eleve
 
 You pay for the text it speaks, in blocks of 1,000 characters. The computing time is included.
 
-| Characters | Cost with one start |
+| Characters | List fees with one start unit |
 |---|---|
-| 100,000 | $0.20 |
-| 1,000,000 | $2 |
-| 10,000,000 | $20 |
-| 100,000,000 | $200 |
+| 100,000 | $0.201 |
+| 1,000,000 | $2.001 |
+| 10,000,000 | $20.001 |
+| 100,000,000 | $200.001 |
 
 ### What is charged, and when
 

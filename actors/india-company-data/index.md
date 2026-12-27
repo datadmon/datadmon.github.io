@@ -2,7 +2,7 @@
 title: "MCA company data API: CIN lookup and directors | Daemon Data"
 description: "Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3."
 url: https://datadmon.github.io/actors/india-company-data/
-updated: 2026-12-25
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -26,9 +26,9 @@ Three real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/india-company-data)
 
-The free $5 a month on Apify covers about 1,666 companies.
+A full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 11 Nov 2026
 
@@ -109,7 +109,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/india
 
 | Field | What it does |
 |---|---|
-| `cins` | Corporate Identification Numbers to look up, for example `L17110MH1973PLC019786`. Pasted lines and URLs that contain a CIN work too. This is the exact way in: one CIN gives one company. Leave both lists empty to see three sample companies. |
+| `cins` | Corporate Identification Numbers to look up, for example `L17110MH1973PLC019786`. Pasted lines and URLs that contain a CIN work too. In **Bulk edit**, press **Set** after pasting: a list you close without Set is not used. This is the exact way in: one CIN gives one company. Leave both lists empty to see three sample companies. |
 | `companyNames` | Registered company names to resolve to a CIN, for example `Tata Consultancy Services Limited`. The register is searched from the start of the name; the first words are enough, and Pvt, Ltd, M/s, & and `and` may be written either way. Each row says how it matched: `exact`, `name` (same name, legal form or spelling aside) or `partial` (starts with your text; check it). |
 | `matchesPerName` | How many companies to return for each name (1 = the best match only). Use 3-6 when you search a group name such as `Zomato` and want its companies. |
 | `includeDirectors` | Adds the current board (name, DIN, designation, appointment date, number of directorships, disqualification flags) and the signatories (company secretary, CFO and other signing officers). Public-record governance data only: no phone numbers, no personal email. One extra page per company at no extra charge. |
@@ -122,12 +122,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/india
 
 Rows left out by your filters are free.
 
-| Companies | Cost with one start |
+| Companies | List fees with one start unit |
 |---|---|
-| 100 | $0.30 |
-| 1,000 | $3 |
-| 10,000 | $30 |
-| 100,000 | $300 |
+| 100 | $0.301 |
+| 1,000 | $3.001 |
+| 10,000 | $30.001 |
+| 100,000 | $300.001 |
 
 ### What is charged, and when
 

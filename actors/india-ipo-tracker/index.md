@@ -2,7 +2,7 @@
 title: "India IPO API: live GMP, subscription, listings | Daemon Data"
 description: "Indian IPOs: grey market premium, subscription by investor group, dates, listing gain. Read live at each run. 1,000 report rows cost $5."
 url: https://datadmon.github.io/actors/india-ipo-tracker/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -34,9 +34,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/india-ipo-tracker)
 
-The free $5 a month on Apify covers about 1,000 report rows.
+A full $5 Apify credit covers up to 1,000 report rows at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 
@@ -139,7 +139,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/india
 
 Rows left out by your filters are free.
 
-| Report rows | Cost |
+| Report rows | List fees |
 |---|---|
 | 100 | $0.50 |
 | 1,000 | $5 |

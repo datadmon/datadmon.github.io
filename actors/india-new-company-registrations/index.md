@@ -2,7 +2,7 @@
 title: "Newly registered companies in India API: MCA data | Daemon Data"
 description: "New Indian companies: name, CIN, type, state, activity, capital, registered office. New names every working day. 1,000 companies cost $3."
 url: https://datadmon.github.io/actors/india-new-company-registrations/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,9 +33,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/india-new-company-registrations)
 
-The free $5 a month on Apify covers about 1,666 companies.
+A full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -136,12 +136,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/india
 
 Rows left out by your filters or by only-new mode are free.
 
-| Companies | Cost with one start |
+| Companies | List fees with one start unit |
 |---|---|
-| 100 | $0.30 |
-| 1,000 | $3 |
-| 10,000 | $30 |
-| 100,000 | $300 |
+| 100 | $0.301 |
+| 1,000 | $3.001 |
+| 10,000 | $30.001 |
+| 100,000 | $300.001 |
 
 ### What is charged, and when
 

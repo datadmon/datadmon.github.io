@@ -2,7 +2,7 @@
 title: "IPO GMP accuracy: 2026 listing gain explorer | Daemon Data"
 description: "How accurate is IPO GMP? Explore 303 Indian listings in 2026: last GMP vs actual listing gain, accuracy by band, filters and free CSV/JSON."
 url: https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -371,7 +371,7 @@ The grey market premium is unofficial sentiment. This page measures past differe
 
 ## Get fresh figures by API
 
-The [India IPO Tracker](https://apify.com/data_daemon/india-ipo-tracker?utm_source=daemon-site&utm_medium=tool&utm_campaign=ipo-gmp-explorer) returns the same `gmpPerformance` report as JSON, CSV or Excel, plus live premiums, the calendar and subscription figures. 1,000 report rows cost $5, so 303 rows come to $1.52. Ask for enough rows to cover the whole report; a capped run is not the full year.
+The [India IPO Tracker](https://apify.com/data_daemon/india-ipo-tracker?utm_source=daemon-site&utm_medium=tool&utm_campaign=ipo-gmp-explorer) returns the same `gmpPerformance` report as JSON, CSV or Excel, plus live premiums, the calendar and subscription figures. 1,000 report rows cost $5, so 303 rows come to $1.515. Ask for enough rows to cover the whole report; a capped run is not the full year.
 
 ```
 curl -X POST 'https://api.apify.com/v2/actors/data_daemon~india-ipo-tracker/run-sync-get-dataset-items?timeout=120&maxTotalChargeUsd=3' \

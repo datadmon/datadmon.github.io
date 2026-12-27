@@ -2,7 +2,7 @@
 title: "Reels transcript API: Instagram, TikTok, Facebook | Daemon Data"
 description: "Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4."
 url: https://datadmon.github.io/actors/reels-transcript-api/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -24,9 +24,9 @@ One real row, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/reels-transcript-api)
 
-The free $5 a month on Apify covers about 1,250 audio minutes.
+A full $5 Apify credit covers up to 1,249 audio minutes with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -121,12 +121,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/reels
 
 You pay for the minutes of audio it turns into text. The computing time is included.
 
-| Audio minutes | Cost with one start |
+| Audio minutes | List fees with one start unit |
 |---|---|
-| 100 | $0.40 |
-| 1,000 | $4 |
-| 10,000 | $40 |
-| 100,000 | $400 |
+| 100 | $0.401 |
+| 1,000 | $4.001 |
+| 10,000 | $40.001 |
+| 100,000 | $400.001 |
 
 ### What is charged, and when
 
@@ -139,7 +139,6 @@ You pay for the minutes of audio it turns into text. The computing time is inclu
 ## Ready-made examples
 
 - [Instagram Reel Transcript with Timestamps and SRT](https://apify.com/data_daemon/reels-transcript-api/examples/instagram-reel-transcript)
-- [TikTok Video to Text and SRT Subtitles](https://apify.com/data_daemon/reels-transcript-api/examples/tiktok-video-to-text-srt)
 
 ## Questions
 

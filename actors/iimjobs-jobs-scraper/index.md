@@ -2,7 +2,7 @@
 title: "IIMJobs API: management, MBA and finance jobs | Daemon Data"
 description: "IIMJobs vacancies: full description, experience, salary when shown, skills, applicant count. Read live at each run. 1,000 jobs cost $5."
 url: https://datadmon.github.io/actors/iimjobs-jobs-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,9 +33,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/iimjobs-jobs-scraper)
 
-The free $5 a month on Apify covers about 1,000 jobs.
+A full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 
@@ -132,7 +132,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/iimjo
 | Field | What it does |
 |---|---|
 | `queries` | One IIMJobs search per keyword, e.g. `product manager`, `chartered accountant`, `investment banking`, `CFO`, `brand manager`. Use role or skill words; put cities in `locations`. Several specific keywords beat one broad one. |
-| `allJobs` | Ignore the keywords and deliver every job IIMJobs lists in the posting window: a full-board feed for job aggregators and market tracking. IIMJobs posts about 170 jobs a day (measured 26 Oct 2026). Uses `postedWithinDays` (the last 3 days when empty), `locations`, experience and `maxJobs`; the per-keyword cap does not apply. Combine with `Only new jobs since the last run` for a daily feed of every new job. You can also put `*` in the keywords. |
+| `allJobs` | Ignore the keywords and deliver every job IIMJobs lists in the posting window: a full-board feed for job aggregators and market tracking. IIMJobs posts about 170 jobs a day (measured 26 Oct 2026). Uses `postedWithinDays` (the last 3 days when empty), `locations`, experience and `maxJobs`; the per-keyword cap does not apply. Combine with `Only new jobs since the last run` for a daily feed of every new job. |
 | `locations` | Optional. Cities as IIMJobs lists them: `Mumbai`, `Bangalore`, `Delhi NCR`, `Gurgaon`, `Pune`, `Hyderabad`, `Chennai`, `Remote`, `Anywhere in India`. Matched as whole words on the job's listed locations, upper and lower case alike. `Delhi` also finds jobs listed under `Delhi NCR`; `Delhi NCR` finds only those. |
 | `minExperience` | Only jobs whose experience range reaches at least this many years. Integer 0-40. |
 | `maxExperience` | Only jobs whose experience range starts at or below this many years. `0` = only jobs that start at 0 years (freshers). Integer 0-40. |
@@ -149,12 +149,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/iimjo
 
 Rows left out by your filters or by only-new mode are free.
 
-| Jobs | Cost with one start |
+| Jobs | List fees with one start unit |
 |---|---|
-| 100 | $0.50 |
-| 1,000 | $5 |
-| 10,000 | $50 |
-| 100,000 | $500 |
+| 100 | $0.501 |
+| 1,000 | $5.001 |
+| 10,000 | $50.001 |
+| 100,000 | $500.001 |
 
 ### What is charged, and when
 

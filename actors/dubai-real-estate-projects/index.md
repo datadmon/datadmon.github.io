@@ -2,7 +2,7 @@
 title: "Dubai real estate projects API: the DLD register | Daemon Data"
 description: "Dubai developments: developer, status, percent complete, units, escrow account, dates. Read from the register at each run. 1,000 projects cost $5."
 url: https://datadmon.github.io/actors/dubai-real-estate-projects/
-updated: 2026-12-25
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,15 +33,15 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/dubai-real-estate-projects)
 
-The free $5 a month on Apify covers about 1,000 projects.
+A full $5 Apify credit covers up to 1,000 projects at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 17 Dec 2026
 
 The four views of the current-year DLD register returned 1,256 rows covering **971 project numbers**, including **647 active projects**. The default snapshot delivered the 50 highest-numbered active projects for $0.25 at list price. A separate check found 229 developer records. In a repeat import with a $0.01 limit, the Actor skipped both earlier projects and delivered two different ones.
 
-Taking a lot of rows? The [Dubai property data page](https://datadmon.github.io/dubai-property-data/) has the cost of full exports, a free quote and [sample files](https://datadmon.github.io/dubai-property-data/#free-sample-files) of 500 rows. It covers [Dubai property sales](https://datadmon.github.io/actors/dubai-property-transactions/) and [Dubai rent contracts](https://datadmon.github.io/actors/dubai-rent-contracts/) too.
+Project runs charge for each saved record. Start with a small limit or open a sample first. The [500-row sample files](https://datadmon.github.io/dubai-property-data/#free-sample-files) also cover [Dubai property sales](https://datadmon.github.io/actors/dubai-property-transactions/) and [Dubai rent contracts](https://datadmon.github.io/actors/dubai-rent-contracts/).
 
 ## Import the register in small steps
 
@@ -161,7 +161,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/dubai
 
 Rows left out by your filters or by only-new mode are free.
 
-| Projects | Cost |
+| Projects | List fees |
 |---|---|
 | 100 | $0.50 |
 | 1,000 | $5 |

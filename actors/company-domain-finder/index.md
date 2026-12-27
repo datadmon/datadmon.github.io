@@ -2,7 +2,7 @@
 title: "Company name to website API: domains, LinkedIn | Daemon Data"
 description: "Company names in, official websites out, with a confidence score and social links. Checked live at each run. 1,000 companies found cost $0.60."
 url: https://datadmon.github.io/actors/company-domain-finder/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -31,9 +31,9 @@ Four real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/company-domain-finder)
 
-The free $5 a month on Apify covers about 8,333 companies found.
+A full $5 Apify credit covers up to 8,331 companies found with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -127,12 +127,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/compa
 
 Rows left out by your filters are free.
 
-| Companies found | Cost with one start |
+| Companies found | List fees with one start unit |
 |---|---|
-| 100 | $0.06 |
-| 1,000 | $0.60 |
-| 10,000 | $6 |
-| 100,000 | $60 |
+| 100 | $0.061 |
+| 1,000 | $0.601 |
+| 10,000 | $6.001 |
+| 100,000 | $60.001 |
 
 ### What is charged, and when
 
@@ -143,7 +143,6 @@ Rows left out by your filters are free.
 
 ## Ready-made examples
 
-- [Company name to domain API: names in, official websites out](https://apify.com/data_daemon/company-domain-finder/examples/company-name-to-domain-website-linkedin-bulk)
 - [Domain to LinkedIn Company Page & Social Links in Bulk](https://apify.com/data_daemon/company-domain-finder/examples/domain-to-linkedin-company-url-social-links-api)
 
 ## Questions

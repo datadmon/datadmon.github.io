@@ -2,7 +2,7 @@
 title: "UK Gazette insolvency API: winding-up petitions | Daemon Data"
 description: "UK insolvency notices: company number, petitioner, court, hearing date. Read from The Gazette at each run. 1,000 notices with details cost $5."
 url: https://datadmon.github.io/actors/uk-gazette-insolvency-notices/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,9 +33,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/uk-gazette-insolvency-notices)
 
-The free $5 a month on Apify covers about 1,000 notices with details.
+A full $5 Apify credit covers up to 1,000 notices with details at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 17 Oct 2026
 
@@ -140,7 +140,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/uk-ga
 
 Rows left out by your filters or by only-new mode are free.
 
-| Notices with details | Cost |
+| Notices with details | List fees |
 |---|---|
 | 100 | $0.50 |
 | 1,000 | $5 |
@@ -153,10 +153,6 @@ Rows left out by your filters or by only-new mode are free.
 |---|---|---|
 | Notice | $0.002 | One Gazette notice from the feed. |
 | Notice details | $0.003 | Structured linked-data record for one notice: company number, addresses, court, case, dates, practitioners. |
-
-## Ready-made examples
-
-- [UK winding-up petitions published this week](https://apify.com/data_daemon/uk-gazette-insolvency-notices/examples/winding-up-petitions-today)
 
 ## Questions
 

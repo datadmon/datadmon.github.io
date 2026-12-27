@@ -2,7 +2,7 @@
 title: "Magicbricks listings API: Indian property prices | Daemon Data"
 description: "Homes in India: price, price per sq ft, carpet area, locality, project, possession date. Read live at each run. 1,000 listings cost $1."
 url: https://datadmon.github.io/actors/magicbricks-property-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -35,9 +35,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/magicbricks-property-scraper)
 
-The free $5 a month on Apify covers about 5,000 listings.
+A full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -131,12 +131,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/magic
 
 Rows left out by your filters or by only-new mode are free.
 
-| Listings | Cost with one start |
+| Listings | List fees with one start unit |
 |---|---|
-| 100 | $0.10 |
-| 1,000 | $1 |
-| 10,000 | $10 |
-| 100,000 | $100 |
+| 100 | $0.101 |
+| 1,000 | $1.001 |
+| 10,000 | $10.001 |
+| 100,000 | $100.001 |
 
 ### What is charged, and when
 

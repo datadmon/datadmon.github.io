@@ -2,7 +2,7 @@
 title: "ImmoScout24 listings API: homes in Germany | Daemon Data"
 description: "Homes, land and offices in Germany: price or cold rent, size, rooms, address, dates. Read live at each run. 1,000 listings cost $1."
 url: https://datadmon.github.io/actors/immobilienscout24-property-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -34,9 +34,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/immobilienscout24-property-scraper)
 
-The free $5 a month on Apify covers about 5,000 listings.
+A full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 
@@ -118,7 +118,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/immob
 | Field | What it does |
 |---|---|
 | `transaction` | Listings for rent or for sale. |
-| `locations` | Empty = all of Germany. One per line: a city, quarter, district or state (`Berlin`, `Köln Ehrenfeld`, `München (Kreis)`, `Bayern`), a postal code (`10115`), or the address of a results page copied from immobilienscout24.de with its filters, such as a drawn area, a radius or `mehrfamilienhaus-kaufen`. English names such as `Munich` work too. The address of a single listing (`/expose/...`) is not read. The status message says how a name was read. |
+| `locations` | Empty = all of Germany. One per line: a city, quarter, district or state (`Berlin`, `Köln Ehrenfeld`, `München (Kreis)`, `Bayern`), a postal code (`10115`), or the address of a results page copied from immobilienscout24.de with its filters: a city, an area drawn on the map, a radius around an address, or a page such as `mehrfamilienhaus-kaufen`, `dachgeschosswohnung-mieten` or `3-zimmer-wohnung-mieten`. English names such as `Munich` work too. The address of a single listing (`/expose/...`) is not read. The status message says how a name was read and what was left out. |
 | `maxResults` | Stop after this many saved listings (50 to start with, about $0.05). |
 | `propertyTypes` | Each type is its own search. Rooms and furnished flats exist for rent only, investment property and foreclosures for sale only. |
 | `includeDetails` | Adds the description, warm rent, service charges, deposit, year built, floor, condition, heating, energy data, features, agency and all photos. One more request per listing; $0.002 per listing instead of $0.001. |
@@ -132,7 +132,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/immob
 | `minBuildYear` | Flats and houses. Listings that state no year are left out and not charged. The year itself (`yearBuilt`) stands on the listing's own page. |
 | `maxBuildYear` | Flats and houses. Listings that state no year are left out and not charged. The year itself (`yearBuilt`) stands on the listing's own page. |
 | `newBuildOnly` | Flats and houses marked as new build. |
-| `features` | Only listings with all of these. The site cannot filter every type by every feature. Not possible: houses for sale by balcony, garden, kitchen or lift; houses for rent by balcony, garden or lift; furnished flats by balcony or garden; halls by balcony, garden, kitchen, cellar or guest toilet; shops, restaurants, hotels and other commercial property by balcony, garden or kitchen; rooms and offices by anything but step-free access. Such a type is not searched; the status message says so. |
+| `features` | Only listings with all of these. The site cannot filter every type by every feature. Not possible: houses for sale by balcony, garden, kitchen or lift; houses for rent by balcony, garden or lift; furnished flats by balcony or garden; halls by balcony, garden, kitchen, cellar or guest toilet; shops, restaurants, hotels and other commercial property by balcony, garden or kitchen; rooms and offices by anything except step-free access. Such a type is then not searched, and the status message says so. |
 | `keywords` | Only listings whose text contains this, e.g. `Altbau` or `Dachterrasse`. |
 | `advertiser` | Only private advertisers, or only agents and companies. The others are left out and not charged. |
 | `postedWithinDays` | Only listings first published in the last N days. 1 = the last 24 hours. |
@@ -147,12 +147,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/immob
 
 Rows left out by your filters or by only-new mode are free.
 
-| Listings | Cost with one start |
+| Listings | List fees with one start unit |
 |---|---|
-| 100 | $0.10 |
-| 1,000 | $1 |
-| 10,000 | $10 |
-| 100,000 | $100 |
+| 100 | $0.101 |
+| 1,000 | $1.001 |
+| 10,000 | $10.001 |
+| 100,000 | $100.001 |
 
 ### What is charged, and when
 
@@ -165,6 +165,8 @@ Rows left out by your filters or by only-new mode are free.
 ## Ready-made examples
 
 - [ImmoScout24 Berlin: flats for rent of the last 24 hours (JSON)](https://apify.com/data_daemon/immobilienscout24-property-scraper/examples/immobilienscout24-api-berlin-flats-for-rent-last-24-hours-json)
+- [Immobilien-Crawler: Eigentumswohnungen in Hamburg (CSV, JSON)](https://apify.com/data_daemon/immobilienscout24-property-scraper/examples/immobilien-crawler-eigentumswohnungen-hamburg-csv-json)
+- [Wohnungssuche-Bot für neue Mietwohnungen in Köln | ImmoScout24](https://apify.com/data_daemon/immobilienscout24-property-scraper/examples/wohnungssuche-bot-koeln-neue-mietwohnungen-immoscout24)
 
 ## When something else fits better
 

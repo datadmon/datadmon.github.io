@@ -2,7 +2,7 @@
 title: "Bien'ici listings API: homes in France | Daemon Data"
 description: "Homes in France from Bien'ici: price, agency fees, size, rooms, energy class, coordinates. Read live at each run. 1,000 listings cost $1.50."
 url: https://datadmon.github.io/actors/bienici-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,9 +33,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/bienici-scraper)
 
-The free $5 a month on Apify covers about 3,333 listings.
+A full $5 Apify credit covers up to 3,332 listings with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 
@@ -140,12 +140,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/bieni
 
 Rows left out by your filters or by only-new mode are free.
 
-| Listings | Cost with one start |
+| Listings | List fees with one start unit |
 |---|---|
-| 100 | $0.15 |
-| 1,000 | $1.50 |
-| 10,000 | $15 |
-| 100,000 | $150 |
+| 100 | $0.151 |
+| 1,000 | $1.501 |
+| 10,000 | $15.001 |
+| 100,000 | $150.001 |
 
 ### What is charged, and when
 
@@ -153,6 +153,10 @@ Rows left out by your filters or by only-new mode are free.
 |---|---|---|
 | Listing | $0.0015 | One Bien'ici listing saved, with description, energy report, coordinates and photos. |
 | Actor start | $0.001 | Each run, per GB of memory |
+
+## Ready-made examples
+
+- [API annonces immobilières | Maisons à vendre à Nantes et DPE](https://apify.com/data_daemon/bienici-scraper/examples/api-annonces-immobilieres-maisons-a-vendre-nantes-dpe-json)
 
 ## When something else fits better
 

@@ -1,0 +1,209 @@
+/* Local-only sales estimates. No API calls, saved data, credentials or run submission. */
+(() => {
+  'use strict';
+  const int = value => value.toLocaleString('en-US');
+  const usd = cents => '$' + (cents / 100).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+  const cost = (rows, micros) => Math.ceil(rows * micros / 10000);
+  const label = month => month.start.slice(0, 7);
+  const range = months => ({fromDate: months[0].start, toDate: months[months.length - 1].end});
+  const sameDates = (input, dates) => input?.fromDate === dates.fromDate && input?.toDate === dates.toDate;
+  function quoteInput(months, group) {
+    const input = {...range(months), maxItems: 0, estimateOnly: true};
+    if (group === 'offplan' || group === 'ready') {
+      input.transactionGroup = 'sales';
+      input.offPlan = group;
+    } else if (group !== 'all') input.transactionGroup = group;
+    return input;
+  }
+  function plan(months, group, price) {
+    const jobs = months.map(m => ({name: label(m), input: quoteInput([m], group), rows: m[group], cents: cost(m[group], price)}));
+    const rows = jobs.reduce((sum, m) => sum + m.rows, 0);
+    return {price, group, jobs, rows, cents: cost(rows, price), input: quoteInput(months, group)};
+  }
+  function readQuote(q, choice) {
+    // Accept only the requested unfiltered (or group-filtered) job. Do not use
+    // readyInput from a file to create a paid command or infer missing month costs.
+    const ready = q?.readyInput;
+    const input = choice.input;
+    const defaults = {transactionGroup: 'all', offPlan: 'all', freehold: 'all', propertyType: 'all',
+      usage: 'all', dateFilter: 'transactionDate', onlyNew: false, includeArabic: false};
+    const expected = {...defaults, ...input, estimateOnly: false};
+    const harmless = ['daysBack', 'stateName', 'sort', 'proxyConfiguration'];
+    if (q?.available !== true || q.dateFilter !== 'transactionDate' || !sameDates(q.dateRange, input)
+        || !ready || q.job?.maxItems !== 0 || q.futureDays !== 0 || q.datesBeforeServedYear
+        || q.inputNotes?.length || q.onlyNewReductionUnknown || q.usageNotCounted
+        || Object.keys(ready).some(k => !Object.hasOwn(expected, k) && !harmless.includes(k))
+        || Object.entries(expected).some(([k, value]) => (Object.hasOwn(ready, k) ? ready[k] : defaults[k]) !== value)) {
+      throw new Error('Choose a complete transaction-date ESTIMATE matching the months and filters above. Requote if the input changed.');
+    }
+    if (q.unitPriceUsd !== choice.price / 1000000) {
+      throw new Error('The quoted rate differs from this plan. Check your plan and request a fresh quote.');
+    }
+    const stamp = Date.parse(q.countedAt);
+    if (!Number.isFinite(stamp) || stamp > Date.now() + 60000) throw new Error('Cannot verify when this quote was made.');
+    const day = new Date(stamp).toISOString().slice(0, 10);
+    function verify(rows, dollars) {
+      if (!Number.isSafeInteger(rows) || rows < 1 || !Number.isSafeInteger(rows * choice.price)
+          || dollars !== cost(rows, choice.price) / 100) {
+        throw new Error('A count or price is missing or inconsistent. Use a fresh quote for each month before placing an order.');
+      }
+      return cost(rows, choice.price);
+    }
+    const whole = verify(q.job.rowsAtMost, q.job.costAtMostUsd);
+    if (q.upperBoundRows !== q.job.rowsAtMost || q.maxChargeToSetUsd !== whole / 100
+        || (q.upperBoundCostUsd !== undefined && q.upperBoundCostUsd !== whole / 100)) {
+      throw new Error('The quote totals disagree. Recheck the ESTIMATE on Apify.');
+    }
+    let limits = [whole];
+    if (choice.jobs.length > 1) {
+      if (!Array.isArray(q.months) || q.months.length !== choice.jobs.length) {
+        throw new Error('The quote has no complete monthly breakdown. Request a separate quote for each month.');
+      }
+      limits = choice.jobs.map((job, i) => {
+        const line = q.months[i];
+        if (!sameDates(line, job.input) || line.month !== job.name) {
+          throw new Error('The quoted month dates do not match this selection. Use a new quote.');
+        }
+        return verify(line.rows, line.costUsd);
+      });
+      const lines = q.months.reduce((a, m) => a + m.rows, 0);
+      if (!Number.isSafeInteger(lines) || lines < q.upperBoundRows || q.months.some(m => m.rows > q.upperBoundRows)) {
+        throw new Error('The monthly counts disagree with the range. Refresh the quote or check each month separately.');
+      }
+    }
+    const sum = limits.reduce((a, b) => a + b, 0);
+    const max = Math.max(...limits);
+    if (!Number.isSafeInteger(max * limits.length)) throw new Error('The quote exceeds the supported range.');
+    const previousLimit = Number.isFinite(q.maxChargeUsd) && q.maxChargeUsd >= 0 && q.maxChargeUsd < max / 100
+      ? q.maxChargeUsd : null;
+    return {day, whole, limits, sum, max, combined: max * limits.length, previousLimit};
+  }
+  function budgetCents(text) {
+    const value = text.trim();
+    if (!value) return null;
+    if (!/^\d{1,9}(?:\.\d{1,2})?$/.test(value)) throw new Error('Enter your USD budget in numbers, with up to two decimal places.');
+    const [dollars, cents = ''] = value.split('.');
+    return Number(dollars) * 100 + Number(cents.padEnd(2, '0'));
+  }
+  function preview(choice, checked, budget) {
+    if (!['all', 'sales'].includes(choice.group) || (budget !== null && checked.sum > budget)) return '';
+    const {fromDate, toDate} = choice.input;
+    const caps = choice.jobs.map((job, i) => job.input.toDate + '=' + (checked.limits[i] / 100).toFixed(2));
+    return 'python dubai_2026_archive.py --plan --from-month ' + Number(fromDate.slice(5, 7)) +
+      ' --through ' + toDate + (choice.group === 'sales' ? ' --sales' : '') +
+      ' --max-usd-total ' + (checked.sum / 100).toFixed(2) + ' --month-caps ' + caps.join(' ');
+  }
+  if (typeof document === 'undefined') {
+    if (typeof module !== 'undefined') module.exports = {plan, readQuote, budgetCents, preview};
+    return;
+  }
+  const panel = document.querySelector('[data-sales-plan]');
+  if (!panel) return;
+  const {months, prices} = JSON.parse(panel.dataset.salesPlan);
+  const get = id => document.getElementById('plan-' + id);
+  const first = get('first'), last = get('last'), group = get('group'), tier = get('tier');
+  const allowance = () => Number(tier.selectedOptions[0].dataset.limit);
+  const file = get('file'), status = get('status'), budget = get('budget');
+  const make = (tag, value) => {
+    const node = document.createElement(tag);
+    node.textContent = value;
+    return node;
+  };
+  const list = (node, choice, render) => {
+    node.replaceChildren(...choice.jobs.map((job, i) => {
+      const line = document.createElement('div');
+      line.append(make('span', job.name), ...render(job, i));
+      return line;
+    }));
+  };
+  const lastComplete = months.findLastIndex(m => new Date(m.end + 'T00:00:00Z').getUTCMonth()
+    !== new Date(Date.parse(m.end + 'T00:00:00Z') + 86400000).getUTCMonth());
+  first.value = last.value = String(Math.max(0, lastComplete));
+  let choice, checked, revision = 0;
+  function resetLimits() {
+    checked = null;
+    get('limits').hidden = get('python').hidden = true;
+    get('breakdown').replaceChildren();
+    get('command').textContent = get('total').textContent = status.textContent = '';
+  }
+  function update() {
+    revision++;
+    file.value = '';
+    resetLimits();
+    if (Number(first.value) > Number(last.value)) {
+      if (this === last) first.value = last.value;
+      else last.value = first.value;
+    }
+    choice = plan(months.slice(+first.value, +last.value + 1), group.value, prices[tier.selectedOptions[0].dataset.rate]);
+    get('rows').textContent = int(choice.rows);
+    get('cost').textContent = usd(choice.cents);
+    get('count').textContent = String(choice.jobs.length);
+    get('basis').textContent = choice.input.fromDate + ' to ' + choice.input.toDate + ' · $' +
+      (choice.price / 1000).toFixed(2) + ' per 1,000 rows. Rounded up to cents. Excludes subscription fees. The quote may be higher because the register reads extra days around each month.';
+    const warning = get('warning');
+    warning.hidden = choice.cents <= allowance();
+    warning.textContent = warning.hidden ? '' : 'This estimate exceeds the ' + tier.selectedOptions[0].textContent +
+      ' monthly limit of ' + usd(allowance()) + '. Try fewer months or a smaller group. The quote is still free.';
+    get('input').textContent = JSON.stringify(choice.input, null, 2);
+    list(get('months'), choice, job => {
+      const detail = document.createElement('details');
+      detail.append(make('summary', 'Quote JSON'), make('pre', JSON.stringify(job.input, null, 2)));
+      return [make('span', int(job.rows) + ' rows'), make('strong', usd(job.cents)), detail];
+    });
+  }
+  function compare() {
+    if (!checked) return;
+    get('python').hidden = true;
+    get('command').textContent = get('total').textContent = '';
+    let amount;
+    try { amount = budgetCents(budget.value); }
+    catch (e) { status.textContent = e.message; return; }
+    const {limits, sum, whole, day} = checked;
+    let message = 'Quoted ' + day + ' UTC. The range limit is ' + usd(whole) + '. ';
+    if (limits.length > 1) message += 'Individual monthly limits add up to ' + usd(sum) +
+      '. The queries can overlap. A limit is a ceiling, and you pay for saved rows. ';
+    if (checked.previousLimit !== null) {
+      const prior = checked.previousLimit.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 6});
+      message += 'The quote run had a $' + prior + ' limit. Reusing it could stop an export early. Check each monthly cap below. ';
+    }
+    if (amount !== null) {
+      if (sum > amount) message += 'Monthly limits exceed your budget by ' + usd(sum - amount) + '. Select fewer months or a smaller group.';
+      else message += 'The individual limits fit your budget. Check your remaining Apify allowance.';
+    }
+    status.textContent = message;
+    if (sum > allowance()) {
+      status.textContent += ' The monthly caps total ' + usd(sum) +
+        ', more than the plan allows in one billing cycle. Quote a shorter period or a smaller group.';
+    }
+    const command = preview(choice, checked, Math.min(allowance(), amount ?? Infinity));
+    if (command) {
+      get('command').textContent = command;
+      get('total').textContent = 'If every month needs a new run, that allows up to ' + usd(sum) +
+        ' in total. Check the dates, current rate and account limits again before ordering.';
+      get('python').hidden = false;
+    }
+  }
+  file.addEventListener('change', async () => {
+    const current = ++revision;
+    resetLimits();
+    const record = file.files[0];
+    if (!record) return;
+    if (record.size > 256 * 1024) { status.textContent = 'Choose the small ESTIMATE JSON file from your run.'; return; }
+    try {
+      const text = await record.text();
+      if (current !== revision) return;
+      checked = readQuote(JSON.parse(text), choice);
+      list(get('breakdown'), choice, (_, i) => [make('strong', 'Limit ' + usd(checked.limits[i]))]);
+      get('limits').hidden = false;
+      compare();
+    } catch (e) {
+      if (current !== revision) return;
+      resetLimits();
+      status.textContent = e instanceof SyntaxError ? 'Select a valid ESTIMATE JSON file.' : e.message;
+    }
+  });
+  budget.addEventListener('input', compare);
+  for (const control of [group, tier, first, last]) control.addEventListener('change', update);
+  update();
+  panel.hidden = false;
+})();

@@ -2,7 +2,7 @@
 title: "Instahyre API: startup and tech jobs in India | Daemon Data"
 description: "Instahyre tech jobs: skills, city, experience, full description, company headcount. Read live at each run. 1,000 jobs cost $0.80."
 url: https://datadmon.github.io/actors/instahyre-jobs-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,9 +33,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/instahyre-jobs-scraper)
 
-The free $5 a month on Apify covers about 6,250 jobs.
+A full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 21 Oct 2026
 
@@ -124,8 +124,8 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/insta
 | Field | What it does |
 |---|---|
 | `queries` | One Instahyre search per item, matched against job titles and skill tags, e.g. `python`, `react`, `data science`, `devops`, `product management`, `java developer`. Put cities in `locations`. Leave the list with one item for a quick first run. |
-| `allJobs` | On: ignore the keywords and deliver the open jobs of the whole board, without the per-keyword cap. Default: off. One search reaches the first 9,975 jobs of about 131,800 (23 Dec 2026), about $8 at $0.0008 a job; set `maxJobs` for less. For more of the board run one search per city, company size or `experienceYears`. There is no date filter, so use it with `onlyNewSinceLastRun`: later runs deliver and charge only new jobs. `*` as a keyword does the same. |
-| `locations` | Cities as Instahyre lists them: `Bangalore`, `Mumbai`, `Delhi`, `Gurgaon`, `Noida`, `Hyderabad`, `Chennai`, `Pune`, or `Work From Home` for remote jobs. Regions such as `South India` and about 300 smaller cities also work. Several = any of them. `Bengaluru`, `Gurugram`, `Bombay` and `Remote` are understood. An unknown name is left out and named in the status message; if none is known, the run stops and charges no job. Empty = all of India. |
+| `allJobs` | Ignore the keywords and deliver the open jobs of the whole board, for job aggregators and tech-hiring trackers. One search reaches the first 9,975 jobs, because Instahyre opens no result past that; it listed about 131,800 open jobs on 23 Dec 2026. For more of the board, run one search per city, company size or `experienceYears`; each reaches up to 9,975 jobs, and the status message says how many were not reached. Instahyre has no date filter, so combine it with `Only new jobs since the last run`: later runs open only the jobs they have not delivered. `locations`, company size, job type and `maxJobs` still apply; the per-keyword cap does not. |
+| `locations` | Optional. Cities as Instahyre lists them: `Bangalore`, `Mumbai`, `Delhi`, `Gurgaon`, `Noida`, `Hyderabad`, `Chennai`, `Pune`, `Kolkata`, `Ahmedabad`, or `Work From Home` for remote roles; regions such as `South India` and about 300 smaller cities also work. Several cities = any of them. Common alternative spellings (`Bengaluru`, `Gurugram`, `Bombay`, `Remote`) are mapped. An unknown name is left out and named in the status message; when no name is known, the run stops before its first search and charges nothing. |
 | `minExperience` | Only jobs whose stated experience range reaches at least this many years (0-30). Checked on each job page; jobs that state no range are kept. |
 | `maxExperience` | Only jobs whose stated experience range starts at or below this many years (0-30). `1` or `2` is a good early-career filter. |
 | `experienceYears` | Instahyre's own experience filter: only jobs open to a candidate with exactly this many years (the job's range must cover it). Applied by the site before anything is fetched, so it is the cheapest way to narrow a search; combine with `minExperience`/`maxExperience` for a band. |
@@ -144,12 +144,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/insta
 
 Rows left out by your filters or by only-new mode are free.
 
-| Jobs | Cost with one start |
+| Jobs | List fees with one start unit |
 |---|---|
-| 100 | $0.08 |
-| 1,000 | $0.80 |
-| 10,000 | $8 |
-| 100,000 | $80 |
+| 100 | $0.081 |
+| 1,000 | $0.801 |
+| 10,000 | $8.001 |
+| 100,000 | $80.001 |
 
 ### What is charged, and when
 

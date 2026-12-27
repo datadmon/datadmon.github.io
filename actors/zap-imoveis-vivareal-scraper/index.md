@@ -2,7 +2,7 @@
 title: "ZAP Imóveis and VivaReal API: Brazil listings | Daemon Data"
 description: "Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates. Read live at each run. 1,000 listings cost $1."
 url: https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -34,9 +34,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/zap-imoveis-vivareal-scraper)
 
-The free $5 a month on Apify covers about 5,000 listings.
+A full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -113,7 +113,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/zap-i
 
 | Field | What it does |
 |---|---|
-| `locations` | One per line: `City, UF` (`São Paulo, SP`), a state code alone (`SC`) for the whole state, `Neighborhood, City, UF` (`Moema, São Paulo, SP`), a city without the state, or a search link copied from zapimoveis.com.br or vivareal.com.br (its city, neighborhood and sale or rent are used). Each location is its own search. Accents are optional: names are checked against the portals' own location search, and the status message says when one is unknown. |
+| `locations` | One per line: "City, UF" (e.g. `São Paulo, SP`, `Curitiba, PR`, `Belo Horizonte, MG`) or a state code alone (`SC`) for the whole state. Also accepted: `Neighborhood, City, UF` (`Moema, São Paulo, SP`), a city without the state, and a search link copied from zapimoveis.com.br or vivareal.com.br (its city, neighborhood and sale or rent are used). Each location is its own search. Names are checked against the portals' own location search, so accents are optional (`Sao Jose do Rio Preto, SP`); the run's status message says when a name is unknown. |
 | `business` | Listings for sale (`sale`) or for rent (`rent`; `priceBrl` is the rent per `rentalPeriod`, monthly by default). |
 | `includeShortStays` | Rentals only: also return listings priced per day (temporada / short stays). Off by default, so every rent is monthly. |
 | `portals` | `zap` (zapimoveis.com.br), `vivareal` (vivareal.com.br) or both. Both portals belong to OLX Brasil and read one listing database (1,610 of 1,612 listings were on both in a 31 Oct 2026 test), so one portal is enough; with both selected a listing id is delivered once. |
@@ -137,12 +137,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/zap-i
 
 Rows left out by your filters or by only-new mode are free.
 
-| Listings | Cost with one start |
+| Listings | List fees with one start unit |
 |---|---|
-| 100 | $0.10 |
-| 1,000 | $1 |
-| 10,000 | $10 |
-| 100,000 | $100 |
+| 100 | $0.101 |
+| 1,000 | $1.001 |
+| 10,000 | $10.001 |
+| 100,000 | $100.001 |
 
 ### What is charged, and when
 

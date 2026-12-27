@@ -189,6 +189,8 @@ html:not(.js) .hero .live{padding-top:56px}html:not(.js) .code [role=tablist],ht
 .source{display:grid;grid-template-columns:minmax(0,1fr) 320px;grid-template-areas:"head head" "rows buy" "main buy";grid-template-rows:auto auto 1fr;gap:36px clamp(32px,5vw,64px);margin-top:28px}
 .source>.head{grid-area:head;display:flex;gap:22px;align-items:center}
 .head .logo{border-radius:16px;width:88px;height:88px}.head p{margin:.5em 0 0;font-size:1.25rem;line-height:1.45;color:var(--soft);max-width:36em}
+.source>.head>div{min-width:0;overflow-wrap:anywhere}
+@media(max-width:380px){.source>.head{flex-direction:column}.source>.head h1{font-size:clamp(1.4rem,7.4vw,1.75rem)}}
 .source>.rows{grid-area:rows;min-width:0}.source>.main{grid-area:main;min-width:0}.source>.main>:first-child{margin-top:0}.source>.buy{grid-area:buy}
 .source.counted{grid-template-areas:"head head" "own own" "rows buy" "main buy";grid-template-rows:auto auto auto 1fr;row-gap:32px}
 .own{grid-area:own;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px 48px;align-items:start;border-left:5px solid var(--cyan);padding:2px 0 2px 20px;min-width:0}
@@ -203,6 +205,13 @@ html:not(.js) .hero .live{padding-top:56px}html:not(.js) .code [role=tablist],ht
 .buy .btn{display:block;text-align:center;margin:18px 0 14px}
 .buy label{display:grid;gap:6px;font-weight:600}.buy output{display:block;margin-top:8px;font-size:1.06rem}
 .buy output b{font:700 1.3rem/1.2 var(--display)}
+.buy [data-event-cost] label+label{margin-top:10px}
+.buy [data-event-cost] label,.buy [data-event-cost] select,.buy [data-event-cost] input{min-width:0;max-width:100%;width:100%}
+.buy [data-event-cost] select{font:inherit;font-weight:400;color:inherit;background:var(--paper);border:1px solid var(--line);padding:9px 10px;border-radius:7px}
+.buy [data-event-cost] output{overflow-wrap:anywhere;margin:12px 0 8px}
+[data-nse-history] label{display:grid;gap:6px;font-weight:600;min-width:0}
+[data-nse-history] select{max-width:100%;min-width:0;width:100%;padding:10px 8px;font:inherit;font-weight:400;color:inherit;border:1px solid var(--line);border-radius:7px;background:var(--paper)}
+@media(max-height:740px){.buy>div{position:static}}
 .buy .small{margin:0 0 .6em}.buy .small:last-child{margin:0}
 .prose h2{margin:2.2em 0 .6em;font-size:clamp(1.4rem,1.2rem + .8vw,1.75rem)}.prose h3{margin:1.6em 0 .4em}
 .prose>p,.prose>ul,.prose>ol,.prose dl{max-width:43em}

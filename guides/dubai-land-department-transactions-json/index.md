@@ -2,7 +2,7 @@
 title: "Dubai Land Department transactions as JSON | Daemon Data"
 description: "Dubai registered 11,902 property sales in October 2026. What a row of the Land Department register holds, a free quote for any export and a daily feed."
 url: https://datadmon.github.io/guides/dubai-land-department-transactions-json/
-updated: 2026-12-25
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -69,7 +69,7 @@ Set your maximum cost, change `estimateOnly` to `false` and run it. When the fir
 
 ## What it costs
 
-1,000 transactions cost $2. The October sales come to about $24, all three groups to about $35. The [Dubai page](https://datadmon.github.io/dubai-property-data/#free-sample-quote-your-slice-set-the-cap-export) lists bigger exports with their row counts.
+1,000 transactions cost $2. The October sales come to about $23.804, all three groups to about $35.124. The [Dubai page](https://datadmon.github.io/dubai-property-data/#free-sample-quote-your-slice-set-the-cap-export) lists bigger exports with their row counts.
 
 A quote is free and changes nothing. Spell `"estimateOnly": true` exactly: a misspelt option is ignored and starts a paid run. The quote is an upper bound, because the search reads a few extra days on each side. Only rows inside your dates are charged.
 

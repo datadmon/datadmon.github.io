@@ -2,7 +2,7 @@
 title: "Career site jobs API: Workday, Greenhouse, Lever | Daemon Data"
 description: "Open jobs from company career sites: title, place, salary range, description, apply link. Read live at each run. 1,000 jobs cost $1."
 url: https://datadmon.github.io/actors/career-site-jobs-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -35,9 +35,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/career-site-jobs-scraper)
 
-The free $5 a month on Apify covers about 5,000 jobs.
+A full $5 Apify credit covers up to 4,999 jobs with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -136,12 +136,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/caree
 
 Rows left out by your filters or by only-new mode are free.
 
-| Jobs | Cost with one start |
+| Jobs | List fees with one start unit |
 |---|---|
-| 100 | $0.10 |
-| 1,000 | $1 |
-| 10,000 | $10 |
-| 100,000 | $100 |
+| 100 | $0.101 |
+| 1,000 | $1.001 |
+| 10,000 | $10.001 |
+| 100,000 | $100.001 |
 
 ### What is charged, and when
 
@@ -149,11 +149,6 @@ Rows left out by your filters or by only-new mode are free.
 |---|---|---|
 | Job | $0.001 | One job posting saved to the dataset, with the full description when descriptions are on. Jobs left out by the filters, skipped by only-new mode or skipJobIds are never charged. |
 | Actor Start | $0.001 | Each run, per GB of memory |
-
-## Ready-made examples
-
-- [Workday jobs: software engineer jobs posted in the last 7 days](https://apify.com/data_daemon/career-site-jobs-scraper/examples/workday-jobs-api-software-engineer-jobs-last-7-days)
-- [Greenhouse, Lever and Ashby jobs: data engineer, last 7 days](https://apify.com/data_daemon/career-site-jobs-scraper/examples/greenhouse-lever-ashby-jobs-api-data-engineer-last-7-days)
 
 ## When something else fits better
 

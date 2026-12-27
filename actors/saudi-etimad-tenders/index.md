@@ -2,7 +2,7 @@
 title: "Etimad tenders API: Saudi government tenders | Daemon Data"
 description: "Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3."
 url: https://datadmon.github.io/actors/saudi-etimad-tenders/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -34,9 +34,9 @@ Six real rows, read on 15 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/saudi-etimad-tenders)
 
-The free $5 a month on Apify covers about 1,666 tenders.
+A full $5 Apify credit covers up to 1,666 tenders at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 9 Nov 2026
 
@@ -144,7 +144,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/saudi
 
 Rows left out by your filters or by only-new mode are free.
 
-| Tenders | Cost |
+| Tenders | List fees |
 |---|---|
 | 100 | $0.30 |
 | 1,000 | $3 |

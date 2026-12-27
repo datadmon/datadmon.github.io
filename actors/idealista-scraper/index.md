@@ -2,7 +2,7 @@
 title: "Idealista listings API: Spain, Italy and Portugal | Daemon Data"
 description: "Idealista homes for sale and rent: price, price cuts, size, floor, coordinates. Whole cities, read live at each run. 1,000 listings cost $0.50."
 url: https://datadmon.github.io/actors/idealista-scraper/
-updated: 2026-12-25
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -35,9 +35,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/idealista-scraper)
 
-The free $5 a month on Apify covers about 10,000 listings.
+A full $5 Apify credit covers up to 9,998 listings with one start unit at this rate.
 
-List price, checked 25 December 2026. The same on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 
@@ -119,7 +119,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/ideal
 | Field | What it does |
 |---|---|
 | `country` | Which Idealista site to read. A pasted results address brings its own country. |
-| `locations` | One per line: a city (`Madrid`), a district with its city (`Chamberí, Madrid`), a province (`Málaga provincia`), an island (`Mallorca`), a postal code (`28010`), or the address of a results page copied from Idealista with its filters, also one of an area drawn on the map. Names are looked up in the chosen country, unless another one is written behind the name (`Porto, Portugal`). The status message names unknown places. |
+| `locations` | One per line: a city (`Madrid`), a district or quarter with its city (`Chamberí, Madrid`), a province (`Málaga provincia`), an island (`Mallorca`), a postal code (`28010`), or the address of a results page copied from Idealista with its filters, also one of an area drawn on the map. Choose the country first: names are looked up there, unless another country is written behind the name (`Porto, Portugal`). The status message says when a place is unknown. |
 | `maxResults` | Stop after this many saved listings (50 to start with, about $0.03). The newest come first. |
 | `transaction` | Property for sale or for rent. |
 | `propertyTypes` | One or more types. Rooms exist for rent only, new developments for sale only. |
@@ -147,12 +147,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/ideal
 
 Rows left out by your filters or by only-new mode are free.
 
-| Listings | Cost with one start |
+| Listings | List fees with one start unit |
 |---|---|
-| 100 | $0.05 |
-| 1,000 | $0.50 |
-| 10,000 | $5 |
-| 100,000 | $50 |
+| 100 | $0.051 |
+| 1,000 | $0.501 |
+| 10,000 | $5.001 |
+| 100,000 | $50.001 |
 
 ### What is charged, and when
 
@@ -167,6 +167,10 @@ Rows left out by your filters or by only-new mode are free.
 - [Idealista Madrid: flats for sale published this week (JSON)](https://apify.com/data_daemon/idealista-scraper/examples/idealista-api-madrid-flats-for-sale-new-this-week-json)
 - [Idealista.it Milan: rentals of the last 48 hours with features](https://apify.com/data_daemon/idealista-scraper/examples/idealista-it-milan-apartments-for-rent-last-48-hours-json)
 - [Idealista Portugal API: Lisbon homes for sale, new this week](https://apify.com/data_daemon/idealista-scraper/examples/idealista-portugal-api-lisbon-homes-for-sale-this-week-json)
+- [Idealista MCP and API: Valencia flats for rent, for AI agents](https://apify.com/data_daemon/idealista-scraper/examples/idealista-mcp-api-valencia-flats-for-rent-ai-agents-json)
+- [Descargar datos de Idealista: alquiler en Sevilla (Excel, CSV)](https://apify.com/data_daemon/idealista-scraper/examples/descargar-datos-idealista-alquiler-sevilla-excel-csv)
+- [Idealista dataset: Barcelona homes, price and condition (CSV)](https://apify.com/data_daemon/idealista-scraper/examples/idealista-dataset-barcelona-homes-price-condition-csv)
+- [Idealista RSS alternative: new Málaga flats since last run](https://apify.com/data_daemon/idealista-scraper/examples/idealista-rss-alternative-malaga-new-flats-since-last-run)
 
 ## When something else fits better
 

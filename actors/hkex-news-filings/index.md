@@ -2,7 +2,7 @@
 title: "HKEX news API: announcements, dealings, CCASS | Daemon Data"
 description: "Hong Kong filings as rows: announcements, director dealings, CCASS holdings by participant. Read live. 1,000 announcements cost $3."
 url: https://datadmon.github.io/actors/hkex-news-filings/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,9 +33,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/hkex-news-filings)
 
-The free $5 a month on Apify covers about 1,666 announcements.
+A full $5 Apify credit covers up to 1,666 announcements at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 16 Nov 2026
 
@@ -144,7 +144,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/hkex-
 
 Rows left out by your filters or by only-new mode are free.
 
-| Announcements | Cost |
+| Announcements | List fees |
 |---|---|
 | 100 | $0.30 |
 | 1,000 | $3 |

@@ -2,7 +2,7 @@
 title: "ChatGPT product feed API: Google Merchant to CSV | Daemon Data"
 description: "Your Google Merchant or WooCommerce catalogue as the file OpenAI asks for, every row checked. Made on demand. 1,000 product rows cost $1."
 url: https://datadmon.github.io/actors/chatgpt-product-feed-generator/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -29,9 +29,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/chatgpt-product-feed-generator)
 
-The free $5 a month on Apify covers about 5,000 product rows.
+A full $5 Apify credit covers up to 5,000 product rows at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 11 Nov 2026
 
@@ -132,7 +132,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/chatg
 
 Rows left out by your filters are free.
 
-| Product rows | Cost |
+| Product rows | List fees |
 |---|---|
 | 100 | $0.10 |
 | 1,000 | $1 |

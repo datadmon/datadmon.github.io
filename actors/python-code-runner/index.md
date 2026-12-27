@@ -2,7 +2,7 @@
 title: "Python code runner API: pandas and SQL on rows | Daemon Data"
 description: "Your Python or SQL on a dataset or JSON rows, with pandas and DuckDB installed. Answered in one call. 1,000 runs cost $2."
 url: https://datadmon.github.io/actors/python-code-runner/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -18,9 +18,9 @@ From start to result our daily pandas example took **8 seconds** at the median; 
 
 [Open on Apify](https://apify.com/data_daemon/python-code-runner)
 
-The free $5 a month on Apify covers about 2,500 runs.
+A full $5 Apify credit covers up to 2,499 runs with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -113,12 +113,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/pytho
 
 You pay for each run of your code. The computing time is included.
 
-| Runs | Cost with one start |
+| Runs | List fees with one start unit |
 |---|---|
-| 100 | $0.20 |
-| 1,000 | $2 |
-| 10,000 | $20 |
-| 100,000 | $200 |
+| 100 | $0.201 |
+| 1,000 | $2.001 |
+| 10,000 | $20.001 |
+| 100,000 | $200.001 |
 
 ### What is charged, and when
 
@@ -127,10 +127,6 @@ You pay for each run of your code. The computing time is included.
 | Code run | $0.002 | One execution of your Python or SQL, including the first 10 seconds of run time. Charged once per run before the code starts. Rows returned and files saved are not charged. |
 | Extra 10 seconds of run time | $0.002 | Each started 10 seconds after the first 10, counted from the start of package installation to the end of your code, per GB of run memory. A run of 1-10 seconds has none. |
 | Actor Start | $0.001 | Each run, per GB of memory |
-
-## Ready-made examples
-
-- [DuckDB SQL on JSON Rows: GROUP BY Through One API Call](https://apify.com/data_daemon/python-code-runner/examples/python-duckdb-sql-transform-json-dataset)
 
 ## Questions
 

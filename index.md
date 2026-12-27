@@ -2,7 +2,7 @@
 title: "Data APIs for property, jobs and filings | Daemon Data"
 description: "49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools."
 url: https://datadmon.github.io/
-updated: 2026-12-25
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -106,14 +106,14 @@ Take Dubai sales and rents one month at a time. Ask for a quote first: it counts
 
 | What you take | Rows | Costs |
 |---|---|---|
-| [All Dubai rents registered in 2026 1 January to 8 December, one row per unit](https://datadmon.github.io/actors/dubai-rent-contracts/) | 1,080,729 | $1,513 on Business |
-| [New home leases in Dubai, 2026 Same dates, renewals left out](https://datadmon.github.io/actors/dubai-rent-contracts/) | 359,843 | $612 on Scale |
-| [One month of Dubai rents November 2026](https://datadmon.github.io/actors/dubai-rent-contracts/) | 100,166 | $170 on Scale |
-| [Dubai property sales, 2026 1 January to 8 December](https://datadmon.github.io/actors/dubai-property-transactions/) | up to 147,673 | up to $251 on Scale |
-| [Abu Dhabi property sales, 2026 Same dates, history back to 2019](https://datadmon.github.io/actors/abu-dhabi-property-transactions/) | 29,758 | $60 on Starter |
-| [Every IIMJobs listing of the last 30 days Counted on 26 October 2026](https://datadmon.github.io/actors/iimjobs-jobs-scraper/) | 4,602 | $23 on Starter |
+| [All Dubai rents registered in 2026 1 January to 8 December, one row per unit](https://datadmon.github.io/actors/dubai-rent-contracts/) | 1,080,729 | $1,513.03 on Business |
+| [New home leases in Dubai, 2026 Same dates, renewals left out](https://datadmon.github.io/actors/dubai-rent-contracts/) | 359,843 | $611.74 on Scale |
+| [One month of Dubai rents November 2026](https://datadmon.github.io/actors/dubai-rent-contracts/) | 100,166 | $170.29 on Scale |
+| [Dubai property sales, 2026 1 January to 8 December](https://datadmon.github.io/actors/dubai-property-transactions/) | up to 147,673 | up to $251.05 on Scale |
+| [Abu Dhabi property sales, 2026 Same dates, history back to 2019](https://datadmon.github.io/actors/abu-dhabi-property-transactions/) | 29,758 | $59.52 on Starter |
+| [Every IIMJobs listing of the last 30 days Counted on 26 October 2026](https://datadmon.github.io/actors/iimjobs-jobs-scraper/) | 4,602 | $23.01 on Starter |
 
-Row counts from free quotes run on 8 December 2026, unless the line says otherwise. Costs in whole dollars, on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. [Apify’s prices](https://apify.com/pricing), read 24 December 2026.
+Row counts from free quotes run on 8 December 2026, unless the line says otherwise. Costs rounded up to cents on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. [Apify’s prices](https://apify.com/pricing), read 24 December 2026.
 
 [Dubai exports, step by step](https://datadmon.github.io/dubai-property-data/)
 

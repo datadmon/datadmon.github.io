@@ -1,6 +1,30 @@
 /* Daemon Data: tabs, source filter, chart read-out, cost field, copy buttons, video on click. No tracking, no storage. */
 (() => {
   'use strict';
+  // Plan limits apply across a billing cycle. Calculate the fee for one run
+  // using one start unit and the price of each billed block, in microdollars.
+  const plans = [
+    ['Free', 0, 5], ['Starter', 0, 100], ['Scale', 1, 1000], ['Business', 2, 5000]
+  ];
+  function eventCost(rates, rows, selected = '') {
+    if (!Number.isSafeInteger(rows) || rows < 0) return null;
+    const count = Math.ceil(rows / rates.block);
+    for (const [name, tier, limit] of plans) {
+      if (selected && selected !== name) continue;
+      const fees = count * rates.unit[tier] + rates.start[tier];
+      if (!Number.isSafeInteger(fees)) return null;
+      const over = fees > limit * 1000000;
+      if (selected || !over || name === 'Business') {
+        return {name, fees, cap: Math.ceil(fees / 10000) * 10000, over};
+      }
+    }
+    return null;
+  }
+  const dollars = (micros) => '$' + (micros / 1000000).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 6});
+  if (typeof document === 'undefined') {
+    if (typeof module !== 'undefined') module.exports = {eventCost, dollars};
+    return;
+  }
   const all = (selector, root = document) => [...root.querySelectorAll(selector)];
   document.documentElement.classList.add('js');
 
@@ -79,20 +103,45 @@
     plot.addEventListener('pointerleave', () => { cross.hidden = tip.hidden = true; });
   }
 
-  const dollars = (n) => '$' + (n >= 20 || (n >= 1 && Math.abs(n - Math.round(n)) < 0.005) ? Math.round(n).toLocaleString('en-US') : n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: n < 0.1 ? 4 : 2 }));
-  for (const box of all('[data-price]')) {
+  for (const box of all('[data-event-cost]')) {
     const field = box.querySelector('input'); const out = box.querySelector('output');
+    const rates = JSON.parse(box.dataset.eventCost);
+    const label = document.createElement('label'); label.textContent = 'Apify plan';
+    const plan = document.createElement('select');
+    plan.add(new Option('Smallest that fits', ''));
+    for (const [name] of plans) plan.add(new Option(name, name));
+    label.append(plan); out.before(label);
     const update = () => {
-      const rows = Math.max(0, Math.floor(Number(field.value) || 0));
       out.textContent = '';
-      // The smallest Apify plan that can pay it: Free stops at $5 a month, Starter at $100, Scale at $1,000, Business at $5,000.
-      const at = (share) => rows * Number(box.dataset.price) * share + (rows ? Number(box.dataset.start) : 0);
-      const scale = Number(box.dataset.scale) || 1; const business = Number(box.dataset.business) || 1;
-      const [cost, plan] = at(1) <= 5 ? [at(1), ''] : at(1) <= 100 ? [at(1), ' on Apify Starter'] : at(scale) <= 1000 ? [at(scale), ' on Apify Scale'] : [at(business), ' on Apify Business'];
-      const sum = document.createElement('b'); sum.textContent = dollars(cost);
-      out.append('costs ', sum, plan);
+      const result = eventCost(rates, field.valueAsNumber, plan.value);
+      if (!result) { out.textContent = 'Enter a whole number of zero or more within range.'; return; }
+      const sum = document.createElement('b'); sum.textContent = dollars(result.fees);
+      out.append(sum, ' in event fees on ', result.name, '.');
+      if (result.over) out.append(' Above this plan’s monthly ceiling.');
+      else if (result.cap !== result.fees) out.append(' Allow ', dollars(result.cap), ' for these events.');
     };
-    box.hidden = false; field.addEventListener('input', update); update();
+    box.hidden = false; field.addEventListener('input', update); plan.addEventListener('change', update); update();
+  }
+
+  for (const history of all('[data-nse-history]')) {
+    const input = history.querySelector('pre[data-nse-input]');
+    const code = input.querySelector('code');
+    const base = JSON.parse(code.textContent);
+    const windows = [{fromDate:base.fromDate, toDate:base.toDate}];
+    const label = document.createElement('label');
+    label.textContent = 'Dates for a free announcement count';
+    const select = document.createElement('select');
+    select.add(new Option('1 Jan – 25 Dec 2026', '0'));
+    for (const row of all('tr[data-start][data-end]', history)) {
+      const index = windows.push({fromDate:row.dataset.start, toDate:row.dataset.end}) - 1;
+      select.add(new Option(row.cells[0].textContent + ' 2026 · ' + row.cells[1].textContent + ' rows', String(index)));
+    }
+    label.append(select); input.before(label);
+    select.addEventListener('change', () => {
+      code.textContent = JSON.stringify({...base, ...windows[select.selectedIndex]}, null, 2);
+      const copy = input.parentElement.querySelector('.copy');
+      if (copy) copy.textContent = 'Copy';
+    });
   }
 
   if (navigator.clipboard) for (const pre of all('pre')) {

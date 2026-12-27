@@ -2,7 +2,7 @@
 title: "NSE announcements API: filings, results, deals | Daemon Data"
 description: "NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5."
 url: https://datadmon.github.io/actors/nse-corporate-announcements/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,13 +33,83 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/nse-corporate-announcements)
 
-The free $5 a month on Apify covers about 1,000 filing rows.
+A full $5 Apify credit covers up to 1,000 filing rows at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
-## Measured on 10 Nov 2026
+## Quarterly results from the original XBRL
 
-NSE carried **6,933 equity announcements for 2-9 Nov 2026** (904 to 1,530 on each of the five trading days 2-6 Nov, 234 on Monday 9 Nov) and 14,045 for October; one run returned the whole week in 6 seconds. The same day it listed 2,027 corporate actions with a 2026 ex-date, 661 bulk and block deals for the week, and 2,648 offer documents. A `{}` run returns the 50 newest announcements in about 4 seconds.
+Keep the reporting basis when you join filings. On 14 December 2026, IL&FSENGG filed two results for the quarter ending 30 September. Both show ₹399,700,000 in revenue, but the profit figures differ. Open either source to check the numbers.
+
+| Basis and filing | Net profit (₹) | Basic EPS (₹) |
+|---|---|---|
+| [Consolidated](https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765246_14122026031156_WEB.xml) | -72,685,000 | -0.55 |
+| [Standalone](https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765244_14122026031048_WEB.xml) | -72,897,000 | -0.56 |
+
+Amounts are in rupees. Use `symbol`, `periodEnd` and `basis` to compare results. Keep `id` to distinguish revisions.
+
+[Try the SQLite example offline](https://github.com/datadmon/apify-data-actors-examples/tree/main/examples/nse-filings) with four real rows. Check an estimate or import files again while keeping distinct versions. No token needed.
+
+[Open the Actor](https://apify.com/data_daemon/nse-corporate-announcements) and paste this into the JSON input to count recent filings for free. Dates refer to filing dates. With `estimateOnly` off, ten results cost at most $0.05 at list price.
+
+```
+{
+  "reports": [
+    "financialResults"
+  ],
+  "daysBack": 5,
+  "maxItems": 10,
+  "estimateOnly": true
+}
+```
+
+For updates, set `onlyNew` to true from the first delivery and keep the same `stateName` and filters. If you hit the ten-row limit, finish the window before moving on.
+
+## How much would a historical export cost?
+
+We counted **181,786 distinct equity announcements** on the [NSE list](https://www.nseindia.com/companies-listing/corporate-filings-announcements) from 1 January through 25 December 2026. This snapshot, checked on 26 December, excludes the final six days of 2026. It covers announcements only.
+
+At the displayed rates, allow **$772.60 on Scale** or $636.26 on Business for that count, rounded up to the cent. Subscription fees are separate. Check your remaining [monthly allowance](https://apify.com/pricing) before ordering. Splitting dates does not reset it.
+
+Count your dates with `estimateOnly` first. It saves no rows and costs nothing. Use the row count and your plan price in the `ESTIMATE` record. Round the fee up to a cent when setting a limit. The exchange can revise its list.
+
+```
+{
+  "reports": [
+    "announcements"
+  ],
+  "segments": [
+    "equities"
+  ],
+  "fromDate": "2026-01-01",
+  "toDate": "2026-12-25",
+  "maxItems": 0,
+  "estimateOnly": true
+}
+```
+
+Prefer smaller downloads? The [Python date range client](https://github.com/datadmon/apify-data-actors-examples/tree/main/examples/nse-filings#order-a-date-range-with-a-total-limit) checks the total limit before buying and resumes interrupted downloads. You can preview the dates offline. For this sample, 14 separate limits rounded up to cents add up to $772.66 on Scale or $636.32 on Business. Only the `buy` command starts paid runs.
+
+### See 14 shorter windows and their spending limits
+
+These are separate estimates for each window at list price. May and August each exceeded 20,000 rows, so we split them in two. Check the dates you need again before ordering.
+
+| Dates in 2026 | Rows | Limit at list price |
+|---|---|---|
+| 1–31 Jan | 12,731 | $63.66 |
+| 1–28 Feb | 16,398 | $81.99 |
+| 1–31 Mar | 11,065 | $55.33 |
+| 1–30 Apr | 12,545 | $62.73 |
+| 1–15 May | 8,647 | $43.24 |
+| 16–31 May | 12,114 | $60.57 |
+| 1–30 Jun | 14,595 | $72.98 |
+| 1–31 Jul | 16,985 | $84.93 |
+| 1–15 Aug | 13,587 | $67.94 |
+| 16–31 Aug | 7,472 | $37.36 |
+| 1–30 Sep | 17,172 | $85.86 |
+| 1–31 Oct | 14,059 | $70.30 |
+| 1–30 Nov | 15,706 | $78.53 |
+| 1–25 Dec | 8,710 | $43.55 |
 
 ## What is in a row
 
@@ -142,7 +212,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/nse-c
 
 Rows left out by your filters or by only-new mode are free.
 
-| Filing rows | Cost |
+| Filing rows | List fees |
 |---|---|
 | 100 | $0.50 |
 | 1,000 | $5 |

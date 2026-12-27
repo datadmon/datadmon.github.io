@@ -2,7 +2,7 @@
 title: "Price per m² in Madrid, Valencia and Seville, 2026 | Daemon Data"
 description: "Median asking price per m² in 250 neighbourhoods, from 30,234 homes on Idealista in Madrid, Valencia and Seville on 22 December 2026. Free CSV."
 url: https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -109,7 +109,7 @@ for area, prices in sorted(by_area.items(), key=lambda x: -statistics.median(x[1
         print(area, len(prices), round(statistics.median(prices)))
 ```
 
-A city the size of Seville costs about $2.01, Madrid about $10.07. For a weekly series, save the run as a task and add a schedule. With the only-new mode a run returns, and charges, only the listings that earlier runs have not delivered.
+A city the size of Seville costs about $2.01, Madrid about $10.074. For a weekly series, save the run as a task and add a schedule. With the only-new mode a run returns, and charges, only the listings that earlier runs have not delivered.
 
 ## All neighbourhoods of Madrid
 
@@ -392,7 +392,7 @@ Idealista has its own API and decides who gets a key. The Actor needs no key fro
 
 ### Do you have Barcelona?
 
-Not in this table. The script works for Barcelona too: about 13,000 homes, $6.52.
+Not in this table. The script works for Barcelona too: about 13,000 homes, $6.524.
 
 ## Get these rows
 

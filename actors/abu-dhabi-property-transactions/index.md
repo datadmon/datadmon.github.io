@@ -2,7 +2,7 @@
 title: "Abu Dhabi property transactions API: ADREC sales | Daemon Data"
 description: "Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. 1,000 sales cost $2. You pay for the rows you receive."
 url: https://datadmon.github.io/actors/abu-dhabi-property-transactions/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -34,17 +34,13 @@ Six real rows, read on 17 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/abu-dhabi-property-transactions)
 
-The free $5 a month on Apify covers about 2,500 sales.
+A full $5 Apify credit covers up to 2,500 sales at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 12 Nov 2026
 
 ADREC's table held **127,379 sales** from 2 Jan 2019 to 11 Nov 2026 (25,114 in 2025; 27,636 so far in 2026). October 2026: **3,046 sales**, 2,934 of them in Abu Dhabi City, 94 in Al Ain and 18 in Al Dhafra; 2,407 off-plan, 628 ready, 11 court-mandated; 2,152 primary and 894 resale. A full-month run returned all 3,046 rows in 22 seconds, matching the source count.
-
-## Dubai and Abu Dhabi in one file
-
-Get the [Dubai sales](https://datadmon.github.io/actors/dubai-property-transactions/) too. A [Python example](https://github.com/datadmon/apify-data-actors-examples/tree/main/examples/uae-property-sales) turns both exports into one CSV. It keeps each sale, leaves out mortgages and gifts, and puts Dubai’s actual area and Abu Dhabi’s sold area in one column. It runs on the sample files first, offline.
 
 ## What is in a row
 
@@ -150,7 +146,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/abu-d
 
 Rows left out by your filters or by only-new mode are free.
 
-| Sales | Cost |
+| Sales | List fees |
 |---|---|
 | 100 | $0.20 |
 | 1,000 | $2 |
@@ -167,6 +163,10 @@ Rows left out by your filters or by only-new mode are free.
 
 - [Abu Dhabi property sold prices, last 7 days (ADREC, JSON)](https://apify.com/data_daemon/abu-dhabi-property-transactions/examples/abu-dhabi-property-transactions-api-last-7-days-json)
 - [Al Reem Island apartment sold prices, Abu Dhabi (JSON API)](https://apify.com/data_daemon/abu-dhabi-property-transactions/examples/al-reem-island-apartment-sold-prices-abu-dhabi-json)
+
+## Compare sales across the two registers
+
+The [Python example](https://github.com/datadmon/apify-data-actors-examples/tree/main/examples/uae-property-sales) combines this export with [Dubai sales](https://datadmon.github.io/actors/dubai-property-transactions/) in one CSV. It preserves each register’s original date and source row, excludes mortgages and gifts, and places Dubai’s actual area and Abu Dhabi’s sold area in one column. The five sample records run offline and produce three sales.
 
 ## When something else fits better
 

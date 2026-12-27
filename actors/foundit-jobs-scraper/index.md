@@ -2,7 +2,7 @@
 title: "foundit API: Monster India jobs as JSON | Daemon Data"
 description: "foundit.in vacancies: employer, city, experience, skills, salary when shown, full description. Read live at each run. 1,000 jobs cost $0.80."
 url: https://datadmon.github.io/actors/foundit-jobs-scraper/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -33,9 +33,9 @@ Six real rows, read on 22 December 2026.
 
 [Open on Apify](https://apify.com/data_daemon/foundit-jobs-scraper)
 
-The free $5 a month on Apify covers about 6,250 jobs.
+A full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
 
-List price, checked 25 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 
@@ -124,7 +124,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/found
 | Field | What it does |
 |---|---|
 | `queries` | One foundit.in search per keyword, e.g. `data analyst`, `java developer`, `sales manager`, `chartered accountant`, `nurse`. Use role or skill words; put cities in `locations`. Leave the list with one item for a quick first run. |
-| `allJobs` | Ignore the keywords and deliver every job foundit lists in the posting window: a full-board feed for job aggregators and labour-market tracking. foundit posts about 2,800 jobs a day (2,815 in the last day on 26 Oct 2026), so `postedWithinDays` defaults to 1 here. `locations`, experience, salary, job types and `maxJobs` still apply; the per-keyword cap does not. Combine with `Only new jobs since the last run` for a daily feed of every new job. You can also put `*` in the keywords. |
+| `allJobs` | Ignore the keywords and deliver every job foundit lists in the posting window: a full-board feed for job aggregators and labour-market tracking. foundit posts about 2,800 jobs a day (2,815 in the last day on 26 Oct 2026), so `postedWithinDays` defaults to 1 here. `locations`, experience, salary, job types and `maxJobs` still apply; the per-keyword cap does not. Combine with `Only new jobs since the last run` for a daily feed of every new job. |
 | `locations` | Optional. Cities as foundit lists them: `Bangalore`, `Mumbai`, `Delhi` (covers Delhi NCR: Gurugram, Noida), `Hyderabad`, `Chennai`, `Pune`, `Kolkata`, `Ahmedabad`, `Remote`. Several cities = any of them. Applied by the site, then checked on each job: the site adds its remote jobs to every city, and those are left out unless they name your city or you add `Remote`. |
 | `minExperience` | Only jobs whose experience range reaches at least this many years (0-30). From 1 upwards this also excludes jobs that do not state an experience range; 0 keeps them. |
 | `maxExperience` | Only jobs whose experience range starts at or below this many years (0-30). `0` or `1` is a good fresher filter. Many foundit jobs state no range; they are left out when this is set, and not charged. |
@@ -144,12 +144,12 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/found
 
 Rows left out by your filters or by only-new mode are free.
 
-| Jobs | Cost with one start |
+| Jobs | List fees with one start unit |
 |---|---|
-| 100 | $0.08 |
-| 1,000 | $0.80 |
-| 10,000 | $8 |
-| 100,000 | $80 |
+| 100 | $0.081 |
+| 1,000 | $0.801 |
+| 10,000 | $8.001 |
+| 100,000 | $80.001 |
 
 ### What is charged, and when
 
