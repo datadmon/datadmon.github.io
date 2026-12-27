@@ -17,7 +17,7 @@ The publisher of this skill, Daemon Data, also publishes the tools it lists. The
 
 - Rows times the price in the table, plus a small start fee where the page lists one. The user's Apify account pays.
 - `maxTotalChargeUsd` in the address of the call is the most a run may cost. The input has a row limit too: `maxItems`, `maxJobs` or `maxResults`, depending on the tool.
-- Tools with `estimateOnly` in their input can return the count and the price first. Such a run charges no row.
+- Dubai transactions, Dubai rents, Abu Dhabi sales, US county auctions, NSE filings and Saudi Etimad tenders accept the exact boolean `"estimateOnly": true` for a quote. A typo can start a paid export. Use an asynchronous run and keep its ID. Expect an empty dataset. On success, read `GET /v2/key-value-stores/<defaultKeyValueStoreId>/records/ESTIMATE`. Use `ESTIMATE.json` for Abu Dhabi. In MCP call `get-key-value-store-record` with `runId` and `recordKey`, then read `value`. Check the date, scope, missing counts and any upper bound. A missing or incomplete quote leaves the total unknown. Check limits before using `readyInput` for a paid export. [Read a quote in Python or Node](https://github.com/datadmon/apify-data-actors-examples#read-a-quote-before-you-order).
 
 ## Which tool
 

@@ -4,6 +4,8 @@
 
 Every page of this site has a Markdown version: add `index.md` to its address. Call a tool by HTTP (`POST https://api.apify.com/v2/actors/data_daemon~<name>/run-sync-get-dataset-items`, header `Authorization: Bearer <APIFY_TOKEN>`) or by MCP (`https://mcp.apify.com/?tools=data_daemon/<name>`). `maxTotalChargeUsd` limits what a run may cost.
 
+Dubai transactions, Dubai rents, Abu Dhabi sales, US county auctions, NSE filings and Saudi Etimad tenders accept the exact boolean `"estimateOnly": true` for a quote. A typo can start a paid export. Use an asynchronous run and keep its ID. Expect an empty dataset. On success, read `GET /v2/key-value-stores/<defaultKeyValueStoreId>/records/ESTIMATE`. Use `ESTIMATE.json` for Abu Dhabi. In MCP call `get-key-value-store-record` with `runId` and `recordKey`, then read `value`. Check the date, scope, missing counts and any upper bound. A missing or incomplete quote leaves the total unknown. Check limits before using `readyInput` for a paid export. [Read a quote in Python or Node](https://github.com/datadmon/apify-data-actors-examples#read-a-quote-before-you-order).
+
 ## Property
 
 - [Dubai rent contracts API](https://datadmon.github.io/actors/dubai-rent-contracts/index.md): Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2. Name: `dubai-rent-contracts`.

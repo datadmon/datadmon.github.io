@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Get rows from public sources with the data_daemon tools on Apify: Dubai and Abu Dhabi property registers, home listings in Spain, Italy, Portugal, Germany, France, Poland, Romania, Brazil and India, Indian and other job boards, company career sites, NSE, BSE and HKEX filings, Indian IPOs, company and insolvency registers, tenders, import records, podcast and Reels transcripts. For requests to export, count or watch one of these sources as JSON, CSV or Excel.",
       "url": "/.well-known/agent-skills/daemon-data-actors/SKILL.md",
-      "digest": "sha256:2949e56db567f1144b3f1e69ff74fbde3df19ee6c8c4b08573270c8878b1af1b"
+      "digest": "sha256:99030f968003c1e4320cfcb1f92e1c46fce99eb25f1e8a674f515b86492826fb"
     }
   ]
 }
