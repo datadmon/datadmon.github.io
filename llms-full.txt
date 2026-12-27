@@ -52,7 +52,7 @@ Every page of this site has a Markdown version: add `index.md` to its address. C
 
 ## Markets
 
-- [India IPO API](https://datadmon.github.io/actors/india-ipo-tracker/index.md): Indian IPOs: grey market premium, subscription by investor group, dates, listing gain. Read live at each run. 1,000 report rows cost $5. Name: `india-ipo-tracker`.
+- [India IPO API for subscription, dates and listings](https://datadmon.github.io/actors/india-ipo-tracker/index.md): Get Indian IPO dates, QIB, NII and retail subscription and listing results. Rupee GMP was absent on 27 December. 1,000 report rows cost $5. Name: `india-ipo-tracker`.
 - [NSE announcements API](https://datadmon.github.io/actors/nse-corporate-announcements/index.md): NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5. Name: `nse-corporate-announcements`.
 - [BSE announcements API](https://datadmon.github.io/actors/bse-corporate-announcements/index.md): BSE filings as rows: announcements with PDF link, corporate actions, result dates, bulk deals. Read live. 1,000 filing rows cost $3. Name: `bse-corporate-announcements`.
 - [HKEX news API](https://datadmon.github.io/actors/hkex-news-filings/index.md): Hong Kong filings as rows: announcements, director dealings, CCASS holdings by participant. Read live. 1,000 announcements cost $3. Name: `hkex-news-filings`.
@@ -78,7 +78,7 @@ Every page of this site has a Markdown version: add `index.md` to its address. C
 - [Asking prices per m² in Madrid, Valencia and Seville, by neighbourhood (December 2026)](https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/index.md): Median asking price per m² in 250 neighbourhoods, from 30,234 homes on Idealista in Madrid, Valencia and Seville on 22 December 2026. Free CSV.
 - [How to export IIMJobs and Hirist jobs and keep a daily feed](https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/index.md): Export every job on IIMJobs and Hirist, continue after a limit without paying for a job twice, and start a daily feed. 1,000 jobs cost $5.
 - [How to get new IIMJobs postings in Google Sheets every morning](https://datadmon.github.io/guides/iimjobs-new-jobs-google-sheets/index.md): Send IIMJobs listings to Google Sheets and Slack with n8n. Keep your trial exclusions, avoid overlapping schedules and check each run for missing jobs.
-- [India IPO GMP and subscription data as JSON: what the numbers mean and how to get them](https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md): What grey market premium and QIB, NII and retail subscription mean for Indian IPOs, how often they change, and how to get them. 1,000 report rows cost $5.
+- [How to get Indian IPO subscription data and check GMP availability](https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md): Get QIB, NII and retail subscription, dates and listing results. Check for rupee premiums and skip missing quotes. 1,000 report rows cost $5.
 - [India job board data compared: IIMJobs, Hirist, Foundit and Instahyre as APIs](https://datadmon.github.io/guides/india-job-boards-data-compared/index.md): IIMJobs, Hirist, foundit and Instahyre side by side: new jobs a day, how many show a salary, fields and price per 1,000 jobs. Measured in October 2026.
 - [Oracle Recruiting Cloud career sites: how to export every job of an employer as JSON](https://datadmon.github.io/guides/oracle-recruiting-cloud-career-sites-export/index.md): How to recognise an Oracle Recruiting Cloud career site and export its jobs. One bank listed 16,521 in October 2026. 1,000 jobs cost $5.
 - [UK winding-up petitions and insolvency notices as a daily JSON feed from The Gazette](https://datadmon.github.io/guides/uk-winding-up-petitions-daily-feed/index.md): The Gazette published 138 winding-up petitions in one week of October 2026. Which notice codes to use, what a row holds, and how to read them daily.
@@ -4194,48 +4194,47 @@ Company website finder
 
 ---
 
-# India IPO API: live GMP, subscription, listings | Daemon Data
+# India IPO API for subscription, dates and listings | Daemon Data
 
 Source: https://datadmon.github.io/actors/india-ipo-tracker/
 
-India IPO API
-Indian IPOs: grey market premium, subscription by investor group, dates, listing gain. Read live at each run. 1,000 report rows cost $5.
+India IPO API for subscription, dates and listings
+Get Indian IPO dates, QIB, NII and retail subscription and listing results. Rupee GMP was absent on 27 December. 1,000 report rows cost $5.
 Of 303 Indian IPOs listed from 1 January to 5 November 2026, 26% opened below their issue price. The median first-day opening was 2.7% above it.
 41 of our 41 checks from 4 November to 24 December 2026 returned rows.
 2026	Listings	Median opening gain	Opened below	Gained 50% or more	
 Mainboard	114	6.9%	21%	8%	
 SME	189	1.4%	29%	12%	
-IPO	Market	Status	Opens	Issue price	GMP	
-Conceptia Technologies	SME	Upcoming	28 Dec 2026	₹81	+24.7%	
-Transline Technologies	Mainboard	Upcoming	28 Dec 2026	₹265	+6.8%	
-Supreet Chemicals	Mainboard	Open	22 Dec 2026	₹142	+9.2%	
-Krishna Buildspace	Mainboard	Open	22 Dec 2026	₹136	+5.2%	
-Sagar Defence Engineering	Mainboard	Open	22 Dec 2026	₹98	+1.3%	
-Ecofuel Systems India	SME	Open	21 Dec 2026	₹108	+21.3%	
-Six real rows, read on 22 December 2026.
+IPO	Market	Status	Opens	Issue price	Lists	
+Conceptia Technologies	SME	Upcoming	28 Dec 2026	₹81	4 Jan 2027	
+Oswal Cables	Mainboard	Upcoming	28 Dec 2026	₹106	4 Jan 2027	
+Transline Technologies	Mainboard	Upcoming	28 Dec 2026	₹265	4 Jan 2027	
+Shriram Food Industry	Mainboard	Upcoming	28 Dec 2026	₹57	4 Jan 2027	
+Supreet Chemicals	Mainboard	Closed	22 Dec 2026	₹142	30 Dec 2026	
+Maharaja Polyfab	SME	Closed	22 Dec 2026	₹84	30 Dec 2026	
+Six real rows, read on 27 December 2026.
 1,000 report rows cost $5
 How many report rows?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,000 report rows at this rate.
 List price, checked 27 December 2026. What is charged
-Measured on 18 Oct 2026
-A live GMP report had about 50 rows (every upcoming, open and recently listed IPO), the calendar about 30, and the year-to-date subscription, IPO-list and listing-performance reports about 280 to 300 rows each. The default run (GMP plus calendar, about 80 rows) costs about $0.40 and finishes in under 30 seconds.
+Measured on 27 Dec 2026
+The default returned 40 IPOs and 31 calendar days. None of the 40 IPOs had a rupee premium. All 71 rows count toward the bill. Set requireGmp to true for quotes only. The same check with this filter returned zero rows and incurred no Actor fees.
 
-How good is the grey market premium?
-The free IPO premium explorer compares the last premium of every 2026 listing in the snapshot with its real first-day opening, with filters and the full file as CSV or JSON.
+Do you need rupee premiums?
+For dates or subscription figures, leave requireGmp off. If you only need quotes, select the gmp report and set requireGmp to true. The filter skips other reports and detail pages. A percentage alone is insufficient. An actual quote of ₹0 qualifies.
+The free IPO premium explorer uses a snapshot from 6 November 2026. Download that file for historical comparisons. The current report may have no premiums.
 
 What is in a row
 
 Field	Example from a real record	
 reportType	gmp	
-ipoName	Paras Healthcare	
-slug	paras-healthcare-ipo	
-url	https://www.investorgain.com/gmp/paras-healthcare-ipo/1728/	
-category	Mainboard	
-status	U	
+ipoName	Conceptia Technologies	
+category	SME	
 statusLabel	Upcoming	
-gmp	96	
-gmpPercent	13.85	
-rating	🔥🔥🔥	
+openDate	2026-12-28	
+closeDate	2026-12-30	
+allotmentDate	2026-12-31	
+listingDate	2027-01-04	
 
 All 73 fields
 reportType
@@ -4313,18 +4312,12 @@ gmpTrend
 isLatest
 OpenAPI definition
 
-Good to know
-Two sources joined for you. GMP and subscription come from different public IPO reports. Every record carries the same stable slug (e.g. paras-healthcare-ipo), so you can join reports without fuzzy name matching.
-Mainboard and SME in one feed, with ISIN, BSE scrip code and NSE symbol on subscription, IPO-list and listing-performance rows for joining to your security master.
-Cheap to poll. Plain HTTP, no browser: a GMP refresh costs about 25 cents.
-Never fails on input. Unknown options are ignored with a warning and the run still succeeds, so schedules and webhooks keep working.
-
 Call it from your code or agent
 curl
 curl -X POST "https://api.apify.com/v2/actors/data_daemon~india-ipo-tracker/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"reports": ["gmp", "subscription"], "category": "all"}'
+  -d '{"reports": ["currentIpos"], "category": "all", "maxItems": 20}'
 Claude Code
 claude mcp add --transport http india-ipo-tracker "https://mcp.apify.com/?tools=data_daemon/india-ipo-tracker"
 VS Code
@@ -4348,13 +4341,14 @@ In .cursor/mcp.json.
 }
 MCP address for any other agent: https://mcp.apify.com/?tools=data_daemon/india-ipo-tracker. Your client opens Apify to sign in; a token in a header works too.
 Token, limits and long runs. As a file: Python, Node.js, n8n.
-All 6 input fields
+All 7 input fields
 Field	What it does	
-reports	Which reports to fetch. Default gmp (live premium) and calendar, about 55 to 80 rows. Rows cost $0.005 each. subscription gives demand per investor group. currentIpos gives status, price, lot and dates. These two, ipoList and listingPerformance hold the whole calendar year, each up to about 360 rows by December. gmpPerformance compares the last premium with the listing price. gmpHistory gives one row per IPO and day, about 240 rows; limit it with ipoNames.	
+reports	The default live list and calendar are billed per row. The live list lacked rupee GMP on 27 December 2026. The performance list lacked both GMP and estimated prices. History was empty. Turn on Require a rupee GMP below to exclude rows without amounts. For subscriptions use only subscription. Rows cost $0.005 each.	
+requireGmp	Only save and charge for rows with a numeric premium in gmp, gmpPerformance or gmpHistory. An explicit zero counts. Empty amounts, dashes and percentages alone do not. This excludes calendar rows, other reports and IPO details even if selected. A successful run can return zero rows.	
 category	Mainboard IPOs, SME IPOs, or both (all). Applies to every report except the event calendar.	
-year	Calendar year, YYYY, for the reports that cover a year. Leave empty for the current year; in January that also returns IPOs of last year that are upcoming, open, or closed or listed in the last 30 days. Past years are complete only in gmpPerformance (2025 has 377 rows); the other reports return a handful of rows for them. gmp and calendar are always live and ignore this field. An invalid year is ignored with a warning.	
+year	Calendar year, YYYY, for the reports that cover a year. Leave empty for the current year; in January that also returns IPOs of last year that are upcoming, open, or closed or listed in the last 30 days. Only gmpPerformance has full older listing tables. Premium fields can be missing in any year. Older years in the other reports have limited rows. gmp and calendar are always live and ignore this field. An invalid year is ignored with a warning.	
 includeIpoDetails	Also fetch each IPO's detail page (price band, lot size, timetable, reservation, anchor investors, financials, objects of the issue). Emits one extra ipoDetail record per IPO, charged $0.015 per detail page on top of the rows.	
-ipoNames	Only for the gmpHistory report: return the day-by-day GMP of these IPOs instead of every IPO in the live GMP list. Matches part of the name, any letter case (Jio Platforms, jio, jio-platforms-ipo). An IPO must be in the live GMP list (upcoming, open, closed or listed in about the last four weeks). Leave empty for all of them. A name that matches nothing is reported in the run's status message; the run does not fail.	
+ipoNames	Limit the gmpHistory report to these IPOs. The source can return an empty history even for matching names. Matches part of the name, any letter case (Jio Platforms, jio, jio-platforms-ipo). An IPO must be in the live GMP list (upcoming, open, closed or listed in about the last four weeks). Leave empty for all of them. A name that matches nothing is reported in the run's status message; the run does not fail. In Bulk edit, press Set after pasting.	
 maxItems	Stop after this many records (0 = no limit). Each record costs $0.005; each IPO detail page $0.015.	
 
 Price
@@ -4370,19 +4364,19 @@ IPO report row	$0.005	One record from any IPO report (current IPOs, GMP, subscri
 IPO detail page	$0.015	One full IPO detail record (price band, lot size, timetable, reservation, anchors, financials, objects).	
 
 Ready-made examples
-Live IPO GMP today (mainboard and SME)
+Live IPO list for India with dates and GMP availability
 IPO subscription status API: QIB, NII and retail (JSON)
 Upcoming IPO calendar API for India (mainboard and SME)
-SME IPO GMP today (grey market premium list)
-IPO GMP vs listing price tracker (GMP accuracy history)
-IPO GMP history, day by day, for every live Indian IPO (JSON)
+SME IPO dates and status with GMP availability
+Indian IPO listing prices and gains in 2026
+India IPO GMP history when available (can be empty)
 
 When something else fits better
 
 This does not give you: non-Indian IPOs; secondary-market prices (use Tickertape).
 
 Broker APIs. Official IPO calendar and some subscription figures. One broker's view.
-IPO tracking websites. GMP and subscription pages for people. No JSON, no stable key across reports, no schedule.
+IPO tracking websites. Issue dates and subscription tables. Availability of rupee premiums varies.
 BSE and NSE websites. Official bid data while an issue is open. No GMP; bot protection; no history joined to listing results.
 
 Close by
@@ -9347,70 +9341,64 @@ Yes. Replace the Slack step with Teams or Gmail. Make and Zapier can call the sa
 
 ---
 
-# India IPO GMP and subscription data as JSON: what the numbers mean and how to get them
+# How to get Indian IPO subscription data and check GMP availability
 
 Source: https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/
 
-The **grey market premium (GMP)** is what dealers pay above the issue price before an Indian IPO lists. It is unofficial. For the 294 IPOs listed from 2 January to 28 October 2026 it missed the real opening gain by **8.6 percentage points** on average.
+**On 27 December 2026 the live list had 40 IPOs with dates and status. None had a rupee grey market premium (GMP).** A percentage still appeared for all 40. The 40 daily histories were empty. All 351 rows in the 2026 performance report had listing results but lacked the rupee premium and the estimated listing price.
 
-**For regulated firms:** on 16 December 2026 SEBI advised stock exchanges, registered intermediaries and other regulated entities not to publish GMP and not to associate with websites or third parties that provide it, including through links and feeds ([advisory](https://www.sebi.gov.in/legal/advisory-guidance/dec-2026/advisory-on-publication-and-dissemination-of-information-relating-to-grey-market-premium_106308.html)).
+You can still get subscription figures, IPO dates and listing results. If you need a rupee quote, use the filter below before paying for an export. Leave the filter off for subscription and calendar data.
 
 {SHEET:india-ipo-tracker}
 
-See it for yourself in the free [IPO premium explorer](/tools/ipo-gmp-vs-listing-gain/), a snapshot of 6 November 2026 that you can filter and download.
+## Get subscription figures
 
-## What the figures mean
+**Subscription** measures the bids received as a multiple of the shares on offer. A multiple of 3 means investors bid for three times as many shares as were available to that group. The report separates qualified institutional buyers (QIB), non-institutional investors (NII) and retail investors. It also includes application counts.
 
-- **GMP** is the premium in rupees and as a percentage of the issue price. A GMP of ₹60 on a ₹300 issue means dealers expect a listing near ₹360. It measures mood; it is not a forecast from the exchange.
-- **Subscription** is how many times the shares on offer were bid for. BSE and NSE publish it by group: institutions (QIB), small and big non-institutional investors (NII), retail, employees, shareholders, and the total.
-- **Calendar** has the open, close, allotment, refund and listing dates.
-- **Listing performance** sets the issue price against the open and close of the first day, and against the last GMP.
-- **IPO list** has issue size, fresh and offer-for-sale parts, lead manager, ISIN and exchange codes. A full page per IPO is optional: reservation, anchor investors, financials, valuation.
-
-## How accurate is GMP?
-
-Of the 294 IPOs, 69% opened within 10 points of their last GMP. The average miss was 7.0 points on the mainboard and 9.6 for SME issues. No IPO with a GMP above 25% opened below its issue price. [Method and bands](https://dev.to/daemondata/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg).
-
-## Get the reports
+[Inspect a saved subscription report](https://apify.com/data_daemon/india-ipo-tracker/examples/ipo-subscription-status-live) from 14 November 2026. To request up to 20 rows, set `APIFY_TOKEN` in your environment and run the following command.
 
 ```bash
-curl -X POST "https://api.apify.com/v2/acts/data_daemon~india-ipo-tracker/run-sync-get-dataset-items" \
+curl -fsS -X POST "https://api.apify.com/v2/acts/data_daemon~india-ipo-tracker/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"reports": ["gmp", "subscription"], "category": "all"}'
+  -d '{"reports": ["subscription"], "maxItems": 20}'
 ```
 
-Every row carries the same `slug`, such as `paras-healthcare-ipo`, so the reports join without matching names. Subscription and listing rows also have the ISIN and exchange symbols. A run takes less than 30 seconds.
+Use the same request with `currentIpos` for status and dates, `calendar` for events or `listingPerformance` for opening and closing prices. Use `category` to narrow the result to `mainboard` or `sme`. Where two issue reports share a `slug` or an exchange identifier, join on that field. Calendar rows group events by day.
 
-## How much, how often, what it costs
+## Get only rows with a rupee quote
 
-{PRICE:india-ipo-tracker}. IPO detail pages cost $15 per 1,000. Sizes as measured on 18 October 2026:
+In the [India IPO Tracker input](https://apify.com/data_daemon/india-ipo-tracker/input), choose the live IPO list and turn on **Require a rupee GMP**. The equivalent JSON is below.
 
-| What you take | Rows | Costs |
+```json
+{"reports": ["gmp"], "requireGmp": true, "maxItems": 20}
+```
+
+The filter accepts published amounts, including zero and negative values. It skips missing quotes and percentage-only values before counting rows and charging. You can also select `gmpPerformance` or `gmpHistory`. With the filter on, the Actor skips all other reports and detail pages.
+
+An empty result means there was no matching quote. A reported ₹0 is a real observation. Keep your previous dated file separate from any empty or partial export.
+
+## What an export costs
+
+{PRICE:india-ipo-tracker}. Optional detail pages cost $15 per 1,000. These examples leave them off.
+
+| Report | Rows | Standard Actor fee |
 |---|---:|---:|
-| Live GMP and calendar | about 80 | {COST:india-ipo-tracker:80} |
-| The year so far, with subscription and open IPOs | about 680 | {COST:india-ipo-tracker:680} |
-| GMP every 30 minutes for one trading day | about 700 | {COST:india-ipo-tracker:700} |
+| Subscription with a cap of 20 | Up to 20 | Up to {COST:india-ipo-tracker:20} |
+| Default on 27 December, 40 IPOs and 31 calendar days | 71 | {COST:india-ipo-tracker:71} |
+| Quote-only check on 27 December | 0 | $0 |
 
-GMP moves most during bidding hours, 9:00 to 15:30 IST. The calendar changes daily.
+The default bills each saved row even when a premium is missing. The quote-only check returned no billable events.
 
-## Questions and answers
+## What the historical premiums show
 
-**Is there an official API for GMP?**
+GMP is an unofficial quote above or below the issue price. A ₹60 premium on a ₹300 issue represents 20%. It cannot tell you what the opening price will be.
 
-No. Exchanges do not publish grey-market data. Some broker APIs, Upstox’s for example, give the calendar and some subscription figures.
+The [original study](https://dev.to/daemondata/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg) covered 294 IPOs listed from 2 January through 28 October 2026. Their opening gain differed from the last reported premium by 8.6 percentage points on average.
 
-**Where does the subscription data come from?**
+The [free explorer and download](/tools/ipo-gmp-vs-listing-gain/) use a later snapshot taken on 6 November. It includes those 294 listings and nine more through 5 November. That is the file to use for the historical comparison. A new API call may return no premiums.
 
-From the bids BSE and NSE publish while an issue is open, as compiled by the IPO report site the tool reads.
-
-**Does it cover SME IPOs?**
-
-Yes, on both exchanges. Use `category` for mainboard or SME alone.
-
-**Is this investment advice?**
-
-No. GMP is unofficial, and the data is for information and research.
+Regulated firms in India should read [SEBI’s advisory of 16 December 2026](https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797420314167.pdf) on publication and association with GMP providers. SEBI also explains [the risks for investors](https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795441481174.pdf).
 
 
 ---
@@ -10206,13 +10194,15 @@ Fingerprint of the source response (SHA-256): 807644417dc57ba95727b17d251256d7f6
 
 The grey market premium is unofficial sentiment. This page measures past differences and recommends no investment.
 
-Get fresh figures by API
+Can I repeat this comparison with current data?
 
-The India IPO Tracker returns the same gmpPerformance report as JSON, CSV or Excel, plus live premiums, the calendar and subscription figures. 1,000 report rows cost $5, so 303 rows come to $1.515. Ask for enough rows to cover the whole report; a capped run is not the full year.
+Keep the dated download above. On 27 December 2026 all 351 listing results in the India IPO Tracker performance report lacked a rupee premium. Use listingPerformance if you only need opening prices and gains.
 
-curl -X POST 'https://api.apify.com/v2/actors/data_daemon~india-ipo-tracker/run-sync-get-dataset-items?timeout=120&maxTotalChargeUsd=3' \
+To check for new pairs, the request below asks for up to 20 rows with a published premium. 1,000 report rows cost $5. The most this example can cost in Actor fees is $0.10. An empty result incurs no Actor fee.
+
+curl -fsS -X POST 'https://api.apify.com/v2/actors/data_daemon~india-ipo-tracker/run-sync-get-dataset-items?timeout=120&maxTotalChargeUsd=0.10' \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"reports":["gmpPerformance"],"year":2026,"category":"all","maxItems":500,"includeIpoDetails":false}'
+  -d '{"reports":["gmpPerformance"],"year":2026,"requireGmp":true,"maxItems":20}'
 
-Check the run status and the row count before you replace your copy. More: what the IPO figures mean and what the tracker covers.
+Save the result separately. A capped sample or an empty report cannot replace the historical file. Read what the IPO figures mean and what the tracker covers.

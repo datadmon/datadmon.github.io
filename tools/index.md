@@ -2,7 +2,7 @@
 title: "Free data tools: Dubai rents, IPO premium, samples | Daemon Data"
 description: "Free and without an account: compare a Dubai rent with registered contracts, see how well the IPO grey market premium predicts, download CSV samples."
 url: https://datadmon.github.io/tools/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -18,7 +18,7 @@ Type your area, flat size and rent. See what new tenants and renewers signed for
 
 ## IPO premium explorer
 
-Does the grey market premium tell you how an Indian IPO will open? In 303 listings of 2026 it missed by 8.6 points on average, and 69% came within ten points. Filter the listings and download them.
+Does the grey market premium tell you how an Indian IPO will open? In the 6 November snapshot of 303 listings it missed by 8.6 points on average, and 69% came within ten points. Filter the listings and download them.
 
 [Open the explorer](https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/)
 

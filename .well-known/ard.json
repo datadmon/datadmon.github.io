@@ -1340,19 +1340,19 @@
   },
   {
    "identifier": "urn:air:datadmon.github.io:mcp:india-ipo-tracker",
-   "displayName": "India IPO API",
+   "displayName": "India IPO API for subscription, dates and listings",
    "type": "application/mcp-server-card+json",
-   "description": "Indian IPOs: grey market premium, subscription by investor group, dates, listing gain. Read live at each run. 1,000 report rows cost $5.",
+   "description": "Get Indian IPO dates, QIB, NII and retail subscription and listing results. Rupee GMP was absent on 27 December. 1,000 report rows cost $5.",
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-27T06:17:45+09:00",
+   "updatedAt": "2026-12-27T13:35:04+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/india-ipo-tracker",
     "version": "1.0.3",
-    "title": "India IPO API",
-    "description": "Grey market premium, subscription, calendar and listing results.",
+    "title": "India IPO API for subscription, dates and listings",
+    "description": "Subscription by investor group, calendar and listing results.",
     "websiteUrl": "https://datadmon.github.io/actors/india-ipo-tracker/",
     "remotes": [
      {
@@ -1370,7 +1370,7 @@
     ]
    },
    "representativeQueries": [
-    "grey market premium of Indian IPOs open today",
+    "Indian IPO subscription by investor group",
     "how did this year's SME IPOs list"
    ]
   },

@@ -2,7 +2,7 @@
 title: "How to call a data API on Apify: HTTP, Python, MCP | Daemon Data"
 description: "Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules."
 url: https://datadmon.github.io/docs/
-updated: 2026-12-24
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -61,7 +61,9 @@ import os
 from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
-run = client.actor("data_daemon/india-ipo-tracker").call(run_input={"reports": ["gmp", "subscription"], "category": "all"})
+run = client.actor("data_daemon/india-ipo-tracker").call(run_input={"reports": ["currentIpos"], "maxItems": 20})
+if getattr(run.status, "value", run.status) != "SUCCEEDED":
+    raise RuntimeError(f"IPO export ended with {run.status}")
 rows = list(client.dataset(run.default_dataset_id).iterate_items())
 ```
 
@@ -83,7 +85,7 @@ Most job boards, the Dubai registers and the Gazette have an only-new mode. Each
 
 Four sources have a free client of ours that needs no account: [NSE filings](https://github.com/datadmon/nse-corporate-announcements-api), [Oracle career sites](https://github.com/datadmon/oracle-recruiting-cloud-jobs-api), [Idealista](https://github.com/datadmon/idealista-api-python) and [US county tax deed auctions](https://github.com/datadmon/county-tax-deed-auctions-api). Each says when the free script is enough.
 
-Three templates run on GitHub’s own schedule, from a copy in your account: [India job alerts](https://github.com/datadmon/india-job-alerts) to Slack, Telegram or Discord, a [UK insolvency monitor](https://github.com/datadmon/uk-insolvency-monitor) for your list of companies, and a daily [India IPO premium table](https://github.com/datadmon/india-ipo-gmp-tracker).
+GitHub templates cover [India job alerts](https://github.com/datadmon/india-job-alerts), a [UK insolvency monitor](https://github.com/datadmon/uk-insolvency-monitor) and [India IPO premiums](https://github.com/datadmon/india-ipo-gmp-tracker). On 27 December 2026 the IPO source had no rupee quotes. Use `requireGmp` for quotes only and keep your previous file if the result is empty.
 
 ## n8n, Make and Zapier
 

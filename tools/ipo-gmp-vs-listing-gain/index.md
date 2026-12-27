@@ -369,15 +369,17 @@ Fingerprint of the source response (SHA-256): `807644417dc57ba95727b17d251256d7f
 
 The grey market premium is unofficial sentiment. This page measures past differences and recommends no investment.
 
-## Get fresh figures by API
+## Can I repeat this comparison with current data?
 
-The [India IPO Tracker](https://apify.com/data_daemon/india-ipo-tracker?utm_source=daemon-site&utm_medium=tool&utm_campaign=ipo-gmp-explorer) returns the same `gmpPerformance` report as JSON, CSV or Excel, plus live premiums, the calendar and subscription figures. 1,000 report rows cost $5, so 303 rows come to $1.515. Ask for enough rows to cover the whole report; a capped run is not the full year.
+Keep the dated download above. On 27 December 2026 all 351 listing results in the [India IPO Tracker](https://apify.com/data_daemon/india-ipo-tracker?utm_source=daemon-site&utm_medium=tool&utm_campaign=ipo-gmp-explorer) performance report lacked a rupee premium. Use `listingPerformance` if you only need opening prices and gains.
+
+To check for new pairs, the request below asks for up to 20 rows with a published premium. 1,000 report rows cost $5. The most this example can cost in Actor fees is $0.10. An empty result incurs no Actor fee.
 
 ```
-curl -X POST 'https://api.apify.com/v2/actors/data_daemon~india-ipo-tracker/run-sync-get-dataset-items?timeout=120&maxTotalChargeUsd=3' \
+curl -fsS -X POST 'https://api.apify.com/v2/actors/data_daemon~india-ipo-tracker/run-sync-get-dataset-items?timeout=120&maxTotalChargeUsd=0.10' \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H 'Content-Type: application/json' \
-  -d '{"reports":["gmpPerformance"],"year":2026,"category":"all","maxItems":500,"includeIpoDetails":false}'
+  -d '{"reports":["gmpPerformance"],"year":2026,"requireGmp":true,"maxItems":20}'
 ```
 
-Check the run status and the row count before you replace your copy. More: [what the IPO figures mean](https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/) and [what the tracker covers](https://datadmon.github.io/actors/india-ipo-tracker/).
+Save the result separately. A capped sample or an empty report cannot replace the historical file. Read [what the IPO figures mean](https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/) and [what the tracker covers](https://datadmon.github.io/actors/india-ipo-tracker/).

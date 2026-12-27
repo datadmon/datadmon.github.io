@@ -2,7 +2,7 @@
 title: "Data APIs by the row: all 49 sources and prices | Daemon Data"
 description: "All 49 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data."
 url: https://datadmon.github.io/actors/
-updated: 2026-12-23
+updated: 2026-12-27
 publisher: Daemon Data
 ---
 
@@ -58,7 +58,7 @@ publisher: Daemon Data
 
 ## Markets
 
-- [Indian IPO tracker Grey market premium, subscription, calendar and listing results. $5 per 1,000](https://datadmon.github.io/actors/india-ipo-tracker/)
+- [Indian IPO tracker Subscription by investor group, calendar and listing results. $5 per 1,000](https://datadmon.github.io/actors/india-ipo-tracker/)
 - [NSE filings Announcements, corporate actions, results, shareholding and insider trades. $5 per 1,000](https://datadmon.github.io/actors/nse-corporate-announcements/)
 - [BSE filings Announcements with PDF links, corporate actions, result dates and bulk deals. $3 per 1,000](https://datadmon.github.io/actors/bse-corporate-announcements/)
 - [HKEX filings Hong Kong announcements, director dealings and CCASS holdings. $3 per 1,000](https://datadmon.github.io/actors/hkex-news-filings/)

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>India IPO GMP and subscription data as JSON | Daemon Data</title>
-<meta name="description" content="What grey market premium and QIB, NII and retail subscription mean for Indian IPOs, how often they change, and how to get them. 1,000 report rows cost $5.">
+<title>India IPO data and GMP availability in JSON | Daemon Data</title>
+<meta name="description" content="Get QIB, NII and retail subscription, dates and listing results. Check for rupee premiums and skip missing quotes. 1,000 report rows cost $5.">
 <link rel="canonical" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/">
-<meta property="og:title" content="India IPO GMP and subscription data as JSON | Daemon Data">
-<meta property="og:description" content="What grey market premium and QIB, NII and retail subscription mean for Indian IPOs, how often they change, and how to get them. 1,000 report rows cost $5.">
+<meta property="og:title" content="India IPO data and GMP availability in JSON | Daemon Data">
+<meta property="og:description" content="Get QIB, NII and retail subscription, dates and listing results. Check for rupee premiums and skip missing quotes. 1,000 report rows cost $5.">
 <meta property="og:url" content="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Daemon Data">
@@ -27,7 +27,7 @@
 <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=93643d9c5c">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "TechArticle", "@id": "https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/", "headline": "India IPO GMP and subscription data as JSON: what the numbers mean and how to get them", "description": "What grey market premium and QIB, NII and retail subscription mean for Indian IPOs, how often they change, and how to get them. 1,000 report rows cost $5.", "url": "https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/", "datePublished": "2026-10-21", "dateModified": "2026-12-24", "author": {"@id": "https://datadmon.github.io/#org"}, "publisher": {"@id": "https://datadmon.github.io/#org"}, "image": "https://datadmon.github.io/assets/img/share/guides-india-ipo-gmp-subscription-data-json.jpg", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "about": [{"@id": "https://apify.com/data_daemon/india-ipo-tracker#software"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://datadmon.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "India IPO GMP and subscription data as JSON: what the numbers mean and how to get them"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "TechArticle", "@id": "https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/", "headline": "How to get Indian IPO subscription data and check GMP availability", "description": "Get QIB, NII and retail subscription, dates and listing results. Check for rupee premiums and skip missing quotes. 1,000 report rows cost $5.", "url": "https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/", "datePublished": "2026-10-21", "dateModified": "2026-12-27", "author": {"@id": "https://datadmon.github.io/#org"}, "publisher": {"@id": "https://datadmon.github.io/#org"}, "image": "https://datadmon.github.io/assets/img/share/guides-india-ipo-gmp-subscription-data-json.jpg", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "about": [{"@id": "https://apify.com/data_daemon/india-ipo-tracker#software"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://datadmon.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to get Indian IPO subscription data and check GMP availability"}]}]}</script>
 <script defer src="/assets/site.js?v=0a44f18b4b"></script>
 </head>
 <body>
@@ -36,67 +36,64 @@
 <nav aria-label="Main"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property</a><a href="/tools/">Free tools</a><a href="/guides/" aria-current="true">Guides</a><a href="/docs/">How to use it</a></nav>
 <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property</a><a href="/tools/">Free tools</a><a href="/guides/">Guides</a><a href="/docs/">How to use it</a></nav></details></div></header>
 <main id="main" class="wrap">
-<nav class="crumbs" aria-label="You are here"><a href="/">Home</a><a href="/guides/">Guides</a><span aria-current="page">India IPO GMP and subscription data as JSON: what the numbers mean and how to get them</span></nav>
-<article class="guide"><header><h1>India IPO GMP and subscription data as JSON: what the numbers mean and how to get them</h1><p class="small">Written 21 October 2026. Every number carries the date it was measured.</p></header><div class="prose"><p>The <strong>grey market premium (GMP)</strong> is what dealers pay above the issue price before an Indian IPO lists. It is unofficial. For the 294 IPOs listed from 2 January to 28 October 2026 it missed the real opening gain by <strong>8.6 percentage points</strong> on average.</p>
-<p><strong>For regulated firms:</strong> on 16 December 2026 SEBI advised stock exchanges, registered intermediaries and other regulated entities not to publish GMP and not to associate with websites or third parties that provide it, including through links and feeds (<a href="https://www.sebi.gov.in/legal/advisory-guidance/dec-2026/advisory-on-publication-and-dissemination-of-information-relating-to-grey-market-premium_106308.html">advisory</a>).</p>
-<figure class="sheet"><div class="scroller" tabindex="0" role="region" aria-label="Sample rows: Indian IPO tracker"><table class=picked><thead><tr><th scope="col" class="first">IPO</th><th scope="col" class="lo">Market</th><th scope="col" class="lo">Status</th><th scope="col" class="lo">Opens</th><th scope="col" class="num">Issue price</th><th scope="col" class="num">GMP</th></tr></thead><tbody><tr><td class="first">Conceptia Technologies</td><td class="k lo">SME</td><td class="k lo">Upcoming</td><td class="k lo">28 Dec 2026</td><td class="num">₹81</td><td class="num">+24.7%</td></tr><tr><td class="first">Transline Technologies</td><td class="k lo">Mainboard</td><td class="k lo">Upcoming</td><td class="k lo">28 Dec 2026</td><td class="num">₹265</td><td class="num">+6.8%</td></tr><tr><td class="first">Supreet Chemicals</td><td class="k lo">Mainboard</td><td class="k lo">Open</td><td class="k lo">22 Dec 2026</td><td class="num">₹142</td><td class="num">+9.2%</td></tr><tr><td class="first">Krishna Buildspace</td><td class="k lo">Mainboard</td><td class="k lo">Open</td><td class="k lo">22 Dec 2026</td><td class="num">₹136</td><td class="num">+5.2%</td></tr><tr><td class="first">Sagar Defence Engineering</td><td class="k lo">Mainboard</td><td class="k lo">Open</td><td class="k lo">22 Dec 2026</td><td class="num">₹98</td><td class="num">+1.3%</td></tr><tr><td class="first">Ecofuel Systems India</td><td class="k lo">SME</td><td class="k lo">Open</td><td class="k lo">21 Dec 2026</td><td class="num">₹108</td><td class="num">+21.3%</td></tr></tbody></table></div><figcaption>Six real rows, read on 22 December 2026.</figcaption></figure>
+<nav class="crumbs" aria-label="You are here"><a href="/">Home</a><a href="/guides/">Guides</a><span aria-current="page">How to get Indian IPO subscription data and check GMP availability</span></nav>
+<article class="guide"><header><h1>How to get Indian IPO subscription data and check GMP availability</h1><p class="small">Written 21 October 2026, checked 27 December 2026. Every number carries the date it was measured.</p></header><div class="prose"><p><strong>On 27 December 2026 the live list had 40 IPOs with dates and status. None had a rupee grey market premium (GMP).</strong> A percentage still appeared for all 40. The 40 daily histories were empty. All 351 rows in the 2026 performance report had listing results but lacked the rupee premium and the estimated listing price.</p>
+<p>You can still get subscription figures, IPO dates and listing results. If you need a rupee quote, use the filter below before paying for an export. Leave the filter off for subscription and calendar data.</p>
+<figure class="sheet"><div class="scroller" tabindex="0" role="region" aria-label="Sample rows: Indian IPO tracker"><table class=picked><thead><tr><th scope="col" class="first">IPO</th><th scope="col" class="lo">Market</th><th scope="col" class="lo">Status</th><th scope="col" class="lo">Opens</th><th scope="col" class="num">Issue price</th><th scope="col">Lists</th></tr></thead><tbody><tr><td class="first">Conceptia Technologies</td><td class="k lo">SME</td><td class="k lo">Upcoming</td><td class="k lo">28 Dec 2026</td><td class="num">₹81</td><td class="k">4 Jan 2027</td></tr><tr><td class="k first">Oswal Cables</td><td class="k lo">Mainboard</td><td class="k lo">Upcoming</td><td class="k lo">28 Dec 2026</td><td class="num">₹106</td><td class="k">4 Jan 2027</td></tr><tr><td class="first">Transline Technologies</td><td class="k lo">Mainboard</td><td class="k lo">Upcoming</td><td class="k lo">28 Dec 2026</td><td class="num">₹265</td><td class="k">4 Jan 2027</td></tr><tr><td class="first">Shriram Food Industry</td><td class="k lo">Mainboard</td><td class="k lo">Upcoming</td><td class="k lo">28 Dec 2026</td><td class="num">₹57</td><td class="k">4 Jan 2027</td></tr><tr><td class="first">Supreet Chemicals</td><td class="k lo">Mainboard</td><td class="k lo">Closed</td><td class="k lo">22 Dec 2026</td><td class="num">₹142</td><td class="k">30 Dec 2026</td></tr><tr><td class="first">Maharaja Polyfab</td><td class="k lo">SME</td><td class="k lo">Closed</td><td class="k lo">22 Dec 2026</td><td class="num">₹84</td><td class="k">30 Dec 2026</td></tr></tbody></table></div><figcaption>Six real rows, read on 27 December 2026.</figcaption></figure>
 
-<p>See it for yourself in the free <a href="/tools/ipo-gmp-vs-listing-gain/">IPO premium explorer</a>, a snapshot of 6 November 2026 that you can filter and download.</p>
-<h2 id="what-the-figures-mean">What the figures mean</h2>
-<ul>
-<li><strong>GMP</strong> is the premium in rupees and as a percentage of the issue price. A GMP of ₹60 on a ₹300 issue means dealers expect a listing near ₹360. It measures mood; it is not a forecast from the exchange.</li>
-<li><strong>Subscription</strong> is how many times the shares on offer were bid for. BSE and NSE publish it by group: institutions (QIB), small and big non-institutional investors (NII), retail, employees, shareholders, and the total.</li>
-<li><strong>Calendar</strong> has the open, close, allotment, refund and listing dates.</li>
-<li><strong>Listing performance</strong> sets the issue price against the open and close of the first day, and against the last GMP.</li>
-<li><strong>IPO list</strong> has issue size, fresh and offer-for-sale parts, lead manager, ISIN and exchange codes. A full page per IPO is optional: reservation, anchor investors, financials, valuation.</li>
-</ul>
-<h2 id="how-accurate-is-gmp">How accurate is GMP?</h2>
-<p>Of the 294 IPOs, 69% opened within 10 points of their last GMP. The average miss was 7.0 points on the mainboard and 9.6 for SME issues. No IPO with a GMP above 25% opened below its issue price. <a href="https://dev.to/daemondata/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg">Method and bands</a>.</p>
-<h2 id="get-the-reports">Get the reports</h2>
-<pre><code class="language-bash">curl -X POST &quot;https://api.apify.com/v2/acts/data_daemon~india-ipo-tracker/run-sync-get-dataset-items&quot; \
+<h2 id="get-subscription-figures">Get subscription figures</h2>
+<p><strong>Subscription</strong> measures the bids received as a multiple of the shares on offer. A multiple of 3 means investors bid for three times as many shares as were available to that group. The report separates qualified institutional buyers (QIB), non-institutional investors (NII) and retail investors. It also includes application counts.</p>
+<p><a href="https://apify.com/data_daemon/india-ipo-tracker/examples/ipo-subscription-status-live">Inspect a saved subscription report</a> from 14 November 2026. To request up to 20 rows, set <code>APIFY_TOKEN</code> in your environment and run the following command.</p>
+<pre><code class="language-bash">curl -fsS -X POST &quot;https://api.apify.com/v2/acts/data_daemon~india-ipo-tracker/run-sync-get-dataset-items&quot; \
   -H &quot;Authorization: Bearer $APIFY_TOKEN&quot; \
   -H &quot;Content-Type: application/json&quot; \
-  -d '{&quot;reports&quot;: [&quot;gmp&quot;, &quot;subscription&quot;], &quot;category&quot;: &quot;all&quot;}'
+  -d '{&quot;reports&quot;: [&quot;subscription&quot;], &quot;maxItems&quot;: 20}'
 </code></pre>
-<p>Every row carries the same <code>slug</code>, such as <code>paras-healthcare-ipo</code>, so the reports join without matching names. Subscription and listing rows also have the ISIN and exchange symbols. A run takes less than 30 seconds.</p>
-<h2 id="how-much-how-often-what-it-costs">How much, how often, what it costs</h2>
-<p>1,000 report rows cost $5. IPO detail pages cost $15 per 1,000. Sizes as measured on 18 October 2026:</p>
+<p>Use the same request with <code>currentIpos</code> for status and dates, <code>calendar</code> for events or <code>listingPerformance</code> for opening and closing prices. Use <code>category</code> to narrow the result to <code>mainboard</code> or <code>sme</code>. Where two issue reports share a <code>slug</code> or an exchange identifier, join on that field. Calendar rows group events by day.</p>
+<h2 id="get-only-rows-with-a-rupee-quote">Get only rows with a rupee quote</h2>
+<p>In the <a href="https://apify.com/data_daemon/india-ipo-tracker/input">India IPO Tracker input</a>, choose the live IPO list and turn on <strong>Require a rupee GMP</strong>. The equivalent JSON is below.</p>
+<pre><code class="language-json">{&quot;reports&quot;: [&quot;gmp&quot;], &quot;requireGmp&quot;: true, &quot;maxItems&quot;: 20}
+</code></pre>
+<p>The filter accepts published amounts, including zero and negative values. It skips missing quotes and percentage-only values before counting rows and charging. You can also select <code>gmpPerformance</code> or <code>gmpHistory</code>. With the filter on, the Actor skips all other reports and detail pages.</p>
+<p>An empty result means there was no matching quote. A reported ₹0 is a real observation. Keep your previous dated file separate from any empty or partial export.</p>
+<h2 id="what-an-export-costs">What an export costs</h2>
+<p>1,000 report rows cost $5. Optional detail pages cost $15 per 1,000. These examples leave them off.</p>
 <div class="scroller" tabindex="0" role="region" aria-label="Table"><table>
 <thead>
 <tr>
-<th>What you take</th>
+<th>Report</th>
 <th style="text-align: right;">Rows</th>
-<th style="text-align: right;">Costs</th>
+<th style="text-align: right;">Standard Actor fee</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Live GMP and calendar</td>
-<td style="text-align: right;">about 80</td>
-<td style="text-align: right;">$0.40</td>
+<td>Subscription with a cap of 20</td>
+<td style="text-align: right;">Up to 20</td>
+<td style="text-align: right;">Up to $0.10</td>
 </tr>
 <tr>
-<td>The year so far, with subscription and open IPOs</td>
-<td style="text-align: right;">about 680</td>
-<td style="text-align: right;">$3.40</td>
+<td>Default on 27 December, 40 IPOs and 31 calendar days</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">$0.355</td>
 </tr>
 <tr>
-<td>GMP every 30 minutes for one trading day</td>
-<td style="text-align: right;">about 700</td>
-<td style="text-align: right;">$3.50</td>
+<td>Quote-only check on 27 December</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">$0</td>
 </tr>
 </tbody>
 </table></div>
-<p>GMP moves most during bidding hours, 9:00 to 15:30 IST. The calendar changes daily.</p>
-<h2 id="questions-and-answers">Questions and answers</h2>
-<details class="more" id="is-there-an-official-api-for-gmp"><summary>Is there an official API for GMP?</summary><div><p>No. Exchanges do not publish grey-market data. Some broker APIs, Upstox’s for example, give the calendar and some subscription figures.</p></div></details>
-<details class="more" id="where-does-the-subscription-data-come-from"><summary>Where does the subscription data come from?</summary><div><p>From the bids BSE and NSE publish while an issue is open, as compiled by the IPO report site the tool reads.</p></div></details>
-<details class="more" id="does-it-cover-sme-ipos"><summary>Does it cover SME IPOs?</summary><div><p>Yes, on both exchanges. Use <code>category</code> for mainboard or SME alone.</p></div></details>
-<details class="more" id="is-this-investment-advice"><summary>Is this investment advice?</summary><div><p>No. GMP is unofficial, and the data is for information and research.</p></div></details></div><aside class="side" aria-label="About this guide"><div><div class="offer"><h2>Get these rows</h2><ul><li><a href="/actors/india-ipo-tracker/"><img class="logo" src="/assets/img/icons/india-ipo-tracker.webp" width="40" height="40" alt="" loading=lazy decoding="async"><span><b>Indian IPO tracker</b><span>1,000 report rows cost $5</span></span></a></li></ul></div><nav class="contents" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#what-the-figures-mean">What the figures mean</a></li><li><a href="#how-accurate-is-gmp">How accurate is GMP?</a></li><li><a href="#get-the-reports">Get the reports</a></li><li><a href="#how-much-how-often-what-it-costs">How much, how often, what it costs</a></li><li><a href="#questions-and-answers">Questions and answers</a></li></ol></nav></div></aside></article>
+<p>The default bills each saved row even when a premium is missing. The quote-only check returned no billable events.</p>
+<h2 id="what-the-historical-premiums-show">What the historical premiums show</h2>
+<p>GMP is an unofficial quote above or below the issue price. A ₹60 premium on a ₹300 issue represents 20%. It cannot tell you what the opening price will be.</p>
+<p>The <a href="https://dev.to/daemondata/how-accurate-is-ipo-gmp-we-checked-all-294-indian-ipos-listed-in-2026-4bdg">original study</a> covered 294 IPOs listed from 2 January through 28 October 2026. Their opening gain differed from the last reported premium by 8.6 percentage points on average.</p>
+<p>The <a href="/tools/ipo-gmp-vs-listing-gain/">free explorer and download</a> use a later snapshot taken on 6 November. It includes those 294 listings and nine more through 5 November. That is the file to use for the historical comparison. A new API call may return no premiums.</p>
+<p>Regulated firms in India should read <a href="https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797420314167.pdf">SEBI’s advisory of 16 December 2026</a> on publication and association with GMP providers. SEBI also explains <a href="https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795441481174.pdf">the risks for investors</a>.</p></div><aside class="side" aria-label="About this guide"><div><div class="offer"><h2>Get these rows</h2><ul><li><a href="/actors/india-ipo-tracker/"><img class="logo" src="/assets/img/icons/india-ipo-tracker.webp" width="40" height="40" alt="" loading=lazy decoding="async"><span><b>Indian IPO tracker</b><span>1,000 report rows cost $5</span></span></a></li></ul></div><nav class="contents" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#get-subscription-figures">Get subscription figures</a></li><li><a href="#get-only-rows-with-a-rupee-quote">Get only rows with a rupee quote</a></li><li><a href="#what-an-export-costs">What an export costs</a></li><li><a href="#what-the-historical-premiums-show">What the historical premiums show</a></li></ol></nav></div></aside></article>
 </main>
 <footer class="foot"><div class="wrap"><div class="cols"><p class="who"><img src="/assets/ghost.svg" width="44" height="44" alt=""><span>Daemon Data runs hosted data tools on <a href="https://apify.com/data_daemon">Apify Store</a> under the name data_daemon. We are not affiliated with the sites the data comes from.</span></p>
 <nav aria-label="More pages"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property data</a><a href="/tools/dubai-rent-checker/">Dubai rent checker</a><a href="/tools/ipo-gmp-vs-listing-gain/">IPO premium explorer</a></nav>
 <nav aria-label="Help"><a href="/docs/">How to use it</a><a href="/guides/">Guides</a><a href="https://github.com/datadmon/apify-data-actors-examples">Code on GitHub</a><a href="/about/">About and contact</a></nav></div>
-<p class="small">Prices checked 27 December 2026. This page last changed 24 December 2026. Older measurements keep their own dates. <a href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md">This page as Markdown</a>, <a href="/feed.xml">feed of changes</a>, <a href="/llms.txt">site list for AI assistants</a>.</p></div></footer>
+<p class="small">Prices checked 27 December 2026. This page last changed 27 December 2026. Older measurements keep their own dates. <a href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md">This page as Markdown</a>, <a href="/feed.xml">feed of changes</a>, <a href="/llms.txt">site list for AI assistants</a>.</p></div></footer>
 </body>
 </html>
