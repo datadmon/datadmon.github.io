@@ -1,6 +1,6 @@
 # Daemon Data
 
-> 49 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 25 December 2026; measured figures keep their own dates.
+> 49 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 27 December 2026; measured figures keep their own dates.
 
 Every page of this site has a Markdown version: add `index.md` to its address. Call a tool by HTTP (`POST https://api.apify.com/v2/actors/data_daemon~<name>/run-sync-get-dataset-items`, header `Authorization: Bearer <APIFY_TOKEN>`) or by MCP (`https://mcp.apify.com/?tools=data_daemon/<name>`). `maxTotalChargeUsd` limits what a run may cost.
 
@@ -70,7 +70,7 @@ Every page of this site has a Markdown version: add `index.md` to its address. C
 
 ## Dubai exports, tools and guides
 
-- [Dubai Property Data API](https://datadmon.github.io/dubai-property-data/index.md): Registered Dubai sales, signed Ejari rents and building projects as CSV or JSON. 1,000 rent rows cost $2. Free quote, free samples of 500 rows.
+- [Dubai Property Data API](https://datadmon.github.io/dubai-property-data/index.md): Plan a Dubai property export by month. Check DLD sales and Ejari quotes, download 500-row samples and see project fees. CSV or JSON.
 - [Dubai rent checker](https://datadmon.github.io/tools/dubai-rent-checker/index.md): Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up.
 - [IPO premium explorer](https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/index.md): How accurate is IPO GMP? Explore 303 Indian listings in 2026: last GMP vs actual listing gain, accuracy by band, filters and free CSV/JSON.
 - [Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them](https://datadmon.github.io/guides/dubai-land-department-transactions-json/index.md): Dubai registered 11,902 property sales in October 2026. What a row of the Land Department register holds, a free quote for any export and a daily feed.
@@ -114,13 +114,11 @@ Date	Project	District	Type	Size	Price
 16 Dec 2026	Saadiyat Reserve - The Dunes	Al Saadiyat Island	4 beds	629 sqm	AED 9,469,000	
 Six real rows, read on 17 December 2026.
 1,000 sales cost $2
-How many sales?Open on ApifyThe free $5 a month on Apify covers about 2,500 sales.
-List price, checked 25 December 2026. What is charged
+How many sales?Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 2,500 sales at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 12 Nov 2026
 ADREC's table held 127,379 sales from 2 Jan 2019 to 11 Nov 2026 (25,114 in 2025; 27,636 so far in 2026). October 2026: 3,046 sales, 2,934 of them in Abu Dhabi City, 94 in Al Ain and 18 in Al Dhafra; 2,407 off-plan, 628 ready, 11 court-mandated; 2,152 primary and 894 resale. A full-month run returned all 3,046 rows in 22 seconds, matching the source count.
-
-Dubai and Abu Dhabi in one file
-Get the Dubai sales too. A Python example turns both exports into one CSV. It keeps each sale, leaves out mortgages and gifts, and puts Dubai’s actual area and Abu Dhabi’s sold area in one column. It runs on the sample files first, offline.
 
 What is in a row
 
@@ -215,7 +213,7 @@ sort	newest or oldest by sale date. Matters only when maxItems cuts the range sh
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Sales	Cost	
+Sales	List fees	
 100	$0.20	
 1,000	$2	
 10,000	$20	
@@ -227,6 +225,9 @@ Sale	$0.002	One registered sale saved to the dataset. Sales skipped by only-new 
 Ready-made examples
 Abu Dhabi property sold prices, last 7 days (ADREC, JSON)
 Al Reem Island apartment sold prices, Abu Dhabi (JSON API)
+
+Compare sales across the two registers
+The Python example combines this export with Dubai sales in one CSV. It preserves each register’s original date and source row, excludes mortgages and gifts, and places Dubai’s actual area and Abu Dhabi’s sold area in one column. The five sample records run offline and produce three sales.
 
 When something else fits better
 
@@ -265,8 +266,9 @@ Data Analyst	MPB Digital India Private Limited	Pune	Day	₹22,000 to 32,500
 Share Analyst	M Kasilingam FCA	Coimbatore	Day	₹15,000 to 25,000	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 26 Oct 2026
 Delhi-NCR 4,940 open jobs, Bengaluru 3,650, Mumbai 3,400, Hyderabad 1,770, Pune 1,770. By department: Sales & BD 12,540, Banking / Insurance / Financial Services 9,930, Delivery / Driver / Logistics 4,410, Software Engineering 4,280, Finance & Accounting 4,010. There were 8,930 field jobs and 2,960 part-time jobs.
 
@@ -384,11 +386,11 @@ skipJobIds	Apna job ids you already have (the id field).
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One Apna job saved to the dataset: id, URL, title, company, department, role, city, area, PIN code, coordinates, work mode, shift, salary range and earning potential, experience, education and English level asked for, openings, tags, dates and the full description. Skipped or filtered jobs are never charged.	
@@ -440,8 +442,9 @@ House	Orléans	10	160 m²	D	€ 321,000
 House	Condrieu	7	116 m²	G	€ 325,500	
 Six real rows, read on 22 December 2026.
 1,000 listings cost $1.50
-How many listings?Open on ApifyThe free $5 a month on Apify covers about 3,333 listings.
-List price, checked 25 December 2026. What is charged
+How many listings?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 3,332 listings with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 22 Dec 2026
 Bien'ici listed about 61,300 flats and houses for rent in France. The site shows at most 2,500 listings per search; the Actor splits larger searches, and one run read 48,799 rentals before it reached its cost limit, each listing once.
 
@@ -586,15 +589,18 @@ maxResultsPerSearch	Cap per location.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Listings	Cost with one start	
-100	$0.15	
-1,000	$1.50	
-10,000	$15	
-100,000	$150	
+Listings	List fees with one start unit	
+100	$0.151	
+1,000	$1.501	
+10,000	$15.001	
+100,000	$150.001	
 What is charged, and when
 Event	Price	Charged when	
 Listing	$0.0015	One Bien'ici listing saved, with description, energy report, coordinates and photos.	
 Actor start	$0.001	Each run, per GB of memory	
+
+Ready-made examples
+API annonces immobilières | Maisons à vendre à Nantes et DPE
 
 When something else fits better
 
@@ -631,8 +637,9 @@ Date	Scrip	Company	Filing	PDF
 22 Dec 2026	540492	Starlineps Enterprises Ltd	Closure of Trading Window	368.58 KB	
 Six real rows, read on 22 December 2026.
 1,000 filing rows cost $3
-How many filing rows?Open on ApifyThe free $5 a month on Apify covers about 1,666 filing rows.
-List price, checked 25 December 2026. What is charged
+How many filing rows?Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,666 filing rows at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 10 Nov 2026
 BSE carried 13,616 equity announcements for 2-9 Nov 2026 (1,733 to 3,114 on each trading day of 2-6 Nov) and 26,652 for October; one run returned all 3,114 announcements of 5 Nov in 80 seconds. The same day it listed 2,456 corporate actions with a 2026 ex-date, 1,745 forthcoming result dates and 318 bulk and block deals for 2-10 Nov. A {} run returns the 50 newest announcements in about 3 seconds.
 
@@ -759,7 +766,7 @@ stateName	Name of the only-new memory. Use a different name for each independent
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Filing rows	Cost	
+Filing rows	List fees	
 100	$0.30	
 1,000	$3	
 10,000	$30	
@@ -806,8 +813,9 @@ Compliance Operations Lead	Sailorhealth	New York City (Soho)	Ashby	21 Dec 2026
 Accounts Payable Specialist	EquipmentShare	Columbia, MO (Headquarters)	Greenhouse	15 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $1
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 5,000 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 4,999 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -913,19 +921,15 @@ skipJobIds	id or jobId values you already have; skipped and not charged.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.10	
-1,000	$1	
-10,000	$10	
-100,000	$100	
+Jobs	List fees with one start unit	
+100	$0.101	
+1,000	$1.001	
+10,000	$10.001	
+100,000	$100.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.001	One job posting saved to the dataset, with the full description when descriptions are on. Jobs left out by the filters, skipped by only-new mode or skipJobIds are never charged.	
 Actor Start	$0.001	Each run, per GB of memory	
-
-Ready-made examples
-Workday jobs: software engineer jobs posted in the last 7 days
-Greenhouse, Lever and Ashby jobs: data engineer, last 7 days
 
 When something else fits better
 
@@ -958,8 +962,9 @@ JR-BOOT-TRAIL-10	Ridgeline waterproof trail boot, size 10	189.00 USD	in stock	Va
 JR-BOOT-TRAIL-11	Ridgeline waterproof trail boot, size 11	189.00 USD	backorder	Valid	
 Six real rows, read on 22 December 2026.
 1,000 product rows cost $1
-How many product rows?Open on ApifyThe free $5 a month on Apify covers about 5,000 product rows.
-List price, checked 25 December 2026. What is charged
+How many product rows?Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 5,000 product rows at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 11 Nov 2026
 A run converted a 100-product WooCommerce store with 354 variations into a 400-row OpenAI product feed in 30 seconds: 3 rows were rejected for a zero price and 72 were flagged for a missing description. A {} run converts a 24-row sample Google Merchant feed in about 3 seconds: 20 rows written, 4 rejected for the mistakes planted in the sample.
 
@@ -1070,7 +1075,7 @@ maxItems	Stop after this many product rows (for a test run). 0 = the whole catal
 
 Price
 Rows left out by your filters are free.
-Product rows	Cost	
+Product rows	List fees	
 100	$0.10	
 1,000	$1	
 10,000	$10	
@@ -1133,8 +1138,9 @@ Hetzner	hetzner.com	Dedicated Servers, Cloud & Hosting from…	100%
 Brompton Bicycle	brompton.com	Brompton - The Foldable City Bike | Brompton…	100%	
 Four real rows, read on 22 December 2026.
 1,000 companies found cost $0.60
-How many companies found?Open on ApifyThe free $5 a month on Apify covers about 8,333 companies found.
-List price, checked 25 December 2026. What is charged
+How many companies found?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 8,331 companies found with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -1218,18 +1224,17 @@ minConfidence	For company names: how close the matched company's name must be to
 
 Price
 Rows left out by your filters are free.
-Companies found	Cost with one start	
-100	$0.06	
-1,000	$0.60	
-10,000	$6	
-100,000	$60	
+Companies found	List fees with one start unit	
+100	$0.061	
+1,000	$0.601	
+10,000	$6.001	
+100,000	$60.001	
 What is charged, and when
 Event	Price	Charged when	
 Company found	$0.0006	One company name resolved to a domain at or above your confidence threshold, with website check and social links when you ask for them. Names that are not found are returned and not charged.	
 Actor Start	$0.001	Each run, per GB of memory	
 
 Ready-made examples
-Company name to domain API: names in, official websites out
 Domain to LinkedIn Company Page & Social Links in Bulk
 
 Questions
@@ -1277,8 +1282,9 @@ Data engineer	VY SYSTEMS PRIVATE LIMITED	Hyderabad +1	100-1000	₹100,000 to 1,4
 business development executive	AcceleratorX	Bengaluru (Bangalore)	20-100	₹400,000 to 700,000	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -1378,11 +1384,11 @@ skipIds	Cutshort job ids you already have (the 24-character id). Neither saved n
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One Cutshort job saved to the dataset with company profile, locations, remote policy, skills, experience range, salary range as shown, posting date and full description. Jobs left out by filters, only-new mode or skipIds are never charged.	
@@ -1430,15 +1436,13 @@ Date	Project	Area	Type	Size	Price
 21 Dec 2026	Portside by Samana Developers	Down Town Jabal Ali	Flat	58 sqm	AED 1,189,000	
 Six real rows, read on 22 December 2026.
 1,000 transactions cost $2
-How many transactions?Open on ApifyThe free $5 a month on Apify covers about 2,500 transactions.
-List price, checked 25 December 2026. What is charged
+How many transactions?Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 2,500 transactions at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 18 Oct 2026
 In the week to 18 Oct 2026 the register recorded about 4,100 transactions: 2,600 sales (1,650 off-plan, 950 ready), 1,300 mortgages and 160 gifts; about 2,500 of the sales were residential and 220 were land plots. On 21 Oct 2026 the last-24-hours example returned 1,000 transactions in 6 seconds.
 
-Taking a lot of rows? The Dubai property data page has the cost of full exports, a free quote and sample files of 500 rows. It covers Dubai rent contracts and Dubai building projects too.
-
-Dubai and Abu Dhabi in one file
-Get the Abu Dhabi sales too. A Python example turns both exports into one CSV. It keeps each sale, leaves out mortgages and gifts, and puts Dubai’s actual area and Abu Dhabi’s sold area in one column. It runs on the sample files first, offline.
+Plan a 2026 export by month and transaction group, then check your free quote against a budget. The 500-row sample files also cover Dubai rent contracts and Dubai building projects.
 
 What is in a row
 
@@ -1526,9 +1530,9 @@ MCP address for any other agent: https://mcp.apify.com/?tools=data_daemon/dubai-
 Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 16 input fields
 Field	What it does	
-fromDate	Start of the range, YYYY-MM-DD, matched against each row's transactionDate. Empty = Days back is used. DLD serves the current calendar year only: dates before 1 January return no rows (checked 30 Nov 2026), so 2026 rows can be read here until 31 December 2026. For the year, run one month at a time: a whole-year range is slow and can reach the run's time limit. A second export of the same dates charges every row again.	
+fromDate	Start of the range, YYYY-MM-DD (DD/MM/YYYY also accepted), matched against each row's transactionDate. Leave empty to use Days back instead, so a scheduled run never needs a date edit. An invalid date is ignored with a warning. DLD’s live register covers this calendar year. In 2027 this build can also read our saved 2026 transactions from 1 January to 22 December. For the year, run one month at a time: a whole-year range is slow and can reach the run's time limit. If a run stops before the end, resurrect it: it goes on from where it stopped and charges no saved row twice. A new export of the same dates starts from the first row and charges for every row again.	
 toDate	End of the range (included), YYYY-MM-DD. Defaults to today (UTC).	
-daysBack	Used when From date is empty: the last N days up to To date or today. Both ends count, so 1 covers yesterday and today. Default 7, from 1 to 365; other values are set to the nearest limit. For a daily feed use 2 with Only new transactions on: late registrations are caught and rows already delivered are skipped. A working day has about 600-1,000 transactions, a weekend few or none.	
+daysBack	Used when From date is empty: fetch the last N days up to To date (or today). Both ends are included, so N=1 covers yesterday and today. Default 7, minimum 1, maximum 365; values outside that range are clamped. For a daily scheduled feed use 2 with Only new transactions on: late registrations are caught, and the feed skips the rows its earlier runs delivered (while their transaction date is within the last 120 days). All transactions run about 600-1,000 rows per working day; DLD registers little or nothing on weekends.	
 transactionGroup	Filter by DLD transaction group: all, sales, mortgages or gifts. Weekly volume in Oct 2026: all about 4,000 rows ($8.00), sales about 2,600 ($5.20), mortgages about 1,300 ($2.60), gifts about 160 ($0.32), at $0.002 a row.	
 offPlan	Off-plan (developer pre-registration) vs completed properties: all, offplan or ready. Of about 2,600 weekly sales, roughly 1,650 are off-plan and 950 ready.	
 freehold	Freehold vs non-freehold tenure: all, freehold or nonfreehold.	
@@ -1536,16 +1540,16 @@ usage	Property usage: all, residential or commercial. Of about 2,600 weekly sale
 propertyType	Property type: all, unit (apartments and villa units), building or land. Land plots are about 220 of the 2,600 weekly sales.	
 includeArabic	Add an arabic object with the Arabic names for area, project, procedure etc. No extra charge.	
 maxItems	Stop after this many transactions (0 = no row cap). Each transaction costs $0.002 on the Apify Free and Starter plans, so 100 = $0.20, 200 (used when the field is left out) = $0.40 and 2,000 = $4.00. A typical week has 3,000-6,000 transactions. Without a maximum cost per run, Apify stops a run at what is left of your account's monthly usage limit.	
-estimateOnly	Counts the rows of this job at the DLD gateway and their cost at your plan's price, then stops: nothing is saved or charged, and dates before 1 January of the current year are not available and are left out. An upper bound; with Date filter dldBusinessDay it is the gateway's own count for the range. The counts are the gateway's at that moment, so a run made later can return a different number of rows. A misspelt field name in JSON starts a normal, charged run.	
-onlyNew	For scheduled feeds: skips transactions that an earlier run with this option, the same Feed state name and the same filters delivered, so overlapping dates are not charged again. It remembers rows whose transaction date is within the last 120 days. A run whose range reaches more than 120 days back into the current year is refused before its first row, with nothing charged: export older dates with this off. Use it daily with Days back 2-3, one run at a time.	
+estimateOnly	Free quote. Counts the rows of this job in the live register or our 2026 copy and their cost at your plan's price, then stops: nothing is saved to the dataset and nothing is charged. In JSON the field name is case-sensitive, estimateOnly: a misspelt name is ignored and the run is a normal, charged export. Costs are rounded up to the cent, and only the figure given as the maximum cost to set is a limit (the comparison figure is not). The quote is in the run's status message, in the ESTIMATE record of the run's key-value store and in the Daily feed and back-fill tab of Output, with the same input ready to run. In the default date mode the figure is an upper bound ("at most": the rows the run reads, of which it keeps those dated in your range); with Date filter dldBusinessDay it is the gateway's own count for the range. A range of more than 31 days also gets a count per calendar month, for running it month by month. The counts are the gateway's at that moment, so a run made later can return a different number of rows. Turn it off to run the job. Check the quote for uncovered dates. In 2027 this build can read our saved 2026 records from 1 January to 22 December.	
+onlyNew	For scheduled feeds: skip transactions an earlier only-new run of the same feed delivered, so overlapping date windows are not charged again while the memory holds the row. The memory is kept per Feed state name and filter combination in the named key-value store dubai-dld-only-new and holds a row while its transaction date is within the last 120 days: a row with an older transaction date would be delivered and charged again on every run, so a run with this option whose range reaches more than 120 days back into the current year is refused before its first row (nothing saved or charged): export dates older than 120 days without this option. Another feed name or changed filters also deliver and charge a row again. Without this option a run for dates you already pulled charges their rows again. Recommended schedule: daily with Days back 2-3 and this on. Don't run two only-new runs of the same feed at the same time.	
 stateName	Name of your only-new feed, e.g. dubai-sales-daily. Separate names keep separate memories. Ignored unless Only new transactions is on.	
 sort	Sort order by DLD transaction number: TRANSACTION_NUMBER_ASC or TRANSACTION_NUMBER_DESC. Matters only when maxItems cuts the range short.	
-dateFilter	transactionDate (default) keeps rows whose transactionDate is in your range, weekends included, so back-to-back ranges do not overlap. dldBusinessDay passes the dates to the DLD gateway, which files each transaction under a working day (cut-off around 15:15, Fridays 11:45) and returns 0 rows for a weekend-only range; versions before 0.2 always worked this way.	
+dateFilter	transactionDate (default) keeps rows whose transactionDate falls in your range, weekends included: each row has one date, so back-to-back ranges do not overlap (the query is widened by 4 days before and 7 after to find the rows). dldBusinessDay passes the dates straight to the DLD gateway, which files each transaction under a working day (cut-off around 15:15, Fridays 11:45) and returns 0 rows for a weekend-only range; versions before 0.2 always worked this way.	
 areaId	Advanced: DLD internal area id, passed through to the gateway. The transactions feed returns areaId 0 on every row and, as of October 2026, 0 rows for any id sent here, so ids cannot be looked up from the output and this filter is not usable. Leave empty and filter on the area name in the results.	
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Transactions	Cost	
+Transactions	List fees	
 100	$0.20	
 1,000	$2	
 10,000	$20	
@@ -1560,6 +1564,9 @@ Dubai off-plan sales over 8 calendar dates (DLD)
 Dubai mortgages over 8 calendar dates (DLD)
 Dubai ready property sales over 8 calendar dates (DLD)
 Dubai DLD transactions dated yesterday or today
+
+Compare sales across the two registers
+The Python example combines this export with Abu Dhabi sales in one CSV. It preserves each register’s original date and source row, excludes mortgages and gifts, and places Dubai’s actual area and Abu Dhabi’s sold area in one column. The five sample records run offline and produce three sales.
 
 When something else fits better
 
@@ -1598,12 +1605,13 @@ No.	Project	Developer	Area	Units	Declared value
 4641	The Foundry B	Binghatti Developers FZE	Al Rowaiyah First	1,645	AED 414m	
 Six real rows, read on 22 December 2026.
 1,000 projects cost $5
-How many projects?Open on ApifyThe free $5 a month on Apify covers about 1,000 projects.
-List price, checked 25 December 2026. What is charged
+How many projects?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,000 projects at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 17 Dec 2026
 The four views of the current-year DLD register returned 1,256 rows covering 971 project numbers, including 647 active projects. The default snapshot delivered the 50 highest-numbered active projects for $0.25 at list price. A separate check found 229 developer records. In a repeat import with a $0.01 limit, the Actor skipped both earlier projects and delivered two different ones.
 
-Taking a lot of rows? The Dubai property data page has the cost of full exports, a free quote and sample files of 500 rows. It covers Dubai property sales and Dubai rent contracts too.
+Project runs charge for each saved record. Start with a small limit or open a sample first. The 500-row sample files also cover Dubai property sales and Dubai rent contracts.
 
 Import the register in small steps
 Two records cost $0.01 at list price. Turn on Only new or changed before the first run. Later runs with the same filters and state name skip records that did not change. A regular snapshot keeps no such history.
@@ -1730,7 +1738,7 @@ stateName	Name of the only-new memory. Use a different name for each independent
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Projects	Cost	
+Projects	List fees	
 100	$0.50	
 1,000	$5	
 10,000	$50	
@@ -1778,8 +1786,8 @@ Source: https://datadmon.github.io/actors/dubai-rent-contracts/
 
 Dubai rent contracts API
 Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.
-From 1 January to 22 December 2026 Ejari registered 1,058,244 rent rows, each lease counted once: 43% new leases, the rest renewals.
-Counted in our copy of the register; a contract for several units has one row per unit. The table leaves those contracts out. Corrected on 24 December 2026: the register prints a lease once for every project on the same plot, up to 12 times. This count now takes each lease once. 40 of our 40 checks from 8 November to 24 December 2026 returned rows.
+From 1 January to 22 December 2026 our Ejari copy contains 1,131,084 register rows. Grouping them with oneRowPerContract gives 892,333 rows. The register marks 43% of those as new.
+The register has no public contract ID. Grouping combines matching units on a lease and repeated project records. The count is an estimate. The medians use single-unit flats with annual rent from AED 10,000 to AED 2 million. 40 of our 40 checks from 8 November to 24 December 2026 returned rows.
 Flat, median rent a year	New lease	Renewal	
 Jan to Mar	AED 69,000	AED 57,330	
 Apr to Jun	AED 65,000	AED 58,000	
@@ -1794,12 +1802,13 @@ Registered	Area	Type	Lease	Size	Rent a year
 15 Dec 2026	Al Mamzer	Flat	New	69 sqm	AED 53,000	
 Six real rows, read on 22 December 2026.
 1,000 rent rows cost $2
-How many rent rows?Open on ApifyThe free $5 a month on Apify covers about 2,500 rent rows.
-List price, checked 25 December 2026. What is charged
+How many rent rows?Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 2,500 rent rows at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 8 Nov 2026
 From 1 to 6 Nov 2026 Ejari registered 17,857 rent contracts (24,631 rows: 392 multi-unit contracts repeat their full amount on 5,587 rows, and a lease is printed once for every project on its plot). Of the 17,465 single-unit contracts, 55% were renewals and 75% residential. The median annual rent of 11,552 single-unit residential flats was AED 61,000; Marsa Dubai (Dubai Marina) AED 115,000 and Business Bay AED 90,000.
 
-Taking a lot of rows? The Dubai property data page has the cost of full exports, a free quote and sample files of 500 rows. It covers Dubai property sales and Dubai building projects too.
+Check the rent examples and request a free quote before you export. The 500-row sample files also cover Dubai property sales and Dubai building projects.
 
 Curious what the register says? The free Dubai rent checker is built on it.
 
@@ -1897,17 +1906,17 @@ usage	Filter by property usage: about 76% residential, 24% commercial (Nov 2026)
 freehold	Freehold areas are where foreigners can own property (Dubai Marina, Downtown, JVC...).	
 areas	Official DLD area names, e.g. Business Bay, Al Barsha South Fourth, Marsa Dubai (Dubai Marina), Burj Khalifa (Downtown). Each area is fetched with its own query. Leave empty for all of Dubai. Unknown names are skipped with a suggestion in the run status.	
 propertySubTypes	Keep only these sub-types, e.g. Flat, Villa, Office, Shop, Warehouse, Labor Camps, Hotel apartments. Leave empty for all. Filtered-out rows are not charged.	
-oneRowPerContract	DLD prints a contract for several units (a building, a labour camp) as one row per unit, each with the whole contract's amount, and one lease once per project on its plot. On: such rows become one, with unitsInContract, total sizeSqm and projects; you pay per saved row and rent totals are not inflated (1-6 Nov 2026: about 24,500 rows became 17,800). A contract with several units on a plot with several projects can still be several rows. Off (default): every row as DLD prints it.	
+oneRowPerContract	DLD lists a contract that covers several units (a building, a labour camp) as one row per unit, and every row repeats the whole contract's amount. The register also prints a lease once for every project on the same plot, for example 12 rows for one Creek Beach lease; only the project name differs. On: a contract with several units is merged into one row with unitsInContract, the total sizeSqm and the sub-types, so rent totals are not inflated and you pay per saved row, not per unit. The copies of a single-unit lease are merged too: you pay once, and projects lists the names. (Nov 1-6 2026: about 24,500 rows, about 17,800 with this on.) Not merged by project: a contract with several units on a plot with several projects, which can still be more than one row. Off (default): every row as DLD publishes it.	
 sort	Order by registration time. With Max items set, newestFirst returns the latest contracts.	
 includeArabic	Add an arabic object with the Arabic area, project, property type and landmark names.	
-maxItems	Most rows to save, 0 = all in the range; 200 by default. Each row is charged. Apify lowers a run's maximum cost to what is left of your account's monthly limit (Billing > Limits): with 0 here and Only new contracts off, a run whose maximum pays for fewer rows than the range holds (not checked with One row per contract or Property sub-types), or whose timeout is too short, is refused before its first row (nothing saved or charged). Free quote only counts rows and cost first.	
-estimateOnly	Counts the rows of this job at the DLD gateway and their cost at your plan's price, then stops: nothing is saved or charged. As the gateway counts unit rows before contracts are merged and before other sub-types are dropped, this is an upper bound. Registration dates before 1 January of the current year are not available and are left out. The counts are the gateway's at that moment, so a run made later can return a different number of rows.	
+maxItems	Maximum rows to save (0 = everything in range). Each saved row is one charged event; 200 is used when the field is left out, which keeps a first try cheap. For a large pull set Maximum cost per run in the run options: Apify lowers a run's maximum to what is left of your account's monthly usage limit (Billing > Limits), and with 0 here and Only new contracts off, a run whose maximum pays for fewer rows than the range holds (not checked with One row per contract or Property sub-types), or whose timeout is too short for the range, is refused before its first row (nothing saved or charged). Free quote only below counts the rows and their cost first, for free.	
+estimateOnly	Free quote. Counts the rows of this job in the live register or our 2026 copy and their cost at your plan's price, then stops: 0 rows are saved to the dataset and $0 is charged. In JSON the field name is case-sensitive, estimateOnly, and the value must be the boolean true: a misspelt name is ignored and the run is a normal, charged export. With One row per contract or Property sub-types set, the figure is an upper bound ("at most"): the gateway counts unit rows before contracts are merged and before other sub-types are dropped, so the run saves and charges at most that many. Costs are rounded up to the cent, and the quote gives the maximum cost per run to set (the cost plus a small margin). A range of more than 31 days is counted one calendar month at a time, with a ready input per month, because the gateway does not answer year-wide ranges. The quote is in the run's status message, in the ESTIMATE record of the run's key-value store and in the Daily feed and back-fill tab of Output, with the same input ready to run. The counts are the gateway's at that moment, so a run made later can return a different number of rows. Turn it off to run the job. Check the quote for uncovered dates. In 2027 this build can read our saved 2026 records from 1 January to 22 December.	
 onlyNew	For scheduled runs: skip (and do not charge) rows that an earlier only-new run with the same State name and filters already delivered. The memory holds rows registered in the last 120 days: a registration-date range that starts earlier is refused before its first row (nothing saved or charged), so export older dates with this off.	
 stateName	Name of the only-new memory. Use a different name for each independent feed.	
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Rent rows	Cost	
+Rent rows	List fees	
 100	$0.20	
 1,000	$2	
 10,000	$20	
@@ -1965,8 +1974,9 @@ William - Soothing and Calm	de-DE	Calm	Narrative story
 Lottie - Young British Narrator	en-GB	Relaxed	Narrative story	
 Six real rows, read on 22 December 2026.
 1 million characters cost $2
-How many characters?Open on ApifyThe free $5 a month on Apify covers about 2,500,000 characters.
-List price, checked 25 December 2026. What is charged
+How many characters?Includes one start unit (up to 1 GB). Speech rounds up in blocks of 1,000 characters. Your provider bills separately. Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 2,499,000 characters with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -2087,11 +2097,11 @@ maxVoices	Voice results listed in one run ($0.0005 each).
 
 Price
 You pay for the text it speaks, in blocks of 1,000 characters. The computing time is included.
-Characters	Cost with one start	
-100,000	$0.20	
-1,000,000	$2	
-10,000,000	$20	
-100,000,000	$200	
+Characters	List fees with one start unit	
+100,000	$0.201	
+1,000,000	$2.001	
+10,000,000	$20.001	
+100,000,000	$200.001	
 What is charged, and when
 Event	Price	Charged when	
 1,000 characters spoken	$0.002	Charged per 1,000 characters spoken with your own ElevenLabs key, before the MP3 is saved; the run's total is rounded up once. A failed or skipped text is not charged, unless its charge was already confirmed when the run was interrupted or its storage failed, or could not be confirmed: that text is not delivered and may have been charged. ElevenLabs bills its credits to your account separately.	
@@ -2148,8 +2158,9 @@ Detached house	Calera y Chozas	Toledo	292 m²	€ 38,400
 Flat	Murcia	Murcia	116 m²	€ 153,500		
 Six real rows, read on 22 December 2026.
 1,000 listings cost $1
-How many listings?Open on ApifyThe free $5 a month on Apify covers about 5,000 listings.
-List price, checked 25 December 2026. What is charged
+How many listings?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 22 Dec 2026
 Fotocasa listed 505,400 homes for sale, 44,090 for rent and 46,800 rooms to share in Spain. One run returned all 44,090 homes for rent in under 3 minutes, each listing once.
 
@@ -2289,11 +2300,11 @@ maxResultsPerSearch	Cap per place and property group.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Listings	Cost with one start	
-100	$0.10	
-1,000	$1	
-10,000	$10	
-100,000	$100	
+Listings	List fees with one start unit	
+100	$0.101	
+1,000	$1.001	
+10,000	$10.001	
+100,000	$100.001	
 What is charged, and when
 Event	Price	Charged when	
 Listing	$0.001	One property listing saved, with description, coordinates and photos.	
@@ -2302,6 +2313,7 @@ Actor start	$0.001	Each run, per GB of memory
 
 Ready-made examples
 Fotocasa Barcelona: homes for sale with a price cut (JSON)
+Fotocasa MCP and API | Valencia rentals in the last 7 days
 
 When something else fits better
 
@@ -2338,8 +2350,9 @@ Senior Lead Data Center Engineering Analyst	Sandisk	Bengaluru	10 to 12 years	21 
 Senior Analyst Salesforce Data Steward	Emerson	Chandigarh	5 to 7 years	21 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 18 Oct 2026
 data analyst matched 1,192 open foundit listings (354 in Bangalore, 183 in Delhi NCR, 174 in Hyderabad); 83 of them were posted in the last 7 days. The default run (50 newest data analyst jobs with descriptions) finished in 30 seconds on the Apify platform and cost $0.04 plus the $0.001 start fee.
 
@@ -2434,7 +2447,7 @@ Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 16 input fields
 Field	What it does	
 queries	One foundit.in search per keyword, e.g. data analyst, java developer, sales manager, chartered accountant, nurse. Use role or skill words; put cities in locations. Leave the list with one item for a quick first run.	
-allJobs	Ignore the keywords and deliver every job foundit lists in the posting window: a full-board feed for job aggregators and labour-market tracking. foundit posts about 2,800 jobs a day (2,815 in the last day on 26 Oct 2026), so postedWithinDays defaults to 1 here. locations, experience, salary, job types and maxJobs still apply; the per-keyword cap does not. Combine with Only new jobs since the last run for a daily feed of every new job. You can also put * in the keywords.	
+allJobs	Ignore the keywords and deliver every job foundit lists in the posting window: a full-board feed for job aggregators and labour-market tracking. foundit posts about 2,800 jobs a day (2,815 in the last day on 26 Oct 2026), so postedWithinDays defaults to 1 here. locations, experience, salary, job types and maxJobs still apply; the per-keyword cap does not. Combine with Only new jobs since the last run for a daily feed of every new job.	
 locations	Optional. Cities as foundit lists them: Bangalore, Mumbai, Delhi (covers Delhi NCR: Gurugram, Noida), Hyderabad, Chennai, Pune, Kolkata, Ahmedabad, Remote. Several cities = any of them. Applied by the site, then checked on each job: the site adds its remote jobs to every city, and those are left out unless they name your city or you add Remote.	
 minExperience	Only jobs whose experience range reaches at least this many years (0-30). From 1 upwards this also excludes jobs that do not state an experience range; 0 keeps them.	
 maxExperience	Only jobs whose experience range starts at or below this many years (0-30). 0 or 1 is a good fresher filter. Many foundit jobs state no range; they are left out when this is set, and not charged.	
@@ -2452,11 +2465,11 @@ skipJobIds	Array of job IDs you already have (the id field from earlier runs), e
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One job with its full description: title, company, salary, experience, skills, locations, posted date, apply link.	
@@ -2524,8 +2537,9 @@ Prospectador de Ventas	ComunidadFeliz	Remote	Semi Senior	45
 Business Development Rep. (BDR)	Zerviz Technologies	Santiago	Junior	1	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -2619,11 +2633,11 @@ skipIds	Job ids you already have (the id field of earlier rows).
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job with full description	$0.0008	One delivered Get on Board job including description and public company profile. Previously delivered jobs skipped in only-new mode are not charged.	
@@ -2682,8 +2696,9 @@ Assistente Fiscal	MOTTA AGROPECUÁRIA	Goiânia	On-site	22 Dec 2026
 Vendedor (a) - Shopping Parque Dom Pedro	Centauro Talentos	Campinas	On-site	22 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 30 Oct 2026
 the default run (the 50 newest jobs with descriptions) took 3.5 seconds on the Apify platform and cost $0.04 plus the $0.001 start fee. A full pull of every job the portal listed (9,879 jobs from 1,571 employers, published 26–29 October) took 308 seconds: 91.8% on-site, 6.7% hybrid, 1.5% remote; 85.4% regular CLT jobs, 3.7% apprenticeships, 3.5% temporary, 3.0% internships, 1.2% PJ; 76% marked open to people with disabilities (PcD; an earlier 240-job sample was misread as 30%); 42% in São Paulo state; every job had a description and deadline, 98% a city and state. Results come newest first. The full numbers, by state, city, employer and role, are in Brazil job postings on Gupy: what 9,879 new jobs in October 2026 show.
 
@@ -2778,11 +2793,11 @@ skipIds	Gupy job ids you already have (the id field).
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One Gupy job saved to the dataset: id, URL, title, company and career site, city, state, workplace type (remote/hybrid/on-site), job type (CLT, internship, apprentice, temporary, PJ, ...), PcD flag, published date, application deadline and the full description. Skipped or filtered jobs are never charged.	
@@ -2846,8 +2861,9 @@ API Developer - Java/Python	TechnoGen	Hyderabad	5 to 9 years	306	18 Dec 2026
 Latinem - Senior PHP Developer…	LATINEM PRIVATE LIMITED	Hyderabad	5 to 10 years	125	17 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $5
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 1,000 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 18 Oct 2026
 data engineer matched 3,420 open Hirist jobs (239 posted in the last 7 days), python developer 1,884 and java 730. Most rows carry an AmbitionBox company profile, and the median python developer job had about 240 applicants.
 
@@ -2942,7 +2958,7 @@ Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 13 input fields
 Field	What it does	
 queries	One Hirist.tech search per keyword, e.g. python developer, data engineer, devops, react native, sap abap. Use role or skill words; put cities in locations. Several specific keywords beat one broad one.	
-allJobs	Ignore the keywords and deliver every job Hirist lists in the posting window: a full-board feed for job aggregators and market tracking. Hirist posts about 140 jobs a day (measured 26 Oct 2026). Uses postedWithinDays (the last 3 days when empty), locations, experience and maxJobs; the per-keyword cap does not apply. Combine with Only new jobs since the last run for a daily feed of every new job. You can also put * in the keywords.	
+allJobs	Ignore the keywords and deliver every job Hirist lists in the posting window: a full-board feed for job aggregators and market tracking. Hirist posts about 140 jobs a day (measured 26 Oct 2026). Uses postedWithinDays (the last 3 days when empty), locations, experience and maxJobs; the per-keyword cap does not apply. Combine with Only new jobs since the last run for a daily feed of every new job.	
 locations	Optional. Cities as Hirist lists them: Bangalore, Hyderabad, Pune, Chennai, Gurgaon, Noida, Mumbai, Remote, Anywhere in India. Matched as whole words on the job's listed locations, upper and lower case alike. Delhi also finds jobs listed under Delhi NCR; Delhi NCR finds only those.	
 minExperience	Only jobs whose experience range reaches at least this many years. Integer 0-40.	
 maxExperience	Only jobs whose experience range starts at or below this many years. 0 = only jobs that start at 0 years (freshers). Integer 0-40.	
@@ -2957,11 +2973,11 @@ site	Keep hirist (default) for IT and tech jobs. Set iimjobs only for management
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.50	
-1,000	$5	
-10,000	$50	
-100,000	$500	
+Jobs	List fees with one start unit	
+100	$0.501	
+1,000	$5.001	
+10,000	$50.001	
+100,000	$500.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.005	One job with its full description and company profile: title, company, salary, skills, locations, applicants, AmbitionBox rating.	
@@ -3030,8 +3046,9 @@ Date	Code	Stock	Announcement	File
 22 Dec 2026	02806	Gx Cn Consume	Summary Information	XLSX, 23 KB	
 Six real rows, read on 22 December 2026.
 1,000 announcements cost $3
-How many announcements?Open on ApifyThe free $5 a month on Apify covers about 1,666 announcements.
-List price, checked 25 December 2026. What is charged
+How many announcements?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,666 announcements at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 16 Nov 2026
 HKEXnews listed 3,283 entries for the trading week 9-13 Nov 2026 (687 on Friday the 13th, 302 of them in the category Announcements and Notices). The disclosure-of-interests search held 626 notices for the event days 9-13 Nov (48 for 13 Nov when read on 16 Nov). CCASS listed 416 participants for Tencent (00700) on 13 Nov. A whole day of announcements came back complete (687 of 687) in 5 seconds; two stocks' top 50 CCASS holders (102 rows) in 48 seconds.
 
@@ -3199,7 +3216,7 @@ stateName	Name of the only-new memory. Use a different name for each independent
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Announcements	Cost	
+Announcements	List fees	
 100	$0.30	
 1,000	$3	
 10,000	$30	
@@ -3247,8 +3264,9 @@ Flat	Ariosto - Magenta	Milano	200 m²	€ 42	€ 8,500 a month
 Studio	Navigli - Porta Genova	Milano	35 m²	€ 23	€ 800 a month	
 Six real rows, read on 22 December 2026.
 1,000 listings cost $0.50
-How many listings?Open on ApifyThe free $5 a month on Apify covers about 10,000 listings.
-List price, checked 25 December 2026. The same on every Apify plan. What is charged
+How many listings?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 9,998 listings with one start unit at this rate.
+List price, checked 27 December 2026. The same row price on every Apify plan. What is charged
 Measured on 22 Dec 2026
 Idealista listed 20,152 homes for sale in Madrid, 21,753 in Rome and 10,865 in Lisbon. One run returned all 6,066 homes for sale in the city of Valencia in 86 seconds and all 20,148 in Madrid in 264, each listing once; the site itself shows at most 1,800 results per search.
 
@@ -3369,7 +3387,7 @@ Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 24 input fields
 Field	What it does	
 country	Which Idealista site to read. A pasted results address brings its own country.	
-locations	One per line: a city (Madrid), a district with its city (Chamberí, Madrid), a province (Málaga provincia), an island (Mallorca), a postal code (28010), or the address of a results page copied from Idealista with its filters, also one of an area drawn on the map. Names are looked up in the chosen country, unless another one is written behind the name (Porto, Portugal). The status message names unknown places.	
+locations	One per line: a city (Madrid), a district or quarter with its city (Chamberí, Madrid), a province (Málaga provincia), an island (Mallorca), a postal code (28010), or the address of a results page copied from Idealista with its filters, also one of an area drawn on the map. Choose the country first: names are looked up there, unless another country is written behind the name (Porto, Portugal). The status message says when a place is unknown.	
 maxResults	Stop after this many saved listings (50 to start with, about $0.03). The newest come first.	
 transaction	Property for sale or for rent.	
 propertyTypes	One or more types. Rooms exist for rent only, new developments for sale only.	
@@ -3395,11 +3413,11 @@ maxResultsPerSearch	Cap per place and property type.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Listings	Cost with one start	
-100	$0.05	
-1,000	$0.50	
-10,000	$5	
-100,000	$50	
+Listings	List fees with one start unit	
+100	$0.051	
+1,000	$0.501	
+10,000	$5.001	
+100,000	$50.001	
 What is charged, and when
 Event	Price	Charged when	
 Listing	$0.0005	One property listing saved, with price, size, rooms, address, description, advertiser and main photo.	
@@ -3410,6 +3428,10 @@ Ready-made examples
 Idealista Madrid: flats for sale published this week (JSON)
 Idealista.it Milan: rentals of the last 48 hours with features
 Idealista Portugal API: Lisbon homes for sale, new this week
+Idealista MCP and API: Valencia flats for rent, for AI agents
+Descargar datos de Idealista: alquiler en Sevilla (Excel, CSV)
+Idealista dataset: Barcelona homes, price and condition (CSV)
+Idealista RSS alternative: new Málaga flats since last run
 
 When something else fits better
 
@@ -3447,8 +3469,9 @@ Credit Analyst - Credit Risk & Trade Credit…	Stellaspire	Bangalore	10 to 15 ye
 Manager - SAP Finance & Data Analytics	ARIN CONSULTANCY	Mumbai	7 to 10 years	10	21 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $5
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 1,000 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 18 Oct 2026
 product manager matched 4,097 open IIMJobs listings and investment banking matched 652. On the first page of product manager, the median job already had about 170 applicants.
 
@@ -3543,7 +3566,7 @@ Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 13 input fields
 Field	What it does	
 queries	One IIMJobs search per keyword, e.g. product manager, chartered accountant, investment banking, CFO, brand manager. Use role or skill words; put cities in locations. Several specific keywords beat one broad one.	
-allJobs	Ignore the keywords and deliver every job IIMJobs lists in the posting window: a full-board feed for job aggregators and market tracking. IIMJobs posts about 170 jobs a day (measured 26 Oct 2026). Uses postedWithinDays (the last 3 days when empty), locations, experience and maxJobs; the per-keyword cap does not apply. Combine with Only new jobs since the last run for a daily feed of every new job. You can also put * in the keywords.	
+allJobs	Ignore the keywords and deliver every job IIMJobs lists in the posting window: a full-board feed for job aggregators and market tracking. IIMJobs posts about 170 jobs a day (measured 26 Oct 2026). Uses postedWithinDays (the last 3 days when empty), locations, experience and maxJobs; the per-keyword cap does not apply. Combine with Only new jobs since the last run for a daily feed of every new job.	
 locations	Optional. Cities as IIMJobs lists them: Mumbai, Bangalore, Delhi NCR, Gurgaon, Pune, Hyderabad, Chennai, Remote, Anywhere in India. Matched as whole words on the job's listed locations, upper and lower case alike. Delhi also finds jobs listed under Delhi NCR; Delhi NCR finds only those.	
 minExperience	Only jobs whose experience range reaches at least this many years. Integer 0-40.	
 maxExperience	Only jobs whose experience range starts at or below this many years. 0 = only jobs that start at 0 years (freshers). Integer 0-40.	
@@ -3558,11 +3581,11 @@ site	Keep iimjobs (default) for management, finance, consulting and MBA jobs. Se
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.50	
-1,000	$5	
-10,000	$50	
-100,000	$500	
+Jobs	List fees with one start unit	
+100	$0.501	
+1,000	$5.001	
+10,000	$50.001	
+100,000	$500.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.005	One job with its full description and company profile: title, company, salary, skills, locations, applicants, AmbitionBox rating.	
@@ -3631,8 +3654,9 @@ Helle 2-Zimmer-Wohnung mit Balkon und…	Berlin	2	65 m²	€ 1,000 a month	22 De
 Gemütliche 1 Zimmer Altbauwohnung im…	Berlin	1	32 m²	€ 315 a month	22 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 listings cost $1
-How many listings?Open on ApifyThe free $5 a month on Apify covers about 5,000 listings.
-List price, checked 25 December 2026. What is charged
+How many listings?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 22 Dec 2026
 ImmoScout24 listed 83,700 flats for rent and 242,600 houses for sale in Germany. One run read the 30,000 newest rental flats in under 3 minutes; another returned all 7,049 houses for rent, and the same feed started again found nothing new and charged for no listing.
 
@@ -3777,7 +3801,7 @@ Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 25 input fields
 Field	What it does	
 transaction	Listings for rent or for sale.	
-locations	Empty = all of Germany. One per line: a city, quarter, district or state (Berlin, Köln Ehrenfeld, München (Kreis), Bayern), a postal code (10115), or the address of a results page copied from immobilienscout24.de with its filters, such as a drawn area, a radius or mehrfamilienhaus-kaufen. English names such as Munich work too. The address of a single listing (/expose/...) is not read. The status message says how a name was read.	
+locations	Empty = all of Germany. One per line: a city, quarter, district or state (Berlin, Köln Ehrenfeld, München (Kreis), Bayern), a postal code (10115), or the address of a results page copied from immobilienscout24.de with its filters: a city, an area drawn on the map, a radius around an address, or a page such as mehrfamilienhaus-kaufen, dachgeschosswohnung-mieten or 3-zimmer-wohnung-mieten. English names such as Munich work too. The address of a single listing (/expose/...) is not read. The status message says how a name was read and what was left out.	
 maxResults	Stop after this many saved listings (50 to start with, about $0.05).	
 propertyTypes	Each type is its own search. Rooms and furnished flats exist for rent only, investment property and foreclosures for sale only.	
 includeDetails	Adds the description, warm rent, service charges, deposit, year built, floor, condition, heating, energy data, features, agency and all photos. One more request per listing; $0.002 per listing instead of $0.001.	
@@ -3791,7 +3815,7 @@ maxRooms	As counted in Germany, half rooms allowed (2.5). For flats, houses and 
 minBuildYear	Flats and houses. Listings that state no year are left out and not charged. The year itself (yearBuilt) stands on the listing's own page.	
 maxBuildYear	Flats and houses. Listings that state no year are left out and not charged. The year itself (yearBuilt) stands on the listing's own page.	
 newBuildOnly	Flats and houses marked as new build.	
-features	Only listings with all of these. The site cannot filter every type by every feature. Not possible: houses for sale by balcony, garden, kitchen or lift; houses for rent by balcony, garden or lift; furnished flats by balcony or garden; halls by balcony, garden, kitchen, cellar or guest toilet; shops, restaurants, hotels and other commercial property by balcony, garden or kitchen; rooms and offices by anything but step-free access. Such a type is not searched; the status message says so.	
+features	Only listings with all of these. The site cannot filter every type by every feature. Not possible: houses for sale by balcony, garden, kitchen or lift; houses for rent by balcony, garden or lift; furnished flats by balcony or garden; halls by balcony, garden, kitchen, cellar or guest toilet; shops, restaurants, hotels and other commercial property by balcony, garden or kitchen; rooms and offices by anything except step-free access. Such a type is then not searched, and the status message says so.	
 keywords	Only listings whose text contains this, e.g. Altbau or Dachterrasse.	
 advertiser	Only private advertisers, or only agents and companies. The others are left out and not charged.	
 postedWithinDays	Only listings first published in the last N days. 1 = the last 24 hours.	
@@ -3804,11 +3828,11 @@ maxResultsPerSearch	Cap per place and property type.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Listings	Cost with one start	
-100	$0.10	
-1,000	$1	
-10,000	$10	
-100,000	$100	
+Listings	List fees with one start unit	
+100	$0.101	
+1,000	$1.001	
+10,000	$10.001	
+100,000	$100.001	
 What is charged, and when
 Event	Price	Charged when	
 Listing	$0.001	One property listing saved, with the fields of the results page.	
@@ -3817,6 +3841,8 @@ Actor start	$0.001	Each run, per GB of memory
 
 Ready-made examples
 ImmoScout24 Berlin: flats for rent of the last 24 hours (JSON)
+Immobilien-Crawler: Eigentumswohnungen in Hamburg (CSV, JSON)
+Wohnungssuche-Bot für neue Mietwohnungen in Köln | ImmoScout24
 
 When something else fits better
 
@@ -3853,8 +3879,9 @@ Arrived	Importer	Supplier	From	Weight
 12 Dec 2026	Wal Mart	Expeditors O/B Hangzhou	China	4,309 kg	
 Six real rows, read on 16 December 2026.
 1,000 shipments cost $2
-How many shipments?Open on ApifyThe free $5 a month on Apify covers about 2,500 shipments.
-List price, checked 25 December 2026. What is charged
+How many shipments?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 2,499 shipments with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 How many bills will you get?
 The limit is a ceiling. On 17 December 2026 the Walmart, Home Depot and IKEA Supply example returned one dated bill per company. It skipped 27 hidden entries without shipment fees. At today’s list prices the three bills and one start cost $0.007. Public coverage can change or drop to zero. Check RUN-SUMMARY.limitedPages for the count on each affected page.
 
@@ -3962,11 +3989,11 @@ skipIds	Bill of lading numbers (shipments) or company/<slug> ids (profiles) you 
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Shipments	Cost with one start	
-100	$0.20	
-1,000	$2	
-10,000	$20	
-100,000	$200	
+Shipments	List fees with one start unit	
+100	$0.201	
+1,000	$2.001	
+10,000	$20.001	
+100,000	$200.001	
 What is charged, and when
 Event	Price	Charged when	
 Shipment	$0.002	One bill of lading saved to the dataset: date, supplier and country, weight, quantity, containers, cargo description, route, estimated freight cost. Rows skipped by only-new mode, skipIds or the date filter are never charged.	
@@ -4008,8 +4035,9 @@ Infosys Limited	L85110KA1981PLC013115	Active	Karnataka	2 Jul 1981	₹2,029.1 cro
 Reliance Industries Limited	L17110MH1973PLC019786	Active	Maharashtra	8 May 1973	₹13,532.5 crore	
 Three real rows, read on 22 December 2026.
 1,000 companies cost $3
-How many companies?Open on ApifyThe free $5 a month on Apify covers about 1,666 companies.
-List price, checked 25 December 2026. What is charged
+How many companies?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 11 Nov 2026
 A run looked up 204 Indian companies in 8 minutes with no failed lookup: 80% carried a company email, 86% a current board (3.6 directors on average), 98% a register status. A second run over a four-company watchlist returned nothing and charged nothing, because no record had changed.
 
@@ -4101,7 +4129,7 @@ MCP address for any other agent: https://mcp.apify.com/?tools=data_daemon/india-
 Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 8 input fields
 Field	What it does	
-cins	Corporate Identification Numbers to look up, for example L17110MH1973PLC019786. Pasted lines and URLs that contain a CIN work too. This is the exact way in: one CIN gives one company. Leave both lists empty to see three sample companies.	
+cins	Corporate Identification Numbers to look up, for example L17110MH1973PLC019786. Pasted lines and URLs that contain a CIN work too. In Bulk edit, press Set after pasting: a list you close without Set is not used. This is the exact way in: one CIN gives one company. Leave both lists empty to see three sample companies.	
 companyNames	Registered company names to resolve to a CIN, for example Tata Consultancy Services Limited. The register is searched from the start of the name; the first words are enough, and Pvt, Ltd, M/s, & and and may be written either way. Each row says how it matched: exact, name (same name, legal form or spelling aside) or partial (starts with your text; check it).	
 matchesPerName	How many companies to return for each name (1 = the best match only). Use 3-6 when you search a group name such as Zomato and want its companies.	
 includeDirectors	Adds the current board (name, DIN, designation, appointment date, number of directorships, disqualification flags) and the signatories (company secretary, CFO and other signing officers). Public-record governance data only: no phone numbers, no personal email. One extra page per company at no extra charge.	
@@ -4112,11 +4140,11 @@ maxItems	Stop after this many companies (0 = the whole list).
 
 Price
 Rows left out by your filters are free.
-Companies	Cost with one start	
-100	$0.30	
-1,000	$3	
-10,000	$30	
-100,000	$300	
+Companies	List fees with one start unit	
+100	$0.301	
+1,000	$3.001	
+10,000	$30.001	
+100,000	$300.001	
 What is charged, and when
 Event	Price	Charged when	
 Company	$0.003	One company record saved to the dataset: status, incorporation date, type, RoC, capital, registered office, company email and website, compliance flags, and the board of directors with DIN when requested. CINs and names that are not found, and unchanged companies in watchlist mode, are never charged.	
@@ -4186,8 +4214,9 @@ Sagar Defence Engineering	Mainboard	Open	22 Dec 2026	₹98	+1.3%
 Ecofuel Systems India	SME	Open	21 Dec 2026	₹108	+21.3%	
 Six real rows, read on 22 December 2026.
 1,000 report rows cost $5
-How many report rows?Open on ApifyThe free $5 a month on Apify covers about 1,000 report rows.
-List price, checked 25 December 2026. What is charged
+How many report rows?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,000 report rows at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 18 Oct 2026
 A live GMP report had about 50 rows (every upcoming, open and recently listed IPO), the calendar about 30, and the year-to-date subscription, IPO-list and listing-performance reports about 280 to 300 rows each. The default run (GMP plus calendar, about 80 rows) costs about $0.40 and finishes in under 30 seconds.
 
@@ -4330,7 +4359,7 @@ maxItems	Stop after this many records (0 = no limit). Each record costs $0.005; 
 
 Price
 Rows left out by your filters are free.
-Report rows	Cost	
+Report rows	List fees	
 100	$0.50	
 1,000	$5	
 10,000	$50	
@@ -4390,7 +4419,7 @@ Unstop	Data Entry - Tally	PUNAM ENERGY PVT LTD	Ahmedabad	₹3 lakh
 Six real rows, read on 22 December 2026.
 No fee of its own
 The boards it searches charge their own price per job, plus a small start fee each, in your Apify account. Platform usage may apply.
-Open on ApifyListing and fields checked 25 December 2026.
+Open on ApifyListing and fields checked 27 December 2026.
 The ten boards behind it
 Salaries are turned into LPA so that boards can be compared, and the same job on two boards becomes one row. What a board publishes about pay and duties differs.
 Naukri
@@ -4493,7 +4522,7 @@ Hirist	Python Developer - AI/ML	Vy Systems	Bangalore	6 to 11 years
 Six real rows, read on 22 December 2026.
 No fee of its own
 The boards it searches charge their own price per job, plus a small start fee each, in your Apify account. Platform usage may apply.
-Open on ApifyListing and fields checked 25 December 2026.
+Open on ApifyListing and fields checked 27 December 2026.
 The ten boards behind it
 Salaries are turned into LPA so that boards can be compared, and the same job on two boards becomes one row. What a board publishes about pay and duties differs.
 Naukri
@@ -4578,8 +4607,9 @@ Incorporated	Company	Activity	State	Paid-up capital
 21 Dec 2026	Aaditva Engicorp Private Limited	Manufacture of fabricated metal…	Maharashtra	₹100,000	
 Six real rows, read on 22 December 2026.
 1,000 companies cost $3
-How many companies?Open on ApifyThe free $5 a month on Apify covers about 1,666 companies.
-List price, checked 25 December 2026. What is charged
+How many companies?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -4682,11 +4712,11 @@ skipIds	CINs (or LLPINs) you already have.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Companies	Cost with one start	
-100	$0.30	
-1,000	$3	
-10,000	$30	
-100,000	$300	
+Companies	List fees with one start unit	
+100	$0.301	
+1,000	$3.001	
+10,000	$30.001	
+100,000	$300.001	
 What is charged, and when
 Event	Price	Charged when	
 Company	$0.003	One newly incorporated company saved to the dataset: name, CIN, incorporation date, type, RoC, state, category and class, NIC activity, authorised and paid-up capital, registered office with PIN code, number of directors. Companies skipped by only-new mode, skipIds or the filters are never charged.	
@@ -4731,8 +4761,9 @@ Data Analyst	Target in India	Bangalore	2 to 6 years	BigQuery, Hive, Looker
 Data Analyst	PubScale	Bangalore	2 to 5 years	Looker, Metabase, NumPy	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 21 Oct 2026
 python matched 4,300 open Instahyre jobs (2,600 in Bangalore), react 1,600, data science 8,000 (title and skill-tag matching is broad), devops work-from-home 134. The default run (50 python jobs with descriptions) took 22 seconds on the Apify platform on 30 Oct 2026 and cost $0.04 plus the $0.001 start fee; 30 of the 50 were in Bangalore and 22 came from companies under 100 people.
 
@@ -4810,8 +4841,8 @@ Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 16 input fields
 Field	What it does	
 queries	One Instahyre search per item, matched against job titles and skill tags, e.g. python, react, data science, devops, product management, java developer. Put cities in locations. Leave the list with one item for a quick first run.	
-allJobs	On: ignore the keywords and deliver the open jobs of the whole board, without the per-keyword cap. Default: off. One search reaches the first 9,975 jobs of about 131,800 (23 Dec 2026), about $8 at $0.0008 a job; set maxJobs for less. For more of the board run one search per city, company size or experienceYears. There is no date filter, so use it with onlyNewSinceLastRun: later runs deliver and charge only new jobs. * as a keyword does the same.	
-locations	Cities as Instahyre lists them: Bangalore, Mumbai, Delhi, Gurgaon, Noida, Hyderabad, Chennai, Pune, or Work From Home for remote jobs. Regions such as South India and about 300 smaller cities also work. Several = any of them. Bengaluru, Gurugram, Bombay and Remote are understood. An unknown name is left out and named in the status message; if none is known, the run stops and charges no job. Empty = all of India.	
+allJobs	Ignore the keywords and deliver the open jobs of the whole board, for job aggregators and tech-hiring trackers. One search reaches the first 9,975 jobs, because Instahyre opens no result past that; it listed about 131,800 open jobs on 23 Dec 2026. For more of the board, run one search per city, company size or experienceYears; each reaches up to 9,975 jobs, and the status message says how many were not reached. Instahyre has no date filter, so combine it with Only new jobs since the last run: later runs open only the jobs they have not delivered. locations, company size, job type and maxJobs still apply; the per-keyword cap does not.	
+locations	Optional. Cities as Instahyre lists them: Bangalore, Mumbai, Delhi, Gurgaon, Noida, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad, or Work From Home for remote roles; regions such as South India and about 300 smaller cities also work. Several cities = any of them. Common alternative spellings (Bengaluru, Gurugram, Bombay, Remote) are mapped. An unknown name is left out and named in the status message; when no name is known, the run stops before its first search and charges nothing.	
 minExperience	Only jobs whose stated experience range reaches at least this many years (0-30). Checked on each job page; jobs that state no range are kept.	
 maxExperience	Only jobs whose stated experience range starts at or below this many years (0-30). 1 or 2 is a good early-career filter.	
 experienceYears	Instahyre's own experience filter: only jobs open to a candidate with exactly this many years (the job's range must cover it). Applied by the site before anything is fetched, so it is the cheapest way to narrow a search; combine with minExperience/maxExperience for a band.	
@@ -4828,11 +4859,11 @@ skipJobIds	Array of job IDs you already have (the id field from earlier runs), e
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One job with its full description: title, company profile, experience range, skills, functions, locations, posted date, job URL.	
@@ -4893,8 +4924,9 @@ Agentic AI Lead (Architect)	Synthlane	United States	Senior	11 Dec 2026
 Territory Development Representative…	Sustain.Life	France	Mid-level	11 Dec 2026	
 Six real rows, read on 11 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 17 Nov 2026
 Jobgether listed 173,013 remote jobs when a broad search ran on 17 Nov 2026. A default run returned the 50 newest in 2 seconds; data engineer 200 jobs in 10 seconds; python in Germany 128 jobs; a broad search 1,000 distinct jobs in about a minute. The site serves 500 jobs per search, so wider searches are split by employment type and experience level; one uncapped run reached 9,557 jobs, 2,350 of them posted in the last 24 hours.
 
@@ -5002,11 +5034,11 @@ skipJobIds	Jobgether job IDs you already have (the id field, 24 characters); the
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One job saved to the dataset, with the description and requirements when you ask for them. Jobs left out by a filter, already delivered in only-new mode or listed in skipJobIds are never charged.	
@@ -5049,8 +5081,9 @@ In the Mix	8 Jan 2027	San Francisco	Free	82
 Mission Control Hackathon	9 Jan 2027	San Francisco	Free	61	
 Six real rows, read on 22 December 2026.
 1,000 events cost $1.50
-How many events?Open on ApifyThe free $5 a month on Apify covers about 3,333 events.
-List price, checked 25 December 2026. What is charged
+How many events?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 3,332 events with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 19 Oct 2026, on the Apify platform
 San Francisco listed 105 upcoming events; three cities (San Francisco, New York, London) gave 100 events with full details in 36 seconds for $0.15 plus the $0.001 start fee. The default run (the 25 soonest San Francisco events with details) takes about 10 seconds and costs $0.04.
 
@@ -5170,11 +5203,11 @@ skipEventIds	Event ids you already have (the id field from earlier runs, e.g. ev
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Events	Cost with one start	
-100	$0.15	
-1,000	$1.50	
-10,000	$15	
-100,000	$150	
+Events	List fees with one start unit	
+100	$0.151	
+1,000	$1.501	
+10,000	$15.001	
+100,000	$150.001	
 What is charged, and when
 Event	Price	Charged when	
 Event	$0.0015	One Luma event saved to the dataset: id, URL, name, start/end (UTC + local + timezone), in-person/online, venue, address, city, region, country, GPS, free/paid, price range and currency, sold-out, spots remaining, approval, guest count, organiser calendar (name, URL, website, socials), hosts (name, bio, profile URL, website, LinkedIn/X/Instagram handles), categories, cover image, full description (text + HTML) and ticket types. Details included in the price; skipped or filtered events are never charged.	
@@ -5239,8 +5272,9 @@ Listing	Project	Locality	City	Carpet area	Price
 3 BHK apartment	Lodha World Crest	Lower Parel	Mumbai	1,500 sq ft	₹12.75 Cr	
 Six real rows, read on 22 December 2026.
 1,000 listings cost $1
-How many listings?Open on ApifyThe free $5 a month on Apify covers about 5,000 listings.
-List price, checked 25 December 2026. What is charged
+How many listings?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -5332,11 +5366,11 @@ skipIds	Magicbricks listing ids you already have. Not saved, not charged.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Listings	Cost with one start	
-100	$0.10	
-1,000	$1	
-10,000	$10	
-100,000	$100	
+Listings	List fees with one start unit	
+100	$0.101	
+1,000	$1.001	
+10,000	$10.001	
+100,000	$100.001	
 What is charged, and when
 Event	Price	Charged when	
 Listing	$0.001	One property listing saved to the dataset: price, price per sq ft, areas, rooms, locality, project, developer, posting date, coordinates. Listings skipped by only-new mode, skipIds or the filters are never charged.	
@@ -5376,8 +5410,9 @@ Data Analyst - Inventory	Aster Pharmacy	Bengaluru	0 to 2 years	₹2 to 3 lakh
 Data analyst	Doosrigaadi Services	Chennai +1	2 to 7 years	₹0.8 to 2 lakh		
 Five real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 All 35 fields
@@ -5472,11 +5507,11 @@ skipJobIds	Naukri job IDs you already have (the id field, e.g. 041126017601); th
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One Naukri job saved to the dataset, including the full description and job-page details when descriptions are on. Jobs skipped by only-new mode, skipJobIds or the title filter are never charged.	
@@ -5520,10 +5555,77 @@ Date	Symbol	Company	Category	PDF
 22 Dec 2026	TALBROAUTO	Talbros Automotive Components…	Outcome of Board Meeting	1.71 MB	
 Six real rows, read on 22 December 2026.
 1,000 filing rows cost $5
-How many filing rows?Open on ApifyThe free $5 a month on Apify covers about 1,000 filing rows.
-List price, checked 25 December 2026. What is charged
-Measured on 10 Nov 2026
-NSE carried 6,933 equity announcements for 2-9 Nov 2026 (904 to 1,530 on each of the five trading days 2-6 Nov, 234 on Monday 9 Nov) and 14,045 for October; one run returned the whole week in 6 seconds. The same day it listed 2,027 corporate actions with a 2026 ex-date, 661 bulk and block deals for the week, and 2,648 offer documents. A {} run returns the 50 newest announcements in about 4 seconds.
+How many filing rows?Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,000 filing rows at this rate.
+List price, checked 27 December 2026. What is charged
+
+Quarterly results from the original XBRL
+
+Keep the reporting basis when you join filings. On 14 December 2026, IL&FSENGG filed two results for the quarter ending 30 September. Both show ₹399,700,000 in revenue, but the profit figures differ. Open either source to check the numbers.
+
+Basis and filing	Net profit (₹)	Basic EPS (₹)	
+Consolidated	-72,685,000	-0.55	
+Standalone	-72,897,000	-0.56	
+
+Amounts are in rupees. Use symbol, periodEnd and basis to compare results. Keep id to distinguish revisions.
+
+Try the SQLite example offline with four real rows. Check an estimate or import files again while keeping distinct versions. No token needed.
+
+Open the Actor and paste this into the JSON input to count recent filings for free. Dates refer to filing dates. With estimateOnly off, ten results cost at most $0.05 at list price.
+
+{
+  "reports": [
+    "financialResults"
+  ],
+  "daysBack": 5,
+  "maxItems": 10,
+  "estimateOnly": true
+}
+
+For updates, set onlyNew to true from the first delivery and keep the same stateName and filters. If you hit the ten-row limit, finish the window before moving on.
+
+How much would a historical export cost?
+
+We counted 181,786 distinct equity announcements on the NSE list from 1 January through 25 December 2026. This snapshot, checked on 26 December, excludes the final six days of 2026. It covers announcements only.
+
+At the displayed rates, allow $772.60 on Scale or $636.26 on Business for that count, rounded up to the cent. Subscription fees are separate. Check your remaining monthly allowance before ordering. Splitting dates does not reset it.
+
+Count your dates with estimateOnly first. It saves no rows and costs nothing. Use the row count and your plan price in the ESTIMATE record. Round the fee up to a cent when setting a limit. The exchange can revise its list.
+
+{
+  "reports": [
+    "announcements"
+  ],
+  "segments": [
+    "equities"
+  ],
+  "fromDate": "2026-01-01",
+  "toDate": "2026-12-25",
+  "maxItems": 0,
+  "estimateOnly": true
+}
+
+Prefer smaller downloads? The Python date range client checks the total limit before buying and resumes interrupted downloads. You can preview the dates offline. For this sample, 14 separate limits rounded up to cents add up to $772.66 on Scale or $636.32 on Business. Only the buy command starts paid runs.
+
+See 14 shorter windows and their spending limits
+
+These are separate estimates for each window at list price. May and August each exceeded 20,000 rows, so we split them in two. Check the dates you need again before ordering.
+
+Dates in 2026	Rows	Limit at list price	
+1–31 Jan	12,731	$63.66	
+1–28 Feb	16,398	$81.99	
+1–31 Mar	11,065	$55.33	
+1–30 Apr	12,545	$62.73	
+1–15 May	8,647	$43.24	
+16–31 May	12,114	$60.57	
+1–30 Jun	14,595	$72.98	
+1–31 Jul	16,985	$84.93	
+1–15 Aug	13,587	$67.94	
+16–31 Aug	7,472	$37.36	
+1–30 Sep	17,172	$85.86	
+1–31 Oct	14,059	$70.30	
+1–30 Nov	15,706	$78.53	
+1–25 Dec	8,710	$43.55	
 
 What is in a row
 
@@ -5802,7 +5904,7 @@ estimateOnly	Count the rows this input would deliver with no row limit and price
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Filing rows	Cost	
+Filing rows	List fees	
 100	$0.50	
 1,000	$5	
 10,000	$50	
@@ -5857,8 +5959,9 @@ Remote Sales Performance Manager: US Wireless…	70	$1,000 a month	22 Dec 2026
 Digital Ads Expert	36	$1,000 to 2,000 a month	22 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $2
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 2,500 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 2,499 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -5943,11 +6046,11 @@ skipIds	OnlineJobs.ph job ids you already have (the number at the end of the job
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.20	
-1,000	$2	
-10,000	$20	
-100,000	$200	
+Jobs	List fees with one start unit	
+100	$0.201	
+1,000	$2.001	
+10,000	$20.001	
+100,000	$200.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.002	One OnlineJobs.ph job saved to the dataset with type of work, wage (as written and parsed), hours per week, skills, posting time and full description. Jobs left out by filters, only-new mode or skipIds, and jobs deleted by the employer, are never charged.	
@@ -5996,8 +6099,9 @@ Executive Sous Chef-Expat	Marriott International	Cairo, Egypt, Egypt	Culinary	13
 IT-Coordinator	Marriott International	Egypt, Egypt	Information Systems &…	13 Dec 2026	
 Six real rows, read on 13 December 2026.
 1,000 jobs cost $5
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 1,000 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 18 Oct 2026
 Open jobs on verified career sites: Kotak Mahindra Bank 16,521, Marriott International 13,286, JPMorgan Chase 7,262, EXL Service 2,841, Oracle 2,372, DTCC 452. On 21 Oct 2026 one run read Oracle's and Marriott's sites together and returned 80 jobs posted in the last 7 days in 15 seconds.
 
@@ -6109,11 +6213,11 @@ maxJobs	Hard cap for the whole run across all sites (0 = no cap).
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.50	
-1,000	$5	
-10,000	$50	
-100,000	$500	
+Jobs	List fees with one start unit	
+100	$0.501	
+1,000	$5.001	
+10,000	$50.001	
+100,000	$500.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.005	One job with full details: title, locations, posted date, job function/family, description, qualifications, custom fields, apply URL.	
@@ -6123,7 +6227,6 @@ Ready-made examples
 Up to 300 open jobs on Oracle's career site
 JPMorgan Chase jobs in India posted this week (Oracle HCM)
 Weekly hiring tracker: JPMorgan, Kotak, DTCC (Oracle HCM)
-Oracle Recruiting Cloud jobs API: many career sites at once
 
 Questions
 How much does it cost to scrape an Oracle career site?
@@ -6179,8 +6282,9 @@ Kawalerka 35,36 m2 w Nałęczowie woj.…	Nałęczów	35 m²	PLN 8,201	PLN 290,0
 Mieszkanie 55 m2 I piętro Radom ul…	Radom	55 m²	PLN 7,545	PLN 415,000	22 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 listings cost $1
-How many listings?Open on ApifyThe free $5 a month on Apify covers about 5,000 listings.
-List price, checked 25 December 2026. What is charged
+How many listings?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 22 Dec 2026
 Otodom listed 24,400 flats for rent in Poland and Imovirtual 11,300 in Portugal. One run per country returned them, each listing once: 11,316 for Portugal, 24,280 for Poland.
 
@@ -6327,11 +6431,11 @@ maxResultsPerSearch	Cap per location and property type.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Listings	Cost with one start	
-100	$0.10	
-1,000	$1	
-10,000	$10	
-100,000	$100	
+Listings	List fees with one start unit	
+100	$0.101	
+1,000	$1.001	
+10,000	$10.001	
+100,000	$100.001	
 What is charged, and when
 Event	Price	Charged when	
 Listing	$0.001	One property listing saved, with the fields of the results page.	
@@ -6369,8 +6473,9 @@ Episode	Podcast	Published	Transcribed	Words
 Trump Lame-Duck President, Senate Wraps Up The…	Up First from NPR	21 Dec 2026	3 minutes	478	
 One real row, read on 22 December 2026.
 1,000 audio minutes cost $2.50
-How many audio minutes?Open on ApifyThe free $5 a month on Apify covers about 2,000 audio minutes.
-List price, checked 25 December 2026. What is charged
+How many audio minutes?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,999 audio minutes with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -6470,11 +6575,11 @@ country	Two-letter country of Apple's podcast directory used to look up a podcas
 
 Price
 You pay for the minutes of audio it turns into text. The computing time is included.
-Audio minutes	Cost with one start	
-100	$0.25	
-1,000	$2.50	
-10,000	$25	
-100,000	$250	
+Audio minutes	List fees with one start unit	
+100	$0.251	
+1,000	$2.501	
+10,000	$25.001	
+100,000	$250.001	
 What is charged, and when
 Event	Price	Charged when	
 Audio minute (fast model)	$0.0025	One minute of audio transcribed with the fast model (Whisper tiny), counted per episode and rounded up. Links that do not open, files without speech and episodes delivered before are not charged.	
@@ -6527,8 +6632,9 @@ Your Python or SQL on a dataset or JSON rows, with pandas and DuckDB installed. 
 From start to result our daily pandas example took 8 seconds at the median; the slowest of 27 runs to 24 December 2026 took 15.
 27 of our 27 checks from 23 November to 24 December 2026 returned rows.
 1,000 runs cost $2
-How many runs?Open on ApifyThe free $5 a month on Apify covers about 2,500 runs.
-List price, checked 25 December 2026. What is charged
+How many runs?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 2,499 runs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -6594,19 +6700,16 @@ failRunOnError	Off (default): the run succeeds and the Dataset gets one row with
 
 Price
 You pay for each run of your code. The computing time is included.
-Runs	Cost with one start	
-100	$0.20	
-1,000	$2	
-10,000	$20	
-100,000	$200	
+Runs	List fees with one start unit	
+100	$0.201	
+1,000	$2.001	
+10,000	$20.001	
+100,000	$200.001	
 What is charged, and when
 Event	Price	Charged when	
 Code run	$0.002	One execution of your Python or SQL, including the first 10 seconds of run time. Charged once per run before the code starts. Rows returned and files saved are not charged.	
 Extra 10 seconds of run time	$0.002	Each started 10 seconds after the first 10, counted from the start of package installation to the end of your code, per GB of run memory. A run of 1-10 seconds has none.	
 Actor Start	$0.001	Each run, per GB of memory	
-
-Ready-made examples
-DuckDB SQL on JSON Rows: GROUP BY Through One API Call
 
 Questions
 Can I run pandas in n8n Cloud?
@@ -6656,8 +6759,9 @@ Auction	County	Sale	Status	Judgment	Assessed value
 15 Dec 2026	Orange, FL	Foreclosure	Canceled	$345,716	$246,130	
 Six real rows, read on 22 December 2026.
 1,000 auction rows cost $5
-How many auction rows?Open on ApifyThe free $5 a month on Apify covers about 1,000 auction rows.
-List price, checked 25 December 2026. What is charged
+How many auction rows?Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,000 auction rows at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -6750,7 +6854,7 @@ estimateOnly	true = free quote: reads the sale calendars only, counts the schedu
 
 Price
 Rows left out by your filters are free.
-Auction rows	Cost	
+Auction rows	List fees	
 100	$0.50	
 1,000	$5	
 10,000	$50	
@@ -6785,8 +6889,9 @@ Video	Opening line	Posted	Words
 Instagram, @natgeo	By the time autumn blows in, the four and a half month old…	28 Nov 2026	168	
 One real row, read on 22 December 2026.
 1,000 audio minutes cost $4
-How many audio minutes?Open on ApifyThe free $5 a month on Apify covers about 1,250 audio minutes.
-List price, checked 25 December 2026. What is charged
+How many audio minutes?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,249 audio minutes with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -6880,11 +6985,11 @@ maxProxyPercent	A link that meets a login or rate wall is tried once more throug
 
 Price
 You pay for the minutes of audio it turns into text. The computing time is included.
-Audio minutes	Cost with one start	
-100	$0.40	
-1,000	$4	
-10,000	$40	
-100,000	$400	
+Audio minutes	List fees with one start unit	
+100	$0.401	
+1,000	$4.001	
+10,000	$40.001	
+100,000	$400.001	
 What is charged, and when
 Event	Price	Charged when	
 Audio minute (fast model)	$0.004	One minute of a video's audio transcribed with the fast model (Whisper tiny), counted per video and rounded up. Failed links, videos without speech, music tracks and videos delivered before are not charged.	
@@ -6893,7 +6998,6 @@ Actor Start	$0.001	Each run, per GB of memory
 
 Ready-made examples
 Instagram Reel Transcript with Timestamps and SRT
-TikTok Video to Text and SRT Subtitles
 
 Questions
 How accurate is it?
@@ -6947,8 +7051,9 @@ pressure switch	Direct purchase	14 Dec 2026	24 Dec 2026	Free
 تحديث وتطوير نظام الناقل الهوائي الطبي لعينات…	Public tender	14 Dec 2026	4 Jan 2027	SAR 500	
 Six real rows, read on 15 December 2026.
 1,000 tenders cost $3
-How many tenders?Open on ApifyThe free $5 a month on Apify covers about 1,666 tenders.
-List price, checked 25 December 2026. What is charged
+How many tenders?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,666 tenders at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 9 Nov 2026
 The Etimad portal listed 291,416 tenders in total. On 9 Nov 2026 the last-two-days example returned 183 new tenders (about 90 a day) with agency, activity, region, type, deadlines and document fee; a {} run returns the 50 newest in about 10 seconds. Awarded tenders add bidders, the awarded supplier and the award value.
 
@@ -7094,7 +7199,7 @@ stateName	Name of the only-new memory. Use a different name for each independent
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Tenders	Cost	
+Tenders	List fees	
 100	$0.30	
 1,000	$3	
 10,000	$30	
@@ -7145,8 +7250,9 @@ Financial Analyst	BASUDHAMAX MULTITRADE PRIVATE…	Chittoor +9	1 to 5 years	21 D
 Payment Analyst - Transactions	Bask HR Consulting Pvt. Ltd.	All India	4 to 9 years	21 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 30 Oct 2026
 the default run (50 newest python jobs with descriptions) took 23 seconds on the Apify platform and cost $0.04 plus the $0.001 start fee. All 50 had a description, 19 showed a salary range, every posting was 1-3 days old, and the cities were Pune 18, Bangalore 17, Hyderabad 16, Chennai 7. On 26 Oct 2026, data analyst in Bangalore and Pune with 2 years of experience, posted in the last 3 days, gave 20 jobs from the first few pages (98 others were older, elsewhere or for another experience band, and were not charged).
 
@@ -7246,11 +7352,11 @@ skipJobIds	Shine job ids you already have (the id field). They are neither fetch
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One Shine job saved to the dataset: id, URL, title, company, cities, experience range, salary (text and numbers), skills, industry, function, employment type, badges, posting and expiry dates and the full description (text + HTML). Skipped or filtered jobs are never charged.	
@@ -7303,8 +7409,9 @@ hubspot.com	669,200	909,700	$1,784,000	mailchimp.com
 apify.com	91,600	98,340	$67,820	soliddirectory.com	
 Three real rows, read on 22 December 2026.
 1,000 domains cost $3
-How many domains?Open on ApifyThe free $5 a month on Apify covers about 1,666 domains.
-List price, checked 25 December 2026. What is charged
+How many domains?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,666 domains with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Which domains need another look?
 A domain with no figures gets a free row. If an answer still cannot be matched to the domain after a check of its own, the scraper skips it without a fee. Three mismatches in a row stop the run. Read OUTPUT.unverifiedDomains and OUTPUT.notDeliveredItems before you retry; the list shows up to 2,000 items. Retry only the missing ones. Each run has its own start fee.
 
@@ -7404,11 +7511,11 @@ historyMonths	How many months of history a full report carries, newest last. 24 
 
 Price
 Rows left out by your filters are free.
-Domains	Cost with one start	
-100	$0.30	
-1,000	$3	
-10,000	$30	
-100,000	$300	
+Domains	List fees with one start unit	
+100	$0.301	
+1,000	$3.001	
+10,000	$30.001	
+100,000	$300.001	
 What is charged, and when
 Event	Price	Charged when	
 Domain overview	$0.003	One domain SpyFu has figures for, in overview mode: latest month, up to five organic and five paid competitors, countries. Also the price of a full report whose history SpyFu did not answer. A part SpyFu does not answer is named in the row. Domains without figures are not charged.	
@@ -7417,7 +7524,6 @@ Actor Start	$0.001	Each run, per GB of memory
 
 Ready-made examples
 SpyFu Domain Overview: SEO Clicks & Google Ads Budget in Bulk
-SpyFu Report: Competitors, Top Keywords & Monthly History
 
 Questions
 Is there a SpyFu API?
@@ -7463,8 +7569,9 @@ RELIANCE	Reliance Industries Limited	Oil & Gas - Refining &…	₹1,227.7	20.4	0
 HDFCBANK	HDFC Bank Limited	Private Banks	₹863.3	16.7	1.8%	
 Three real rows, read on 22 December 2026.
 1,000 full profiles cost $20
-How many full profiles?Open on ApifyThe free $5 a month on Apify covers about 250 full profiles.
-List price, checked 25 December 2026. What is charged
+How many full profiles?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 250 full profiles at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 18 Oct 2026
 Tickertape listed 77 indices; a NIFTY 500 constituent run returns 500 rows for $1, and a full profile carries 10 years of statements plus the shareholding history. On 21 Oct 2026 five full profiles (Reliance, TCS, Infosys, HDFC Bank, ICICI Bank) took 17 seconds.
 
@@ -7611,7 +7718,7 @@ maxItems	Stop after this many records (0 = no limit). Useful to cap the cost of 
 
 Price
 Rows left out by your filters are free.
-Full profiles	Cost	
+Full profiles	List fees	
 100	$2	
 1,000	$20	
 10,000	$200	
@@ -7672,8 +7779,9 @@ Published	Company	Company no.	Notice	Business
 22 Dec 2026	Reflo Sports Ltd	13131817	Appointment of Administrators	Sports goods manufactutuer and…	
 Six real rows, read on 22 December 2026.
 1,000 notices with details cost $5
-How many notices with details?Open on ApifyThe free $5 a month on Apify covers about 1,000 notices with details.
-List price, checked 25 December 2026. What is charged
+How many notices with details?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 1,000 notices with details at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 17 Oct 2026
 In the week of 11 to 17 Oct 2026 The Gazette published 138 winding-up petitions and 43 administration appointments; HMRC presented 56% of the 620 petitions of the prior 30 days. On 21 Oct 2026 the 48-hour corporate-insolvency example returned 100 notices with 98 structured records.
 
@@ -7797,7 +7905,7 @@ maxItems	Stop after this many notices have been delivered. Default 40, about $0.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Notices with details	Cost	
+Notices with details	List fees	
 100	$0.50	
 1,000	$5	
 10,000	$50	
@@ -7806,9 +7914,6 @@ What is charged, and when
 Event	Price	Charged when	
 Notice	$0.002	One Gazette notice from the feed.	
 Notice details	$0.003	Structured linked-data record for one notice: company number, addresses, court, case, dates, practitioners.	
-
-Ready-made examples
-UK winding-up petitions published this week
 
 Questions
 How much does it cost to monitor UK winding-up petitions?
@@ -7862,8 +7967,9 @@ Harmonic Analysis Engineer	Hitachi	Job	Chennai
 Business Analyst	Cisco	Job	Bangalore Urban		
 Six real rows, read on 22 December 2026.
 1,000 entries cost $1.50
-How many entries?Open on ApifyThe free $5 a month on Apify covers about 3,333 entries.
-List price, checked 25 December 2026. What is charged
+How many entries?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 3,332 entries with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 30 Oct 2026
 the default run (50 newest jobs + 50 newest internships with descriptions) took 7 seconds on the Apify platform and cost $0.15 plus the $0.001 start fee. 81 of the 100 were paid, 42 showed a salary or stipend figure, 26 were work from home and 49 were open to freshers; every listing had been posted the day before. On 26 Oct 2026, 137 jobs had been posted in the last 3 days, 47 of them in Bangalore or remote; 60 open jobs and 309 internships were work from home, 146 internships were unpaid, and 89 hackathons were offline (in person). Results come newest first.
 
@@ -7984,11 +8090,11 @@ skipIds	Unstop listing ids you already have (the id field).
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Entries	Cost with one start	
-100	$0.15	
-1,000	$1.50	
-10,000	$15	
-100,000	$150	
+Entries	List fees with one start unit	
+100	$0.151	
+1,000	$1.501	
+10,000	$15.001	
+100,000	$150.001	
 What is charged, and when
 Event	Price	Charged when	
 Opportunity	$0.0015	One Unstop listing saved to the dataset (job, internship, hackathon, competition, quiz, workshop or scholarship): id, URL, title, organiser, locations, workplace type, salary or stipend, eligibility, skills, registration dates and deadline, team size, entry fee, prizes, registration and view counts, and the full description (text + HTML). Skipped or filtered listings are never charged.	
@@ -8049,8 +8155,9 @@ Analyste Développeur(se) Perl / Python F/H	CGI	Grenoble	Full time	18 Dec 2026
 Développeur Python - Défense & Sécurité…	Sopra Steria	Courbevoie	Full time	18 Dec 2026	
 Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 Measured on 30 Oct 2026
 the default run (20 python jobs with descriptions) took 5 seconds on the Apify platform and cost $0.017 including the start fee. All 20 were in France (Lyon, Toulouse, Paris, Lille among the offices), 17 full-time and 3 internships, 12 with partial remote, 18 posted in French and 2 in English; 17 listed skills and 5 disclosed a salary.
 
@@ -8154,11 +8261,11 @@ stateName	Optional stable name for an only-new feed (maximum 120 characters). Sa
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One delivered public WTTJ job: full description when enabled, company profile, offices, contract and remote labels, disclosed salary as provided.	
@@ -8207,8 +8314,9 @@ Data Analyst	Star Rays (Star Rays)	Surat	Engineer	₹15,000 to 35,000
 Data Analyst	Vishnu Enterprises	Chennai	Engineer	₹20,000 to 25,000	
 Five real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
-How many jobs?Open on ApifyThe free $5 a month on Apify covers about 6,250 jobs.
-List price, checked 25 December 2026. What is charged
+How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -8296,11 +8404,11 @@ skipIds	WorkIndia job ids you already have (the number at the end of the job URL
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Jobs	Cost with one start	
-100	$0.08	
-1,000	$0.80	
-10,000	$8	
-100,000	$80	
+Jobs	List fees with one start unit	
+100	$0.081	
+1,000	$0.801	
+10,000	$8.001	
+100,000	$80.001	
 What is charged, and when
 Event	Price	Charged when	
 Job	$0.0008	One WorkIndia job saved to the dataset with employer, location, monthly salary range, requirements and full description. Jobs left out by filters, only-new mode or skipIds are never charged.	
@@ -8346,8 +8454,9 @@ Apartamento com 2 Quartos à venda, 105m²	Pinheiros	São Paulo	105 m²	R$ 2,000
 Apartamento com 3 Quartos à venda, 126m²	Perdizes	São Paulo	126 m²	R$ 2,030	R$ 1,600,000	
 Six real rows, read on 22 December 2026.
 1,000 listings cost $1
-How many listings?Open on ApifyThe free $5 a month on Apify covers about 5,000 listings.
-List price, checked 25 December 2026. What is charged
+How many listings?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
+List price, checked 27 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -8440,7 +8549,7 @@ MCP address for any other agent: https://mcp.apify.com/?tools=data_daemon/zap-im
 Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 19 input fields
 Field	What it does	
-locations	One per line: City, UF (São Paulo, SP), a state code alone (SC) for the whole state, Neighborhood, City, UF (Moema, São Paulo, SP), a city without the state, or a search link copied from zapimoveis.com.br or vivareal.com.br (its city, neighborhood and sale or rent are used). Each location is its own search. Accents are optional: names are checked against the portals' own location search, and the status message says when one is unknown.	
+locations	One per line: "City, UF" (e.g. São Paulo, SP, Curitiba, PR, Belo Horizonte, MG) or a state code alone (SC) for the whole state. Also accepted: Neighborhood, City, UF (Moema, São Paulo, SP), a city without the state, and a search link copied from zapimoveis.com.br or vivareal.com.br (its city, neighborhood and sale or rent are used). Each location is its own search. Names are checked against the portals' own location search, so accents are optional (Sao Jose do Rio Preto, SP); the run's status message says when a name is unknown.	
 business	Listings for sale (sale) or for rent (rent; priceBrl is the rent per rentalPeriod, monthly by default).	
 includeShortStays	Rentals only: also return listings priced per day (temporada / short stays). Off by default, so every rent is monthly.	
 portals	zap (zapimoveis.com.br), vivareal (vivareal.com.br) or both. Both portals belong to OLX Brasil and read one listing database (1,610 of 1,612 listings were on both in a 31 Oct 2026 test), so one portal is enough; with both selected a listing id is delivered once.	
@@ -8462,11 +8571,11 @@ skipIds	Listing ids you already have.
 
 Price
 Rows left out by your filters or by only-new mode are free.
-Listings	Cost with one start	
-100	$0.10	
-1,000	$1	
-10,000	$10	
-100,000	$100	
+Listings	List fees with one start unit	
+100	$0.101	
+1,000	$1.001	
+10,000	$10.001	
+100,000	$100.001	
 What is charged, and when
 Event	Price	Charged when	
 Listing	$0.001	One property listing saved to the dataset: price, condo fee, IPTU, areas, rooms, address with coordinates, created date, agency and CRECI, photos. Listings skipped by only-new mode, skipIds or the filters are never charged.	
@@ -9553,74 +9662,80 @@ Source: https://datadmon.github.io/dubai-property-data/
 
 <h2 id="full-exports">What a full export costs</h2>
 
-You can check every line below yourself. A quote counts the rows, tells you the price and is free.
+You can get a free quote for transactions and rents. For building projects, [check the price and limit the number of rows](/actors/dubai-real-estate-projects/) before you run the export. The projects tool has no free quote mode.
+
+Select months, check an ESTIMATE file and preview the monthly sales export at https://datadmon.github.io/dubai-property-data/#sales-planner
+
+### Examples from 8 December 2026
+
+Use the quote input under each example for a current count. Rent estimates count unit rows. Turn on `oneRowPerContract` to merge units and project copies of a lease when you export.
 
 Export	Rows	Costs	
 Rents	
 All rents of 20261,080,729 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	1,080,729	$1,513on Business	
+	1,080,729	$1,513.03on Business	
 New home leases of 2026359,843 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "contractVersion": "new", "usage": "residential", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	359,843	$612on Scale	
+	359,843	$611.74on Scale	
 Commercial rents of 2026241,809 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "usage": "commercial", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	241,809	$411on Scale	
+	241,809	$411.08on Scale	
 All rents of November 2026100,166 rowsFree quote input
 {"fromDate": "2026-11-01", "toDate": "2026-11-30", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	100,166	$170on Scale	
+	100,166	$170.29on Scale	
 Business Bay rents of 202651,298 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "areas": ["Business Bay"], "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai rent contracts. It returns the count and the price, and charges nothing.
-	51,298	$87on Scale	
+	51,298	$87.21on Scale	
 Sales	
 Sales, mortgages and gifts of 2026up to 201,603 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 201,603	up to $343on Scale	
+	up to 201,603	up to $342.73on Scale	
 Sales of 2026up to 147,673 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 147,673	up to $251on Scale	
+	up to 147,673	up to $251.05on Scale	
 Off-plan sales of 2026up to 98,466 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "offplan", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 98,466	up to $167on Scale	
+	up to 98,466	up to $167.40on Scale	
 Ready sales of 2026up to 49,207 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "sales", "offPlan": "ready", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 49,207	up to $98on Starter	
+	up to 49,207	up to $98.42on Starter	
 Mortgages of 2026up to 44,767 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "transactionGroup": "mortgages", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 44,767	up to $90on Starter	
+	up to 44,767	up to $89.54on Starter	
 Sales, mortgages and gifts of November 2026up to 21,313 rowsFree quote input
 {"fromDate": "2026-11-01", "toDate": "2026-11-30", "maxItems": 0, "estimateOnly": true}
 Paste it on Dubai property sales. It returns the count and the price, and charges nothing.
-	up to 21,313	up to $43on Starter	
+	up to 21,313	up to $42.63on Starter	
 Abu Dhabi	
 Abu Dhabi sales of 202629,758 rowsFree quote input
 {"fromDate": "2026-01-01", "toDate": "2026-12-08", "maxItems": 0, "estimateOnly": true}
 Paste it on Abu Dhabi property sales. It returns the count and the price, and charges nothing.
-	29,758	$60on Starter	
-Quotes of 8 December 2026, priced on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. Apify’s prices, read 24 December 2026.
-“2026” runs from 1 January to 8 December. “Up to” means the count includes a few days around the range, so the file is smaller.
+	29,758	$59.52on Starter	
+Quotes of 8 December 2026, rounded up to cents on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. Apify’s prices, read 24 December 2026.
+In this table “2026” runs from 1 January to 8 December. Rent counts are unit rows before merging contracts. A sales quote can include extra days, so the exported file may be smaller.
 
-Two things to know before a big order. The Dubai register itself answers for the current year only. Our two Dubai tools keep 2026 after New Year, from a copy we store. Abu Dhabi has sales back to January 2019.
+The Dubai register itself answers for the current year only. Our two Dubai tools keep 2026 after New Year, from a copy we store. Check the dates shown in the quote before ordering the final days of December. Abu Dhabi has sales back to January 2019.
 
 <a id="free-sample-quote-your-slice-set-the-cap-export"></a><a id="sample-quote-then-export-with-a-spending-cap"></a>
 
 ## From sample to full file
 
 1. **Open a sample.** The [files below](#free-sample-files) are real output, 500 rows each.
-2. **Ask for a quote.** Put your dates and filters in the input and set `"estimateOnly": true`. You get a count and a price, no rows and no charge. Spell it exactly like that: a misspelt option is ignored and the run is a normal, paid export.
-3. **Set the limit.** Copy the suggested maximum from the quote into **Maximum cost per run**, and check that your account allows it under **Billing, Limits**. The lower of the two counts.
-4. **Export.** Change `estimateOnly` to `false` and start. Take rents and transactions one calendar month at a time. A job that cannot finish within its time or limit is refused before the first row.
-5. **Check it is complete.** The run status says how many rows it saved, and says “Stopped early” if it did not finish.
+2. **Quote sales or rents.** Enter your dates and filters. Set `"maxItems": 0` for the full range and `"estimateOnly": true` for a free quote. Check the spelling and the boolean value. A misspelt field can start a paid export.
+3. **Check each month.** For a long range, use the monthly figures in the run’s `ESTIMATE` record. Set **Maximum cost per run** for that month and check the balance under **Billing, Limits**. The lower limit applies.
+4. **Export one month.** Set the dates for that month, check the filters and change `estimateOnly` to `false` only when ready to pay. Some oversized jobs are refused up front. A run that stops after saving rows can still charge for those rows.
+5. **Check delivery.** Read the saved count and any “Stopped early” message before starting another run. Starting a new export for the same dates can charge for the same rows again.
 
 ## Free sample files
 
@@ -9628,7 +9743,7 @@ No form, no account. Read on 9 November 2026 from the Dubai Land Department’s 
 
 
 
-**The whole of 2026 as medians.** [Rents by area, size and month](/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (8,049 rows from 453,532 Ejari contracts) and [sale prices by area and month](/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (1,512 rows from 125,405 sales), free to use with a link. [How the tables are made](/data/dubai-2026/README.md).
+**2026 medians through part of December.** [Flat rents by area, size and month](/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) cover 453,532 Ejari contracts through 21 December. [Flat and villa sale prices by area and month](/data/dubai-2026/dubai-sales-2026-by-area-month.csv) cover 125,405 sales through 22 December. Both files are free to use with a link. [How the tables are made](/data/dubai-2026/README.md).
 
 ### The same area under two names
 
@@ -9667,7 +9782,7 @@ Turn on `onlyNew` and give the feed a name. Each run then delivers, and charges,
 
 | Feed | New rows a day | Costs a month |
 |---|---:|---:|
-| Sales, mortgages and gifts | 520 to 570 | $31 to $34 |
+| Sales, mortgages and gifts | 520 to 570 | $31.20 to $34.20 |
 | Rents | 3,300 to 3,600 | $198 to $216 |
 
 ```json
@@ -9678,11 +9793,11 @@ The same input works for rents; call that feed `ejari-daily`. Building projects 
 
 Counted on 9 November 2026. A feed looks at today and the two days before it (UTC). Start it first, then end your older export one day before its window, so you do not pay for the overlap. Keep the same filters and name on every run. It remembers rows for 120 days, project records for 400.
 
-For a whole year of sales, this [archive script](https://dev.to/daemondata/dubais-2026-property-transactions-leave-dlds-open-data-on-31-december-how-to-keep-a-full-copy-in-13gd) orders one run a month and picks up where it stopped without paying twice.
+For several months of sales, the [Python archive script](/data/dubai/dubai_2026_archive.py) can preview the dates and caps offline with `--plan`. Keep the manifest so it can recover a recorded run’s dataset. If a start is uncertain or a month is partial, check the run on Apify before ordering again.
 
 ## What to watch for in the rows
 
-- **One building, many rows.** A rent contract for several units has one row per unit, and each repeats the whole amount. Set `oneRowPerContract` to merge them: October 2026 had 112,045 rows and about 87,300 after merging.
+- **One lease, many rows.** Each unit can repeat the whole rent. DLD can also list the same lease under several project names. Set `oneRowPerContract` to merge both kinds of repeats before adding up rents.
 - **Registration is not move-in.** Rents are picked by registration date. Of 5,511 rows registered for Business Bay in October 2026, 1,496 have a lease that starts in another month. Use `"dateType": "startDate"` if you need that instead.
 - **The quote can be high.** For sales it reads a few extra days around your range. The October 2026 quote allowed 23,904 rows; the export saved 17,562.
 - **Two sales can share a number.** The 11,902 October sales have 11,900 transaction numbers. Do not remove duplicates by number alone.
@@ -9705,11 +9820,11 @@ Sales and rents go back to 1 January 2026, and we store a copy of that year. On 
 
 **How much is a full month, and how much is a year?**
 
-The 17,562 transaction rows of October 2026 cost $35, the 11,902 sales alone $24. The table at the top has 1 January to 8 December 2026.
+At the list price, 17,562 transaction rows for October 2026 cost about $35.124. The 11,902 sales alone cost about $23.804. The example table covers 1 January to 8 December 2026. Check the dates in the planner for a longer range.
 
 **Why can one Ejari contract appear as many rows?**
 
-A contract for a building or a labour camp is published as one row per unit, each with the whole contract’s rent. Every row carries `unitsInContract`; `oneRowPerContract: true` merges them and you pay per contract.
+A contract for several units can repeat the whole rent on every row. The same lease can appear under several project names. Set `oneRowPerContract: true` to merge those rows and pay once for each merged contract.
 
 **Is there personal data?**
 
@@ -10092,7 +10207,7 @@ The grey market premium is unofficial sentiment. This page measures past differe
 
 Get fresh figures by API
 
-The India IPO Tracker returns the same gmpPerformance report as JSON, CSV or Excel, plus live premiums, the calendar and subscription figures. 1,000 report rows cost $5, so 303 rows come to $1.52. Ask for enough rows to cover the whole report; a capped run is not the full year.
+The India IPO Tracker returns the same gmpPerformance report as JSON, CSV or Excel, plus live premiums, the calendar and subscription figures. 1,000 report rows cost $5, so 303 rows come to $1.515. Ask for enough rows to cover the whole report; a capped run is not the full year.
 
 curl -X POST 'https://api.apify.com/v2/actors/data_daemon~india-ipo-tracker/run-sync-get-dataset-items?timeout=120&maxTotalChargeUsd=3' \
   -H "Authorization: Bearer $APIFY_TOKEN" \
