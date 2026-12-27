@@ -3,6 +3,8 @@
 Install with pip install apify-client==2.5.0.
 Preview offline with --plan. For an export, set APIFY_TOKEN in your environment.
 Use the free ESTIMATE to set a separate limit for each end date or a fixed cap.
+Match --group to your quote. The default includes sales, mortgages and gifts.
+Keep one selection per month in each folder. A broader export may contain rows already purchased.
 
     python dubai_2026_archive.py --max-usd-per-month 50 --from-month 10 --through 2026-10-31 --plan
     python dubai_2026_archive.py --max-usd-per-month 50 --from-month 10 --through 2026-10-31
@@ -30,6 +32,15 @@ YEAR = 2026
 OUT = pathlib.Path("dld-2026")
 TIMEOUT_SECS = 3600
 TERMINAL_STATUSES = {"SUCCEEDED", "FAILED", "TIMED-OUT", "ABORTED"}
+FILTERS = {
+    "all": {},
+    "sales": {"transactionGroup": "sales"},
+    "mortgages": {"transactionGroup": "mortgages"},
+    "gifts": {"transactionGroup": "gifts"},
+    "offplan": {"transactionGroup": "sales", "offPlan": "offplan"},
+    "ready": {"transactionGroup": "sales", "offPlan": "ready"},
+}
+LABELS = {"sales": "Sales", "mortgages": "Mortgage", "gifts": "Gifts"}
 
 
 class ArchiveError(RuntimeError):
@@ -179,6 +190,8 @@ def download_month(client, run, input_data, final_path, recorded_cap):
     rows = 0
     valid = True
     dataset = client.dataset(run["defaultDatasetId"])
+    label = LABELS.get(input_data.get("transactionGroup"))
+    stage = input_data.get("offPlan")
     try:
         with temporary_path.open("w", encoding="utf-8") as stream:
             for item in dataset.iterate_items():
@@ -190,8 +203,10 @@ def download_month(client, run, input_data, final_path, recorded_cap):
                 except ValueError:
                     valid = False
                 valid &= input_data["fromDate"] <= date <= input_data["toDate"]
-                if input_data.get("transactionGroup") == "sales":
-                    valid &= item.get("group") == "Sales"
+                if label:
+                    valid &= item.get("group") == label
+                if stage:
+                    valid &= item.get("offPlan") is (stage == "offplan")
             sync_file(stream)
 
         evidence = completion_evidence(run, input_data, recorded_cap, rows)
@@ -279,20 +294,19 @@ def recover(client, manifest_path, manifest, key, run_input, final_path):
 
 
 def recorded_input(key):
-    match = re.fullmatch(r"(2026-\d\d-01)_(2026-\d\d-\d\d)(_sales)?", key)
+    match = re.fullmatch(r"(2026-\d\d-01)_(2026-\d\d-\d\d)(?:_([a-z]+))?", key)
     if not match:
         raise ArchiveError("Unexpected month key. Use the original manifest.")
-    first, last, sales = match.groups()
+    first, last, selection = match.groups()
+    if selection is not None and (selection == "all" or selection not in FILTERS):
+        raise ArchiveError("Unexpected receipt filter. Check the original manifest.")
     try:
         start, end = dt.date.fromisoformat(first), dt.date.fromisoformat(last)
     except ValueError:
         raise ArchiveError("Invalid date in the original manifest.") from None
     if start.month != end.month:
         raise ArchiveError("A receipt must cover a single month.")
-    body = {"fromDate":first, "toDate":last, "maxItems":0}
-    if sales:
-        body["transactionGroup"] = "sales"
-    return body
+    return {"fromDate":first, "toDate":last, "maxItems":0, **FILTERS[selection or "all"]}
 
 
 def collect(client, out, attach=None):
@@ -340,7 +354,11 @@ def collect(client, out, attach=None):
         print(f"Checked {len(manifest)} recorded month(s). No new order submitted.")
 
 
-def archive(client, out, through, sales, max_usd_per_month, from_month=1, *, month_caps=None, max_usd_total=None):
+def archive(client, out, through, sales, max_usd_per_month, from_month=1, *,
+            month_caps=None, max_usd_total=None, group=None):
+    if group is not None and (sales or group not in FILTERS):
+        raise ArchiveError("Choose one transaction group for this order.")
+    selection = "sales" if sales else group or "all"
     windows = list(months(through, from_month))
     caps = limits(windows, max_usd_per_month, month_caps, max_usd_total)
     out.mkdir(exist_ok=True)
@@ -359,13 +377,11 @@ def archive(client, out, through, sales, max_usd_per_month, from_month=1, *, mon
         # Check the whole request before ordering the first missing month.
         orders = []
         for (first, last), cap in zip(windows, caps):
-            suffix = "_sales" if sales else ""
+            suffix = "" if selection == "all" else "_" + selection
             key = f"{first}_{last}{suffix}"
             final_path = out / f"{key}.jsonl"
             entry = manifest.get(key)
-            run_input = {"fromDate": first.isoformat(), "toDate": last.isoformat(), "maxItems": 0}
-            if sales:
-                run_input["transactionGroup"] = "sales"
+            run_input = recorded_input(key)
             if entry is None:
                 if last > utc_today():
                     raise ArchiveError(f"{key}: new orders require dates through today (UTC).")
@@ -453,7 +469,9 @@ def main():
     parser.add_argument("--through", type=dt.date.fromisoformat)
     parser.add_argument("--from-month", type=int, help="first month of 2026 to include (1–12)")
     parser.add_argument("--plan", action="store_true", help="show dates and spending limits offline, then exit")
-    parser.add_argument("--sales", action="store_true")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--sales", action="store_true", help="same as --group sales")
+    selection.add_argument("--group", choices=tuple(FILTERS), help="match your quote, default all groups")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument(
         "--max-usd-per-month",
@@ -470,7 +488,7 @@ def main():
     if args.attach and not args.collect:
         parser.error("--attach requires --collect")
     if args.collect:
-        if args.through is not None or args.from_month is not None or args.plan or args.sales or args.max_usd_total is not None:
+        if args.through is not None or args.from_month is not None or args.plan or args.sales or args.group is not None or args.max_usd_total is not None:
             parser.error("--collect uses only the original dates, filters and limits")
     else:
         args.through = args.through or last_month_end
@@ -481,8 +499,9 @@ def main():
         except ArchiveError as error:
             parser.error(str(error))
     if args.plan:
+        group = "sales" if args.sales else args.group or "all"
         for (first, last), cap in zip(windows, caps):
-            print(first, last, "sales" if args.sales else "all groups", "cap USD", cap)
+            print(first, last, "all groups" if group == "all" else group, "cap USD", cap)
         print("If every month needs a new run, combined caps in USD:", sum(caps))
         return
 
@@ -496,7 +515,7 @@ def main():
             collect(client, OUT, args.attach)
         else:
             archive(client, OUT, args.through, args.sales, args.max_usd_per_month, args.from_month,
-                    month_caps=args.month_caps, max_usd_total=args.max_usd_total)
+                    month_caps=args.month_caps, max_usd_total=args.max_usd_total, group=args.group)
     except ArchiveError as error:
         parser.exit(1, f"{error}\n")
     except Exception:

@@ -20,11 +20,21 @@
     const rows = jobs.reduce((sum, m) => sum + m.rows, 0);
     return {price, group, jobs, rows, cents: cost(rows, price), input: quoteInput(months, group)};
   }
-  function readQuote(q, choice) {
+  function readQuote(q, choice, now = Date.now()) {
     // Accept only the requested unfiltered (or group-filtered) job. Do not use
     // readyInput from a file to create a paid command or infer missing month costs.
     const ready = q?.readyInput;
     const input = choice.input;
+    const archive = q?.registerCopy;
+    if (archive != null) {
+      const date = v => typeof v === 'string' && /^2026-\d\d-\d\d$/.test(v)
+        && Number.isFinite(Date.parse(v)) && new Date(v).toISOString().slice(0,10) === v;
+      if (!date(archive.fromDate) || !date(archive.toDate) || archive.fromDate > archive.toDate)
+        throw new Error('The stored dates in this quote are invalid. Get a new quote.');
+      if (archive.fromDate > input.fromDate || archive.toDate < input.toDate)
+        throw new Error('This run can read the 2026 register from ' + archive.fromDate + ' to ' + archive.toDate +
+          '. Choose dates inside that range and get a new quote before ordering.');
+    }
     const defaults = {transactionGroup: 'all', offPlan: 'all', freehold: 'all', propertyType: 'all',
       usage: 'all', dateFilter: 'transactionDate', onlyNew: false, includeArabic: false};
     const expected = {...defaults, ...input, estimateOnly: false};
@@ -40,7 +50,10 @@
       throw new Error('The quoted rate differs from this plan. Check your plan and request a fresh quote.');
     }
     const stamp = Date.parse(q.countedAt);
-    if (!Number.isFinite(stamp) || stamp > Date.now() + 60000) throw new Error('Cannot verify when this quote was made.');
+    if (!Number.isFinite(stamp) || stamp > now + 60000) throw new Error('Cannot verify when this quote was made.');
+    const switchTime = Date.parse('2027-01-01T00:00:00+04:00');
+    if (stamp < switchTime && now >= switchTime)
+      throw new Error('This quote predates the Dubai year change. Get a fresh quote to check the dates available in the 2026 copy.');
     const day = new Date(stamp).toISOString().slice(0, 10);
     function verify(rows, dollars) {
       if (!Number.isSafeInteger(rows) || rows < 1 || !Number.isSafeInteger(rows * choice.price)
@@ -86,11 +99,13 @@
     return Number(dollars) * 100 + Number(cents.padEnd(2, '0'));
   }
   function preview(choice, checked, budget) {
-    if (!['all', 'sales'].includes(choice.group) || (budget !== null && checked.sum > budget)) return '';
+    if (!['all', 'sales', 'mortgages', 'gifts', 'offplan', 'ready'].includes(choice.group)
+        || (budget !== null && checked.sum > budget)) return '';
+    const selection = choice.group === 'all' ? '' : choice.group === 'sales' ? ' --sales' : ' --group ' + choice.group;
     const {fromDate, toDate} = choice.input;
     const caps = choice.jobs.map((job, i) => job.input.toDate + '=' + (checked.limits[i] / 100).toFixed(2));
     return 'python dubai_2026_archive.py --plan --from-month ' + Number(fromDate.slice(5, 7)) +
-      ' --through ' + toDate + (choice.group === 'sales' ? ' --sales' : '') +
+      ' --through ' + toDate + selection +
       ' --max-usd-total ' + (checked.sum / 100).toFixed(2) + ' --month-caps ' + caps.join(' ');
   }
   if (typeof document === 'undefined') {
@@ -140,6 +155,8 @@
     get('count').textContent = String(choice.jobs.length);
     get('basis').textContent = choice.input.fromDate + ' to ' + choice.input.toDate + ' · $' +
       (choice.price / 1000).toFixed(2) + ' per 1,000 rows. Rounded up to cents. Excludes subscription fees. The quote may be higher because the register reads extra days around each month.';
+    if (choice.group === 'mortgages' || choice.group === 'all')
+      get('basis').textContent += ' One portfolio mortgage can have several rows showing the same amount. Check the registration before adding values.';
     const warning = get('warning');
     warning.hidden = choice.cents <= allowance();
     warning.textContent = warning.hidden ? '' : 'This estimate exceeds the ' + tier.selectedOptions[0].textContent +

@@ -9793,13 +9793,14 @@ The same input works for rents; call that feed `ejari-daily`. Building projects 
 
 Counted on 9 November 2026. A feed looks at today and the two days before it (UTC). Start it first, then end your older export one day before its window, so you do not pay for the overlap. Keep the same filters and name on every run. It remembers rows for 120 days, project records for 400.
 
-For several months of sales, the [Python archive script](/data/dubai/dubai_2026_archive.py) can preview the dates and caps offline with `--plan`. Keep the manifest so it can recover a recorded run’s dataset. If a start is uncertain or a month is partial, check the run on Apify before ordering again.
+For several months at once, the [Python archive script](/data/dubai/dubai_2026_archive.py) previews the dates, filters and spending limits offline with `--plan`. Use `--sales` for sales only or `--group` with `mortgages`, `gifts`, `offplan` or `ready`. Without a filter, it orders all groups. Keep the manifest. To recover an existing download, use `--collect` in the original folder. Check any partial month on Apify before ordering again.
 
 ## What to watch for in the rows
 
 - **One lease, many rows.** Each unit can repeat the whole rent. DLD can also list the same lease under several project names. Set `oneRowPerContract` to merge both kinds of repeats before adding up rents.
 - **Registration is not move-in.** Rents are picked by registration date. Of 5,511 rows registered for Business Bay in October 2026, 1,496 have a lease that starts in another month. Use `"dateType": "startDate"` if you need that instead.
 - **The quote can be high.** For sales it reads a few extra days around your range. The October 2026 quote allowed 23,904 rows; the export saved 17,562.
+- **A portfolio mortgage can repeat its full amount.** In our copy from 1 January through 22 December 2026, 6,804 mortgage rows belonged to 336 multi-row portfolio groups. Each group shared a `transactionNumber`, `transactionDateTime`, `procedure` and AED amount. Check those fields together before adding values. Each property row can be useful even when the amount repeats.
 - **Two sales can share a number.** The 11,902 October sales have 11,900 transaction numbers. Do not remove duplicates by number alone.
 - **Project names repeat.** Of 6,848 off-plan sales in October, 4,105 matched a project by name and 1,962 by name and area. Check the doubtful ones.
 - **Filters differ.** `areas` works on rents. Sales ignore it and send the whole city, so filter those by area after the download.
