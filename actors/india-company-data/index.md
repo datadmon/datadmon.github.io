@@ -30,6 +30,14 @@ A full $5 Apify credit covers up to 1,666 companies with one start unit at this 
 
 List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
+Check a list before you run
+
+## Check a company list before you run it
+
+Use one list at a time. For names only, clear **CINs** first. The Actor reads CINs before names under a row limit. With no entries it runs a paid three-company sample.
+
+In Apify, replace the **entire JSON input** with your list. If you use **Bulk edit**, press **Set** after pasting. Check both lists and the maximum charge before starting. For a long run, save the run ID so you can retrieve the dataset without ordering it twice.
+
 ## Measured on 11 Nov 2026
 
 A run looked up **204 Indian companies in 8 minutes** with no failed lookup: 80% carried a company email, 86% a current board (3.6 directors on average), 98% a register status. A second run over a four-company watchlist returned nothing and charged nothing, because no record had changed.

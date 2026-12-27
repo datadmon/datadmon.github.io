@@ -1,0 +1,24 @@
+/* Scoped to the existing MCA lookup page. */
+#company-list {margin:2rem 0 2.5rem;min-width:0}
+#company-list [hidden] {display:none!important}
+.company-check {margin:1.1rem 0;padding:clamp(.9rem,3vw,1.45rem);border:1px solid var(--line);border-radius:14px;background:var(--tint);min-width:0}
+.company-check .company-choices {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.7rem 1rem}
+.company-check label {display:grid;gap:.3rem;font-weight:600;min-width:0}
+.company-check textarea,.company-check select {display:block;width:100%;max-width:100%;min-width:0;border:1px solid var(--soft);border-radius:7px;background:var(--paper);color:var(--ink);font:400 1.05rem/1.35 var(--text);padding:.6rem .65rem}
+.company-check textarea {resize:vertical;min-height:6rem;overflow-wrap:anywhere}
+.company-check #company-code {margin-top:.8rem;font:1rem/1.45 ui-monospace,monospace}
+.company-check textarea::placeholder {color:var(--soft);opacity:.84}
+.company-check .company-bar {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.15rem .8rem;margin:.6rem 0 .25rem}
+.company-check .company-actions {justify-content:flex-start;margin-top:1rem}
+.company-check button {cursor:pointer;min-height:44px;white-space:normal}
+.company-check button:not(.btn) {font:600 1rem var(--text);text-decoration:underline;text-underline-offset:.22em;color:var(--ink);border:none;background:transparent;padding:.25rem 0}
+.company-check button:disabled {opacity:.55;cursor:default}
+.company-check :focus-visible {outline:3px solid var(--new);outline-offset:3px}
+.company-check .btn {border:0}
+.company-check p {margin:.35rem 0 0;overflow-wrap:anywhere}
+#company-error,#company-summary {padding:.75rem 1rem;margin-top:1rem;border-radius:7px;background:var(--paper);border-left:4px solid var(--cyan-line)}
+#company-error {border-color:var(--old)}
+#company-summary p:first-child {margin-top:0}
+#company-count {font:700 1.12rem var(--display);margin-right:.4rem}
+#company-repeats {font-size:1rem;color:var(--soft)}
+#company-feedback:empty {display:none}
