@@ -20,5 +20,13 @@
 #company-error {border-color:var(--old)}
 #company-summary p:first-child {margin-top:0}
 #company-count {font:700 1.12rem var(--display);margin-right:.4rem}
-#company-repeats {font-size:1rem;color:var(--soft)}
+#company-repeats {display:inline-block;max-width:100%;font-size:1rem;color:var(--soft)}
 #company-feedback:empty {display:none}
+#company-split {margin:1rem 0}
+#company-size {margin-top:.3rem;max-width:22rem}
+#company-parts {margin-top:.8rem;padding-top:.35rem;border-top:1px solid var(--line)}
+#company-parts .company-bar {gap:.15rem .5rem}
+#company-range {width:auto;max-width:100%;font:600 1.02rem/1.4 var(--text);font-variant-numeric:tabular-nums}
+@media (max-width:530px) {
+  #company-range {order:-1;flex-basis:100%}
+}

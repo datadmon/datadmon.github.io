@@ -27,8 +27,8 @@
 <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=93643d9c5c">
-<link rel="stylesheet" href="/assets/company-list.css?v=f4b9411982">
-<script defer src="/assets/company-list.js?v=054cc9474c"></script>
+<link rel="stylesheet" href="/assets/company-list.css?v=9e8cb6ca97">
+<script defer src="/assets/company-list.js?v=705c49a279"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "SoftwareApplication", "@id": "https://datadmon.github.io/actors/india-company-data/#app", "name": "India Company Data API (MCA) – CIN Lookup, Directors & Email", "alternateName": "data_daemon/india-company-data", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "url": "https://datadmon.github.io/actors/india-company-data/", "sameAs": "https://apify.com/data_daemon/india-company-data", "installUrl": "https://apify.com/data_daemon/india-company-data", "description": "India MCA company data and CIN lookup API for KYB: look up Indian companies by CIN or name, in a run or with one HTTP request. Status, incorporation date, capital, RoC, registered office, company email and website, compliance flags, directors with DIN. Watchlist mode. $3 per 1,000 companies.", "publisher": {"@id": "https://datadmon.github.io/#org"}, "offers": {"@type": "Offer", "price": 3.0, "priceCurrency": "USD", "url": "https://apify.com/data_daemon/india-company-data/pricing", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 3.0, "priceCurrency": "USD", "referenceQuantity": {"@type": "QuantitativeValue", "value": 1000, "unitText": "companys"}}}}, {"@type": "WebPage", "@id": "https://datadmon.github.io/actors/india-company-data/", "url": "https://datadmon.github.io/actors/india-company-data/", "name": "MCA company data API: CIN lookup and directors", "description": "Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3.", "dateModified": "2026-12-27", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "about": {"@id": "https://datadmon.github.io/actors/india-company-data/#app"}, "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Data APIs", "item": "https://datadmon.github.io/actors/"}, {"@type": "ListItem", "position": 3, "name": "MCA company data API"}]}]}</script>
 <script defer src="/assets/site.js?v=0a44f18b4b"></script>
 </head>
@@ -59,6 +59,25 @@ under a row limit. With no entries it runs a paid three-company sample.</p>
     <p id="company-error" hidden></p><div id="company-summary" hidden>
       <p><strong id="company-count"></strong> <span id="company-repeats"></span></p>
       <p id="company-amount"></p><p id="company-limit" class="small"></p>
+    </div>
+  </div>
+  <div id="company-split" hidden>
+    <label for="company-size">Entries per run</label>
+    <select id="company-size" aria-describedby="company-timing">
+      <option value="0">Whole list in one run</option>
+      <option value="100">100</option><option value="250">250</option>
+      <option value="500">500</option><option value="1000">1,000</option>
+    </select>
+    <p id="company-timing" class="small"></p>
+    <div id="company-parts" hidden>
+      <div class="company-bar">
+        <button type="button" id="company-prev" aria-label="Previous part">Previous</button>
+        <select id="company-range" aria-label="Go to part"></select>
+        <button type="button" id="company-next" aria-label="Next part">Next</button>
+      </div>
+      <p id="company-part-price" role="status"></p>
+      <p class="small">Copy each part once and save its run ID. Changing the list or part size returns you to part 1.
+        This page does not start or track runs.</p>
     </div>
   </div>
   <div class="company-bar company-actions">

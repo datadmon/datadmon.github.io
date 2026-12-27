@@ -1,4 +1,4 @@
-// The list never leaves the page. The clipboard is used only on an explicit copy.
+// The list stays in this page. Handle only text the visitor pastes or explicitly copies.
 (() => {
   'use strict';
   const cin = /^[LU]\d{5}[A-Z]{2}\d{4}[A-Z]{3}\d{6}$/;
@@ -49,16 +49,30 @@
     return { count: entries.length, repeats, input };
   }
 
-  function cost(rates, count, name) {
+  // Slice only after validating and removing duplicates across the entire list.
+  function partOf(input, size, index) {
+    const kind = input.cins.length ? 'cins' : 'companyNames';
+    const entries = input[kind], count = entries.length;
+    if (!count || input.maxItems !== count || (input.cins.length && input.companyNames.length) ||
+        !Number.isSafeInteger(size) || size < 0) throw new Error('Invalid list');
+    const step = size || count, parts = Math.ceil(count / step);
+    if (!Number.isSafeInteger(index) || index < 0 || index >= parts) throw new Error('Invalid part');
+    const start = step * index, stop = Math.min(start + step, count);
+    const selection = { ...input, [kind]: entries.slice(start, stop), maxItems: stop - start };
+    return { parts, first: start + 1, last: stop, input: selection };
+  }
+
+  function cost(rates, count, name, runs = 1) {
+    if (!Number.isSafeInteger(runs) || runs < 1 || runs > count) throw new Error('Invalid run count');
     if (!Object.hasOwn(plans, name) || !Number.isSafeInteger(count) || count <= 0 || rates.block !== 1) throw new Error('Invalid order');
     const [tier, limit] = plans[name];
-    const unit = rates.unit[tier], start = rates.start[tier];
+    const unit = rates.unit[tier], start = rates.start[tier] * runs;
     const results = unit * count, total = results + start;
     if (![unit, start, results, total].every(v => Number.isSafeInteger(v) && v > 0)) throw new Error('Check prices');
     return { results, start, total, over: total > limit * 1000000 };
   }
   if (typeof document === 'undefined') {
-    if (typeof module !== 'undefined') module.exports = { prepare, cost, money };
+    if (typeof module !== 'undefined') module.exports = { prepare, partOf, cost, money };
     return;
   }
   const box = document.querySelector('[data-company-check]');
@@ -69,7 +83,8 @@
   const get = key => box.querySelector('#company-' + key);
   const kind = get('kind'), plan = get('plan'), entries = get('entries'), code = get('code');
   const copy = get('copy'), view = get('view'), feedback = get('feedback');
-  let revision = 0, previousQuote;
+  const size = get('size'), range = get('range'), prev = get('prev'), next = get('next');
+  let revision = 0, previousQuote, index = 0;
   // Keep the adjacent price estimate consistent while a valid list is being prepared.
   // Preserve a visitor's independent calculator values when clearing the list.
   function reflectList(count) {
@@ -111,20 +126,71 @@
       'Use 21-character company numbers. A valid format cannot confirm a match in the register.';
     if (names && entries.value.includes(',')) get('hint').textContent +=
       ' Commas stay on the same line. The search treats them as spaces, so use a CIN for an exact lookup.';
-    reflectList(count);
-    if (!count) { preview(false); return; }
-    const pricing = cost(rates, count, plan.value);
+    const split = get('split'), parts = get('parts');
+    split.hidden = count <= 100;
+    if (!count) {
+      index = 0;
+      parts.hidden = true;
+      for (const key of ['count', 'repeats', 'amount', 'limit', 'timing']) get(key).textContent = '';
+      copy.textContent = 'Copy input JSON';
+      range.replaceChildren();
+      get('part-price').textContent = '';
+      reflectList(0);
+      preview(false);
+      return;
+    }
+    // Keep the selector usable after a correction to a pasted list.
+    for (const option of size.options) option.disabled = Number(option.value) >= count;
+    if (Number(size.value) >= count) size.value = '0';
+    const part = partOf(result.input, Number(size.value), index);
+    const many = part.parts > 1;
+    const pricing = cost(rates, count, plan.value, part.parts);
+    const selected = cost(rates, part.input.maxItems, plan.value);
+    reflectList(part.input.maxItems);
     get('count').textContent = label(count) + (names ? (count === 1 ? ' name' : ' names') : (count === 1 ? ' CIN' : ' CINs'));
     get('repeats').textContent = result.repeats ? label(result.repeats) + (result.repeats === 1 ? ' duplicate removed' : ' duplicates removed') : '';
-    get('amount').textContent = 'Up to ' + money(pricing.total) + ' with one start unit. ' +
-      money(pricing.results) + ' for matches and ' + money(pricing.start) + ' to start at up to 1 GB.';
+    get('amount').textContent = 'Up to ' + money(pricing.total) +
+      (many ? ' across ' + label(part.parts) + ' runs. ' : ' with one start unit. ') +
+      money(pricing.results) + ' for matches and ' + money(pricing.start) + ' for ' +
+      (many ? 'all starts' : 'one start') + ' at up to 1 GB.' +
+      (many ? ' Splitting adds ' + money(pricing.start - selected.start) + ' in start fees.' : '');
     get('limit').textContent = pricing.over ? 'Above this plan’s monthly ceiling. Check your plan and available credit before placing an order.' :
       'Unmatched entries have no result fee. Check your remaining allowance before starting.';
-    code.value = JSON.stringify(result.input, null, 2);
+    get('timing').textContent = 'The default timeout is one hour. ' +
+      (names ? 'Name searches can be slow. Try 100 per run. Different names can match the same company in separate runs.' :
+        'A previous test took 8 minutes for 204 companies. Times vary.' +
+        (count > 500 ? ' Try 500 CINs per run.' : '')) +
+      ' Check the first run before continuing. Each run has its own start fee.';
+    parts.hidden = !many;
+    prev.disabled = !index;
+    next.disabled = index + 1 >= part.parts;
+    const position = 'Part ' + label(index + 1);
+    if (range.options.length !== (many ? part.parts : 0)) {
+      range.replaceChildren();
+      if (many) {
+        const choices = document.createDocumentFragment();
+        for (let i = 0; i < part.parts; i++) {
+          choices.append(new Option('Part ' + label(i + 1) + ' of ' + label(part.parts), String(i)));
+        }
+        range.append(choices);
+      }
+    }
+    if (many) range.value = String(index);
+    get('part-price').textContent = many ? (part.first === part.last ? 'Entry ' + label(part.first) :
+      'Entries ' + label(part.first) + '–' + label(part.last)) + ' after duplicates are removed. Up to ' +
+      money(selected.total) + ' for this part, including its start fee.' : '';
+    copy.textContent = many ? 'Copy part ' + label(index + 1) + ' JSON' : 'Copy input JSON';
+    code.setAttribute('aria-label', many ? position + ' Apify input JSON' : 'Complete Apify input JSON');
+    code.value = JSON.stringify(part.input, null, 2);
+  }
+  function resetPart() {
+    index = 0;
+    update();
   }
   function clear() {
     entries.value = '';
-    update();
+    size.value = '0';
+    resetPart();
   }
   feeBox.addEventListener('change', event => {
     if (event.target.tagName === 'SELECT' && event.target.value) {
@@ -132,18 +198,37 @@
       if (entries.value) update();
     }
   });
-  kind.addEventListener('change', update);
+  kind.addEventListener('change', () => { size.value = '0'; resetPart(); });
+  size.addEventListener('change', resetPart);
+  range.addEventListener('change', () => { index = Number(range.value); update(); });
+  prev.addEventListener('click', () => { if (!prev.disabled) { index--; update(); } });
+  next.addEventListener('click', () => { if (!next.disabled) { index++; update(); } });
   plan.addEventListener('change', update);
-  entries.addEventListener('input', update);
+  entries.addEventListener('input', resetPart);
+  // Inserting thousands of lines through the native editor can stall the tab.
+  // Replace just the selection in one operation, using only this explicit paste.
+  function insertList(event, text) {
+    if (!event.cancelable || !text || text.length < 4096 || !/[\r\n]/.test(text)) return;
+    event.preventDefault();
+    entries.setRangeText(text.replace(/\r\n?/g, '\n'), entries.selectionStart, entries.selectionEnd, 'end');
+    resetPart();
+  }
+  entries.addEventListener('paste', event => insertList(event, event.clipboardData?.getData('text/plain')));
+  entries.addEventListener('beforeinput', event => {
+    if (!event.isComposing && (event.inputType === 'insertFromPaste' || event.inputType === 'insertText')) {
+      insertList(event, event.data);
+    }
+  });
   get('clear').addEventListener('click', () => { clear(); entries.focus(); });
   view.addEventListener('click', () => { if (code.value) preview(code.hidden); });
   copy.addEventListener('click', async () => {
     update();
     if (!code.value) return;
-    const at = revision;
+    const at = revision, copied = range.selectedOptions[0]?.textContent;
     try {
       await navigator.clipboard.writeText(code.value);
-      if (at === revision) feedback.textContent = 'Copied. Replace the whole JSON input in Apify and review it before starting.';
+      if (at === revision) feedback.textContent = (copied ? copied + ' copied.' : 'Copied.') +
+        ' Replace the whole JSON input in Apify and review it before starting.';
     } catch {
       if (at !== revision) return;
       preview(true);

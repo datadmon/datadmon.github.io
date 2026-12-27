@@ -4060,6 +4060,11 @@ under a row limit. With no entries it runs a paid three-company sample.
 
   This page checks the format in your browser. It sends and saves nothing you paste.
 
+    Entries per run
+
+      Copy each part once and save its run ID. Changing the list or part size returns you to part 1.
+        This page does not start or track runs.
+
 In Apify, replace the entire JSON input with your list. If you use Bulk edit,
 press Set after pasting. Check both lists and the maximum charge before starting.
 For a long run, save the run ID so you can retrieve the dataset without ordering it twice.
