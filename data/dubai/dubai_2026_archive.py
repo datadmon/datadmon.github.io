@@ -222,8 +222,29 @@ def download_month(client, run, input_data, final_path, recorded_cap):
         evidence = completion_evidence(run, input_data, recorded_cap, rows)
         complete = (valid and not incomplete_run(evidence, recorded_cap)
                     and confirmed_rows(evidence, dataset.get() or {}, input_data, rows))
+        snapshot = None
         if not complete:
-            temporary_path.replace(partial_path)
+            # Never replace an earlier readable prefix with a shorter or different response.
+            if rows:
+                checksum = fingerprint(temporary_path)
+                if partial_path.is_symlink():
+                    raise ArchiveError("Use a regular file for the partial download.")
+                if partial_path.exists() and fingerprint(partial_path) != checksum:
+                    copies = final_path.parent / "partial"
+                    if copies.is_symlink():
+                        raise ArchiveError("Use a regular directory for partial downloads.")
+                    copies.mkdir(exist_ok=True)
+                    partial_path = copies / f"{final_path.stem}-{checksum[:16]}.partial.jsonl"
+                if partial_path.is_symlink():
+                    raise ArchiveError("Use a regular file for the partial download.")
+                if partial_path.exists():
+                    if fingerprint(partial_path) != checksum:
+                        raise ArchiveError("An earlier partial file differs. Keep it and inspect the run.")
+                elif os.name == "nt":
+                    temporary_path.rename(partial_path)
+                else:
+                    os.link(temporary_path, partial_path)
+                snapshot = (partial_path.relative_to(final_path.parent).as_posix(), checksum)
         elif not final_path.exists():
             temporary_path.replace(final_path)
         elif not filecmp.cmp(temporary_path, final_path, shallow=False):
@@ -231,7 +252,7 @@ def download_month(client, run, input_data, final_path, recorded_cap):
                 f"{final_path} already exists and differs from the run dataset. "
                 "Check the existing file and the recorded run before moving either file."
             )
-        return rows, complete
+        return rows, complete, snapshot
     finally:
         temporary_path.unlink(missing_ok=True)
 
@@ -287,9 +308,12 @@ def recover(client, manifest_path, manifest, key, run_input, final_path):
         )
 
     check_run(client, run, run_id, run_input)
-    rows, complete = download_month(client, run, run_input, final_path, entry.get("maxTotalChargeUsd"))
+    rows, complete, snapshot = download_month(client, run, run_input, final_path, entry.get("maxTotalChargeUsd"))
     message = run.get("statusMessage") or ""
     entry.update(rows=rows, complete=complete, status=run["status"], message=message)
+    if snapshot:
+        name, checksum = snapshot
+        entry.setdefault("partials", {})[name] = {"rows": rows, "sha256": checksum}
     if complete:
         entry["sha256"] = fingerprint(final_path)
         if LAST_DAY_NOTICE in message:
@@ -297,6 +321,10 @@ def recover(client, manifest_path, manifest, key, run_input, final_path):
     entry.pop("pendingStart", None)
     save_manifest(manifest_path, manifest)
     result = "complete" if complete else f"partial, see the status message of run {run_id}"
+    if snapshot:
+        result += f". For inspection only: {snapshot[0]}"
+    elif not complete:
+        result += ". No new file. Earlier partial downloads are unchanged."
     if complete and entry.get("lastDayOpen"):
         result = "verified snapshot, final day still open"
     print(f"{key}: {rows:,} rows, {result} | {message if entry.get('lastDayOpen') else message[:160]}")
