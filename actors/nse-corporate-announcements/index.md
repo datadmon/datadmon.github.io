@@ -37,6 +37,18 @@ A full $5 Apify credit covers up to 1,000 filing rows at this rate.
 
 List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
+Price your NSE watchlist
+
+## What would my NSE watchlist cost?
+
+For **TCS, RELIANCE and INFY**, we counted **528 equity announcements** from 1 January through 25 December 2026. That export would cost **$2.64** at list price. Checking the count is free.
+
+Checked 27 December 2026 against the [NSE list](https://www.nseindia.com/companies-listing/corporate-filings-announcements). Covers 2,507 symbols with announcements. December stops on the 25th. For 15 tickers that can match a different company, you can see historical counts but cannot copy an order. Check any symbol changes before ordering.
+
+To check a list with no symbol warnings, [open the Actor](https://apify.com/data_daemon/nse-corporate-announcements) and replace the whole JSON input. Set `reports` to `["announcements"]`, `segments` to `["equities"]` and `symbols` to your tickers. Keep `estimateOnly` on and `maxItems` at 0 for an uncapped count. An empty symbol list selects the whole market.
+
+Read `ESTIMATE` before ordering. Only turn off `estimateOnly` after checking the dates, symbols, row count and maximum charge. See the whole market by month.
+
 ## Quarterly results from the original XBRL
 
 Keep the reporting basis when you join filings. On 14 December 2026, IL&FSENGG filed two results for the quarter ending 30 September. Both show ₹399,700,000 in revenue, but the profit figures differ. Open either source to check the numbers.

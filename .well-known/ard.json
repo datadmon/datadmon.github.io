@@ -1382,7 +1382,7 @@
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-27T22:39:40+09:00",
+   "updatedAt": "2026-12-27T23:53:37+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/nse-corporate-announcements",
