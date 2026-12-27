@@ -13,6 +13,8 @@ Free to use, also commercially (licence: [CC BY 4.0](https://creativecommons.org
 
 December is not complete in any file.
 
+**27 December 2026 correction.** The `sales_2026` column counts sales rows in the 110 matched areas through 22 December. Two overlapping December downloads added 6,377 rows in the earlier file. The corrected sum is 122,693. The area matches, rent counts and price tables are unchanged.
+
 ## What the year looks like
 
 - **Rents on new flat leases fell by about 11%** between January and December (index 100 to 89.4). Most of the fall came between March and June. In freehold communities the fall was about 12%, in the other areas about 4%. A stricter comparison, the same project and the same size to 10 square metres, gives a fall of 14% between January/February and October to December.
