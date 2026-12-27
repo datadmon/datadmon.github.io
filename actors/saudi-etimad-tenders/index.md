@@ -2,7 +2,7 @@
 title: "Etimad tenders API: Saudi government tenders | Daemon Data"
 description: "Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3."
 url: https://datadmon.github.io/actors/saudi-etimad-tenders/
-updated: 2026-12-27
+updated: 2026-12-28
 publisher: Daemon Data
 ---
 
@@ -44,6 +44,8 @@ Compare bidders and winning suppliers
 
 In tender 260839000528, the lowest offer was **SAR 5,807.50**. The agency awarded **SAR 7,130**. The lowest bidder’s technical result was غير مطابق (noncompliant). Check the award record before using an offer as the contract amount.
 
+Find past awards by agency and publication year or compare your own export below.
+
 On 8 December 2026 we searched all publication dates for طائرات (aircraft). Of 72 detailed tenders, 69 included both bidders and winners. We counted 367 bidder entries. In **24 of those 69 tenders** the award total differed from the lowest offer. This was one keyword search.
 
 Use `awardTotalSar` for the reported tender total. The lowest offer, `lowestOfferSar`, may cover different items. Each winner’s amount is in `awardedSuppliers`. The document fee is the price of the tender documents.
@@ -63,6 +65,38 @@ For a free quote, paste the following into the Actor’s JSON input. Check the e
   "estimateOnly": true
 }
 ```
+
+## Find past awards by agency
+
+Compare winning bids for tenders published by the General Authority for Statistics and the Digital Government Authority. The year refers to the original publication date. An award can come later.
+
+**2023 example.** On 28 December 2026 (Japan time) we checked the public portal and found 34 tenders from Statistics and 18 from Digital Government. All 52 showed a winner and an award amount. Together they had 324 priced bids. We replayed the responses locally with one watchlist and a limit of 50. The first batch returned 50 tenders, the second returned two and the third returned none. Coverage varies by agency and year.
+
+### Free quote for both agencies in 2023
+
+```
+{
+  "stage": "awarded",
+  "publishedWithin": "any",
+  "fromDate": "2023-01-01",
+  "toDate": "2023-12-31",
+  "agencies": [
+    "016002000000",
+    "162000000000"
+  ],
+  "includeDetails": true,
+  "onlyNew": true,
+  "stateName": "awards-2023-016002000000-162000000000",
+  "maxItems": 50,
+  "estimateOnly": true
+}
+```
+
+Open the [Etimad Actor](https://apify.com/data_daemon/saudi-etimad-tenders), choose JSON under Input and paste the quote. Keep `estimateOnly` set to `true`. The estimate uses listing counts before local date filters and earlier deliveries. It can overstate what is available.
+
+For a paid batch, check the estimate, set the maximum charge and change `estimateOnly` to `false`. Save the run ID. Check `RUN-SUMMARY` before another order. A timeout, missing page or unavailable detail can leave gaps.
+
+Finish one run at a time with the same filters and `stateName`. This skips unchanged listings already delivered to that list. A new name can buy earlier rows again. If a row arrived without details, a repeat can skip it too. The feed needs permission to use a named key-value store. Download a saved dataset again from its original run.
 
 ## Measured on 9 Nov 2026
 

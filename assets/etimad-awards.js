@@ -118,9 +118,153 @@
     }
     return '\ufeff' + out.join('\r\n') + '\r\n';
   }
+  const exampleCodes = ['016002000000', '162000000000'];
+  // Preserve every leading zero. The old Actor normalizes punctuation in watchlist names.
+  function historyInput(directory, selected, year, limit) {
+    if (!Array.isArray(selected) || !selected.length || selected.length > 2 || new Set(selected).size !== selected.length
+      || selected.some(code => typeof code !== 'string' || !/^[0-9]{12}$/.test(code) || !directory.has(code))) return null;
+    if (!['2023', '2024', '2025', '2026'].includes(year) || ![5, 24, 50, 100, 250, 500].includes(limit)) return null;
+    const agencies = [...selected].sort();
+    return {
+      stage:'awarded', publishedWithin:'any', fromDate:year + '-01-01', toDate:year + '-12-31',
+      agencies, includeDetails:true, onlyNew:true, stateName:'awards-' + year + '-' + agencies.join('-'),
+      maxItems:limit, estimateOnly:true
+    };
+  }
+
+  function searchAgencies(directory, query) {
+    const clean = s => normalize(s).replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي')
+      .replace(/[۰-۹]/g, digit => String(digit.charCodeAt(0) - 1776)).replace(/\s+/g, ' ').trim();
+    const term = clean(query);
+    if (!term) return [];
+    const matches = [];
+    for (const [code, name] of directory) {
+      if (code.includes(term) || clean(name).includes(term)) matches.push([code, name]);
+    }
+    return matches;
+  }
+
+  function setupHistory(box) {
+    const get = selector => box.querySelector(selector);
+    const entries = JSON.parse(box.dataset.historyDirectory);
+    const directory = new Map(entries);
+    if (directory.size !== entries.length || !exampleCodes.every(id => directory.has(id))) return;
+    const year = get('[data-year]'), limit = get('[data-limit]');
+    const choices = get('[data-chosen]'), lookup = get('[data-lookup]'), list = get('[data-matches]');
+    const query = get('[data-agency-search]'), cancel = get('[data-cancel-search]'), clear = get('[data-clear-agencies]');
+    const output = get('[data-history-json]'), offer = get('[data-offer]'), copy = get('[data-copy-history]');
+    const message = get('[data-history-message]'), copied = get('[data-copied]'), help = get('[data-estimate-help]');
+    let selected = [...exampleCodes], revision = 0;
+    const choice = (code, name, active) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.dataset.code = code;
+      const label = document.createElement('bdi'), number = document.createElement('span'), action = document.createElement('span');
+      label.lang = 'ar';
+      label.dir = 'rtl';
+      label.textContent = name;
+      const caption = document.createElement('span');
+      caption.className = 'eh-name';
+      caption.append(label);
+      if (exampleCodes.includes(code)) {
+        const translated = document.createElement('small');
+        translated.textContent = code === exampleCodes[0] ? 'General Authority for Statistics' : 'Digital Government Authority';
+        caption.append(translated);
+      }
+      number.textContent = code;
+      number.className = 'eh-code';
+      action.textContent = active ? 'Remove' : 'Add';
+      action.className = 'eh-action';
+      btn.append(caption, number, action);
+      btn.addEventListener('click', () => {
+        selected = active ? selected.filter(s => s !== code) : [...selected, code];
+        query.value = '';
+        refresh();
+        if (selected.length < 2) query.focus();
+        else year.focus();
+      });
+      return btn;
+    };
+    function refresh() {
+      revision++;
+      // Clear all old consent and fee text before reading the next selection.
+      output.textContent = copied.textContent = help.textContent = '';
+      offer.hidden = copy.disabled = true;
+      choices.replaceChildren(...selected.map(code => choice(code, directory.get(code), true)));
+      clear.disabled = !selected.length;
+      clear.textContent = selected.length === 2 ? 'Search other agencies' : 'Clear selection';
+      lookup.hidden = selected.length === 2;
+      const typing = !!query.value.trim();
+      cancel.hidden = !typing;
+      const results = searchAgencies(directory, query.value).filter(([code]) => !selected.includes(code));
+      list.replaceChildren(...results.slice(0, 6).map(([code, name]) => choice(code, name, false)));
+      get('#agency-matches').textContent = !typing ? 'Enter part of the name or code to find another agency.'
+        : !results.length ? 'No other matching agency in this directory. Check the name or clear your search.'
+        : results.length > 6 ? 'Showing six of ' + integer.format(results.length) + ' matches. Type more to narrow the list.'
+        : results.length === 1 ? 'One matching agency.' : results.length + ' matching agencies.';
+      const order = historyInput(directory, selected, year.value, Number(limit.value));
+      message.textContent = typing ? 'Add an agency or clear the search to prepare your quote.'
+        : !order ? 'Choose an agency and a valid batch size to get the quote input.' : '';
+      message.hidden = !message.textContent;
+      if (!order || typing) return;
+      get('[data-max]').textContent = 'Up to $' + (order.maxItems / 100).toFixed(2);
+      help.textContent = 'Includes details at $0.01 per tender when available. '
+        + (order.maxItems >= 250 ? 'Large batches may exceed the one-hour default. Try a smaller one first. ' : '')
+        + 'Check the estimate for your plan before any purchase.';
+      output.textContent = JSON.stringify(order, null, 2);
+      offer.hidden = copy.disabled = false;
+    }
+    box.addEventListener('submit', e => e.preventDefault());
+    clear.addEventListener('click', () => {
+      selected = [];
+      query.value = '';
+      refresh();
+      query.focus();
+    });
+    get('[data-sample-agencies]').addEventListener('click', () => {
+      selected = [...exampleCodes];
+      year.value = '2023';
+      limit.value = '50';
+      query.value = '';
+      refresh();
+      year.focus();
+    });
+    cancel.addEventListener('click', () => { query.value = ''; refresh(); query.focus(); });
+    for (const el of [year, limit, query]) el.addEventListener('input', refresh);
+    copy.addEventListener('click', async () => {
+      const requested = historyInput(directory, selected, year.value, Number(limit.value));
+      if (!requested || query.value.trim() || copy.disabled || JSON.stringify(requested, null, 2) !== output.textContent) {
+        refresh();
+        return;
+      }
+      const current = revision;
+      const text = output.textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        if (current === revision) copied.textContent = 'Quote input copied.';
+      } catch {
+        if (current !== revision) return;
+        get('details').open = true;
+        const range = document.createRange();
+        range.selectNodeContents(output);
+        const selection = window.getSelection();
+        if (selection) { selection.removeAllRanges(); selection.addRange(range); }
+        copied.textContent = 'Copy the JSON below manually.';
+      }
+    });
+    refresh();
+    box.hidden = false;
+    const fallback = document.querySelector('[data-static-quote]');
+    if (fallback) fallback.hidden = true;
+  }
+
   if (typeof document === 'undefined') {
-    if (typeof module !== 'undefined') module.exports = {read, select, counts, csv, cell, pageSize, fileLimit};
+    if (typeof module !== 'undefined') module.exports = {read, select, counts, csv, cell, pageSize, fileLimit, historyInput, searchAgencies};
     return;
+  }
+  const historyBox = document.querySelector('[data-history]');
+  if (historyBox) {
+    try { setupHistory(historyBox); } catch { historyBox.hidden = true; }
   }
   const form = document.querySelector('[data-awards]');
   if (!form) return;
