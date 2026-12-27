@@ -227,13 +227,13 @@ Rows left out by your filters or by only-new mode are free.
 
 ## Ready-made examples
 
-- [NSE corporate announcements, latest 200 filings (JSON API)](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-corporate-announcements-api-latest-filings-json)
-- [NSE bulk deals and block deals, last 7 days (JSON API)](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-bulk-deals-block-deals-api-last-7-days-json)
-- [NSE insider trading, last 7 days: buys, sells, pledges (JSON)](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-insider-trading-api-promoter-buys-sells-last-7-days-json)
-- [NSE quarterly results, latest 100 filings as JSON (API)](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-quarterly-results-api-latest-financial-results-json)
-- [NSE promoter and insider buying, last 14 days (JSON, CSV)](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-promoter-buying-open-market-purchases-last-14-days-json)
-- [NSE order wins: new orders and contracts, last 7 days (JSON)](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-order-wins-announcements-last-7-days-json)
-- [NSE shareholding pattern: FII, mutual fund and promoter holders](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-shareholding-pattern-api-fii-mutual-fund-holdings-json)
+- [NSE corporate announcements, up to 200 recent filings](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-corporate-announcements-api-latest-filings-json)
+- [NSE bulk and block deals over 8 calendar dates](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-bulk-deals-block-deals-api-last-7-days-json)
+- [NSE insider trading disclosures over 8 calendar dates](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-insider-trading-api-promoter-buys-sells-last-7-days-json)
+- [NSE quarterly results, up to 100 recent filings in JSON](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-quarterly-results-api-latest-financial-results-json)
+- [NSE open-market purchases by insiders over 15 dates](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-promoter-buying-open-market-purchases-last-14-days-json)
+- [NSE orders and contracts announced over 8 calendar dates](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-order-wins-announcements-last-7-days-json)
+- [NSE shareholding filings for five companies over 93 dates](https://apify.com/data_daemon/nse-corporate-announcements/examples/nse-shareholding-pattern-api-fii-mutual-fund-holdings-json)
 
 ## When something else fits better
 

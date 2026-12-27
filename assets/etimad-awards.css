@@ -1,0 +1,55 @@
+/* Kept on the Etimad page. Follow the site's contrast and light/dark palette. */
+#award-check{scroll-margin-top:24px}
+#award-check h2{margin-top:0}
+[data-awards]{padding:clamp(14px,2.5vw,26px);margin:22px 0;background:var(--tint);border-radius:16px;color:var(--ink);overflow-wrap:anywhere}
+[data-awards] [hidden],[data-awards][hidden]{display:none}
+[data-awards] .aw-head,.aw-line,.aw-pages,.aw-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+[data-awards] .aw-head h3{font-size:1.32rem;margin:0}
+[data-awards] [lang=ar]{font-size:1.15rem;color:var(--soft)}
+[data-awards] p{margin:.6em 0 1em}
+[data-awards] button,[data-awards] input,[data-awards] select,[data-awards] .aw-file{font:600 1rem/1.25 var(--text);background:var(--paper);border:1px solid var(--line);border-radius:8px;color:var(--ink);padding:10px 14px;min-height:44px;max-width:100%}
+[data-awards] button,.aw-file,[data-awards] select{cursor:pointer}
+[data-awards] button:disabled{opacity:.55;cursor:default}
+[data-awards] .aw-file{background:var(--button);color:var(--button-ink);position:relative;display:flex;align-items:center}
+[data-awards] .aw-file input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+[data-awards] .aw-tools{justify-content:flex-start}
+[data-awards] .aw-file:focus-within,[data-awards] button:focus-visible,[data-awards] input:focus-visible,[data-awards] select:focus-visible{outline:3px solid var(--new);outline-offset:3px}
+[data-awards] button:hover:not(:disabled){border-color:var(--button)}
+[data-awards] [data-error]{border-left:4px solid var(--old);padding-left:12px;color:var(--ink)}
+[data-awards] .aw-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.55fr);gap:14px;padding:16px 0;margin:18px 0;border-block:1px solid var(--line)}
+[data-awards] .aw-metrics strong{display:block;font:700 clamp(1.1rem,1.7vw,1.4rem)/1.3 var(--display);font-variant-numeric:tabular-nums}
+[data-awards] .aw-metrics span,.aw-row dt,.aw-winners>span{display:block;font-size:.95rem;line-height:1.3;color:var(--soft);margin-top:4px}
+[data-awards] .aw-filters{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;font-weight:600;font-size:1rem}
+.aw-filters label{min-width:0}
+[data-awards] .aw-filters :is(input,select){font-weight:400;margin-top:5px;width:100%;padding-inline:10px}
+[data-awards] .aw-row{background:var(--paper);padding:clamp(12px,1.65vw,22px);border:1px solid var(--line);border-radius:10px;margin:12px 0;line-height:1.45}
+.aw-line{font-size:.93rem;gap:5px;color:var(--soft)}
+.aw-ref{font-variant-numeric:tabular-nums}
+.aw-tag{font-weight:600}
+.aw-same{color:var(--good)}
+.aw-different{color:var(--button)}
+.aw-row>strong{display:block;margin-top:8px;line-height:1.6}
+[data-awards] dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+[data-awards] dd{margin:4px 0 0;font:600 1rem/1.35 var(--display);font-variant-numeric:tabular-nums}
+.aw-winners>div{margin-top:3px}
+[data-awards] details{margin:14px 0 0;border:0;border-top:1px solid var(--hair);border-radius:0;background:transparent;padding:0;box-shadow:none}
+[data-awards] summary{padding:12px 0 0;cursor:pointer;font-size:1rem}
+[data-awards] ol{margin:12px 0;padding-left:22px}
+[data-awards] li{margin:10px 0}
+[data-awards] h4{margin:20px 0 10px;font-size:1.1rem}
+[data-awards] [data-panel]>p:last-child{margin-bottom:0}
+[data-awards] .aw-pages{margin-top:16px}
+@media(max-width:635px){
+  [data-awards] .aw-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  [data-awards] .aw-filters{grid-template-columns:1fr;gap:10px}
+}
+@media(max-width:460px){
+  [data-awards] dl{grid-template-columns:1fr}
+  [data-awards] .aw-tools>*{flex-grow:1;justify-content:center}
+  [data-awards] .aw-pages button{padding-inline:10px}
+}
+
+[data-awards] input::placeholder{color:var(--soft);opacity:1}
+@media(prefers-color-scheme:dark){
+  [data-awards] .aw-same{color:#94ebc8}
+}

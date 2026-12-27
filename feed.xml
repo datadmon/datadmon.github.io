@@ -6,8 +6,32 @@
   <link rel="self" type="application/atom+xml" href="https://datadmon.github.io/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-  <updated>2026-12-27T20:40:48+09:00</updated>
+  <updated>2026-12-27T22:39:40+09:00</updated>
   <author><name>Daemon Data</name><uri>https://datadmon.github.io/</uri></author>
+  <entry>
+    <title>Etimad tenders API: Saudi government tenders</title>
+    <id>https://datadmon.github.io/actors/saudi-etimad-tenders/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/saudi-etimad-tenders/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/saudi-etimad-tenders/index.md"/>
+    <updated>2026-12-27T22:39:40+09:00</updated>
+    <summary>Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3.</summary>
+  </entry>
+  <entry>
+    <title>NSE announcements API: filings, results, deals</title>
+    <id>https://datadmon.github.io/actors/nse-corporate-announcements/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/nse-corporate-announcements/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/nse-corporate-announcements/index.md"/>
+    <updated>2026-12-27T22:39:40+09:00</updated>
+    <summary>NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5.</summary>
+  </entry>
+  <entry>
+    <title>Dubai rent contracts API: signed Ejari rents (DLD)</title>
+    <id>https://datadmon.github.io/actors/dubai-rent-contracts/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-rent-contracts/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-rent-contracts/index.md"/>
+    <updated>2026-12-27T22:39:39+09:00</updated>
+    <summary>Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.</summary>
+  </entry>
   <entry>
     <title>MCA company data API: CIN lookup and directors</title>
     <id>https://datadmon.github.io/actors/india-company-data/</id>
@@ -113,14 +137,6 @@
     <summary>Plan a Dubai property export by month. Check DLD sales and Ejari quotes, download 500-row samples and see project fees. CSV or JSON.</summary>
   </entry>
   <entry>
-    <title>Dubai rent contracts API: signed Ejari rents (DLD)</title>
-    <id>https://datadmon.github.io/actors/dubai-rent-contracts/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-rent-contracts/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-rent-contracts/index.md"/>
-    <updated>2026-12-27T09:35:15+09:00</updated>
-    <summary>Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.</summary>
-  </entry>
-  <entry>
     <title>ZAP Imóveis and VivaReal API: Brazil listings</title>
     <id>https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/"/>
@@ -135,14 +151,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/reels-transcript-api/index.md"/>
     <updated>2026-12-27T09:26:46+09:00</updated>
     <summary>Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4.</summary>
-  </entry>
-  <entry>
-    <title>NSE announcements API: filings, results, deals</title>
-    <id>https://datadmon.github.io/actors/nse-corporate-announcements/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/nse-corporate-announcements/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/nse-corporate-announcements/index.md"/>
-    <updated>2026-12-27T09:26:46+09:00</updated>
-    <summary>NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5.</summary>
   </entry>
   <entry>
     <title>Instahyre API: startup and tech jobs in India</title>
@@ -311,14 +319,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/shine-jobs-scraper/index.md"/>
     <updated>2026-12-27T06:17:46+09:00</updated>
     <summary>Shine.com vacancies: salary range, experience, skills, industry, expiry date, description. Read live at each run. 1,000 jobs cost $0.80.</summary>
-  </entry>
-  <entry>
-    <title>Etimad tenders API: Saudi government tenders</title>
-    <id>https://datadmon.github.io/actors/saudi-etimad-tenders/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/saudi-etimad-tenders/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/saudi-etimad-tenders/index.md"/>
-    <updated>2026-12-27T06:17:46+09:00</updated>
-    <summary>Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3.</summary>
   </entry>
   <entry>
     <title>RealForeclose and RealTaxDeed API: auction rows</title>

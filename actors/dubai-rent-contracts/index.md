@@ -166,12 +166,12 @@ Rows left out by your filters or by only-new mode are free.
 
 ## Ready-made examples
 
-- [Dubai Marina Rent Prices API - Ejari Flat Contracts, 7 Days](https://apify.com/data_daemon/dubai-rent-contracts/examples/dubai-marina-rent-prices-api-ejari-flat-contracts)
-- [Business Bay Office Rents API - Ejari Commercial Leases](https://apify.com/data_daemon/dubai-rent-contracts/examples/business-bay-office-rents-api-ejari-commercial-leases)
-- [JVC Dubai Rents: Ejari Contracts of the Last 7 Days (JSON)](https://apify.com/data_daemon/dubai-rent-contracts/examples/jvc-dubai-flat-rents-ejari-contracts-2026-json)
-- [Dubai New Residential Leases 2026: Ejari Rent Contracts (JSON)](https://apify.com/data_daemon/dubai-rent-contracts/examples/dubai-new-residential-leases-2026-ejari-rent-contracts-json)
-- [Business Bay Rents 2026: Ejari Rent Contracts, Dubai (JSON)](https://apify.com/data_daemon/dubai-rent-contracts/examples/business-bay-rents-2026-ejari-rent-contracts-json)
-- [Dubai Rents November 2026: Every Ejari Contract, Quote & Export](https://apify.com/data_daemon/dubai-rent-contracts/examples/dubai-rents-november-2026-ejari-contracts-quote-export)
+- [Dubai Marina flat rents from Ejari over 8 calendar dates](https://apify.com/data_daemon/dubai-rent-contracts/examples/dubai-marina-rent-prices-api-ejari-flat-contracts)
+- [Business Bay office rents from Ejari over 8 calendar dates](https://apify.com/data_daemon/dubai-rent-contracts/examples/business-bay-office-rents-api-ejari-commercial-leases)
+- [JVC rents in Dubai from Ejari over 8 calendar dates](https://apify.com/data_daemon/dubai-rent-contracts/examples/jvc-dubai-flat-rents-ejari-contracts-2026-json)
+- [New residential leases in Dubai from Ejari, 100-row sample](https://apify.com/data_daemon/dubai-rent-contracts/examples/dubai-new-residential-leases-2026-ejari-rent-contracts-json)
+- [Business Bay rents in Dubai from Ejari, 100-row sample](https://apify.com/data_daemon/dubai-rent-contracts/examples/business-bay-rents-2026-ejari-rent-contracts-json)
+- [November 2026 Dubai rents from Ejari, 100-row sample](https://apify.com/data_daemon/dubai-rent-contracts/examples/dubai-rents-november-2026-ejari-contracts-quote-export)
 
 ## Questions
 

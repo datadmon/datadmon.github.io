@@ -1934,12 +1934,12 @@ Event	Price	Charged when
 Rent contract row	$0.002	One registered Dubai rent contract row (or one merged contract with One row per contract) saved to the dataset. Rows left out by filters or already delivered in only-new mode are never charged.	
 
 Ready-made examples
-Dubai Marina Rent Prices API - Ejari Flat Contracts, 7 Days
-Business Bay Office Rents API - Ejari Commercial Leases
-JVC Dubai Rents: Ejari Contracts of the Last 7 Days (JSON)
-Dubai New Residential Leases 2026: Ejari Rent Contracts (JSON)
-Business Bay Rents 2026: Ejari Rent Contracts, Dubai (JSON)
-Dubai Rents November 2026: Every Ejari Contract, Quote & Export
+Dubai Marina flat rents from Ejari over 8 calendar dates
+Business Bay office rents from Ejari over 8 calendar dates
+JVC rents in Dubai from Ejari over 8 calendar dates
+New residential leases in Dubai from Ejari, 100-row sample
+Business Bay rents in Dubai from Ejari, 100-row sample
+November 2026 Dubai rents from Ejari, 100-row sample
 
 Questions
 How do I join rents with sales by area?
@@ -5939,13 +5939,13 @@ Event	Price	Charged when
 Filing row	$0.005	One row saved to the dataset: an NSE announcement, corporate action, board meeting, calendar event, deal, credit rating, shareholding pattern or offer document. Rows left out by filters, and rows already delivered in only-new mode, are never charged.	
 
 Ready-made examples
-NSE corporate announcements, latest 200 filings (JSON API)
-NSE bulk deals and block deals, last 7 days (JSON API)
-NSE insider trading, last 7 days: buys, sells, pledges (JSON)
-NSE quarterly results, latest 100 filings as JSON (API)
-NSE promoter and insider buying, last 14 days (JSON, CSV)
-NSE order wins: new orders and contracts, last 7 days (JSON)
-NSE shareholding pattern: FII, mutual fund and promoter holders
+NSE corporate announcements, up to 200 recent filings
+NSE bulk and block deals over 8 calendar dates
+NSE insider trading disclosures over 8 calendar dates
+NSE quarterly results, up to 100 recent filings in JSON
+NSE open-market purchases by insiders over 15 dates
+NSE orders and contracts announced over 8 calendar dates
+NSE shareholding filings for five companies over 93 dates
 
 When something else fits better
 
@@ -7079,8 +7079,42 @@ Six real rows, read on 15 December 2026.
 How many tenders?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,666 tenders at this rate.
 List price, checked 27 December 2026. What is charged
+Compare bidders and winning suppliers
+
+Which supplier won the tender?
+
+In tender 260839000528, the lowest offer was SAR 5,807.50.
+The agency awarded SAR 7,130. The lowest bidder’s technical result was
+غير مطابق (noncompliant). Check the award record before using an offer as the contract amount.
+
+On 8 December 2026 we searched all publication dates for طائرات (aircraft).
+Of 72 detailed tenders, 69 included both bidders and winners.
+We counted 367 bidder entries. In 24 of those 69 tenders
+the award total differed from the lowest offer. This was one keyword search.
+
+Use awardTotalSar for the reported tender total. The lowest offer, lowestOfferSar, may cover different items.
+Each winner’s amount is in awardedSuppliers. The document fee is the price of the tender documents.
+
+Get five recent examples
+
+The five-tender export covers tenders
+published within 90 days and costs up to $0.05 at list price, including details.
+The award can come later. Some detailed records have no winning supplier yet.
+
+For a free quote, paste the following into the Actor’s JSON input. Check the estimate before buying.
+Set your maximum charge and switch estimateOnly to false for a paid run.
+Download JSON with all fields so the bidder and winner lists stay intact.
+
+{
+  "stage": "awarded",
+  "publishedWithin": "90d",
+  "includeDetails": true,
+  "maxItems": 5,
+  "estimateOnly": true
+}
+
 Measured on 9 Nov 2026
-The Etimad portal listed 291,416 tenders in total. On 9 Nov 2026 the last-two-days example returned 183 new tenders (about 90 a day) with agency, activity, region, type, deadlines and document fee; a {} run returns the 50 newest in about 10 seconds. Awarded tenders add bidders, the awarded supplier and the award value.
+The Etimad portal listed 291,416 tenders. The two-day check returned 183 listings with agency, activity, region, type, deadlines and document fee. For awarded tenders, bidder and winner records depend on what Etimad publishes.
 
 What is in a row
 
@@ -7169,11 +7203,9 @@ offersOpeningPlace
 previouslyDeliveredOn
 OpenAPI definition
 
-Good to know
-A feed, not a search form. The portal shows 24 tenders a page in Arabic and has no RSS or export; its official tender API needs an Etimad account and charges 2.50 or 4.50 per tender.
-Searchable in English. Tender type, status, region and the main activity groups come with English translations next to the Arabic originals (tenderTypeEn, statusEn, regionEn), and filters accept English names (regions: ["Riyadh"], activities: ["IT"], tenderTypes: ["public"]). Tender names, agencies and purposes stay exactly as the agency published them (Arabic, sometimes English).
-Award results with prices. With includeDetails, awarded tenders carry every bidder's financial offer and technical result, the awarded supplier and the award value: the data a competitor analysis needs.
-Both calendars. Deadlines come as Gregorian timestamps (submissionDeadline) and Hijri dates (submissionDeadlineHijri), plus daysRemaining.
+Reading a tender record
+Type, status, region and activity can include English labels. Agency and supplier names stay in the original language. The submission deadline can include both Gregorian and Hijri dates.
+For a repeat feed, turn on onlyNew from the first paid batch. Keep the same watchlist name and finish one run before starting another. An existing export remains available in its dataset while retained.
 
 Call it from your code or agent
 curl
@@ -7206,8 +7238,8 @@ MCP address for any other agent: https://mcp.apify.com/?tools=data_daemon/saudi-
 Token, limits and long runs. As a file: Python, Node.js, n8n.
 All 15 input fields
 Field	What it does	
-stage	Which tenders to list, as the Etimad visitor portal groups them. all (default) returns every published tender newest first (291,000 on 9 Nov 2026); open the ones still accepting offers (about 1,300); awarded the ones whose award results are published (combine with Published within 90 days and Include details for an awards feed with supplier names and amounts).	
-publishedWithin	The portal's own publication-date window. On 9 Nov 2026: 182 tenders in the last 2 days, 707 in the last week, 2,800 in the last month, 7,200 in the last 3 months. Use 2d for a daily feed. With any and a row limit, the run asks the portal for the last 7 days first and widens only when that holds fewer tenders than the limit: the same newest-first rows, without the portal's slow all-time query.	
+stage	Etimad groups the tenders by procurement stage. Use awarded with includeDetails for published suppliers, offers and awards when available.	
+publishedWithin	Publication window for the original tender. Choose any with fixed dates for an older period. An award may be announced much later.	
 fromDate	Optional exact publication date range start (included), YYYY-MM-DD. The listing is read newest first and stops once it reaches older tenders. Combine with Published within = any for a backfill.	
 toDate	Optional publication date range end (included), YYYY-MM-DD.	
 keywords	Search terms, Arabic or English, matched by Etimad's own search over tender name, number and agency, e.g. صيانة, تكييف, software, CCTV. One listing query per keyword; results are merged and de-duplicated.	
@@ -7215,12 +7247,12 @@ agencies	Only tenders of these government agencies. Enter Arabic names as Etimad
 activities	Tender activity: main activity id 1-19 or its English/Arabic name (contracting, IT, healthcare, maintenance, security, consulting, transport...), or an Etimad sub-activity id such as 601 (electricity, gas, water and HVAC supplies). One query per activity. An unknown name is skipped; if none is known, the run stops without a charge.	
 tenderTypes	public (منافسة عامة), directPurchase (شراء مباشر), framework (اتفاقية إطارية), largeCompanies, reverseAuction, twoStage, postQualification, competition, revenueShare. Empty = all types. An unknown value is skipped; if none is known, the run stops without a charge.	
 regions	Execution region: Riyadh, Makkah, Madinah, Qassim, Eastern Province, Asir, Tabuk, Hail, Northern Borders, Jazan, Najran, Al Bahah, Al Jouf (English, Arabic or id 1-13). Empty = all of Saudi Arabia. An unknown value is skipped; if none is known, the run stops without a charge.	
-documentFee	Price of the tender documents (booklet) alone, as in documentFeeSar, a proxy for contract size. The portal's own price filter also counts its financial fee (SAR 200 or 500), so the run reads two of the portal's price bands and saves only the tenders whose document price is in your range; the others are not charged, and the free quote counts both bands. The portal can answer this filter slowly (10-30 s per page).	
-includeDetails	Also read each tender's public detail page: purpose, contract duration, insurance and guarantee requirements, submission method, contractor classification, execution region and city, activities, expected award and work-start dates, and the published award results (bidders with offer amounts, awarded supplier and award value). Adds one tender-details event per tender (4 requests each, about 1-2 s per tender).	
+documentFee	Filter on the advertised price of tender documents. The financial fee and the contract value are separate. The portal's filters combine fees, so the quote may include more rows than the export.	
+includeDetails	Request the public detail page, dates, bidder offers and award results. Fields vary. In an 8 December 2026 test the detail requests for 72 tenders took about 470 seconds.	
 maxItems	Maximum tenders to save, newest first (0 = everything that matches). Each saved tender is one charged event; the default of 50 keeps a first try at about $0.15 ($0.50 with details).	
 estimateOnly	Set to the boolean true for a free quote: the run counts how many tenders the job can save at most, prices them at your plan's rate and stops. Nothing is saved or charged. The figures are a ceiling; the real run often saves fewer. The quote is in the status message and in the ESTIMATE record of the key-value store. A misspelt field name is ignored and starts a normal, charged run; a value other than true or false stops the run without a charge. Default false.	
-onlyNew	For scheduled runs: deliver (and charge) a tender only when it is new to this State name or when its status, submission deadline, enquiry deadline, opening date or name changed since the last delivery. Each row then carries changeType (new or updated). Memory lasts 400 days.	
-stateName	Name of the only-new memory. Use a different name for each independent feed.	
+onlyNew	Skip unchanged tenders previously delivered on the same watchlist. Changes to the name, status or deadlines can produce a new row. Turning on details later will still skip unchanged listings.	
+stateName	Choose a distinct feed name and reuse it for every batch. For this version use short names with letters A to Z, digits and hyphens. Finish one run before starting the next.	
 
 Price
 Rows left out by your filters or by only-new mode are free.
