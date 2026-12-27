@@ -1346,7 +1346,7 @@
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-27T14:41:21+09:00",
+   "updatedAt": "2026-12-28T00:34:06+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/india-ipo-tracker",

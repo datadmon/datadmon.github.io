@@ -2,7 +2,7 @@
 title: "India IPO API for subscription, dates and listings | Daemon Data"
 description: "Get Indian IPO dates, QIB, NII and retail subscription and listing results. Rupee GMP was absent on 27 December. 1,000 report rows cost $5."
 url: https://datadmon.github.io/actors/india-ipo-tracker/
-updated: 2026-12-27
+updated: 2026-12-28
 publisher: Daemon Data
 ---
 
@@ -41,6 +41,10 @@ List price, checked 27 December 2026. [What is charged](https://datadmon.github.
 ## Measured on 27 Dec 2026
 
 The default returned **40 IPOs and 31 calendar days**. None of the 40 IPOs had a rupee premium. All 71 rows count toward the bill. Set `requireGmp` to `true` for quotes only. The same check with this filter returned zero rows and incurred no Actor fees.
+
+## Can a calendar date change?
+
+Yes. The calendar still showed Utazzo Services on 27 December 2026 after [BSE announced the postponement](https://www.bseindia.com/downloads/UploadDocs/Notices/20261224-47/20261224-47.pdf). The export keeps the source dates. [Check dates and status](https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/#check-dates-before-sending-an-ipo-alert) before sending an alert.
 
 ## Do you need rupee premiums?
 

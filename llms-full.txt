@@ -4253,6 +4253,9 @@ List price, checked 27 December 2026. What is charged
 Measured on 27 Dec 2026
 The default returned 40 IPOs and 31 calendar days. None of the 40 IPOs had a rupee premium. All 71 rows count toward the bill. Set requireGmp to true for quotes only. The same check with this filter returned zero rows and incurred no Actor fees.
 
+Can a calendar date change?
+Yes. The calendar still showed Utazzo Services on 27 December 2026 after BSE announced the postponement. The export keeps the source dates. Check dates and status before sending an alert.
+
 Do you need rupee premiums?
 For dates or subscription figures, leave requireGmp off. If you only need quotes, select the gmp report and set requireGmp to true. The filter skips other reports and detail pages. A percentage alone is insufficient. An actual quote of ₹0 qualifies.
 The free IPO premium explorer uses a snapshot from 6 November 2026. Download that file for historical comparisons. The current report may have no premiums.
@@ -9439,6 +9442,16 @@ You can still get subscription figures, IPO dates and listing results. If you ne
 
 {SHEET:india-ipo-tracker}
 
+## Check dates before sending an IPO alert
+
+On 27 December 2026 the January calendar showed five listings for 4 January. One was stale. [BSE notice 20261224-47](https://www.bseindia.com/downloads/UploadDocs/Notices/20261224-47/20261224-47.pdf) says Utazzo Services postponed the offer scheduled for 28–30 December. The notice gives no replacement dates.
+
+The source still showed Utazzo’s opening, closing, allotment, unblocking and listing dates. The Actor preserves those calendar entries. Check the latest exchange notice before sending an alert.
+
+1. Match each entry’s `slug` to `currentIpos`. A date alone can match several companies.
+2. Flag a missing issue or a blank `status` for review. Utazzo had a blank status and was absent from `ipoList`. Absence alone cannot confirm a postponement.
+3. In January, leave `year` blank to include recent issues from December. An explicit `2027` limits `currentIpos` to the 2027 list. The `calendar` report always covers the current month in India.
+
 ## Get subscription figures
 
 **Subscription** measures the bids received as a multiple of the shares on offer. A multiple of 3 means investors bid for three times as many shares as were available to that group. The report separates qualified institutional buyers (QIB), non-institutional investors (NII) and retail investors. It also includes application counts.
@@ -9452,7 +9465,7 @@ curl -fsS -X POST "https://api.apify.com/v2/acts/data_daemon~india-ipo-tracker/r
   -d '{"reports": ["subscription"], "maxItems": 20}'
 ```
 
-Use the same request with `currentIpos` for status and dates, `calendar` for events or `listingPerformance` for opening and closing prices. Use `category` to narrow the result to `mainboard` or `sme`. Where two issue reports share a `slug` or an exchange identifier, join on that field. Calendar rows group events by day.
+Use the same request with `currentIpos` for status and dates, `calendar` for events or `listingPerformance` for opening and closing prices. Use `category` to narrow the issue reports to `mainboard` or `sme`. The calendar includes both. Where two issue reports share a `slug` or an exchange identifier, join on that field. Calendar rows group events by day.
 
 ## Get only rows with a rupee quote
 
