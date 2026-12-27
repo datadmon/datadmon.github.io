@@ -11,6 +11,7 @@
 .sales-plan h4 { font: 600 1.09rem/1.4 var(--display); margin: 1.6rem 0 .75rem; }
 .plan-choices, .plan-numbers { display: grid; gap: 1rem; }
 .plan-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.plan-dates { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1rem; }
 .sales-plan label { display: block; min-width: 0; font: 600 1rem/1.4 var(--text); }
 .sales-plan select, .sales-plan input {
   display: block;

@@ -63,7 +63,9 @@ You can get a free quote for transactions and rents. For building projects, [che
 
 ### Plan a 2026 Dubai transaction export
 
-Try different months and filters here, then get a free quote on Apify. These counts cover 1 January to 24 December 2026 in our planning data. The Actor build checked on 27 December stores 1 January to 22 December 2026. The live gateway serves dates in the current Dubai year. Check coverage in a fresh quote.
+The planner counts transactions from 1 January to 24 December 2026. Choose a different last day to request a fresh count. The Actor build checked on 27 December stores 1 January to 22 December 2026. The live gateway serves dates in the current Dubai year. Check coverage in a fresh quote.
+
+For long exports, use one calendar month per run. Copying `readyInput` from a quote leaves Apify’s timeout and maximum cost unchanged. Compare both with the quote in `ESTIMATE` before paying. A run that stopped after saving rows may have charged for them. Check that run before ordering the same dates again.
 
 ### Examples from 8 December 2026
 
