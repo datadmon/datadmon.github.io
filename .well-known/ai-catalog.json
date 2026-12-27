@@ -50,7 +50,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T14:41:20+09:00",
+   "updatedAt": "2026-12-28T00:59:03+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-property-transactions",

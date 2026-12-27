@@ -2,7 +2,7 @@
 title: "Dubai property transactions API: DLD sold prices | Daemon Data"
 description: "Registered Dubai sales, mortgages and gifts: price, price per sqm, area, project. The register grows every working day. 1,000 transactions cost $2."
 url: https://datadmon.github.io/actors/dubai-property-transactions/
-updated: 2026-12-27
+updated: 2026-12-28
 publisher: Daemon Data
 ---
 
@@ -45,6 +45,10 @@ List price, checked 27 December 2026. [What is charged](https://datadmon.github.
 In the week to 18 Oct 2026 the register recorded about **4,100 transactions**: 2,600 sales (1,650 off-plan, 950 ready), 1,300 mortgages and 160 gifts; about 2,500 of the sales were residential and 220 were land plots. On 21 Oct 2026 the last-24-hours example returned 1,000 transactions in 6 seconds.
 
 [Plan a 2026 export](https://datadmon.github.io/dubai-property-data/#sales-planner) by month and transaction group, then check your free quote against a budget. The [500-row sample files](https://datadmon.github.io/dubai-property-data/#free-sample-files) also cover [Dubai rent contracts](https://datadmon.github.io/actors/dubai-rent-contracts/) and [Dubai building projects](https://datadmon.github.io/actors/dubai-real-estate-projects/).
+
+## How many rows cover your area?
+
+[Check an area or project before ordering](https://datadmon.github.io/guides/dubai-land-department-transactions-json/#check-an-area-or-project). The 2026 lookup shows matching rows and the citywide cost. An area name in your input does not narrow the paid sales export. Filter a saved JSON file in the lookup.
 
 ## Which dates will the first rows cover?
 

@@ -2,7 +2,7 @@
 title: "Dubai property data API: DLD sales, Ejari rents | Daemon Data"
 description: "Plan a Dubai property export by month. Check DLD sales and Ejari quotes, download 500-row samples and see project fees. CSV or JSON."
 url: https://datadmon.github.io/dubai-property-data/
-updated: 2026-12-27
+updated: 2026-12-28
 publisher: Daemon Data
 ---
 
@@ -60,6 +60,8 @@ Dubai building projects, read on 22 December 2026
 ## What a full export costs
 
 You can get a free quote for transactions and rents. For building projects, [check the price and limit the number of rows](https://datadmon.github.io/actors/dubai-real-estate-projects/) before you run the export. The projects tool has no free quote mode.
+
+Looking for one building or community? [Check how many sales match your area or project](https://datadmon.github.io/guides/dubai-land-department-transactions-json/#check-an-area-or-project) and filter your saved file there. Sales exports cover the city, so a narrow search can cost more per useful row.
 
 ### Plan a 2026 Dubai transaction export
 
@@ -209,4 +211,4 @@ Apify bills your account and issues the invoice; we never see card details. Ask 
 
 A feed into your own database, several registers in one go, sales and rents joined by community: [describe the job](https://docs.google.com/forms/d/e/1FAIpQLSe6-DIlUBUuXLnb0Wc9U93EiqzFqrXE1RZLo2lzhBN0atbrMQ/viewform) and the volume, and we will say what it costs and when it can run.
 
-Written 9 November 2026, checked 27 December 2026. Costs use the list prices of today; the other counts keep the dates beside them.
+Written 9 November 2026, checked 28 December 2026. Costs use the list prices of today; the other counts keep the dates beside them.

@@ -26,19 +26,23 @@
     return Array.from({length: count}, (_, i) => prefix + '-' + String(i + 1).padStart(2, '0'))
       .filter(d => !today || d <= today);
   }
-  function plan(months, group, price, through = months.at(-1).end) {
+  function plan(months, group, price, through = months.at(-1).end, snapshot = null) {
     const last = months.at(-1);
     if (through !== last.end && !endDates(last).includes(through))
       throw new Error('Choose a valid day in the last month.');
-    const custom = through !== last.end;
+    // A packed register may end earlier in this month than the local monthly totals.
+    const packed = snapshot?.end === through && through < last.end && ['sales','offplan','ready'].includes(group)
+      && Number.isSafeInteger(snapshot[group]) && snapshot[group] >= 0 && snapshot[group] <= last[group];
+    const custom = through !== last.end && !packed;
     const selected = months.slice();
-    if (custom) selected[selected.length - 1] = {...last, end: through};
+    if (packed) selected[selected.length - 1] = {...last, end: through, [group]: snapshot[group]};
+    else if (custom) selected[selected.length - 1] = {...last, end: through};
     const jobs = selected.map((m, i) => {
       const rows = custom && i === selected.length - 1 ? null : m[group];
       return {name: label(m), input: quoteInput([m], group), rows, cents: rows === null ? null : cost(rows, price)};
     });
     const rows = custom ? null : jobs.reduce((sum, m) => sum + m.rows, 0);
-    const partialDate = !custom && last.lastReadDubai ? last.end : null;
+    const partialDate = through === last.end && last.lastReadDubai ? last.end : null;
     return {price, group, jobs, rows, cents: custom ? null : cost(rows, price), input: quoteInput(selected, group), partialDate};
   }
   function readQuote(q, choice, now = Date.now()) {
@@ -142,13 +146,25 @@
       ' --through ' + toDate + selection +
       ' --max-usd-total ' + (checked.sum / 100).toFixed(2) + ' --month-caps ' + caps.join(' ');
   }
+  // Receives only the visible citywide filters from the area lookup, never a place or a file.
+  function lookupChoice(query, months, now) {
+    const entries = new URLSearchParams(query).getAll('sales');
+    if (entries.length === 0) return null;
+    const parts = entries[0].split('~'), [stage, from, through, tier] = parts;
+    const first = months.findIndex(m => m.start === from);
+    const last = months.findIndex(m => through >= m.start && through <= m.end);
+    if (entries.length !== 1 || parts.length !== 4 || !['sales', 'ready', 'offplan'].includes(stage)
+        || !['starter','free','scale','business'].includes(tier) || first < 0 || last < first
+        || !endDates(months[last], now).includes(through)) throw Error('Unrecognized period or sales filter.');
+    return {first, last, stage, through, tier};
+  }
   if (typeof document === 'undefined') {
-    if (typeof module !== 'undefined') module.exports = {plan, endDates, readQuote, budgetCents, preview};
+    if (typeof module !== 'undefined') module.exports = {plan, endDates, readQuote, budgetCents, preview, lookupChoice};
     return;
   }
   const panel = document.querySelector('[data-sales-plan]');
   if (!panel) return;
-  const {months, prices} = JSON.parse(panel.dataset.salesPlan);
+  const {months, prices, snapshot} = JSON.parse(panel.dataset.salesPlan);
   const get = id => document.getElementById('plan-' + id);
   const first = get('first'), last = get('last'), group = get('group'), tier = get('tier');
   const end = get('end');
@@ -175,7 +191,8 @@
     const previous = end.value;
     const month = new Date(m.start).toLocaleString('en-GB', {month:'short', timeZone:'UTC'});
     end.replaceChildren(...dates.map(date => {
-      const option = make('option', Number(date.slice(-2)) + ' ' + month + (date === m.end ? ' (counted)' : ''));
+      const counted = date === m.end || (snapshot?.end === date && ['sales','ready','offplan'].includes(group.value));
+      const option = make('option', Number(date.slice(-2)) + ' ' + month + (counted ? ' (counted)' : ''));
       option.value = date;
       return option;
     }));
@@ -196,7 +213,7 @@
       else last.value = first.value;
     }
     selectLastDay(months[+last.value]);
-    choice = plan(months.slice(+first.value, +last.value + 1), group.value, prices[tier.selectedOptions[0].dataset.rate], end.value);
+    choice = plan(months.slice(+first.value, +last.value + 1), group.value, prices[tier.selectedOptions[0].dataset.rate], end.value, snapshot);
     get('rows').textContent = choice.rows === null ? 'See quote' : int(choice.rows);
     get('cost').textContent = choice.cents === null ? 'See quote' : usd(choice.cents);
     get('count').textContent = String(choice.jobs.length);
@@ -283,6 +300,29 @@
   });
   budget.addEventListener('input', compare);
   for (const control of [group, tier, first, last, end]) control.addEventListener('change', update);
+  let request;
+  try { request = lookupChoice(location.search, months, Date.now()); }
+  catch {
+    const error = make('p', 'The requested dates or filters are unavailable. No selection was applied. ');
+    const reset = make('a', 'Start a new plan');
+    reset.href = '/dubai-property-data/#sales-planner';
+    error.setAttribute('role', 'alert');
+    error.append(reset);
+    panel.before(error);
+    return;
+  }
+  if (request) {
+    first.value = String(request.first);
+    last.value = String(request.last);
+    group.value = request.stage;
+    tier.value = request.tier;
+    selectLastDay(months[request.last]);
+    end.value = request.through;
+    const note = make('p', 'These dates and filters cover all of Dubai. Filter the saved file by area or project after download.');
+    note.className = 'small';
+    panel.prepend(note);
+    for (const el of [group, tier, first, last, end]) el.addEventListener('change', () => { note.hidden = true; });
+  }
   update();
   panel.hidden = false;
 })();

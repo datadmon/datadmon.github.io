@@ -1,16 +1,26 @@
 ---
-title: "Dubai Land Department transactions as JSON | Daemon Data"
-description: "Dubai registered 11,902 property sales in October 2026. What a row of the Land Department register holds, a free quote for any export and a daily feed."
+title: "Dubai Land Department API for sales in JSON or CSV | Daemon Data"
+description: "Check Dubai sales by area and project before you export. See the citywide price, filter your own JSON file locally or set up a daily DLD feed."
 url: https://datadmon.github.io/guides/dubai-land-department-transactions-json/
-updated: 2026-12-27
+updated: 2026-12-28
 publisher: Daemon Data
 ---
 
-# Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them
+# How to get Dubai Land Department transactions as JSON or CSV
 
-Written 21 October 2026, checked 27 December 2026. Every number carries the date it was measured.
+Written 21 October 2026, checked 28 December 2026. Every number carries the date it was measured.
 
-In October 2026 the Dubai Land Department registered **11,902 sales**. Its register also holds mortgages and gifts, so take the sales group when you want sold prices.
+To scrape Dubai Land Department (DLD) transactions, choose **sales** for registered sale prices. The same register also includes mortgages and gifts. Use the [official DLD page](https://dubailand.gov.ae/en/open-data/real-estate-data/) for a one-time CSV or the [hosted API](https://datadmon.github.io/actors/dubai-property-transactions/) for JSON and repeat exports.
+
+## Check an area or project
+
+Business Bay had **458 of Dubai’s 11,902 sales** in October 2026. At the standard rate, these rows cost $23.804. The lookup rounds the estimate up to the next cent. The API charges for the citywide file, even if you keep just the Business Bay rows.
+
+Our 2026 copy contains **153,356 sales** from 1 January through 22 December, across 249 areas. 12,028 rows have no project name. Area totals include them.
+
+The lookup groups rows by area and project after matching case and spaces. In the copy through 22 December, 21 project names occur in multiple areas. For example, Capital One appears in both Motor City and Jumeirah Village Circle. A name match alone cannot establish building identity.
+
+If you only need typical prices, use the [free table of flat and villa prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv). It omits small groups. To verify a registration number, exact time or procedure, use individual rows like the ones below.
 
 | Date | Project | Area | Type | Size | Price |
 |---|---|---|---|---|---|
@@ -25,77 +35,77 @@ Six real rows, read on 22 December 2026.
 
 ## The register in October 2026
 
-| Group | Rows |  |
+| Group | Rows | What the count includes |
 |---|---|---|
 | Sales | 11,902 | Ready and off-plan |
 | Mortgages | 4,629 | See `procedure` for the type |
-| Gifts | 1,031 | Not a sold price |
-| **All** | **17,562** | Complete export by transaction date |
+| Gifts | 1,031 | Registered transfers |
+| **All** | **17,562** | Full export by transaction date |
 
 The 11,902 sales had 11,900 different transaction numbers. If you remove duplicates by number alone, you lose real records.
 
 ## What a row holds
 
-Date, transaction number, group and procedure; property type, area, project, rooms and size; the value in AED and the price per sqm; flags for off-plan and freehold. Some fields can be empty. Arabic names are optional. Owners are not in the register.
+Each row gives the transaction number, registration date and time, group and procedure. It can include the area, project, property type, rooms, size, value in AED and price per square metre. The `offPlan` and `freehold` flags describe the registration. Some fields can be empty. Arabic names are optional. The register omits owner names.
 
 ## By hand or as a file
 
-For one lookup, the department’s [real-estate data page](https://dubailand.gov.ae/en/open-data/real-estate-data/) is enough, and Data.Dubai publishes files. Use the tool when you want a filtered export, or the same feed every day.
+**For a spreadsheet**, open [Real Estate Data](https://dubailand.gov.ae/en/open-data/real-estate-data/), select Transactions, enter the two dates and choose a transaction type. The page has area and property type controls. Use **Download as CSV** above the transaction table.
 
-This call costs at most $0.02. It returns up to ten residential unit sales across eight calendar dates, today in UTC and the seven dates before it.
+**For an API sample**, set `APIFY_TOKEN` in your environment and use the command below. The call costs at most $0.02. It returns up to ten residential unit sales across eight calendar dates, today in UTC and the seven dates before it. [Download 500 example rows instead](https://datadmon.github.io/data/dubai/dld-sales-sample-500.json) for a free look.
 
-The register sorts by transaction number. A short sample can show the same sales on successive days. If you want sales for one date, set `fromDate` and `toDate` to that date and request a free count with `estimateOnly` first.
+The register sorts by transaction number. A short sample can show the same sales on successive days. For one date, set `fromDate` and `toDate` to that date and request a free count with `estimateOnly` first.
 
 ```bash
-curl -X POST "https://api.apify.com/v2/acts/data_daemon~dubai-property-transactions/run-sync-get-dataset-items" \
+curl -fsS -X POST "https://api.apify.com/v2/acts/data_daemon~dubai-property-transactions/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"daysBack": 7, "transactionGroup": "sales", "usage": "residential", "propertyType": "unit", "maxItems": 10}'
 ```
 
-For past months use `fromDate` and `toDate`. Filter areas after the download: this tool ignores `areas` and exports, and charges, the whole city.
+For a past month use `fromDate` and `toDate`. The current sales API ignores `areas`. Use the [monthly planner](https://datadmon.github.io/dubai-property-data/#sales-planner) to get the quote input for your dates, select a spending limit and review your quote before paying. Use one calendar month per paid run. Keep the saved run if a download fails.
 
 ## A daily feed
 
-Ask for a quote first. This input covers today and yesterday in UTC, without a row limit:
+Start with a free quote. This input covers today and yesterday in UTC, without a row limit.
 
 ```json
 {"daysBack":1,"transactionGroup":"sales","onlyNew":true,"stateName":"daily-dubai-sales","maxItems":0,"estimateOnly":true}
 ```
 
-Set your maximum cost, change `estimateOnly` to `false` and run it. When the first run is complete, save it as a daily task with the same name and filters.
+Set your maximum cost, change `estimateOnly` to `false` and run it. When the first run completes, save it as a daily task with the same name and filters.
 
-- The feed remembers rows for 120 days. A row that changed can be charged again.
-- An ordinary export does not teach the feed anything. End older exports one day before the feed’s first window, so you do not pay for the overlap.
-- A wider window also catches late entries.
+- The feed remembers rows for 120 days. A changed row can be charged again.
+- An ordinary export leaves the feed’s memory empty. End older exports one day before the feed’s first window so you avoid paying twice for the overlap.
+- A wider window can catch late entries.
 
 ## What it costs
 
-1,000 transactions cost $2. The October sales come to about $23.804, all three groups to about $35.124. The [Dubai page](https://datadmon.github.io/dubai-property-data/#free-sample-quote-your-slice-set-the-cap-export) lists bigger exports with their row counts.
+1,000 transactions cost $2. October sales come to about $23.804. All three groups come to about $35.124. The [Dubai page](https://datadmon.github.io/dubai-property-data/#free-sample-quote-your-slice-set-the-cap-export) lists bigger exports with row counts.
 
-A quote is free and changes nothing. Spell `"estimateOnly": true` exactly: a misspelt option is ignored and starts a paid run. The quote is an upper bound, because the search reads a few extra days on each side. Only rows inside your dates are charged.
+A quote is free. Spell `"estimateOnly": true` exactly. A misspelt option can start a paid run. The live gateway reads extra days around the requested dates, so its quote can be high. Only saved rows incur transaction fees.
 
 ## Questions and answers
 
 ### Is this official Dubai Land Department data?
 
-Yes, it comes from the department’s own open-data service. Check the department’s terms for your use.
+DLD publishes the data. Daemon Data runs the hosted API. Check the department’s terms for your use.
 
 ### Are these asking prices or sold prices?
 
-Registered values. For sold prices take the sales group; mortgage and gift values mean something else.
+The sales group gives registered values. Mortgage and gift amounts have different meanings.
 
 ### How do I tell off-plan sales from ready ones?
 
-Use the `offPlan` input or the flag in the rows. `procedure` names the exact registration type.
+Use the `offPlan` input or the flag in the rows. The `procedure` field names the registration type.
 
 ### Does the register include owner names?
 
-No, neither names nor contact details.
+No. The API provides no owner names or contact details.
 
 ### How far back can I go?
 
-To 1 January 2026. The register itself answers for the current year only: on 30 November 2026 it returned nothing for 2025 dates. Our tool also holds a stored copy of 2026. An empty answer for an earlier date does not mean there were no sales.
+To 1 January 2026. The DLD gateway serves the current calendar year. On 30 November 2026 it returned nothing for 2025 dates. The Actor version checked on 27 December holds a copy from 1 January through 22 December 2026. Use a fresh quote to verify the last date available for your order.
 
 ## Get these rows
 
