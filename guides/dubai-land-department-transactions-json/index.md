@@ -8,7 +8,7 @@ publisher: Daemon Data
 
 # Dubai Land Department transactions as JSON: registered sold prices, weekly volumes and how to pull them
 
-Written 21 October 2026, checked 15 December 2026. Every number carries the date it was measured.
+Written 21 October 2026, checked 27 December 2026. Every number carries the date it was measured.
 
 In October 2026 the Dubai Land Department registered **11,902 sales**. Its register also holds mortgages and gifts, so take the sales group when you want sold prices.
 
@@ -42,7 +42,9 @@ Date, transaction number, group and procedure; property type, area, project, roo
 
 For one lookup, the department’s [real-estate data page](https://dubailand.gov.ae/en/open-data/real-estate-data/) is enough, and Data.Dubai publishes files. Use the tool when you want a filtered export, or the same feed every day.
 
-This call returns up to ten home sales of the last seven days and costs $0.02 at most:
+This call costs at most $0.02. It returns up to ten residential unit sales across eight calendar dates, today in UTC and the seven dates before it.
+
+The register sorts by transaction number. A short sample can show the same sales on successive days. If you want sales for one date, set `fromDate` and `toDate` to that date and request a free count with `estimateOnly` first.
 
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/data_daemon~dubai-property-transactions/run-sync-get-dataset-items" \

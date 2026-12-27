@@ -41,6 +41,12 @@ List price, checked 27 December 2026. [What is charged](https://datadmon.github.
 
 Bien'ici listed about **61,300 flats and houses for rent** in France. The site shows at most 2,500 listings per search; the Actor splits larger searches, and one run read 48,799 rentals before it reached its cost limit, each listing once.
 
+## How do fees affect the price per m²?
+
+Bien’ici supplies `pricePerSqm`. In four sample exports on 23–26 December 2026, 15 of 172 sale rows with a rate differed by more than 3% when we divided `price` by `areaSqm`. For all 15, using `priceWithoutFees` instead put the calculation within 3% of the listed rate. A listing can appear in more than one sample.
+
+For a consistent comparison, choose one price basis and divide it by the area. Leave the result blank when that price or a positive area is missing. Compare single homes separately from developments with price or size ranges.
+
 ## What is in a row
 
 | Field | Example from a real record |

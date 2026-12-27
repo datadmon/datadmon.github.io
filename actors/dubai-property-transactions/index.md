@@ -46,6 +46,12 @@ In the week to 18 Oct 2026 the register recorded about **4,100 transactions**: 2
 
 [Plan a 2026 export](https://datadmon.github.io/dubai-property-data/#sales-planner) by month and transaction group, then check your free quote against a budget. The [500-row sample files](https://datadmon.github.io/dubai-property-data/#free-sample-files) also cover [Dubai rent contracts](https://datadmon.github.io/actors/dubai-rent-contracts/) and [Dubai building projects](https://datadmon.github.io/actors/dubai-real-estate-projects/).
 
+## Which dates will the first rows cover?
+
+A small export follows the DLD transaction number. The newest dates can appear much later. In each of five default API checks from 22 to 26 December 2026, all 200 rows were the same transactions dated 21 December. The register already contained newer sales during that period.
+
+For one date, set `fromDate` and `toDate` to the same day. Use `estimateOnly` for a free count first. For repeated exports, [set up a feed](https://datadmon.github.io/guides/dubai-land-department-transactions-json/#a-daily-feed) with `onlyNew` from the first paid delivery. A plain export can charge for the same rows again.
+
 ## What is in a row
 
 | Field | Example from a real record |

@@ -158,7 +158,7 @@ Rows left out by your filters are free.
 
 ## When something else fits better
 
-This does not give you: non-Indian IPOs; secondary-market prices (use Tickertape).
+This does not give you: unavailable rupee premiums, non-Indian IPOs and secondary-market prices.
 
 - **Broker APIs.** Official IPO calendar and some subscription figures. One broker's view.
 - **IPO tracking websites.** Issue dates and subscription tables. Availability of rupee premiums varies.

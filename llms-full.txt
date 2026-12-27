@@ -448,6 +448,10 @@ List price, checked 27 December 2026. What is charged
 Measured on 22 Dec 2026
 Bien'ici listed about 61,300 flats and houses for rent in France. The site shows at most 2,500 listings per search; the Actor splits larger searches, and one run read 48,799 rentals before it reached its cost limit, each listing once.
 
+How do fees affect the price per m²?
+Bien’ici supplies pricePerSqm. In four sample exports on 23–26 December 2026, 15 of 172 sale rows with a rate differed by more than 3% when we divided price by areaSqm. For all 15, using priceWithoutFees instead put the calculation within 3% of the listed rate. A listing can appear in more than one sample.
+For a consistent comparison, choose one price basis and divide it by the area. Leave the result blank when that price or a positive area is missing. Compare single homes separately from developments with price or size ranges.
+
 What is in a row
 
 Field	Example from a real record	
@@ -1443,6 +1447,10 @@ Measured on 18 Oct 2026
 In the week to 18 Oct 2026 the register recorded about 4,100 transactions: 2,600 sales (1,650 off-plan, 950 ready), 1,300 mortgages and 160 gifts; about 2,500 of the sales were residential and 220 were land plots. On 21 Oct 2026 the last-24-hours example returned 1,000 transactions in 6 seconds.
 
 Plan a 2026 export by month and transaction group, then check your free quote against a budget. The 500-row sample files also cover Dubai rent contracts and Dubai building projects.
+
+Which dates will the first rows cover?
+A small export follows the DLD transaction number. The newest dates can appear much later. In each of five default API checks from 22 to 26 December 2026, all 200 rows were the same transactions dated 21 December. The register already contained newer sales during that period.
+For one date, set fromDate and toDate to the same day. Use estimateOnly for a free count first. For repeated exports, set up a feed with onlyNew from the first paid delivery. A plain export can charge for the same rows again.
 
 What is in a row
 
@@ -4373,7 +4381,7 @@ India IPO GMP history when available (can be empty)
 
 When something else fits better
 
-This does not give you: non-Indian IPOs; secondary-market prices (use Tickertape).
+This does not give you: unavailable rupee premiums, non-Indian IPOs and secondary-market prices.
 
 Broker APIs. Official IPO calendar and some subscription figures. One broker's view.
 IPO tracking websites. Issue dates and subscription tables. Availability of rupee premiums varies.
@@ -8621,7 +8629,9 @@ Date, transaction number, group and procedure; property type, area, project, roo
 
 For one lookup, the department’s [real-estate data page](https://dubailand.gov.ae/en/open-data/real-estate-data/) is enough, and Data.Dubai publishes files. Use the tool when you want a filtered export, or the same feed every day.
 
-This call returns up to ten home sales of the last seven days and costs {COST:dubai-property-transactions:10} at most:
+This call costs at most {COST:dubai-property-transactions:10}. It returns up to ten residential unit sales across eight calendar dates, today in UTC and the seven dates before it.
+
+The register sorts by transaction number. A short sample can show the same sales on successive days. If you want sales for one date, set `fromDate` and `toDate` to that date and request a free count with `estimateOnly` first.
 
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/data_daemon~dubai-property-transactions/run-sync-get-dataset-items" \

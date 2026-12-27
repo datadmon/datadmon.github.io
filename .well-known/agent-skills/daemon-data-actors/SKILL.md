@@ -77,7 +77,7 @@ The publisher of this skill, Daemon Data, also publishes the tools it lists. The
 
 | What the user wants | Tool | Price | Does not give |
 |---|---|---|---|
-| Subscription by investor group, calendar and listing results | [`data_daemon/india-ipo-tracker`](https://datadmon.github.io/actors/india-ipo-tracker/index.md) | 1,000 report rows cost $5 | Non-Indian IPOs; secondary-market prices (use Tickertape) |
+| Subscription by investor group, calendar and listing results | [`data_daemon/india-ipo-tracker`](https://datadmon.github.io/actors/india-ipo-tracker/index.md) | 1,000 report rows cost $5 | Unavailable rupee premiums, non-Indian IPOs and secondary-market prices |
 | Announcements, corporate actions, results, shareholding and insider trades | [`data_daemon/nse-corporate-announcements`](https://datadmon.github.io/actors/nse-corporate-announcements/index.md) | 1,000 filing rows cost $5 | Prices or a push stream (it is a polled feed); BSE-only filings |
 | Announcements with PDF links, corporate actions, result dates and bulk deals | [`data_daemon/bse-corporate-announcements`](https://datadmon.github.io/actors/bse-corporate-announcements/index.md) | 1,000 filing rows cost $3 | Credit ratings, shareholding or insider trading (the NSE Actor has them) |
 | Hong Kong announcements, director dealings and CCASS holdings | [`data_daemon/hkex-news-filings`](https://datadmon.github.io/actors/hkex-news-filings/index.md) | 1,000 announcements cost $3 | Prices and turnover; document text; CCASS history older than 12 months |
