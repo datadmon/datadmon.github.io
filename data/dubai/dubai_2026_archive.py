@@ -31,6 +31,7 @@ ACTOR_ID = "fSoMCyHMdU0YHp4kk"
 YEAR = 2026
 OUT = pathlib.Path("dld-2026")
 TIMEOUT_SECS = 3600
+LAST_DAY_NOTICE = " Transactions registered on 31 December 2026 after that read are not in it."
 TERMINAL_STATUSES = {"SUCCEEDED", "FAILED", "TIMED-OUT", "ABORTED"}
 FILTERS = {
     "all": {},
@@ -143,13 +144,22 @@ def check_run(client, run, run_id, requested):
 
 
 def confirmed_rows(run, data, requested, rows):
+    message = (run.get("statusMessage") or "").strip()
+    if message.endswith(LAST_DAY_NOTICE):
+        # This identifies the supplied snapshot. Its final day was still open when read.
+        message = message[:-len(LAST_DAY_NOTICE)]
+        if (requested.get("fromDate") != "2026-12-01" or requested.get("toDate") != "2026-12-31"
+                or requested.get("maxItems") != 0 or not re.search(
+                    r" Dates before 2027 come from our copy of the official register, read "
+                    r"(?:on |between \d{1,2} [A-Za-z]+ 2026 and )31 December 2026\.\Z", message)):
+            return False
     match = re.fullmatch(
         r"Saved ([\d,]+) transactions for (\d{4}-\d{2}-\d{2}) to (\d{4}-\d{2}-\d{2})\."
         # Sentences about the year that a complete run can add. Any other addition (a cap, an early stop) means a partial file.
         r"(?: Dates before \d{4} come from our copy of the official register, read [^.]*\.)?"
         r"(?: The DLD gateway serves the current calendar year only: [^.]*\."
         r"(?: To get the rows of 31 December, run once more shortly before that time\.)?)?",
-        (run.get("statusMessage") or "").strip(),
+        message,
     )
     charged = (run.get("chargedEventCounts") or {}).get("transaction")
     return (
@@ -282,10 +292,14 @@ def recover(client, manifest_path, manifest, key, run_input, final_path):
     entry.update(rows=rows, complete=complete, status=run["status"], message=message)
     if complete:
         entry["sha256"] = fingerprint(final_path)
+        if LAST_DAY_NOTICE in message:
+            entry["lastDayOpen"] = True
     entry.pop("pendingStart", None)
     save_manifest(manifest_path, manifest)
     result = "complete" if complete else f"partial, see the status message of run {run_id}"
-    print(f"{key}: {rows:,} rows, {result} | {message[:160]}")
+    if complete and entry.get("lastDayOpen"):
+        result = "verified snapshot, final day still open"
+    print(f"{key}: {rows:,} rows, {result} | {message if entry.get('lastDayOpen') else message[:160]}")
     if not complete:
         raise ArchiveError(
             f"{key}: check run {run_id} and the dataset count. No later month was ordered. "
@@ -335,6 +349,8 @@ def collect(client, out, attach=None):
             if entry.get("complete") and final.is_file() and entry.get("sha256"):
                 if fingerprint(final) != entry["sha256"]:
                     raise ArchiveError(f"{key}: saved file changed. Back up the file and move it aside first.")
+                if entry.get("lastDayOpen"):
+                    print(entry["message"])
                 continue
             orders.append((key, body, final))
         if attach:
@@ -419,6 +435,8 @@ def archive(client, out, through, sales, max_usd_per_month, from_month=1, *,
         for key, run_input, final_path, cap, entry in sorted(orders, key=lambda order: order[-1] is None):
             if entry and entry.get("complete") and final_path.is_file() and entry.get("sha256"):
                 print(f"{key}: already saved, {entry['rows']:,} rows")
+                if entry.get("lastDayOpen"):
+                    print(entry["message"])
                 continue
 
             if entry is None:
@@ -449,7 +467,10 @@ def archive(client, out, through, sales, max_usd_per_month, from_month=1, *,
             recover(client, manifest_path, manifest, key, run_input, final_path)
 
         done = [manifest[key] for key, *_ in orders if manifest[key].get("complete")]
-        print(f"{sum(entry['rows'] for entry in done):,} rows in {len(done)} complete month file(s) under {out}/")
+        if any(entry.get("lastDayOpen") for entry in done):
+            print(f"{len(done)} verified file(s) under {out}/. December covers the stored snapshot only.")
+        else:
+            print(f"{sum(entry['rows'] for entry in done):,} rows in {len(done)} complete month file(s) under {out}/")
 
 
 def positive_cap(value):
@@ -498,6 +519,8 @@ def main():
             caps = limits(windows, args.max_usd_per_month, args.month_caps, args.max_usd_total)
         except ArchiveError as error:
             parser.error(str(error))
+    if args.through == dt.date(2026, 12, 31):
+        print("Check the last read in your quote. Registrations after the 31 December snapshot can be missing.")
     if args.plan:
         group = "sales" if args.sales else args.group or "all"
         for (first, last), cap in zip(windows, caps):

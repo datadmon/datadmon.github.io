@@ -18,7 +18,9 @@
   function plan(months, group, price) {
     const jobs = months.map(m => ({name: label(m), input: quoteInput([m], group), rows: m[group], cents: cost(m[group], price)}));
     const rows = jobs.reduce((sum, m) => sum + m.rows, 0);
-    return {price, group, jobs, rows, cents: cost(rows, price), input: quoteInput(months, group)};
+    const last = months[months.length - 1];
+    const partialDate = last.lastReadDubai ? last.end : null;
+    return {price, group, jobs, rows, cents: cost(rows, price), input: quoteInput(months, group), partialDate};
   }
   function readQuote(q, choice, now = Date.now()) {
     // Accept only the requested unfiltered (or group-filtered) job. Do not use
@@ -89,7 +91,10 @@
     if (!Number.isSafeInteger(max * limits.length)) throw new Error('The quote exceeds the supported range.');
     const previousLimit = Number.isFinite(q.maxChargeUsd) && q.maxChargeUsd >= 0 && q.maxChargeUsd < max / 100
       ? q.maxChargeUsd : null;
-    return {day, whole, limits, sum, max, combined: max * limits.length, previousLimit};
+    const mentionsCutoff = typeof archive?.note === 'string' && archive.toDate === input.toDate
+      && archive.note.includes('after that read are not in it.');
+    const partialDate = mentionsCutoff ? archive.toDate : choice.partialDate;
+    return {day, whole, limits, sum, max, combined: max * limits.length, previousLimit, partialDate};
   }
   function budgetCents(text) {
     const value = text.trim();
@@ -131,7 +136,7 @@
       return line;
     }));
   };
-  const lastComplete = months.findLastIndex(m => new Date(m.end + 'T00:00:00Z').getUTCMonth()
+  const lastComplete = months.findLastIndex(m => !m.lastReadDubai && new Date(m.end + 'T00:00:00Z').getUTCMonth()
     !== new Date(Date.parse(m.end + 'T00:00:00Z') + 86400000).getUTCMonth());
   first.value = last.value = String(Math.max(0, lastComplete));
   let choice, checked, revision = 0;
@@ -155,6 +160,8 @@
     get('count').textContent = String(choice.jobs.length);
     get('basis').textContent = choice.input.fromDate + ' to ' + choice.input.toDate + ' · $' +
       (choice.price / 1000).toFixed(2) + ' per 1,000 rows. Rounded up to cents. Excludes subscription fees. The quote may be higher because the register reads extra days around each month.';
+    if (choice.partialDate)
+      get('basis').textContent += ' The last day is partial. Only registrations available at the time of the final read are included.';
     if (choice.group === 'mortgages' || choice.group === 'all')
       get('basis').textContent += ' One portfolio mortgage can have several rows showing the same amount. Check the registration before adding values.';
     const warning = get('warning');
@@ -179,6 +186,8 @@
     let message = 'Quoted ' + day + ' UTC. The range limit is ' + usd(whole) + '. ';
     if (limits.length > 1) message += 'Individual monthly limits add up to ' + usd(sum) +
       '. The queries can overlap. A limit is a ceiling, and you pay for saved rows. ';
+    if (checked.partialDate)
+      message += 'Partial day on ' + checked.partialDate + '. Transactions registered after the final read are missing. ';
     if (checked.previousLimit !== null) {
       const prior = checked.previousLimit.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 6});
       message += 'The quote run had a $' + prior + ' limit. Reusing it could stop an export early. Check each monthly cap below. ';
