@@ -6,8 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://datadmon.github.io/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-  <updated>2026-12-28T01:08:31+09:00</updated>
+  <updated>2026-12-28T01:20:56+09:00</updated>
   <author><name>Daemon Data</name><uri>https://datadmon.github.io/</uri></author>
+  <entry>
+    <title>MCA company data API: CIN lookup and directors</title>
+    <id>https://datadmon.github.io/actors/india-company-data/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-company-data/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-company-data/index.md"/>
+    <updated>2026-12-28T01:20:56+09:00</updated>
+    <summary>Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3.</summary>
+  </entry>
+  <entry>
+    <title>Newly registered companies in India API: MCA data</title>
+    <id>https://datadmon.github.io/actors/india-new-company-registrations/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-new-company-registrations/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-new-company-registrations/index.md"/>
+    <updated>2026-12-28T01:17:15+09:00</updated>
+    <summary>New Indian companies: name, CIN, type, state, activity, capital, registered office. New names every working day. 1,000 companies cost $3.</summary>
+  </entry>
   <entry>
     <title>Dubai Land Department API for sales in JSON or CSV</title>
     <id>https://datadmon.github.io/guides/dubai-land-department-transactions-json/</id>
@@ -79,14 +95,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/dubai-rent-contracts/index.md"/>
     <updated>2026-12-27T22:39:39+09:00</updated>
     <summary>Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.</summary>
-  </entry>
-  <entry>
-    <title>MCA company data API: CIN lookup and directors</title>
-    <id>https://datadmon.github.io/actors/india-company-data/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-company-data/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-company-data/index.md"/>
-    <updated>2026-12-27T20:40:48+09:00</updated>
-    <summary>Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3.</summary>
   </entry>
   <entry>
     <title>Bien&#x27;ici listings API: homes in France</title>
@@ -383,14 +391,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/jobgether-jobs-scraper/index.md"/>
     <updated>2026-12-27T06:17:45+09:00</updated>
     <summary>Remote jobs with salary, skills, seniority, countries and apply link. The site has refused our checks since 11 December 2026. 1,000 jobs cost $0.80.</summary>
-  </entry>
-  <entry>
-    <title>Newly registered companies in India API: MCA data</title>
-    <id>https://datadmon.github.io/actors/india-new-company-registrations/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-new-company-registrations/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-new-company-registrations/index.md"/>
-    <updated>2026-12-27T06:17:45+09:00</updated>
-    <summary>New Indian companies: name, CIN, type, state, activity, capital, registered office. New names every working day. 1,000 companies cost $3.</summary>
   </entry>
   <entry>
     <title>HKEX news API: announcements, dealings, CCASS</title>

@@ -1,4 +1,4 @@
-// The list stays in this page. Handle only text the visitor pastes or explicitly copies.
+// Lists and files stay on this page. Read, copy or export data only at the visitor’s request.
 (() => {
   'use strict';
   const cin = /^[LU]\d{5}[A-Z]{2}\d{4}[A-Z]{3}\d{6}$/;
@@ -49,6 +49,133 @@
     return { count: entries.length, repeats, input };
   }
 
+  // Accept only the explicit CIN column. Company names, addresses, queries and nested
+  // related companies in an export must never add an identifier to the order.
+  const fileLimit = 100000;
+  function readCins(source, limit = fileLimit) {
+    const raw = source.replace(/^\uFEFF/, '');
+    const text = raw.trimStart();
+    if (!text || raw.includes('\0')) throw Error('Choose a UTF-8 CSV, JSON array or JSONL export.');
+    const ids = [];
+    const invalid = row => { throw Error('Check the CIN in data row ' + label(row) + '. Use one 21-character CIN per record.'); };
+    const add = value => {
+      if (ids.length >= limit) throw Error('Use smaller files, up to ' + label(fileLimit) + ' rows in total.');
+      if (typeof value !== 'string' || !/^[a-z0-9]{21}$/i.test(value.trim())) invalid(ids.length + 1);
+      const id = value.trim().toUpperCase();
+      if (!cin.test(id)) invalid(ids.length + 1);
+      ids.push(id);
+    };
+    function column(keys) {
+      const normalized = keys.map(key => key.trim().toLowerCase());
+      if (normalized.includes('decision') && (normalized.includes('listrows') || normalized.includes('excluderows'))) {
+        throw Error('The comparison CSV contains excluded CINs. Choose your original list or lookup export.');
+      }
+      const hits = keys.filter((_, i) => normalized[i] === 'cin');
+      if (hits.length !== 1) throw Error('Include exactly one top-level cin field or column in every record.');
+      return hits[0];
+    }
+    if (/^[\[{]/.test(text)) {
+      function parse(str) {
+        try { return JSON.parse(str); } catch { throw Error('Check the JSON export. Use a complete array or one record per line.'); }
+      }
+      function jsonRow(row) {
+        if (!row || Array.isArray(row) || typeof row !== 'object') invalid(ids.length + 1);
+        add(row[column(Object.keys(row))]);
+      }
+      if (text.startsWith('[')) {
+        for (const row of parse(text)) jsonRow(row);
+      } else {
+        for (const line of text.split(/\r\n?|\n/)) if (line.trim()) jsonRow(parse(line));
+      }
+    } else {
+      let width, key;
+      for (const cells of csvRows(raw)) {
+        if (width === undefined) {
+          width = cells.length;
+          key = cells.indexOf(column(cells));
+        } else {
+          if (width !== cells.length) throw Error('Wrong number of CSV fields in data row ' + label(ids.length + 1) + '.');
+          add(cells[key]);
+        }
+      }
+      if (!width) throw Error('Select a CSV file with a cin column.');
+    }
+    return ids;
+  }
+
+  function* csvRows(raw) {
+    // Choose the first separator outside quotes on the header. Never split a quoted
+    // address at an embedded comma or line break. Treat malformed rows as an error.
+    let separator;
+    const bad = () => { throw Error('Check the quotes and columns in the CSV file.'); };
+    for (let i = 0; i < raw.length;) {
+      const start = i, row = [];
+      for (;;) {
+        let field = '';
+        if (raw[i] === '"') {
+          i++;
+          for (;;) {
+            const end = raw.indexOf('"', i);
+            if (end < 0) bad();
+            field += raw.slice(i, end);
+            i = end + 1;
+            if (raw[i] !== '"') break;
+            field += '"';
+            i++;
+          }
+        } else {
+          const from = i;
+          while (i < raw.length && !'\r\n'.includes(raw[i]) &&
+                 (separator ? raw[i] !== separator : !',;\t'.includes(raw[i]))) {
+            if (raw[i] === '"') bad();
+            i++;
+          }
+          field = raw.slice(from, i);
+        }
+        row.push(field);
+        if (row.length > 10000) bad();
+        if (i === raw.length || raw[i] === '\r' || raw[i] === '\n') break;
+        if (!separator && ',;\t'.includes(raw[i])) separator = raw[i];
+        if (raw[i] !== separator) bad();
+        i++;
+      }
+      if (i !== start) yield row;
+      if (raw[i] === '\r') i++;
+      if (raw[i] === '\n') i++;
+    }
+  }
+
+  function compareCins(requested, exclude) {
+    const rows = new Map();
+    function add(ids, key) {
+      for (const id of ids) {
+        if (!cin.test(id)) throw Error('Invalid CIN in the comparison.');
+        if (!rows.has(id)) rows.set(id, {id, count:0, skip:0});
+        rows.get(id)[key]++;
+      }
+    }
+    add(requested, 'count');
+    add(exclude, 'skip');
+    const keep = [];
+    let skipped = 0, skipOnly = 0;
+    for (const row of rows.values()) {
+      if (row.count && !row.skip) keep.push(row.id);
+      else if (row.count) skipped++;
+      else skipOnly++;
+    }
+    const unique = keep.length + skipped;
+    return {keep, rows, totals: {rows:requested.length, unique, repeated:requested.length - unique,
+      skipped, skipOnly, skipRows:exclude.length, skipUnique:skipped + skipOnly}};
+  }
+
+  function comparisonCsv(comparison) {
+    const lines = ['cin,listRows,excludeRows,decision'];
+    for (const {id, count, skip} of comparison.rows.values()) {
+      lines.push([id, count, skip, !count ? 'outside' : skip ? 'exclude' : 'keep'].join(','));
+    }
+    return lines.join('\r\n') + '\r\n';
+  }
+
   // Slice only after validating and removing duplicates across the entire list.
   function partOf(input, size, index) {
     const kind = input.cins.length ? 'cins' : 'companyNames';
@@ -72,7 +199,7 @@
     return { results, start, total, over: total > limit * 1000000 };
   }
   if (typeof document === 'undefined') {
-    if (typeof module !== 'undefined') module.exports = { prepare, partOf, cost, money };
+    if (typeof module !== 'undefined') module.exports = { prepare, partOf, cost, money, readCins, compareCins, comparisonCsv };
     return;
   }
   const box = document.querySelector('[data-company-check]');
@@ -187,10 +314,117 @@
     index = 0;
     update();
   }
+  // This form only prepares a list. Missing rows are not proof that another paid run is needed.
+  const picker = get('files'), source = get('source'), skip = get('skip'), apply = get('apply');
+  const info = get('file-info'), report = get('report'), imported = get('imported');
+  let fileRevision = 0, comparison, download;
+
+  function forgetFiles(clearSelection = true) {
+    fileRevision++;
+    comparison = null;
+    if (download) URL.revokeObjectURL(download);
+    download = null;
+    if (clearSelection) source.value = skip.value = '';
+    get('file-actions').hidden = get('file-help').hidden = apply.hidden = report.hidden = true;
+    report.removeAttribute('href');
+    info.removeAttribute('data-error');
+    info.replaceChildren();
+    apply.textContent = '';
+  }
+  function lockFiles() {
+    const busy = Boolean(entries.value.trim());
+    source.disabled = skip.disabled = busy;
+    get('unlock').hidden = !busy;
+  }
+  function edited() {
+    forgetFiles();
+    imported.textContent = '';
+    imported.hidden = true;
+    lockFiles();
+    resetPart();
+  }
+  function message(main, detail = '') {
+    info.replaceChildren();
+    const heading = document.createElement('strong');
+    heading.textContent = main;
+    info.append(heading, detail);
+  }
+  async function readFiles() {
+    forgetFiles(false);
+    if (entries.value.trim()) { forgetFiles(); lockFiles(); return; }
+    const request = fileRevision, wanted = [...source.files], excluded = [...skip.files];
+    const files = [...wanted, ...excluded];
+    if (!files.length) return;
+    get('file-actions').hidden = false;
+    if (!wanted.length) { message('Choose the CINs to check first.'); return; }
+    if (files.length > 200 || files.reduce((sum, file) => sum + file.size, 0) > 50 * 1024 * 1024) {
+      message('Choose up to 200 files totalling at most 50 MiB.');
+      info.setAttribute('data-error', '');
+      return;
+    }
+    message('Comparing on this device…');
+    const left = [], right = [];
+    for (const [i, file] of files.entries()) {
+      let bytes;
+      try { bytes = await file.arrayBuffer(); } catch { /* File may have moved. */ }
+      if (request !== fileRevision) return;
+      try {
+        if (!bytes) throw Error('Could not read this file. Choose it again.');
+        const ids = readCins(new TextDecoder('utf-8', {fatal:true}).decode(bytes), fileLimit - left.length - right.length);
+        if (!ids.length) throw Error('The file has no data rows. Check the export and select the files again.');
+        const target = i < wanted.length ? left : right;
+        for (const id of ids) target.push(id);
+      } catch (e) {
+        const number = i < wanted.length ? 'List file ' + label(i + 1) : 'Exclusion file ' + label(i - wanted.length + 1);
+        message(number + ' could not be used.', e instanceof TypeError ? 'Choose a UTF-8 file.' : e.message);
+        info.setAttribute('data-error', '');
+        return;
+      }
+    }
+    const result = compareCins(left, right);
+    const {totals:t, keep} = result;
+    let detail = label(t.rows) + (t.rows === 1 ? ' row' : ' rows') + ' in the list. ' + label(t.unique) +
+      (t.unique === 1 ? ' distinct CIN' : ' distinct CINs') + ' after removing ' +
+      label(t.repeated) + (t.repeated === 1 ? ' repeat. ' : ' repeats. ');
+    if (t.skipRows) detail += label(t.skipped) + ' excluded by CIN. ' + label(t.skipOnly) +
+      (t.skipOnly === 1 ? ' appears' : ' appear') + ' only in the exclusion files. ' +
+      (!t.skipped ? 'No overlap. Check that you selected the right files. ' : '');
+    if (!keep.length) detail += 'Nothing to look up. Do not submit an empty input.';
+    message(keep.length ? label(keep.length) + (keep.length === 1 ? ' CIN to review' : ' CINs to review') : 'All CINs excluded', detail);
+    download = URL.createObjectURL(new Blob([comparisonCsv(result)], {type:'text/csv;charset=utf-8'}));
+    report.href = download;
+    report.hidden = get('file-help').hidden = false;
+    if (keep.length) {
+      comparison = result;
+      apply.textContent = 'Use ' + label(keep.length) + (keep.length === 1 ? ' CIN' : ' CINs');
+      apply.hidden = false;
+    }
+  }
+  for (const control of [source, skip]) control.addEventListener('change', readFiles);
+  get('discard').addEventListener('click', () => { forgetFiles(); source.focus(); });
+  apply.addEventListener('click', () => {
+    if (!comparison || !comparison.keep.length || entries.value.trim()) return;
+    const {totals:t, keep} = comparison;
+    kind.value = 'cins';
+    entries.value = keep.join('\n');
+    size.value = keep.length > 500 ? '500' : '0';
+    forgetFiles();
+    picker.open = false;
+    imported.textContent = 'From files · ' + label(t.rows) + ' rows · ' + label(t.repeated) +
+      ' repeated · ' + label(t.skipped) + ' excluded · ' + label(keep.length) + ' kept. Review the input below.';
+    imported.hidden = false;
+    lockFiles();
+    resetPart();
+    plan.focus();
+  });
+  function openFiles() {
+    if (location.hash === '#company-files') picker.open = true;
+  }
+  window.addEventListener('hashchange', openFiles);
   function clear() {
     entries.value = '';
     size.value = '0';
-    resetPart();
+    edited();
   }
   feeBox.addEventListener('change', event => {
     if (event.target.tagName === 'SELECT' && event.target.value) {
@@ -204,14 +438,14 @@
   prev.addEventListener('click', () => { if (!prev.disabled) { index--; update(); } });
   next.addEventListener('click', () => { if (!next.disabled) { index++; update(); } });
   plan.addEventListener('change', update);
-  entries.addEventListener('input', resetPart);
+  entries.addEventListener('input', edited);
   // Inserting thousands of lines through the native editor can stall the tab.
   // Replace just the selection in one operation, using only this explicit paste.
   function insertList(event, text) {
     if (!event.cancelable || !text || text.length < 4096 || !/[\r\n]/.test(text)) return;
     event.preventDefault();
     entries.setRangeText(text.replace(/\r\n?/g, '\n'), entries.selectionStart, entries.selectionEnd, 'end');
-    resetPart();
+    edited();
   }
   entries.addEventListener('paste', event => insertList(event, event.clipboardData?.getData('text/plain')));
   entries.addEventListener('beforeinput', event => {
@@ -240,4 +474,5 @@
   window.addEventListener('pagehide', clear);
   clear();
   box.hidden = false;
+  openFiles();
 })();

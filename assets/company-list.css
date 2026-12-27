@@ -30,3 +30,17 @@
 @media (max-width:530px) {
   #company-range {order:-1;flex-basis:100%}
 }
+
+#company-files {margin:0 0 1rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:9px;background:var(--paper)}
+#company-files summary {cursor:pointer;font-weight:600;line-height:1.4}
+#company-files p {margin:.6rem 0 0}
+#company-files .company-choices {margin-top:.85rem}
+#company-files input {width:100%;max-width:100%;min-width:0;font:400 .98rem/1.4 var(--text);color:var(--ink)}
+#company-files input::file-selector-button {font:inherit;min-height:40px;margin-right:.5rem;border:1px solid var(--line);border-radius:5px;background:var(--tint);color:var(--ink);cursor:pointer}
+#company-file-info:empty {display:none}
+#company-file-info {margin-top:.8rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#company-file-info strong {display:block;font:700 1.14rem/1.45 var(--display)}
+#company-file-info[data-error] {padding-left:.75rem;border-left:4px solid var(--old)}
+#company-file-actions {gap:.6rem 1rem}
+#company-imported {margin-bottom:.7rem}
+@media (max-width:480px) {#company-files {padding:.75rem} #company-files .company-choices {grid-template-columns:minmax(0,1fr)}}

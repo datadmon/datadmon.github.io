@@ -2,7 +2,7 @@
 title: "Newly registered companies in India API: MCA data | Daemon Data"
 description: "New Indian companies: name, CIN, type, state, activity, capital, registered office. New names every working day. 1,000 companies cost $3."
 url: https://datadmon.github.io/actors/india-new-company-registrations/
-updated: 2026-12-27
+updated: 2026-12-28
 publisher: Daemon Data
 ---
 
@@ -36,6 +36,14 @@ Six real rows, read on 22 December 2026.
 A full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
 
 List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+
+[Check CINs from your export](https://datadmon.github.io/actors/india-company-data/#company-files)
+
+## Look up companies from your export
+
+Download the registrations as CSV, JSON or JSONL. Keep the `cin` field. The [company list checker](https://datadmon.github.io/actors/india-company-data/#company-files) combines files on your device, removes duplicate CINs and lets you exclude IDs you have already checked. Review the list and fee before you order.
+
+Lookups are a separate paid run. They can add the current status, board and company website. Recent registrations may be missing from the lookup source or have incomplete records. Join the results to your original list by CIN and keep rows without a match for review.
 
 ## What is in a row
 

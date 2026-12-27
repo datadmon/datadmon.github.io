@@ -4057,6 +4057,27 @@ Check a company list before you run it
 Use one list at a time. For names only, clear CINs first. The Actor reads CINs before names
 under a row limit. With no entries it runs a paid three-company sample.
 
+Have a new company registrations export?
+Use its cin column for an exact lookup. This is a separate paid run. Recent companies can have missing fields or no match.
+
+    Use CINs from saved files
+
+    Choose one or more CSV, JSON or JSONL files with a cin column or field.
+      Use up to 200 UTF-8 files, 50 MiB and 100,000 rows in total. Your browser reads the files on this device. Nothing is uploaded.
+
+    Clear the current list below before selecting files.
+
+      CINs to check
+      CINs to exclude (optional)
+    
+    To skip companies you have already checked, add their saved results under “CINs to exclude”.
+      An unchanged watchlist or a missing company can mean no row. Before repeating a lookup, check the previous run’s status, full dataset and RUN-SUMMARY.
+
+      Save comparison CSV
+
+    The comparison CSV is for review only. It includes excluded CINs.
+      “Outside” means the CIN appears only in the exclusion list. Save it before using the list. The next step only fills the input below.
+
     List type
     Apify plan
   
@@ -4642,6 +4663,17 @@ Six real rows, read on 22 December 2026.
 How many companies?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
 List price, checked 27 December 2026. What is charged
+Check CINs from your export
+Look up companies from your export
+
+Download the registrations as CSV, JSON or JSONL. Keep the cin field.
+The company list checker combines files on your device,
+removes duplicate CINs and lets you exclude IDs you have already checked. Review the list and fee before you order.
+
+Lookups are a separate paid run. They can add the current status, board and company website.
+Recent registrations may be missing from the lookup source or have incomplete records.
+Join the results to your original list by CIN and keep rows without a match for review.
+
 What is in a row
 
 Field	Example from a real record	

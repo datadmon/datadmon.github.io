@@ -2,7 +2,7 @@
 title: "MCA company data API: CIN lookup and directors | Daemon Data"
 description: "Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3."
 url: https://datadmon.github.io/actors/india-company-data/
-updated: 2026-12-27
+updated: 2026-12-28
 publisher: Daemon Data
 ---
 
@@ -35,6 +35,8 @@ Check a list before you run
 ## Check a company list before you run it
 
 Use one list at a time. For names only, clear **CINs** first. The Actor reads CINs before names under a row limit. With no entries it runs a paid three-company sample.
+
+Have a [new company registrations](https://datadmon.github.io/actors/india-new-company-registrations/) export? Use its `cin` column for an exact lookup. This is a separate paid run. Recent companies can have missing fields or no match.
 
 In Apify, replace the **entire JSON input** with your list. If you use **Bulk edit**, press **Set** after pasting. Check both lists and the maximum charge before starting. For a long run, save the run ID so you can retrieve the dataset without ordering it twice.
 
