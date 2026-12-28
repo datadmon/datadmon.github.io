@@ -2,7 +2,7 @@
 title: "India IPO data and GMP availability in JSON | Daemon Data"
 description: "Get QIB, NII and retail subscription, dates and listing results. Check for rupee premiums and skip missing quotes. 1,000 report rows cost $5."
 url: https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/
-updated: 2026-12-28
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -35,6 +35,53 @@ The source still showed Utazzo’s opening, closing, allotment, unblocking and l
 2. Flag a missing issue or a blank `status` for review. Utazzo had a blank status and was absent from `ipoList`. Absence alone cannot confirm a postponement.
 3. In January, leave `year` blank to include recent issues from December. An explicit `2027` limits `currentIpos` to the 2027 list. The `calendar` report always covers the current month in India.
 
+### Check a saved JSON export
+
+On 28 December, Utazzo disappeared from the 2026 issue list. The January calendar still included it. Matching the two reports caught the discrepancy on both days, first by status, then by the missing issue.
+
+Use a complete JSON array with both reports, `{"reports": ["calendar", "currentIpos"]}`. A new export costs money. If you already have both reports for the month, this check runs locally without another order. A short export can miss a match. Check the run status and row limit first.
+
+Save the code as `check_listings.py` and run `python check_listings.py 2027-01-04 < rows.json` in Bash. Replace the date with a day in your file.
+
+```python
+import json
+import sys
+from datetime import date
+
+try:
+    day = date.fromisoformat(sys.argv[1]).isoformat()
+    rows = json.load(sys.stdin)
+except (IndexError, ValueError):
+    sys.exit("Supply a valid YYYY-MM-DD date and a JSON export.")
+if not isinstance(rows, list) or not all(isinstance(r, dict) for r in rows):
+    sys.exit("Use the JSON array of dataset items.")
+days = [r for r in rows if r.get("reportType") == "calendar" and r.get("date") == day]
+issues = [r for r in rows if r.get("reportType") == "currentIpos"]
+if len(days) != 1 or not issues or not isinstance(days[0].get("listing"), list):
+    sys.exit("Check the date, reports and export limits before using this file.")
+
+events = days[0]["listing"]
+if not all(isinstance(e, dict) for e in events):
+    sys.exit("Check the calendar entries in this file.")
+for event in events:
+    slug = event.get("slug")
+    if not isinstance(slug, str) or not slug.strip():
+        print("(missing slug) hold (missing identifier)")
+        continue
+    matches = [r for r in issues if r.get("slug") == slug]
+    if len(matches) != 1 or sum(e.get("slug") == slug for e in events) != 1:
+        reason = "hold (missing or ambiguous issue)"
+    elif matches[0].get("listingDate") != day:
+        reason = "hold (date mismatch)"
+    elif matches[0].get("status") not in ("Upcoming", "Open", "Closed", "Listed"):
+        reason = "hold (check status)"
+    else:
+        reason = "dates agree, verify with the exchange"
+    print(slug, reason)
+```
+
+In a January replay with the December 28 data, the check held Utazzo and found four matching dates. Even a match needs an exchange check. The two reports can share the same mistake.
+
 ## Get subscription figures
 
 **Subscription** measures the bids received as a multiple of the shares on offer. A multiple of 3 means investors bid for three times as many shares as were available to that group. The report separates qualified institutional buyers (QIB), non-institutional investors (NII) and retail investors. It also includes application counts.
@@ -52,7 +99,7 @@ Use the same request with `currentIpos` for status and dates, `calendar` for eve
 
 ## Get only rows with a rupee quote
 
-In the [India IPO Tracker input](https://apify.com/data_daemon/india-ipo-tracker/input), choose the live IPO list and turn on **Require a rupee GMP**. The equivalent JSON is below.
+Open [India IPO Tracker in Apify Console](https://console.apify.com/actors/Q8tYzzX5YLgPLbQu4?addFromActorId=Q8tYzzX5YLgPLbQu4) and sign in if asked. Under **Input → JSON**, replace the entire input with the example below. Check that **Require a rupee GMP** is on and the limit is 20 before starting a paid run.
 
 ```json
 {"reports": ["gmp"], "requireGmp": true, "maxItems": 20}

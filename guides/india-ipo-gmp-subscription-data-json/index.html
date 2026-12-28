@@ -27,7 +27,7 @@
 <link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=93643d9c5c">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "TechArticle", "@id": "https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/", "headline": "How to get Indian IPO subscription data and check GMP availability", "description": "Get QIB, NII and retail subscription, dates and listing results. Check for rupee premiums and skip missing quotes. 1,000 report rows cost $5.", "url": "https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/", "datePublished": "2026-10-21", "dateModified": "2026-12-28", "author": {"@id": "https://datadmon.github.io/#org"}, "publisher": {"@id": "https://datadmon.github.io/#org"}, "image": "https://datadmon.github.io/assets/img/share/guides-india-ipo-gmp-subscription-data-json.jpg", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "about": [{"@id": "https://apify.com/data_daemon/india-ipo-tracker#software"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://datadmon.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to get Indian IPO subscription data and check GMP availability"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "TechArticle", "@id": "https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/", "headline": "How to get Indian IPO subscription data and check GMP availability", "description": "Get QIB, NII and retail subscription, dates and listing results. Check for rupee premiums and skip missing quotes. 1,000 report rows cost $5.", "url": "https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/", "datePublished": "2026-10-21", "dateModified": "2026-12-29", "author": {"@id": "https://datadmon.github.io/#org"}, "publisher": {"@id": "https://datadmon.github.io/#org"}, "image": "https://datadmon.github.io/assets/img/share/guides-india-ipo-gmp-subscription-data-json.jpg", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "about": [{"@id": "https://apify.com/data_daemon/india-ipo-tracker#software"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://datadmon.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to get Indian IPO subscription data and check GMP availability"}]}]}</script>
 <script defer src="/assets/site.js?v=0a44f18b4b"></script>
 </head>
 <body>
@@ -49,6 +49,46 @@
 <li>Flag a missing issue or a blank <code>status</code> for review. Utazzo had a blank status and was absent from <code>ipoList</code>. Absence alone cannot confirm a postponement.</li>
 <li>In January, leave <code>year</code> blank to include recent issues from December. An explicit <code>2027</code> limits <code>currentIpos</code> to the 2027 list. The <code>calendar</code> report always covers the current month in India.</li>
 </ol>
+<h3 id="check-a-saved-json-export">Check a saved JSON export</h3>
+<p>On 28 December, Utazzo disappeared from the 2026 issue list. The January calendar still included it. Matching the two reports caught the discrepancy on both days, first by status, then by the missing issue.</p>
+<p>Use a complete JSON array with both reports, <code>{"reports": ["calendar", "currentIpos"]}</code>. A new export costs money. If you already have both reports for the month, this check runs locally without another order. A short export can miss a match. Check the run status and row limit first.</p>
+<p>Save the code as <code>check_listings.py</code> and run <code>python check_listings.py 2027-01-04 &lt; rows.json</code> in Bash. Replace the date with a day in your file.</p>
+<pre><code class="language-python">import json
+import sys
+from datetime import date
+
+try:
+    day = date.fromisoformat(sys.argv[1]).isoformat()
+    rows = json.load(sys.stdin)
+except (IndexError, ValueError):
+    sys.exit(&quot;Supply a valid YYYY-MM-DD date and a JSON export.&quot;)
+if not isinstance(rows, list) or not all(isinstance(r, dict) for r in rows):
+    sys.exit(&quot;Use the JSON array of dataset items.&quot;)
+days = [r for r in rows if r.get(&quot;reportType&quot;) == &quot;calendar&quot; and r.get(&quot;date&quot;) == day]
+issues = [r for r in rows if r.get(&quot;reportType&quot;) == &quot;currentIpos&quot;]
+if len(days) != 1 or not issues or not isinstance(days[0].get(&quot;listing&quot;), list):
+    sys.exit(&quot;Check the date, reports and export limits before using this file.&quot;)
+
+events = days[0][&quot;listing&quot;]
+if not all(isinstance(e, dict) for e in events):
+    sys.exit(&quot;Check the calendar entries in this file.&quot;)
+for event in events:
+    slug = event.get(&quot;slug&quot;)
+    if not isinstance(slug, str) or not slug.strip():
+        print(&quot;(missing slug) hold (missing identifier)&quot;)
+        continue
+    matches = [r for r in issues if r.get(&quot;slug&quot;) == slug]
+    if len(matches) != 1 or sum(e.get(&quot;slug&quot;) == slug for e in events) != 1:
+        reason = &quot;hold (missing or ambiguous issue)&quot;
+    elif matches[0].get(&quot;listingDate&quot;) != day:
+        reason = &quot;hold (date mismatch)&quot;
+    elif matches[0].get(&quot;status&quot;) not in (&quot;Upcoming&quot;, &quot;Open&quot;, &quot;Closed&quot;, &quot;Listed&quot;):
+        reason = &quot;hold (check status)&quot;
+    else:
+        reason = &quot;dates agree, verify with the exchange&quot;
+    print(slug, reason)
+</code></pre>
+<p>In a January replay with the December 28 data, the check held Utazzo and found four matching dates. Even a match needs an exchange check. The two reports can share the same mistake.</p>
 <h2 id="get-subscription-figures">Get subscription figures</h2>
 <p><strong>Subscription</strong> measures the bids received as a multiple of the shares on offer. A multiple of 3 means investors bid for three times as many shares as were available to that group. The report separates qualified institutional buyers (QIB), non-institutional investors (NII) and retail investors. It also includes application counts.</p>
 <p><a href="https://apify.com/data_daemon/india-ipo-tracker/examples/ipo-subscription-status-live">Inspect a saved subscription report</a> from 14 November 2026. To request up to 20 rows, set <code>APIFY_TOKEN</code> in your environment and run the following command.</p>
@@ -59,7 +99,7 @@
 </code></pre>
 <p>Use the same request with <code>currentIpos</code> for status and dates, <code>calendar</code> for events or <code>listingPerformance</code> for opening and closing prices. Use <code>category</code> to narrow the issue reports to <code>mainboard</code> or <code>sme</code>. The calendar includes both. Where two issue reports share a <code>slug</code> or an exchange identifier, join on that field. Calendar rows group events by day.</p>
 <h2 id="get-only-rows-with-a-rupee-quote">Get only rows with a rupee quote</h2>
-<p>In the <a href="https://apify.com/data_daemon/india-ipo-tracker/input">India IPO Tracker input</a>, choose the live IPO list and turn on <strong>Require a rupee GMP</strong>. The equivalent JSON is below.</p>
+<p>Open <a href="https://console.apify.com/actors/Q8tYzzX5YLgPLbQu4?addFromActorId=Q8tYzzX5YLgPLbQu4">India IPO Tracker in Apify Console</a> and sign in if asked. Under <strong>Input → JSON</strong>, replace the entire input with the example below. Check that <strong>Require a rupee GMP</strong> is on and the limit is 20 before starting a paid run.</p>
 <pre><code class="language-json">{&quot;reports&quot;: [&quot;gmp&quot;], &quot;requireGmp&quot;: true, &quot;maxItems&quot;: 20}
 </code></pre>
 <p>The filter accepts published amounts, including zero and negative values. It skips missing quotes and percentage-only values before counting rows and charging. You can also select <code>gmpPerformance</code> or <code>gmpHistory</code>. With the filter on, the Actor skips all other reports and detail pages.</p>
@@ -102,6 +142,6 @@
 <footer class="foot"><div class="wrap"><div class="cols"><p class="who"><img src="/assets/ghost.svg" width="44" height="44" alt=""><span>Daemon Data runs hosted data tools on <a href="https://apify.com/data_daemon">Apify Store</a> under the name data_daemon. We are not affiliated with the sites the data comes from.</span></p>
 <nav aria-label="More pages"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property data</a><a href="/tools/dubai-rent-checker/">Dubai rent checker</a><a href="/tools/ipo-gmp-vs-listing-gain/">IPO premium explorer</a></nav>
 <nav aria-label="Help"><a href="/docs/">How to use it</a><a href="/guides/">Guides</a><a href="https://github.com/datadmon/apify-data-actors-examples">Code on GitHub</a><a href="/about/">About and contact</a></nav></div>
-<p class="small">Prices checked 27 December 2026. This page last changed 28 December 2026. Older measurements keep their own dates. <a href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md">This page as Markdown</a>, <a href="/feed.xml">feed of changes</a>, <a href="/llms.txt">site list for AI assistants</a>.</p></div></footer>
+<p class="small">Prices checked 27 December 2026. This page last changed 29 December 2026. Older measurements keep their own dates. <a href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md">This page as Markdown</a>, <a href="/feed.xml">feed of changes</a>, <a href="/llms.txt">site list for AI assistants</a>.</p></div></footer>
 </body>
 </html>

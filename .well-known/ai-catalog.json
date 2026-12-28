@@ -1350,7 +1350,7 @@
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/india-ipo-tracker",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "title": "India IPO API for subscription, dates and listings",
     "description": "Subscription by investor group, calendar and listing results.",
     "websiteUrl": "https://datadmon.github.io/actors/india-ipo-tracker/",
@@ -1382,7 +1382,7 @@
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-27T23:53:37+09:00",
+   "updatedAt": "2026-12-29T00:04:31+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/nse-corporate-announcements",
@@ -1418,7 +1418,7 @@
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-27T06:17:44+09:00",
+   "updatedAt": "2026-12-29T00:04:30+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/bse-corporate-announcements",

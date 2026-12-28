@@ -127,6 +127,8 @@
     const timeout = q.recommendedTimeoutSecs;
     const timeoutSecs = Number.isSafeInteger(timeout) && timeout > 1800 && timeout <= 86400 ? timeout : null;
     return {day, whole, limits, sum, max, combined: max * limits.length, previousLimit, partialDate,
+      defaultStoredRun: !!archive && stamp >= switchTime && timeout === 1800 &&
+        Number.isInteger(q.estimatedMinutes) && q.estimatedMinutes > 0 && q.estimatedMinutes <= 20,
       timeoutSecs, oldQuote: now - stamp > 86400000};
   }
   function budgetCents(text) {
@@ -135,6 +137,50 @@
     if (!/^\d{1,9}(?:\.\d{1,2})?$/.test(value)) throw new Error('Enter your USD budget in numbers, with up to two decimal places.');
     const [dollars, cents = ''] = value.split('.');
     return Number(dollars) * 100 + Number(cents.padEnd(2, '0'));
+  }
+  // Keep the end date and fit consecutive calendar runs. The extra days
+  // in a quote can overlap, so never divide the whole-range fee by months.
+  function fitPeriod(choice, checked, limit) {
+    const {jobs} = choice;
+    const costs = checked ? checked.limits : jobs.map(job => job.cents);
+    if (!Number.isSafeInteger(limit) || limit < 0 || !jobs.length || costs.length !== jobs.length ||
+        costs.some(c => !Number.isSafeInteger(c) || c < 0)) return null;
+    const total = costs.reduce((sum, c) => sum + c, 0);
+    if (!Number.isSafeInteger(total)) return null;
+    let first = jobs.length, cents = 0;
+    while (first > 0 && costs[first - 1] <= limit - cents) cents += costs[--first];
+    return {total, finalCost: costs.at(-1), first, cents,
+      dates: first < jobs.length ? {fromDate: jobs[first].input.fromDate, toDate: choice.input.toDate} : null};
+  }
+  function fitsOnce(checked, limit) {
+    return checked?.defaultStoredRun === true && !checked.oldQuote && Number.isSafeInteger(limit) &&
+      checked.whole <= limit && checked.sum > limit && checked.limits.length > 1;
+  }
+  // A free recheck only. Counts by business day can miss registrations at
+  // month boundaries. Never use their sum to set a limit or issue a command.
+  function extraQuoteStart(choice, checked, file, limit, offer) {
+    if (!checked || checked.oldQuote || !offer?.dates || offer.first < 2 || !Number.isSafeInteger(limit)
+        || !file?.registerCopy || file.exact !== false || file.estimatedRows !== null
+        || !Array.isArray(file.months) || file.months.length !== choice.jobs.length
+        || Date.parse(file.countedAt) < Date.parse('2027-01-01T00:00:00+04:00')
+        || checked.sum <= checked.whole || checked.whole <= limit) return null;
+    const index = offer.first - 1;
+    const selected = file.months.slice(index);
+    const start = choice.jobs[index].input.fromDate, end = choice.input.toDate;
+    let roughRows = 0;
+    for (const line of selected) {
+      const n = line.gatewayDayCountRows;
+      if (!Number.isSafeInteger(n) || n <= 0 || n > line.rows || !Number.isSafeInteger(n * choice.price)
+          || line.gatewayDayCountCostUsd !== cost(n, choice.price) / 100) return null;
+      roughRows += n;
+    }
+    if (!Number.isSafeInteger(roughRows * choice.price) || cost(roughRows, choice.price) > limit) return null;
+    // Same approximate page time and padding as src/quote.ts. The new
+    // ESTIMATE alone determines the actual spending limit and run time.
+    const days = (Date.parse(end) - Date.parse(start)) / 86400000 + 1 + 4 + 7;
+    const seconds = Math.ceil(roughRows / 2000) * (12.6 + 0.046 * days) + 15;
+    if (!Number.isFinite(seconds) || seconds > 20 * 60) return null;
+    return {index, start, end};
   }
   function preview(choice, checked, budget) {
     if (!['all', 'sales', 'mortgages', 'gifts', 'offplan', 'ready'].includes(choice.group)
@@ -159,7 +205,7 @@
     return {first, last, stage, through, tier};
   }
   if (typeof document === 'undefined') {
-    if (typeof module !== 'undefined') module.exports = {plan, endDates, readQuote, budgetCents, preview, lookupChoice};
+    if (typeof module !== 'undefined') module.exports = {plan, endDates, readQuote, budgetCents, fitPeriod, fitsOnce, preview, lookupChoice, extraQuoteStart};
     return;
   }
   const panel = document.querySelector('[data-sales-plan]');
@@ -175,6 +221,46 @@
     node.textContent = value;
     return node;
   };
+  function addQuoteCopy(pre) {
+    const bar = document.createElement('div');
+    bar.className = 'quote-copy';
+    const button = make('button', 'Copy quote JSON');
+    button.type = 'button';
+    const feedback = make('span', '');
+    feedback.setAttribute('role', 'status');
+    bar.append(button, feedback);
+    pre.after(bar);
+    let generation = 0;
+    button.addEventListener('click', async () => {
+      const value = pre.textContent;
+      const stamp = ++generation;
+      const current = () => pre.isConnected && stamp === generation && pre.textContent === value;
+      try {
+        if (JSON.parse(value).estimateOnly !== true) throw Error();
+      } catch {
+        feedback.textContent = 'Could not verify a free quote. Reload the page before continuing.';
+        return;
+      }
+      feedback.textContent = '';
+      try {
+        await navigator.clipboard.writeText(value);
+        if (current()) feedback.textContent = 'Copied. Check the dates before starting.';
+      } catch {
+        if (!current()) return;
+        feedback.textContent = 'Select the JSON above and copy it manually.';
+        const selection = window.getSelection();
+        if (!selection) return;
+        const range = document.createRange();
+        range.selectNodeContents(pre);
+        selection.removeAllRanges();
+        selection.addRange(range);
+        feedback.textContent = 'JSON selected. Use your device’s Copy command.';
+      }
+    });
+    return () => { generation++; feedback.textContent = ''; };
+  }
+  const resetCopy = addQuoteCopy(get('input').parentElement);
+  document.querySelectorAll('table.quotes details.mini pre').forEach(addQuoteCopy);
   const list = (node, choice, render) => {
     node.replaceChildren(...choice.jobs.map((job, i) => {
       const line = document.createElement('div');
@@ -198,8 +284,87 @@
     }));
     end.value = dates.includes(previous) ? previous : dates.includes(m.end) ? m.end : dates.at(-1);
   }
+  let quoteRecord;
+  function clearOffer() {
+    get('warning').hidden = get('alternative').hidden = get('shorten').hidden = true;
+    get('insight').textContent = get('offer').textContent = '';
+    get('shorten').onclick = null;
+    get('recheck')?.remove();
+  }
+  function showBudget(amount) {
+    const limit = Math.min(allowance(), amount ?? Infinity);
+    const offer = fitPeriod(choice, checked, limit);
+    const warning = get('warning'), insight = get('insight');
+    if (!offer) {
+      if (!checked && amount !== null) {
+        insight.textContent = 'Get a free quote to check the budget for this last day.';
+        warning.hidden = false;
+      }
+      return;
+    }
+    const source = checked ? 'Monthly limits in your quote' : 'Estimated fees for separate monthly runs';
+    const bound = amount !== null && amount <= allowance() ? 'your budget' : 'the ' +
+      tier.selectedOptions[0].textContent + ' plan limit for one billing cycle';
+    if (!offer.first) {
+      if (!checked && amount !== null) {
+        insight.textContent = source + ' total ' + usd(offer.total) +
+          '. Check a free quote before ordering. The limits can be higher.';
+        warning.hidden = false;
+      }
+      return;
+    }
+    const target = checked ? get('alternative') : warning;
+    const lead = source + ' total ' + usd(offer.total) + ', above ' + bound + ' of ' + usd(limit) + '. ';
+    const description = checked ? get('offer') : insight;
+    target.hidden = false;
+    if (fitsOnce(checked, limit)) {
+      description.textContent = lead + 'You can keep ' + choice.input.fromDate + ' to ' + choice.input.toDate +
+        ' in one run. The quoted limit for the whole period is ' + usd(checked.whole) +
+        '. Check the dates, remaining balance and any previous downloads. For one paid export, use the full JSON above, set Maximum cost per run to ' +
+        usd(checked.whole) + ' and allow 30 minutes. Change estimateOnly to false only when ready to pay. Skip the separate monthly runs for these dates.';
+      return;
+    }
+    if (!offer.dates) {
+      description.textContent = lead + 'Even the last month through ' + choice.input.toDate +
+        ' needs ' + usd(offer.finalCost) + ' on this basis. Choose fewer days or a smaller group and get a free quote.';
+      return;
+    }
+    const {fromDate, toDate} = offer.dates;
+    description.textContent = lead + 'Keeping the last day, ' + fromDate + ' to ' + toDate +
+      (checked ? ' has monthly limits of ' : ' has estimated fees of ') + usd(offer.cents) +
+      '. Check a new free quote for the shorter period before paying.';
+    const button = get('shorten');
+    button.hidden = false;
+    button.textContent = 'Change first month to ' + new Date(fromDate).toLocaleString('en-GB', {month:'long', timeZone:'UTC'});
+    target.append(button);
+    button.onclick = () => {
+      first.value = String(Number(first.value) + offer.first);
+      update();
+      first.focus();
+    };
+    if (amount === null) return;
+    const longer = extraQuoteStart(choice, checked, quoteRecord, limit, offer);
+    if (!longer) return;
+    const again = make('div', '');
+    again.id = 'plan-recheck';
+    const since = new Date(longer.start).toLocaleString('en-GB', {month:'long', timeZone:'UTC'});
+    const leadText = 'Need ' + since + ' too? Monthly limits can overlap. A single run might cover ' +
+      longer.start + ' to ' + longer.end + '. Check a new free quote for the actual limit and timeout.';
+    const tryDates = make('button', 'Try dates from ' + since);
+    tryDates.type = 'button';
+    tryDates.className = 'btn';
+    tryDates.onclick = () => {
+      if (!again.isConnected) return;
+      first.value = String(Number(first.value) + longer.index);
+      update();
+      first.focus();
+    };
+    again.append(make('p', leadText), tryDates);
+    target.append(again);
+  }
   function resetLimits() {
-    checked = null;
+    clearOffer();
+    quoteRecord = checked = null;
     get('limits').hidden = get('console').hidden = get('python').hidden = true;
     get('breakdown').replaceChildren();
     get('command').textContent = get('total').textContent = status.textContent = '';
@@ -227,25 +392,38 @@
       get('basis').textContent += ' The last day is partial. Only registrations available at the time of the final read are included.';
     if (choice.group === 'mortgages' || choice.group === 'all')
       get('basis').textContent += ' One portfolio mortgage can have several rows showing the same amount. Check the registration before adding values.';
-    const warning = get('warning');
-    warning.hidden = choice.cents === null || choice.cents <= allowance();
-    warning.textContent = warning.hidden ? '' : 'This estimate exceeds the ' + tier.selectedOptions[0].textContent +
-      ' monthly limit of ' + usd(allowance()) + '. Try fewer months or a smaller group. The quote is still free.';
+    resetCopy();
     get('input').textContent = JSON.stringify(choice.input, null, 2);
     list(get('months'), choice, job => {
       const detail = document.createElement('details');
-      detail.append(make('summary', 'Quote JSON'), make('pre', JSON.stringify(job.input, null, 2)));
+      detail.className = 'mini';
+      const pre = make('pre', JSON.stringify(job.input, null, 2));
+      detail.append(make('summary', 'Quote JSON'), pre);
+      addQuoteCopy(pre);
       if (job.rows === null) return [make('span', 'See quote'), make('strong', '—'), detail];
       return [make('span', int(job.rows) + ' rows'), make('strong', usd(job.cents)), detail];
     });
+    compare();
   }
   function compare() {
-    if (!checked) return;
+    clearOffer();
     get('console').hidden = get('python').hidden = true;
     get('command').textContent = get('total').textContent = '';
     let amount;
     try { amount = budgetCents(budget.value); }
-    catch (e) { status.textContent = e.message; return; }
+    catch (e) {
+      get('insight').textContent = e.message;
+      get('warning').hidden = false;
+      if (checked) status.textContent = e.message;
+      return;
+    }
+    if (!checked) {
+      if (!file.files.length) showBudget(amount);
+      return;
+    }
+    // Revalidate on edits, including a tab left open across Dubai New Year.
+    try { checked = readQuote(quoteRecord, choice); }
+    catch (e) { resetLimits(); status.textContent = e.message; return; }
     const {limits, sum, whole, day} = checked;
     let message = 'Quoted ' + day + ' UTC. The range limit is ' + usd(whole) + '. ';
     if (limits.length > 1) message += 'Individual monthly limits add up to ' + usd(sum) +
@@ -255,22 +433,20 @@
         (checked.timeoutSecs % 60 === 0 ? ' (' + int(checked.timeoutSecs / 60) + ' minutes)' : '') +
         '. The input does not set the timeout. At the 30-minute default, the Actor can refuse a long export before saving a row. Use one calendar month per run. ';
     }
-    if (checked.oldQuote) message += 'This quote is more than a day old. Refresh it before starting paid runs. ';
+    if (checked.oldQuote) {
+      status.textContent = message + 'This quote is more than a day old. Get a new free quote to check your budget before starting paid runs.';
+      return;
+    }
     if (checked.partialDate)
       message += 'Partial day on ' + checked.partialDate + '. Transactions registered after the final read are missing. ';
     if (checked.previousLimit !== null) {
       const prior = checked.previousLimit.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 6});
-      message += 'The quote run had a $' + prior + ' limit. Reusing it could prevent or interrupt an export. Check each monthly cap below. ';
+      message += 'The quote run had a $' + prior + ' limit. Reusing it could prevent or interrupt an export. Set the limit for the export you choose. ';
     }
-    if (amount !== null) {
-      if (sum > amount) message += 'Monthly limits exceed your budget by ' + usd(sum - amount) + '. Select fewer months or a smaller group.';
-      else message += 'The individual limits fit your budget. Check your remaining Apify allowance.';
-    }
+    if (amount !== null && sum <= Math.min(allowance(), amount))
+      message += 'The individual limits fit your budget. Check your remaining Apify allowance.';
     status.textContent = message;
-    if (sum > allowance()) {
-      status.textContent += ' The monthly caps total ' + usd(sum) +
-        ', more than the plan allows in one billing cycle. Quote a shorter period or a smaller group.';
-    }
+    showBudget(amount);
     const command = preview(choice, checked, Math.min(allowance(), amount ?? Infinity));
     if (command) {
       get('command').textContent = command;
@@ -283,12 +459,13 @@
     const current = ++revision;
     resetLimits();
     const record = file.files[0];
-    if (!record) return;
+    if (!record) { compare(); return; }
     if (record.size > 256 * 1024) { status.textContent = 'Choose the small ESTIMATE JSON file from your run.'; return; }
     try {
       const text = await record.text();
       if (current !== revision) return;
-      checked = readQuote(JSON.parse(text), choice);
+      quoteRecord = JSON.parse(text);
+      checked = readQuote(quoteRecord, choice);
       list(get('breakdown'), choice, (_, i) => [make('strong', 'Limit ' + usd(checked.limits[i]))]);
       get('limits').hidden = false;
       compare();

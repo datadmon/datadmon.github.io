@@ -2,7 +2,7 @@
 title: "NSE announcements API: filings, results, deals | Daemon Data"
 description: "NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5."
 url: https://datadmon.github.io/actors/nse-corporate-announcements/
-updated: 2026-12-27
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -45,7 +45,7 @@ For **TCS, RELIANCE and INFY**, we counted **528 equity announcements** from 1 J
 
 Checked 27 December 2026 against the [NSE list](https://www.nseindia.com/companies-listing/corporate-filings-announcements). Covers 2,507 symbols with announcements. December stops on the 25th. For 15 tickers that can match a different company, you can see historical counts but cannot copy an order. Check any symbol changes before ordering.
 
-To check a list with no symbol warnings, [open the Actor](https://apify.com/data_daemon/nse-corporate-announcements) and replace the whole JSON input. Set `reports` to `["announcements"]`, `segments` to `["equities"]` and `symbols` to your tickers. Keep `estimateOnly` on and `maxItems` at 0 for an uncapped count. An empty symbol list selects the whole market.
+To check a list with no symbol warnings, [open the NSE Actor](https://apify.com/data_daemon/nse-corporate-announcements) and replace the whole JSON input. Set `reports` to `["announcements"]`, `segments` to `["equities"]` and `symbols` to your tickers. Keep `estimateOnly` on and `maxItems` at 0 for an uncapped count. An empty symbol list selects the whole market.
 
 Read `ESTIMATE` before ordering. Only turn off `estimateOnly` after checking the dates, symbols, row count and maximum charge. See the whole market by month.
 
@@ -62,7 +62,9 @@ Amounts are in rupees. Use `symbol`, `periodEnd` and `basis` to compare results.
 
 [Try the SQLite example offline](https://github.com/datadmon/apify-data-actors-examples/tree/main/examples/nse-filings) with four real rows. Check an estimate or import files again while keeping distinct versions. No token needed.
 
-[Open the Actor](https://apify.com/data_daemon/nse-corporate-announcements) and paste this into the JSON input to count recent filings for free. Dates refer to filing dates. With `estimateOnly` off, ten results cost at most $0.05 at list price.
+[Open the NSE Actor](https://apify.com/data_daemon/nse-corporate-announcements) to count recent filings for free. Dates refer to filing dates. With `estimateOnly` off, ten results cost at most $0.05 at list price.
+
+**Use this input only on NSE.** Pasting it into BSE can buy announcements instead of counting financial results.
 
 ```
 {
@@ -84,6 +86,8 @@ We counted **181,786 distinct equity announcements** on the [NSE list](https://w
 At the displayed rates, allow **$772.60 on Scale** or $636.26 on Business for that count, rounded up to the cent. Subscription fees are separate. Check your remaining [monthly allowance](https://apify.com/pricing) before ordering. Splitting dates does not reset it.
 
 Count your dates with `estimateOnly` first. It saves no rows and costs nothing. Use the row count and your plan price in the `ESTIMATE` record. Round the fee up to a cent when setting a limit. The exchange can revise its list.
+
+**This free count works only on NSE.** BSE has no free estimate mode. A `maxItems` value of 0 there can start a paid export with no row limit.
 
 ```
 {

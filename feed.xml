@@ -6,8 +6,40 @@
   <link rel="self" type="application/atom+xml" href="https://datadmon.github.io/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-  <updated>2026-12-28T02:24:19+09:00</updated>
+  <updated>2026-12-29T00:04:34+09:00</updated>
   <author><name>Daemon Data</name><uri>https://datadmon.github.io/</uri></author>
+  <entry>
+    <title>Dubai property data API: DLD sales, Ejari rents</title>
+    <id>https://datadmon.github.io/dubai-property-data/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/dubai-property-data/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/dubai-property-data/index.md"/>
+    <updated>2026-12-29T00:04:34+09:00</updated>
+    <summary>Plan a Dubai property export by month. Check DLD sales and Ejari quotes, download 500-row samples and see project fees. CSV or JSON.</summary>
+  </entry>
+  <entry>
+    <title>India IPO data and GMP availability in JSON</title>
+    <id>https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md"/>
+    <updated>2026-12-29T00:04:33+09:00</updated>
+    <summary>Get QIB, NII and retail subscription, dates and listing results. Check for rupee premiums and skip missing quotes. 1,000 report rows cost $5.</summary>
+  </entry>
+  <entry>
+    <title>NSE announcements API: filings, results, deals</title>
+    <id>https://datadmon.github.io/actors/nse-corporate-announcements/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/nse-corporate-announcements/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/nse-corporate-announcements/index.md"/>
+    <updated>2026-12-29T00:04:31+09:00</updated>
+    <summary>NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5.</summary>
+  </entry>
+  <entry>
+    <title>BSE announcements API: filings, actions, deals</title>
+    <id>https://datadmon.github.io/actors/bse-corporate-announcements/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/bse-corporate-announcements/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/bse-corporate-announcements/index.md"/>
+    <updated>2026-12-29T00:04:30+09:00</updated>
+    <summary>BSE filings as rows: announcements with PDF link, corporate actions, result dates, bulk deals. Read live. 1,000 filing rows cost $3.</summary>
+  </entry>
   <entry>
     <title>Etimad tenders API: Saudi government tenders</title>
     <id>https://datadmon.github.io/actors/saudi-etimad-tenders/</id>
@@ -49,14 +81,6 @@
     <summary>What each source says and how to get it: Dubai rents and sales, prices per m² in Spain, Indian IPOs and job boards, UK petitions. Every figure is dated.</summary>
   </entry>
   <entry>
-    <title>Dubai property data API: DLD sales, Ejari rents</title>
-    <id>https://datadmon.github.io/dubai-property-data/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/dubai-property-data/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/dubai-property-data/index.md"/>
-    <updated>2026-12-28T00:59:04+09:00</updated>
-    <summary>Plan a Dubai property export by month. Check DLD sales and Ejari quotes, download 500-row samples and see project fees. CSV or JSON.</summary>
-  </entry>
-  <entry>
     <title>Dubai property transactions API: DLD sold prices</title>
     <id>https://datadmon.github.io/actors/dubai-property-transactions/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-property-transactions/"/>
@@ -65,28 +89,12 @@
     <summary>Registered Dubai sales, mortgages and gifts: price, price per sqm, area, project. The register grows every working day. 1,000 transactions cost $2.</summary>
   </entry>
   <entry>
-    <title>India IPO data and GMP availability in JSON</title>
-    <id>https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/india-ipo-gmp-subscription-data-json/index.md"/>
-    <updated>2026-12-28T00:34:07+09:00</updated>
-    <summary>Get QIB, NII and retail subscription, dates and listing results. Check for rupee premiums and skip missing quotes. 1,000 report rows cost $5.</summary>
-  </entry>
-  <entry>
     <title>India IPO API for subscription, dates and listings</title>
     <id>https://datadmon.github.io/actors/india-ipo-tracker/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-ipo-tracker/"/>
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-ipo-tracker/index.md"/>
     <updated>2026-12-28T00:34:06+09:00</updated>
     <summary>Get Indian IPO dates, QIB, NII and retail subscription and listing results. Rupee GMP was absent on 27 December. 1,000 report rows cost $5.</summary>
-  </entry>
-  <entry>
-    <title>NSE announcements API: filings, results, deals</title>
-    <id>https://datadmon.github.io/actors/nse-corporate-announcements/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/nse-corporate-announcements/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/nse-corporate-announcements/index.md"/>
-    <updated>2026-12-27T23:53:37+09:00</updated>
-    <summary>NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5.</summary>
   </entry>
   <entry>
     <title>Dubai rent contracts API: signed Ejari rents (DLD)</title>
@@ -447,14 +455,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/chatgpt-product-feed-generator/index.md"/>
     <updated>2026-12-27T06:17:44+09:00</updated>
     <summary>Your Google Merchant or WooCommerce catalogue as the file OpenAI asks for, every row checked. Made on demand. 1,000 product rows cost $1.</summary>
-  </entry>
-  <entry>
-    <title>BSE announcements API: filings, actions, deals</title>
-    <id>https://datadmon.github.io/actors/bse-corporate-announcements/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/bse-corporate-announcements/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/bse-corporate-announcements/index.md"/>
-    <updated>2026-12-27T06:17:44+09:00</updated>
-    <summary>BSE filings as rows: announcements with PDF link, corporate actions, result dates, bulk deals. Read live. 1,000 filing rows cost $3.</summary>
   </entry>
   <entry>
     <title>Apna API: local jobs in India with salary</title>

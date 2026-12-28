@@ -2,7 +2,7 @@
 title: "BSE announcements API: filings, actions, deals | Daemon Data"
 description: "BSE filings as rows: announcements with PDF link, corporate actions, result dates, bulk deals. Read live. 1,000 filing rows cost $3."
 url: https://datadmon.github.io/actors/bse-corporate-announcements/
-updated: 2026-12-27
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -70,6 +70,8 @@ BSE carried **13,616 equity announcements for 2-9 Nov 2026** (1,733 to 3,114 on 
 - **Filter before you pay.** `symbols`, `categories` and `keywords` are applied before rows are saved, so a watchlist or a "dividends only" feed costs cents.
 
 ## Call it from your code or agent
+
+**BSE has no free estimate mode.** An NSE quote pasted here can start a paid export. Choose a BSE report and a positive `maxItems` limit per report. Zero removes the row limit. Check the total charge limit before starting.
 
 ### curl
 

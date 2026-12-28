@@ -23,7 +23,9 @@ The CSV files are UTF-8 with a header row; nested values, if any, are JSON strin
 | `usage` | Residential or Commercial. |
 | `offPlan`, `freehold` | Developer pre-registration (off-plan) vs ready property; freehold area. |
 | `area`, `project`, `masterProject`, `areaId` | DLD area (community), project and master project when DLD has them; `areaId` is 0 on every row as DLD sends it. |
-| `propertyType`, `propertySubType`, `rooms`, `parking`, `parcelId`, `buildingAge`, `propertyId` | Unit / Building / Land, Flat / Villa / Office..., bedrooms, parking bays, plot id. |
+| `propertyType`, `propertySubType`, `rooms`, `parking` | Property category, subtype, bedrooms and parking bays. |
+| `parcelId` | Plot ID when available. It appears in 74 of the 500 sample sales. Several properties can share a plot. |
+| `buildingAge`, `propertyId` | Both columns contain zero in all 500 sales. Treat those values as missing. The file has no reliable identifier for an individual flat. |
 | `actualAreaSqm`, `procedureAreaSqm` | Size in sq m (actual; the area the procedure refers to). |
 | `transactionValueAed`, `pricePerSqmAed` | Registered value in AED and value / actual area. |
 | `totalSellers`, `totalBuyers` | 0 on every row as DLD sends it; kept so column layouts stay stable. |

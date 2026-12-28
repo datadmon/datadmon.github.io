@@ -15,6 +15,31 @@ December is not complete in any file.
 
 **27 December 2026 correction.** The `sales_2026` column counts sales rows in the 110 matched areas through 22 December. Two overlapping December downloads added 6,377 rows in the earlier file. The corrected sum is 122,693. The area matches, rent counts and price tables are unchanged.
 
+## Compare sales and rents in a spreadsheet
+
+[Download the monthly counts](https://datadmon.github.io/data/dubai-2026/dubai-area-month-counts-2026.csv). Filter the `rent_area` column to **Marsa Dubai** to see all the sales labels mapped there. Dubai Marina and Jumeirah Beach Residence both use this rent area. If you paste the same rent total beside each sales label and sum the column, you will count those leases more than once.
+
+Each row covers one registration month and rent area. The file adds counts from the published flat and villa sales groups and the published flat rent groups separately. `sales_labels` lists the source names with visible sales that month. An empty count means there is no published group for that side. Small groups can be missing and the two registers have different cutoffs. The two sides may cover different properties. These figures cannot give the rental yield for a home.
+
+| `coverage` | How to read the row |
+|---|---|
+| `both` | The two tables have observations for this area and month. |
+| `rents_only` | The rent table has observations. No mapped sales group is visible. |
+| `mapped_sales_only` | Sales have a rent-area match, but there is no rent group for this month. |
+| `unmapped_sales` | No mapping is available. The sales remain on a separate row. |
+
+**Working with your own copy.** Use the three files from the same release. The [Python script](https://datadmon.github.io/data/dubai-2026/dubai_area_counts.py) matches sales names after normalizing capitalization and spacing. It adds each published count once. It leaves prices in their original groups because combining medians can give the wrong price. Save the three CSVs below in a folder named `tables`.
+
+- [Area names](https://datadmon.github.io/data/dubai-2026/dubai-area-names-sales-and-rents.csv)
+- [Sale prices](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv)
+- [Rents](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv)
+
+```sh
+python dubai_area_counts.py tables monthly-counts.csv
+```
+
+Use Python 3.10 or newer. The script runs offline and requires a new output filename. For project-level work, [check individual sales coverage](https://datadmon.github.io/guides/dubai-land-department-transactions-json/#check-an-area-or-project) before ordering any rows.
+
 ## What the year looks like
 
 - **Rents on new flat leases fell by about 11%** between January and December (index 100 to 89.4). Most of the fall came between March and June. In freehold communities the fall was about 12%, in the other areas about 4%. A stricter comparison, the same project and the same size to 10 square metres, gives a fall of 14% between January/February and October to December.

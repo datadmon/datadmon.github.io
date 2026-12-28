@@ -2,7 +2,7 @@
 title: "Dubai property data API: DLD sales, Ejari rents | Daemon Data"
 description: "Plan a Dubai property export by month. Check DLD sales and Ejari quotes, download 500-row samples and see project fees. CSV or JSON."
 url: https://datadmon.github.io/dubai-property-data/
-updated: 2026-12-28
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -67,7 +67,7 @@ Looking for one building or community? [Check how many sales match your area or 
 
 The planner counts transactions from 1 January to 24 December 2026. Choose a different last day to request a fresh count. The Actor build checked on 27 December stores 1 January to 22 December 2026. The live gateway serves dates in the current Dubai year. Check coverage in a fresh quote.
 
-For long exports, use one calendar month per run. Copying `readyInput` from a quote leaves Apify’s timeout and maximum cost unchanged. Compare both with the quote in `ESTIMATE` before paying. A run that stopped after saving rows may have charged for them. Check that run before ordering the same dates again.
+For exports that need more than 30 minutes, use one calendar month per run. Copying `readyInput` from a quote leaves Apify’s timeout and maximum cost unchanged. Compare both with the quote in `ESTIMATE` before paying. A run that stopped after saving rows may have charged for them. Check that run before ordering the same dates again.
 
 ### Examples from 8 December 2026
 
@@ -115,9 +115,13 @@ No form, no account. Read on 9 November 2026 from the Dubai Land Department’s 
 | Property sales, 2 to 9 November 2026 | 500 | 398 KB | [CSV](https://datadmon.github.io/data/dubai/dld-sales-sample-500.csv) or [JSON](https://datadmon.github.io/data/dubai/dld-sales-sample-500.json) |
 | Rent contracts, registered 9 November 2026 | 500 | 343 KB | [CSV](https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.csv) or [JSON](https://datadmon.github.io/data/dubai/ejari-rent-contracts-sample-500.json) |
 
+**Can I trace the same flat across sales?** The register has no reliable unit ID. In the [500 sale records](https://datadmon.github.io/data/dubai/dld-sales-sample-500.csv), every `propertyId` is zero and 74 give a `parcelId`. Several homes can share one plot. For comparable sales, match project, property type, bedrooms and floor area.
+
 **2026 medians through part of December.** [Flat rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) cover 453,532 Ejari contracts through 21 December. [Flat and villa sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) cover 125,405 sales through 22 December. Both files are free to use with a link. [How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md).
 
 ### The same area under two names
+
+[Compare monthly sales and rent counts in one CSV](https://datadmon.github.io/data/dubai-2026/dubai-area-month-counts-2026.csv). Several sales names can share one rent area. The file counts each published group once. [Read the coverage notes](https://datadmon.github.io/data/dubai-2026/README.md).
 
 Dubai Marina is "Marsa Dubai" in the rent register, Jumeirah Village Circle is "Al Barsha South Fourth". Matched through the projects that both registers name, on the rows of 2026:
 

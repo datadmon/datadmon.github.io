@@ -48,6 +48,26 @@
 .sales-plan .codebox, .sales-plan pre { margin: .8rem 0; max-width: 100%; }
 .sales-plan pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 .sales-plan .codebox pre { padding-right: 5.2rem; }
+.quote-copy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem .8rem;
+  margin: .5rem 0 .9rem;
+  font: 400 .95rem/1.4 var(--text);
+}
+.quote-copy button {
+  min-height: 44px;
+  padding: .55rem .85rem;
+  border: 1px solid var(--soft);
+  border-radius: .55rem;
+  background: var(--page);
+  color: var(--ink);
+  font: 600 .96rem/1.3 var(--text);
+  cursor: pointer;
+}
+.quote-copy button:hover { background: var(--tint); }
+.quote-copy span:empty { display: none; }
 #plan-months > div, #plan-breakdown > div {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 1.5fr 1fr;
@@ -61,8 +81,14 @@
 #plan-months > div > details { grid-column: 1 / -1; }
 #plan-months summary { padding: .22rem 0 0; font-size: .94rem; }
 .sales-plan #plan-basis { margin-top: .65rem; }
-#plan-status:not(:empty), #plan-warning { padding: .8rem 1rem; border-left: .22rem solid var(--cyan-line); background: var(--tint); }
-#plan-warning { border-color: var(--old); }
+#plan-status:not(:empty), #plan-warning, #plan-alternative { padding: .8rem 1rem; border-left: .22rem solid var(--cyan-line); background: var(--tint); }
+.sales-plan .plan-budget { margin-top: 1rem; }
+.sales-plan .plan-budget input { max-width: 17rem; margin-bottom: .45rem; }
+.sales-plan #plan-remaining { margin-top: 0; }
+#plan-warning, #plan-alternative { margin-block: .8rem; }
+#plan-insight, #plan-offer { margin: 0; }
+#plan-shorten { margin-top: .8rem; max-width: 100%; white-space: normal; }
+#plan-shorten[hidden] { display: none; }
 @media (max-width: 620px) {
   .plan-choices, .plan-numbers { grid-template-columns: 1fr; gap: .8rem; }
   .plan-numbers > div { display: flex; align-items: center; justify-content: space-between; gap: .4rem; }

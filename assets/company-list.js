@@ -52,7 +52,14 @@
   // Accept only the explicit CIN column. Company names, addresses, queries and nested
   // related companies in an export must never add an identifier to the order.
   const fileLimit = 100000;
+  const llpin = /^[A-Z]{3}-\d{4}$/;
   function readCins(source, limit = fileLimit) {
+    return readRegistrations(source, limit, false);
+  }
+
+  // A registrations export can include both companies and limited liability partnerships.
+  // Recognize only a complete LLPIN. Malformed or missing identifiers still block the file.
+  function readRegistrations(source, limit = fileLimit, acceptPartnerships = true) {
     const raw = source.replace(/^\uFEFF/, '');
     const text = raw.trimStart();
     if (!text || raw.includes('\0')) throw Error('Choose a UTF-8 CSV, JSON array or JSONL export.');
@@ -60,7 +67,12 @@
     const invalid = row => { throw Error('Check the CIN in data row ' + label(row) + '. Use one 21-character CIN per record.'); };
     const add = value => {
       if (ids.length >= limit) throw Error('Use smaller files, up to ' + label(fileLimit) + ' rows in total.');
-      if (typeof value !== 'string' || !/^[a-z0-9]{21}$/i.test(value.trim())) invalid(ids.length + 1);
+      if (typeof value !== 'string') invalid(ids.length + 1);
+      if (acceptPartnerships && /^[a-z]{3}-\d{4}$/i.test(value.trim())) {
+        ids.push(value.trim().toUpperCase());
+        return;
+      }
+      if (!/^[a-z0-9]{21}$/i.test(value.trim())) invalid(ids.length + 1);
       const id = value.trim().toUpperCase();
       if (!cin.test(id)) invalid(ids.length + 1);
       ids.push(id);
@@ -168,10 +180,31 @@
       skipped, skipOnly, skipRows:exclude.length, skipUnique:skipped + skipOnly}};
   }
 
+  function compareRegistrations(wanted, excluded) {
+    const firms = new Map();
+    function group(items, field) {
+      const companies = [];
+      for (const id of items) {
+        if (typeof id !== 'string') throw Error('Invalid identifier in the comparison.');
+        if (!llpin.test(id)) { companies.push(id); continue; }
+        if (!firms.has(id)) firms.set(id, {id, count:0, skip:0, partnership:true});
+        firms.get(id)[field]++;
+      }
+      return companies;
+    }
+    const left = group(wanted, 'count'), right = group(excluded, 'skip');
+    const result = compareCins(left, right);
+    if (firms.size) {
+      for (const [id, row] of firms) result.rows.set(id, row);
+      result.partnerships = {listed:wanted.length - left.length, excluded:excluded.length - right.length, distinct:firms.size};
+    }
+    return result;
+  }
+
   function comparisonCsv(comparison) {
     const lines = ['cin,listRows,excludeRows,decision'];
-    for (const {id, count, skip} of comparison.rows.values()) {
-      lines.push([id, count, skip, !count ? 'outside' : skip ? 'exclude' : 'keep'].join(','));
+    for (const {id, count, skip, partnership} of comparison.rows.values()) {
+      lines.push([id, count, skip, partnership ? 'llpin' : !count ? 'outside' : skip ? 'exclude' : 'keep'].join(','));
     }
     return lines.join('\r\n') + '\r\n';
   }
@@ -199,7 +232,7 @@
     return { results, start, total, over: total > limit * 1000000 };
   }
   if (typeof document === 'undefined') {
-    if (typeof module !== 'undefined') module.exports = { prepare, partOf, cost, money, readCins, compareCins, comparisonCsv };
+    if (typeof module !== 'undefined') module.exports = { prepare, partOf, cost, money, readCins, readRegistrations, compareCins, compareRegistrations, comparisonCsv };
     return;
   }
   const box = document.querySelector('[data-company-check]');
@@ -370,7 +403,7 @@
       if (request !== fileRevision) return;
       try {
         if (!bytes) throw Error('Could not read this file. Choose it again.');
-        const ids = readCins(new TextDecoder('utf-8', {fatal:true}).decode(bytes), fileLimit - left.length - right.length);
+        const ids = readRegistrations(new TextDecoder('utf-8', {fatal:true}).decode(bytes), fileLimit - left.length - right.length);
         if (!ids.length) throw Error('The file has no data rows. Check the export and select the files again.');
         const target = i < wanted.length ? left : right;
         for (const id of ids) target.push(id);
@@ -381,22 +414,34 @@
         return;
       }
     }
-    const result = compareCins(left, right);
-    const {totals:t, keep} = result;
+    const result = compareRegistrations(left, right);
+    const {totals:t, keep, partnerships} = result;
     let detail = label(t.rows) + (t.rows === 1 ? ' row' : ' rows') + ' in the list. ' + label(t.unique) +
       (t.unique === 1 ? ' distinct CIN' : ' distinct CINs') + ' after removing ' +
       label(t.repeated) + (t.repeated === 1 ? ' repeat. ' : ' repeats. ');
-    if (t.skipRows) detail += label(t.skipped) + ' excluded by CIN. ' + label(t.skipOnly) +
+    if (partnerships) {
+      const omitted = (n, where) => label(n) + (n === 1 ? ' LLP row' : ' LLP rows') + where;
+      const notes = [];
+      if (partnerships.listed) notes.push(omitted(partnerships.listed, ' from the list'));
+      if (partnerships.excluded) notes.push(omitted(partnerships.excluded, ' from exclusions'));
+      detail = 'Company lookups leave out ' + notes.join(' and ') + '. The CSV marks these rows as “llpin”. ';
+      if (t.unique) detail += label(t.unique) + (t.unique === 1 ? ' distinct company CIN. ' : ' distinct company CINs. ');
+      if (t.repeated) detail += label(t.repeated) + (t.repeated === 1 ? ' repeat removed. ' : ' repeats removed. ');
+      if (t.skipped) detail += label(t.skipped) + ' excluded by CIN. ';
+      if (t.skipOnly) detail += label(t.skipOnly) + (t.skipOnly === 1 ? ' CIN appears' : ' CINs appear') + ' only in exclusions. ';
+      if (t.unique && t.skipRows && !t.skipped) detail += 'No overlapping CINs. Check the selected files. ';
+    }
+    if (!partnerships && t.skipRows) detail += label(t.skipped) + ' excluded by CIN. ' + label(t.skipOnly) +
       (t.skipOnly === 1 ? ' appears' : ' appear') + ' only in the exclusion files. ' +
       (!t.skipped ? 'No overlap. Check that you selected the right files. ' : '');
     if (!keep.length) detail += 'Nothing to look up. Do not submit an empty input.';
-    message(keep.length ? label(keep.length) + (keep.length === 1 ? ' CIN to review' : ' CINs to review') : 'All CINs excluded', detail);
+    message(keep.length ? label(keep.length) + (keep.length === 1 ? ' CIN to review' : ' CINs to review') : t.unique ? 'All CINs excluded' : 'No company CINs in the list', detail);
     download = URL.createObjectURL(new Blob([comparisonCsv(result)], {type:'text/csv;charset=utf-8'}));
     report.href = download;
     report.hidden = get('file-help').hidden = false;
     if (keep.length) {
       comparison = result;
-      apply.textContent = 'Use ' + label(keep.length) + (keep.length === 1 ? ' CIN' : ' CINs');
+      apply.textContent = 'Use ' + label(keep.length) + (keep.length === 1 ? ' CIN' : ' CINs') + (partnerships ? ' only' : '');
       apply.hidden = false;
     }
   }
@@ -404,7 +449,7 @@
   get('discard').addEventListener('click', () => { forgetFiles(); source.focus(); });
   apply.addEventListener('click', () => {
     if (!comparison || !comparison.keep.length || entries.value.trim()) return;
-    const {totals:t, keep} = comparison;
+    const {totals:t, keep, partnerships} = comparison;
     kind.value = 'cins';
     entries.value = keep.join('\n');
     size.value = keep.length > 500 ? '500' : '0';
@@ -412,6 +457,8 @@
     picker.open = false;
     imported.textContent = 'From files · ' + label(t.rows) + ' rows · ' + label(t.repeated) +
       ' repeated · ' + label(t.skipped) + ' excluded · ' + label(keep.length) + ' kept. Review the input below.';
+    if (partnerships) imported.textContent += ' LLP rows left out of the lookup · ' + label(partnerships.listed) +
+      ' from the list and ' + label(partnerships.excluded) + ' from exclusions.';
     imported.hidden = false;
     lockFiles();
     resetPart();
