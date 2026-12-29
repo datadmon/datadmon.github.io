@@ -1,8 +1,8 @@
 ---
 title: "Data APIs for property, jobs and filings | Daemon Data"
-description: "49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools."
+description: "50 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools."
 url: https://datadmon.github.io/
-updated: 2026-12-27
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -148,7 +148,7 @@ Dubai flats, January 2026 = 100. Contracts to 21 December 2026.
 
 ## Everything we read
 
-49 sources. 47 charge by the row, and you only pay for rows you receive.
+50 sources. 48 charge by the row, and you only pay for rows you receive.
 
 ### Property
 
@@ -206,6 +206,7 @@ Dubai flats, January 2026 = 100. Contracts to 21 December 2026.
 
 ### Text, search and events
 
+- [TikTok profiles $0.20 per 1,000](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Podcast transcripts $2.50 per 1,000](https://datadmon.github.io/actors/podcast-transcript-api/)
 - [Reels and TikTok transcripts $4 per 1,000](https://datadmon.github.io/actors/reels-transcript-api/)
 - [ElevenLabs text to speech $2 per 1,000](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)

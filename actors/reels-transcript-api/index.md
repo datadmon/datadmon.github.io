@@ -2,7 +2,7 @@
 title: "Reels transcript API: Instagram, TikTok, Facebook | Daemon Data"
 description: "Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4."
 url: https://datadmon.github.io/actors/reels-transcript-api/
-updated: 2026-12-27
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -26,7 +26,7 @@ One real row, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,249 audio minutes with one start unit at this rate.
 
-List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -180,8 +180,8 @@ This does not give you: YouTube links, private posts and stories (returned with 
 
 ## Close by
 
+- [TikTok profiles](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Podcast transcripts](https://datadmon.github.io/actors/podcast-transcript-api/)
 - [ElevenLabs text to speech](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)
 - [SpyFu domain figures](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/)
 - [ChatGPT product feed](https://datadmon.github.io/actors/chatgpt-product-feed-generator/)
-- [Luma events](https://datadmon.github.io/actors/luma-events-scraper/)

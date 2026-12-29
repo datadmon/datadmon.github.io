@@ -28,7 +28,7 @@ Three real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 250 full profiles at this rate.
 
-List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 

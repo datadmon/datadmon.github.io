@@ -36,7 +36,7 @@ Six real rows, read on 15 December 2026.
 
 A full $5 Apify credit covers up to 1,666 tenders at this rate.
 
-List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 Compare bidders and winning suppliers
 

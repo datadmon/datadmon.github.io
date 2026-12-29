@@ -5,7 +5,7 @@ description: "Get rows from public sources with the data_daemon tools on Apify: 
 
 # Daemon Data tools on Apify
 
-The publisher of this skill, Daemon Data, also publishes the tools it lists. They run on Apify in the user's own account, and Apify bills that account by the row. Prices were read from Apify on 27 December 2026.
+The publisher of this skill, Daemon Data, also publishes the tools it lists. They run on Apify in the user's own account, and Apify bills that account by the row. Prices were read from Apify on 29 December 2026.
 
 ## How a tool is called
 
@@ -87,6 +87,7 @@ The publisher of this skill, Daemon Data, also publishes the tools it lists. The
 
 | What the user wants | Tool | Price | Does not give |
 |---|---|---|---|
+| Every public video of a profile with plays, likes, comments and date, plus exact followers | [`data_daemon/tiktok-profile-scraper`](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md) | 1,000 videos cost $0.20 | - |
 | A show name or an audio link in, text with timestamps out | [`data_daemon/podcast-transcript-api`](https://datadmon.github.io/actors/podcast-transcript-api/index.md) | 1,000 audio minutes cost $2.50 | YouTube or web page links (returned with a note, not charged); Instagram, TikTok or Facebook videos (use Reels Transcript) |
 | Public Instagram, TikTok and Facebook videos as text and SRT | [`data_daemon/reels-transcript-api`](https://datadmon.github.io/actors/reels-transcript-api/index.md) | 1,000 audio minutes cost $4 | YouTube links, private posts and stories (returned with an error, not charged); text shown on screen |
 | Text or whole datasets to MP3 with your own ElevenLabs key | [`data_daemon/elevenlabs-text-to-speech-api`](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/index.md) | 1 million characters cost $2 | Speech without an ElevenLabs key (only the voice search works without one); speech to text (use the transcript Actors) |

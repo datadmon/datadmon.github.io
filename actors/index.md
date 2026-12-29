@@ -1,14 +1,14 @@
 ---
-title: "Data APIs by the row: all 49 sources and prices | Daemon Data"
-description: "All 49 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data."
+title: "Data APIs by the row: all 50 sources and prices | Daemon Data"
+description: "All 50 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data."
 url: https://datadmon.github.io/actors/
-updated: 2026-12-27
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
 # All data
 
-49 sources on Apify. You pay per row you receive; the figure on the right is what 1,000 rows cost. Click one to see real rows.
+50 sources on Apify. You pay per row you receive; the figure on the right is what 1,000 rows cost. Click one to see real rows.
 
 ## Property
 
@@ -66,6 +66,7 @@ publisher: Daemon Data
 
 ## Text, search and events
 
+- [TikTok profiles Every public video of a profile with plays, likes, comments and date, plus exact followers. $0.20 per 1,000](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Podcast transcripts A show name or an audio link in, text with timestamps out. $2.50 per 1,000](https://datadmon.github.io/actors/podcast-transcript-api/)
 - [Reels and TikTok transcripts Public Instagram, TikTok and Facebook videos as text and SRT. $4 per 1,000](https://datadmon.github.io/actors/reels-transcript-api/)
 - [ElevenLabs text to speech Text or whole datasets to MP3 with your own ElevenLabs key. $2 per 1,000](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)

@@ -1519,6 +1519,42 @@
    ]
   },
   {
+   "identifier": "urn:air:datadmon.github.io:mcp:tiktok-profile-scraper",
+   "displayName": "TikTok profile API",
+   "type": "application/mcp-server-card+json",
+   "description": "Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20.",
+   "tags": [
+    "more"
+   ],
+   "updatedAt": "2026-12-29T21:25:18+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/tiktok-profile-scraper",
+    "version": "1.0.0",
+    "title": "TikTok profile API",
+    "description": "Every public video of a profile with plays, likes, comments and date, plus exact followers.",
+    "websiteUrl": "https://datadmon.github.io/actors/tiktok-profile-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "most viewed TikTok videos of a profile this year",
+    "follower counts and average views for a list of TikTok creators"
+   ]
+  },
+  {
    "identifier": "urn:air:datadmon.github.io:mcp:podcast-transcript-api",
    "displayName": "Podcast transcript API",
    "type": "application/mcp-server-card+json",
@@ -1526,7 +1562,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-27T06:17:46+09:00",
+   "updatedAt": "2026-12-29T21:23:31+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/podcast-transcript-api",
@@ -1562,7 +1598,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-27T09:26:46+09:00",
+   "updatedAt": "2026-12-29T21:23:31+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/reels-transcript-api",
@@ -1598,7 +1634,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-27T06:17:44+09:00",
+   "updatedAt": "2026-12-29T21:23:29+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/elevenlabs-text-to-speech-api",
@@ -1634,7 +1670,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-27T09:22:06+09:00",
+   "updatedAt": "2026-12-29T21:23:31+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/spyfu-seo-ppc-scraper",
@@ -1670,7 +1706,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-27T06:17:44+09:00",
+   "updatedAt": "2026-12-29T21:23:29+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/chatgpt-product-feed-generator",
@@ -1706,7 +1742,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-27T06:17:45+09:00",
+   "updatedAt": "2026-12-29T21:23:30+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/luma-events-scraper",
@@ -1742,7 +1778,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-27T09:22:06+09:00",
+   "updatedAt": "2026-12-29T21:23:31+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/python-code-runner",

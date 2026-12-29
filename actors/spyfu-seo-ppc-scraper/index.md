@@ -2,7 +2,7 @@
 title: "SpyFu data API: SEO and ad figures by domain | Daemon Data"
 description: "Search keywords, clicks, estimated ad budget and competitors for a list of domains, latest month. Read live at each run. 1,000 domains cost $3."
 url: https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/
-updated: 2026-12-27
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -28,7 +28,7 @@ Three real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,666 domains with one start unit at this rate.
 
-List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Which domains need another look?
 
@@ -180,8 +180,8 @@ This does not give you: keyword research by keyword, backlinks, or more than fiv
 
 ## Close by
 
+- [TikTok profiles](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Podcast transcripts](https://datadmon.github.io/actors/podcast-transcript-api/)
 - [Reels and TikTok transcripts](https://datadmon.github.io/actors/reels-transcript-api/)
 - [ElevenLabs text to speech](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)
 - [ChatGPT product feed](https://datadmon.github.io/actors/chatgpt-product-feed-generator/)
-- [Luma events](https://datadmon.github.io/actors/luma-events-scraper/)

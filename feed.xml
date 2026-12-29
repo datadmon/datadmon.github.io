@@ -6,8 +6,96 @@
   <link rel="self" type="application/atom+xml" href="https://datadmon.github.io/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-  <updated>2026-12-29T00:04:34+09:00</updated>
+  <updated>2026-12-29T21:25:18+09:00</updated>
   <author><name>Daemon Data</name><uri>https://datadmon.github.io/</uri></author>
+  <entry>
+    <title>TikTok profile API: videos, views and followers</title>
+    <id>https://datadmon.github.io/actors/tiktok-profile-scraper/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/tiktok-profile-scraper/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/tiktok-profile-scraper/index.md"/>
+    <updated>2026-12-29T21:25:18+09:00</updated>
+    <summary>Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20.</summary>
+  </entry>
+  <entry>
+    <title>Data APIs by the row: all 50 sources and prices</title>
+    <id>https://datadmon.github.io/actors/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/index.md"/>
+    <updated>2026-12-29T21:23:34+09:00</updated>
+    <summary>All 50 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data.</summary>
+  </entry>
+  <entry>
+    <title>About the publisher and its data sources</title>
+    <id>https://datadmon.github.io/about/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/about/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/about/index.md"/>
+    <updated>2026-12-29T21:23:34+09:00</updated>
+    <summary>Who runs these 50 data tools, which public sources they read, what is left out of the rows, what you pay, and how to report a bug or ask for a source.</summary>
+  </entry>
+  <entry>
+    <title>Data APIs for property, jobs and filings</title>
+    <id>https://datadmon.github.io/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/index.md"/>
+    <updated>2026-12-29T21:23:34+09:00</updated>
+    <summary>50 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools.</summary>
+  </entry>
+  <entry>
+    <title>SpyFu data API: SEO and ad figures by domain</title>
+    <id>https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/index.md"/>
+    <updated>2026-12-29T21:23:31+09:00</updated>
+    <summary>Search keywords, clicks, estimated ad budget and competitors for a list of domains, latest month. Read live at each run. 1,000 domains cost $3.</summary>
+  </entry>
+  <entry>
+    <title>Reels transcript API: Instagram, TikTok, Facebook</title>
+    <id>https://datadmon.github.io/actors/reels-transcript-api/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/reels-transcript-api/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/reels-transcript-api/index.md"/>
+    <updated>2026-12-29T21:23:31+09:00</updated>
+    <summary>Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4.</summary>
+  </entry>
+  <entry>
+    <title>Python code runner API: pandas and SQL on rows</title>
+    <id>https://datadmon.github.io/actors/python-code-runner/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/python-code-runner/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/python-code-runner/index.md"/>
+    <updated>2026-12-29T21:23:31+09:00</updated>
+    <summary>Your Python or SQL on a dataset or JSON rows, with pandas and DuckDB installed. Answered in one call. 1,000 runs cost $2.</summary>
+  </entry>
+  <entry>
+    <title>Podcast transcript API: episodes to text and SRT</title>
+    <id>https://datadmon.github.io/actors/podcast-transcript-api/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/podcast-transcript-api/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/podcast-transcript-api/index.md"/>
+    <updated>2026-12-29T21:23:31+09:00</updated>
+    <summary>A show name, RSS feed or audio link in, text with timestamps and SRT out. Made when you ask, no API key. 1,000 audio minutes cost $2.50.</summary>
+  </entry>
+  <entry>
+    <title>Luma events API: lu.ma events, hosts, tickets</title>
+    <id>https://datadmon.github.io/actors/luma-events-scraper/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/luma-events-scraper/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/luma-events-scraper/index.md"/>
+    <updated>2026-12-29T21:23:30+09:00</updated>
+    <summary>Public Luma events: dates, venue, coordinates, ticket price, guest count, hosts. Read live at each run. 1,000 events cost $1.50.</summary>
+  </entry>
+  <entry>
+    <title>ElevenLabs text to speech API: whole datasets</title>
+    <id>https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/index.md"/>
+    <updated>2026-12-29T21:23:29+09:00</updated>
+    <summary>Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2.</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT product feed API: Google Merchant to CSV</title>
+    <id>https://datadmon.github.io/actors/chatgpt-product-feed-generator/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/chatgpt-product-feed-generator/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/chatgpt-product-feed-generator/index.md"/>
+    <updated>2026-12-29T21:23:29+09:00</updated>
+    <summary>Your Google Merchant or WooCommerce catalogue as the file OpenAI asks for, every row checked. Made on demand. 1,000 product rows cost $1.</summary>
+  </entry>
   <entry>
     <title>Dubai property data API: DLD sales, Ejari rents</title>
     <id>https://datadmon.github.io/dubai-property-data/</id>
@@ -137,36 +225,12 @@
     <summary>Four ways to get rows from a Daemon Data tool: the form on Apify, one HTTP call, Python or Node.js, or an AI agent over MCP. With cost limits and schedules.</summary>
   </entry>
   <entry>
-    <title>Data APIs by the row: all 49 sources and prices</title>
-    <id>https://datadmon.github.io/actors/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/index.md"/>
-    <updated>2026-12-27T13:35:06+09:00</updated>
-    <summary>All 49 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data.</summary>
-  </entry>
-  <entry>
-    <title>Data APIs for property, jobs and filings</title>
-    <id>https://datadmon.github.io/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/index.md"/>
-    <updated>2026-12-27T13:35:06+09:00</updated>
-    <summary>49 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools.</summary>
-  </entry>
-  <entry>
     <title>ZAP Imóveis and VivaReal API: Brazil listings</title>
     <id>https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/"/>
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/index.md"/>
     <updated>2026-12-27T09:26:46+09:00</updated>
     <summary>Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates. Read live at each run. 1,000 listings cost $1.</summary>
-  </entry>
-  <entry>
-    <title>Reels transcript API: Instagram, TikTok, Facebook</title>
-    <id>https://datadmon.github.io/actors/reels-transcript-api/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/reels-transcript-api/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/reels-transcript-api/index.md"/>
-    <updated>2026-12-27T09:26:46+09:00</updated>
-    <summary>Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4.</summary>
   </entry>
   <entry>
     <title>Instahyre API: startup and tech jobs in India</title>
@@ -231,22 +295,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/uk-gazette-insolvency-notices/index.md"/>
     <updated>2026-12-27T09:22:06+09:00</updated>
     <summary>UK insolvency notices: company number, petitioner, court, hearing date. Read from The Gazette at each run. 1,000 notices with details cost $5.</summary>
-  </entry>
-  <entry>
-    <title>SpyFu data API: SEO and ad figures by domain</title>
-    <id>https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/index.md"/>
-    <updated>2026-12-27T09:22:06+09:00</updated>
-    <summary>Search keywords, clicks, estimated ad budget and competitors for a list of domains, latest month. Read live at each run. 1,000 domains cost $3.</summary>
-  </entry>
-  <entry>
-    <title>Python code runner API: pandas and SQL on rows</title>
-    <id>https://datadmon.github.io/actors/python-code-runner/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/python-code-runner/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/python-code-runner/index.md"/>
-    <updated>2026-12-27T09:22:06+09:00</updated>
-    <summary>Your Python or SQL on a dataset or JSON rows, with pandas and DuckDB installed. Answered in one call. 1,000 runs cost $2.</summary>
   </entry>
   <entry>
     <title>Oracle Recruiting Cloud API: career site jobs</title>
@@ -345,14 +393,6 @@
     <summary>Foreclosure, tax deed and sheriff sales in 183 counties: case, address, opening bid, sold amount. Read live. 1,000 auction rows cost $5.</summary>
   </entry>
   <entry>
-    <title>Podcast transcript API: episodes to text and SRT</title>
-    <id>https://datadmon.github.io/actors/podcast-transcript-api/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/podcast-transcript-api/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/podcast-transcript-api/index.md"/>
-    <updated>2026-12-27T06:17:46+09:00</updated>
-    <summary>A show name, RSS feed or audio link in, text with timestamps and SRT out. Made when you ask, no API key. 1,000 audio minutes cost $2.50.</summary>
-  </entry>
-  <entry>
     <title>Otodom, Storia and Imovirtual API: home listings</title>
     <id>https://datadmon.github.io/actors/otodom-storia-imovirtual-scraper/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/otodom-storia-imovirtual-scraper/"/>
@@ -383,14 +423,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/magicbricks-property-scraper/index.md"/>
     <updated>2026-12-27T06:17:45+09:00</updated>
     <summary>Homes in India: price, price per sq ft, carpet area, locality, project, possession date. Read live at each run. 1,000 listings cost $1.</summary>
-  </entry>
-  <entry>
-    <title>Luma events API: lu.ma events, hosts, tickets</title>
-    <id>https://datadmon.github.io/actors/luma-events-scraper/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/luma-events-scraper/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/luma-events-scraper/index.md"/>
-    <updated>2026-12-27T06:17:45+09:00</updated>
-    <summary>Public Luma events: dates, venue, coordinates, ticket price, guest count, hosts. Read live at each run. 1,000 events cost $1.50.</summary>
   </entry>
   <entry>
     <title>Jobgether jobs API: remote jobs worldwide</title>
@@ -425,14 +457,6 @@
     <summary>Latin American tech jobs: monthly pay in US dollars, seniority, skills, country eligibility. Read live at each run. 1,000 jobs cost $0.80.</summary>
   </entry>
   <entry>
-    <title>ElevenLabs text to speech API: whole datasets</title>
-    <id>https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/index.md"/>
-    <updated>2026-12-27T06:17:44+09:00</updated>
-    <summary>Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2.</summary>
-  </entry>
-  <entry>
     <title>Dubai real estate projects API: the DLD register</title>
     <id>https://datadmon.github.io/actors/dubai-real-estate-projects/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/dubai-real-estate-projects/"/>
@@ -449,14 +473,6 @@
     <summary>Cutshort startup jobs in India: salary range, remote policy, skills, company size and stage. Read live at each run. 1,000 jobs cost $0.80.</summary>
   </entry>
   <entry>
-    <title>ChatGPT product feed API: Google Merchant to CSV</title>
-    <id>https://datadmon.github.io/actors/chatgpt-product-feed-generator/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/chatgpt-product-feed-generator/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/chatgpt-product-feed-generator/index.md"/>
-    <updated>2026-12-27T06:17:44+09:00</updated>
-    <summary>Your Google Merchant or WooCommerce catalogue as the file OpenAI asks for, every row checked. Made on demand. 1,000 product rows cost $1.</summary>
-  </entry>
-  <entry>
     <title>Apna API: local jobs in India with salary</title>
     <id>https://datadmon.github.io/actors/apna-jobs-scraper/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/apna-jobs-scraper/"/>
@@ -471,21 +487,5 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/dubai-rent-checker/index.md"/>
     <updated>2026-12-25T12:10:57+09:00</updated>
     <summary>Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up.</summary>
-  </entry>
-  <entry>
-    <title>Dubai rent prices by area, November 2026 (Ejari)</title>
-    <id>https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/index.md"/>
-    <updated>2026-12-24T14:40:44+09:00</updated>
-    <summary>Median rents of new and renewed flat leases in the 20 busiest areas of Dubai, by flat size, from 50,689 Ejari contracts registered in November 2026.</summary>
-  </entry>
-  <entry>
-    <title>India jobs MCP server: ten boards for AI agents</title>
-    <id>https://datadmon.github.io/actors/india-jobs-mcp/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-jobs-mcp/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-jobs-mcp/index.md"/>
-    <updated>2026-12-24T12:10:48+09:00</updated>
-    <summary>Ten Indian job boards as tools for Claude, Cursor and other agents. Searched live. No own fee: you pay each board&#x27;s price and start fee.</summary>
   </entry>
 </feed>

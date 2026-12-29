@@ -2,7 +2,7 @@
 title: "ElevenLabs text to speech API: whole datasets | Daemon Data"
 description: "Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2."
 url: https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/
-updated: 2026-12-27
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 2,499,000 characters with one start unit at this rate.
 
-List price, checked 27 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -196,8 +196,8 @@ This does not give you: speech without an ElevenLabs key (only the voice search 
 
 ## Close by
 
+- [TikTok profiles](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Podcast transcripts](https://datadmon.github.io/actors/podcast-transcript-api/)
 - [Reels and TikTok transcripts](https://datadmon.github.io/actors/reels-transcript-api/)
 - [SpyFu domain figures](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/)
 - [ChatGPT product feed](https://datadmon.github.io/actors/chatgpt-product-feed-generator/)
-- [Luma events](https://datadmon.github.io/actors/luma-events-scraper/)

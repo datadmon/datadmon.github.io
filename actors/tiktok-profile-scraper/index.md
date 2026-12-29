@@ -1,0 +1,156 @@
+---
+title: "TikTok profile API: videos, views and followers | Daemon Data"
+description: "Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20."
+url: https://datadmon.github.io/actors/tiktok-profile-scraper/
+updated: 2026-12-29
+publisher: Daemon Data
+---
+
+# TikTok profile API
+
+Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20.
+
+Of 5,035 public videos on six large TikTok accounts read on 29 December 2026, **23% carry TikTok's ad mark**. At @samsung it is 63%, at @nasa 0%.
+
+Every video TikTok listed for the account that day.
+
+| Account | Public videos | Marked as ads | Median plays |
+|---|---|---|---|
+| @natgeo | 1,659 | 3% | 66,400 |
+| @duolingo | 1,145 | 40% | 1,000,000 |
+| @samsung | 951 | 63% | 69,900 |
+| @therock | 614 | under 1% | 2,200,000 |
+| @zachking | 587 | 4% | 14,100,000 |
+| @nasa | 79 | 0% | 658,500 |
+
+| Profile | Video | Published | Plays | Likes |
+|---|---|---|---|---|
+| @zachking | a message to all AI | 24 Jun 2026 | 68,900,000 | 14,000,000 |
+| @nasa | You’re listening to one of the sounds the Artemis… | 23 Jul 2026 | 34,800,000 | 2,500,000 |
+| @duolingo | can you speak @MrBeast rizz | 22 Jul 2026 | 29,600,000 | 4,100,000 |
+| @zachking | Which one is cake? 🍰 | 12 Jul 2026 | 68,100,000 | 3,800,000 |
+| @nasa | Not a sunrise. Not a sunset. An Earthset… | 22 Jul 2026 | 21,800,000 | 2,800,000 |
+| @duolingo | are my abs distracting you from your lesson today… | 13 Aug 2026 | 18,500,000 | 2,800,000 |
+
+Six real rows, read on 29 December 2026.
+
+1,000 videos cost $0.20
+
+[Open on Apify](https://apify.com/data_daemon/tiktok-profile-scraper)
+
+A full $5 Apify credit covers up to 25,000 videos at this rate.
+
+List price, checked 29 December 2026. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+
+## What is in a row
+
+| Field | Example from a real record |
+|---|---|
+| `type` | video |
+| `id` | 7665725247332601118 |
+| `url` | https://www.tiktok.com/@nasa/video/7665725247332601118 |
+| `username` | nasa |
+| `description` | You're listening to one of the sounds the Artemis II crew heard on... |
+| `publishedAt` | 2026-07-23T14:09:41Z |
+| `plays` | 34800000 |
+| `likes` | 2500000 |
+| `comments` | 18600 |
+| `shares` | 51800 |
+
+### All 54 fields
+
+`type`, `username`, `id`, `url`, `description`, `publishedAt`, `plays`, `likes`, `comments`, `shares`, `saves`, `reposts`, `engagementRate`, `durationSecs`, `hashtags`, `mentions`, `isPinned`, `isAd`, `aiGeneratedLabel`, `locationName`, `photoCount`, `language`, `musicTitle`, `musicAuthor`, `musicId`, `originalSound`, `coverUrl`, `authorNickname`, `authorVerified`, `authorFollowers`, `authorTotalLikes`, `authorVideoCount`, `profileUrl`, `profileId`, `nickname`, `bio`, `bioLink`, `verified`, `privateAccount`, `followers`, `following`, `totalLikes`, `videoCount`, `accountCreatedAt`, `category`, `sellsOnTikTokShop`, `avatarUrl`, `recentVideosRead`, `recentAveragePlays`, `recentMedianPlays`, `recentEngagementRate`, `lastVideoAt`, `videosLast30Days`, `scrapedAt`
+
+[OpenAPI definition](https://apify.com/data_daemon/tiktok-profile-scraper/api/openapi)
+
+## Call it from your code or agent
+
+### curl
+
+```
+curl -X POST "https://api.apify.com/v2/actors/data_daemon~tiktok-profile-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"profiles": ["nasa"], "maxVideosPerProfile": 10, "sortBy": "newest", "output": "videos"}'
+```
+
+### Claude Code
+
+```
+claude mcp add --transport http tiktok-profile "https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper"
+```
+
+### VS Code
+
+In `.mcp.json`, which Claude Code reads as well.
+
+```
+{
+  "mcpServers": {
+    "tiktok-profile": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper"
+    }
+  }
+}
+```
+
+### Cursor
+
+In `.cursor/mcp.json`.
+
+```
+{
+  "mcpServers": {
+    "tiktok-profile": {
+      "url": "https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper"
+    }
+  }
+}
+```
+
+MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper`. Your client opens Apify to sign in; a token in a header works too.
+
+[Token, limits and long runs](https://datadmon.github.io/docs/#one-http-call-synchronous).
+
+### All 6 input fields
+
+| Field | What it does |
+|---|---|
+| `profiles` | One profile per line, up to 5,000 per run: a name (nasa), a handle (@nasa) or a profile link (https://www.tiktok.com/@nasa). A link to one of its videos works too and stands for the profile. Duplicates are read once. Profiles that do not exist or are private are listed in the run summary and cost nothing. |
+| `maxVideosPerProfile` | How many videos to return for each profile. 0 returns every public video in the chosen dates. |
+| `sortBy` | Most viewed and most liked compare every public video in the chosen dates, not only the recent ones, and return the top of that list. You pay only for the videos returned. |
+| `output` | A video row already carries the creator's name, followers, total likes and video count. A profile row adds the bio, link, account age, average and median plays of recent videos and the date of the last video. |
+| `publishedAfter` | Only videos from this day on (UTC): a date such as 2026-12-01, or an age such as 7 days, 2 weeks, 3 months. |
+| `publishedBefore` | Only videos up to and including this day (UTC): a date such as 2026-12-31, or an age such as 30 days. |
+
+## Price
+
+Rows left out by your filters are free.
+
+| Videos | List fees |
+|---|---|
+| 100 | $0.02 |
+| 1,000 | $0.20 |
+| 10,000 | $2 |
+| 100,000 | $20 |
+
+### What is charged, and when
+
+| Event | Price | Charged when |
+|---|---|---|
+| Video | $0.0002 | One TikTok video or photo post saved to the dataset, with its counts and its creator's followers. Videos that were only compared for the most viewed list are not charged. |
+| Profile | $0.0005 | One profile row: followers, likes, bio, link, account age and averages of recent videos. Only when you ask for profile rows. Missing and private profiles are not charged. |
+
+## When something else fits better
+
+- **TikTok website and app.** Reading one profile by hand. No export to a table, one profile at a time.
+- **TikTok's own Research and Display APIs.** Approved researchers, and users who log in and agree. Access has to be requested; a run here reads public profiles without a login.
+
+## Close by
+
+- [Podcast transcripts](https://datadmon.github.io/actors/podcast-transcript-api/)
+- [Reels and TikTok transcripts](https://datadmon.github.io/actors/reels-transcript-api/)
+- [ElevenLabs text to speech](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)
+- [SpyFu domain figures](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/)
+- [ChatGPT product feed](https://datadmon.github.io/actors/chatgpt-product-feed-generator/)
