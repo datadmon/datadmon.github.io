@@ -1,6 +1,6 @@
 # Daemon Data
 
-> 49 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 27 December 2026; measured figures keep their own dates.
+> 50 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 29 December 2026; measured figures keep their own dates.
 
 Every page of this site has a Markdown version: add `index.md` to its address. Call a tool by HTTP (`POST https://api.apify.com/v2/actors/data_daemon~<name>/run-sync-get-dataset-items`, header `Authorization: Bearer <APIFY_TOKEN>`) or by MCP (`https://mcp.apify.com/?tools=data_daemon/<name>`). `maxTotalChargeUsd` limits what a run may cost.
 
@@ -62,6 +62,7 @@ Dubai transactions, Dubai rents, Abu Dhabi sales, US county auctions, NSE filing
 
 ## Text, search and events
 
+- [TikTok profile API](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md): Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20. Name: `tiktok-profile-scraper`.
 - [Podcast transcript API](https://datadmon.github.io/actors/podcast-transcript-api/index.md): A show name, RSS feed or audio link in, text with timestamps and SRT out. Made when you ask, no API key. 1,000 audio minutes cost $2.50. Name: `podcast-transcript-api`.
 - [Reels transcript API](https://datadmon.github.io/actors/reels-transcript-api/index.md): Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4. Name: `reels-transcript-api`.
 - [ElevenLabs text to speech API](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/index.md): Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2. Name: `elevenlabs-text-to-speech-api`.

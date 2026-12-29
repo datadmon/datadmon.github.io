@@ -1,6 +1,6 @@
 # Daemon Data
 
-> 49 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 27 December 2026; measured figures keep their own dates.
+> 50 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 29 December 2026; measured figures keep their own dates.
 
 Every page of this site has a Markdown version: add `index.md` to its address. Call a tool by HTTP (`POST https://api.apify.com/v2/actors/data_daemon~<name>/run-sync-get-dataset-items`, header `Authorization: Bearer <APIFY_TOKEN>`) or by MCP (`https://mcp.apify.com/?tools=data_daemon/<name>`). `maxTotalChargeUsd` limits what a run may cost.
 
@@ -62,6 +62,7 @@ Dubai transactions, Dubai rents, Abu Dhabi sales, US county auctions, NSE filing
 
 ## Text, search and events
 
+- [TikTok profile API](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md): Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20. Name: `tiktok-profile-scraper`.
 - [Podcast transcript API](https://datadmon.github.io/actors/podcast-transcript-api/index.md): A show name, RSS feed or audio link in, text with timestamps and SRT out. Made when you ask, no API key. 1,000 audio minutes cost $2.50. Name: `podcast-transcript-api`.
 - [Reels transcript API](https://datadmon.github.io/actors/reels-transcript-api/index.md): Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4. Name: `reels-transcript-api`.
 - [ElevenLabs text to speech API](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/index.md): Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2. Name: `elevenlabs-text-to-speech-api`.
@@ -118,7 +119,7 @@ Six real rows, read on 17 December 2026.
 1,000 sales cost $2
 How many sales?Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 2,500 sales at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 12 Nov 2026
 ADREC's table held 127,379 sales from 2 Jan 2019 to 11 Nov 2026 (25,114 in 2025; 27,636 so far in 2026). October 2026: 3,046 sales, 2,934 of them in Abu Dhabi City, 94 in Al Ain and 18 in Al Dhafra; 2,407 off-plan, 628 ready, 11 court-mandated; 2,152 primary and 894 resale. A full-month run returned all 3,046 rows in 22 seconds, matching the source count.
 
@@ -270,7 +271,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 26 Oct 2026
 Delhi-NCR 4,940 open jobs, Bengaluru 3,650, Mumbai 3,400, Hyderabad 1,770, Pune 1,770. By department: Sales & BD 12,540, Banking / Insurance / Financial Services 9,930, Delivery / Driver / Logistics 4,410, Software Engineering 4,280, Finance & Accounting 4,010. There were 8,930 field jobs and 2,960 part-time jobs.
 
@@ -446,7 +447,7 @@ Six real rows, read on 22 December 2026.
 1,000 listings cost $1.50
 How many listings?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 3,332 listings with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 22 Dec 2026
 Bien'ici listed about 61,300 flats and houses for rent in France. The site shows at most 2,500 listings per search; the Actor splits larger searches, and one run read 48,799 rentals before it reached its cost limit, each listing once.
 
@@ -645,7 +646,7 @@ Six real rows, read on 22 December 2026.
 1,000 filing rows cost $3
 How many filing rows?Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,666 filing rows at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 10 Nov 2026
 BSE carried 13,616 equity announcements for 2-9 Nov 2026 (1,733 to 3,114 on each trading day of 2-6 Nov) and 26,652 for October; one run returned all 3,114 announcements of 5 Nov in 80 seconds. The same day it listed 2,456 corporate actions with a 2026 ex-date, 1,745 forthcoming result dates and 318 bulk and block deals for 2-10 Nov. A {} run returns the 50 newest announcements in about 3 seconds.
 
@@ -822,7 +823,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $1
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 4,999 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -971,7 +972,7 @@ Six real rows, read on 22 December 2026.
 1,000 product rows cost $1
 How many product rows?Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 5,000 product rows at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 11 Nov 2026
 A run converted a 100-product WooCommerce store with 354 variations into a 400-row OpenAI product feed in 30 seconds: 3 rows were rejected for a zero price and 72 were flagged for a missing description. A {} run converts a 24-row sample Google Merchant feed in about 3 seconds: 20 rows written, 4 rejected for the mistakes planted in the sample.
 
@@ -1119,11 +1120,11 @@ OpenAI Shopify connection. Syncs a Shopify catalogue to ChatGPT. Shopify stores 
 Feed management platforms. Hosted multi-channel product feed tools. Monthly subscription; set-up per channel.
 
 Close by
+TikTok profiles
 Podcast transcripts
 Reels and TikTok transcripts
 ElevenLabs text to speech
 SpyFu domain figures
-Luma events
 
 
 ---
@@ -1147,7 +1148,7 @@ Four real rows, read on 22 December 2026.
 1,000 companies found cost $0.60
 How many companies found?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 8,331 companies found with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -1291,7 +1292,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -1445,7 +1446,7 @@ Six real rows, read on 22 December 2026.
 1,000 transactions cost $2
 How many transactions?Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 2,500 transactions at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 18 Oct 2026
 In the week to 18 Oct 2026 the register recorded about 4,100 transactions: 2,600 sales (1,650 off-plan, 950 ready), 1,300 mortgages and 160 gifts; about 2,500 of the sales were residential and 220 were land plots. On 21 Oct 2026 the last-24-hours example returned 1,000 transactions in 6 seconds.
 
@@ -1620,7 +1621,7 @@ Six real rows, read on 22 December 2026.
 1,000 projects cost $5
 How many projects?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,000 projects at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 17 Dec 2026
 The four views of the current-year DLD register returned 1,256 rows covering 971 project numbers, including 647 active projects. The default snapshot delivered the 50 highest-numbered active projects for $0.25 at list price. A separate check found 229 developer records. In a repeat import with a $0.01 limit, the Actor skipped both earlier projects and delivered two different ones.
 
@@ -1817,7 +1818,7 @@ Six real rows, read on 22 December 2026.
 1,000 rent rows cost $2
 How many rent rows?Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 2,500 rent rows at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 8 Nov 2026
 From 1 to 6 Nov 2026 Ejari registered 17,857 rent contracts (24,631 rows: 392 multi-unit contracts repeat their full amount on 5,587 rows, and a lease is printed once for every project on its plot). Of the 17,465 single-unit contracts, 55% were renewals and 75% residential. The median annual rent of 11,552 single-unit residential flats was AED 61,000; Marsa Dubai (Dubai Marina) AED 115,000 and Business Bay AED 90,000.
 
@@ -1989,7 +1990,7 @@ Six real rows, read on 22 December 2026.
 1 million characters cost $2
 How many characters?Includes one start unit (up to 1 GB). Speech rounds up in blocks of 1,000 characters. Your provider bills separately. Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 2,499,000 characters with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -2142,11 +2143,11 @@ When something else fits better
 This does not give you: speech without an ElevenLabs key (only the voice search works without one); speech to text (use the transcript Actors).
 
 Close by
+TikTok profiles
 Podcast transcripts
 Reels and TikTok transcripts
 SpyFu domain figures
 ChatGPT product feed
-Luma events
 
 
 ---
@@ -2173,7 +2174,7 @@ Six real rows, read on 22 December 2026.
 1,000 listings cost $1
 How many listings?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 22 Dec 2026
 Fotocasa listed 505,400 homes for sale, 44,090 for rent and 46,800 rooms to share in Spain. One run returned all 44,090 homes for rent in under 3 minutes, each listing once.
 
@@ -2365,7 +2366,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 18 Oct 2026
 data analyst matched 1,192 open foundit listings (354 in Bangalore, 183 in Delhi NCR, 174 in Hyderabad); 83 of them were posted in the last 7 days. The default run (50 newest data analyst jobs with descriptions) finished in 30 seconds on the Apify platform and cost $0.04 plus the $0.001 start fee.
 
@@ -2552,7 +2553,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -2711,7 +2712,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 30 Oct 2026
 the default run (the 50 newest jobs with descriptions) took 3.5 seconds on the Apify platform and cost $0.04 plus the $0.001 start fee. A full pull of every job the portal listed (9,879 jobs from 1,571 employers, published 26–29 October) took 308 seconds: 91.8% on-site, 6.7% hybrid, 1.5% remote; 85.4% regular CLT jobs, 3.7% apprenticeships, 3.5% temporary, 3.0% internships, 1.2% PJ; 76% marked open to people with disabilities (PcD; an earlier 240-job sample was misread as 30%); 42% in São Paulo state; every job had a description and deadline, 98% a city and state. Results come newest first. The full numbers, by state, city, employer and role, are in Brazil job postings on Gupy: what 9,879 new jobs in October 2026 show.
 
@@ -2876,7 +2877,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $5
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 18 Oct 2026
 data engineer matched 3,420 open Hirist jobs (239 posted in the last 7 days), python developer 1,884 and java 730. Most rows carry an AmbitionBox company profile, and the median python developer job had about 240 applicants.
 
@@ -3061,7 +3062,7 @@ Six real rows, read on 22 December 2026.
 1,000 announcements cost $3
 How many announcements?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,666 announcements at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 16 Nov 2026
 HKEXnews listed 3,283 entries for the trading week 9-13 Nov 2026 (687 on Friday the 13th, 302 of them in the category Announcements and Notices). The disclosure-of-interests search held 626 notices for the event days 9-13 Nov (48 for 13 Nov when read on 16 Nov). CCASS listed 416 participants for Tencent (00700) on 13 Nov. A whole day of announcements came back complete (687 of 687) in 5 seconds; two stocks' top 50 CCASS holders (102 rows) in 48 seconds.
 
@@ -3279,7 +3280,7 @@ Six real rows, read on 22 December 2026.
 1,000 listings cost $0.50
 How many listings?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 9,998 listings with one start unit at this rate.
-List price, checked 27 December 2026. The same row price on every Apify plan. What is charged
+List price, checked 29 December 2026. The same row price on every Apify plan. What is charged
 Measured on 22 Dec 2026
 Idealista listed 20,152 homes for sale in Madrid, 21,753 in Rome and 10,865 in Lisbon. One run returned all 6,066 homes for sale in the city of Valencia in 86 seconds and all 20,148 in Madrid in 264, each listing once; the site itself shows at most 1,800 results per search.
 
@@ -3484,7 +3485,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $5
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 18 Oct 2026
 product manager matched 4,097 open IIMJobs listings and investment banking matched 652. On the first page of product manager, the median job already had about 170 applicants.
 
@@ -3669,7 +3670,7 @@ Six real rows, read on 22 December 2026.
 1,000 listings cost $1
 How many listings?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 22 Dec 2026
 ImmoScout24 listed 83,700 flats for rent and 242,600 houses for sale in Germany. One run read the 30,000 newest rental flats in under 3 minutes; another returned all 7,049 houses for rent, and the same feed started again found nothing new and charged for no listing.
 
@@ -3894,7 +3895,7 @@ Six real rows, read on 16 December 2026.
 1,000 shipments cost $2
 How many shipments?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 2,499 shipments with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 How many bills will you get?
 The limit is a ceiling. On 17 December 2026 the Walmart, Home Depot and IKEA Supply example returned one dated bill per company. It skipped 27 hidden entries without shipment fees. At today’s list prices the three bills and one start cost $0.007. Public coverage can change or drop to zero. Check RUN-SUMMARY.limitedPages for the count on each affected page.
 
@@ -4050,7 +4051,7 @@ Three real rows, read on 22 December 2026.
 1,000 companies cost $3
 How many companies?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Check a list before you run
 
 Check a company list before you run it
@@ -4273,7 +4274,7 @@ Six real rows, read on 27 December 2026.
 1,000 report rows cost $5
 How many report rows?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,000 report rows at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 27 Dec 2026
 The default returned 40 IPOs and 31 calendar days. None of the 40 IPOs had a rupee premium. All 71 rows count toward the bill. Set requireGmp to true for quotes only. The same check with this filter returned zero rows and incurred no Actor fees.
 
@@ -4473,7 +4474,7 @@ Unstop	Data Entry - Tally	PUNAM ENERGY PVT LTD	Ahmedabad	₹3 lakh
 Six real rows, read on 22 December 2026.
 No fee of its own
 The boards it searches charge their own price per job, plus a small start fee each, in your Apify account. Platform usage may apply.
-Open on ApifyListing and fields checked 27 December 2026.
+Open on ApifyListing and fields checked 29 December 2026.
 The ten boards behind it
 Salaries are turned into LPA so that boards can be compared, and the same job on two boards becomes one row. What a board publishes about pay and duties differs.
 Naukri
@@ -4576,7 +4577,7 @@ Hirist	Python Developer - AI/ML	Vy Systems	Bangalore	6 to 11 years
 Six real rows, read on 22 December 2026.
 No fee of its own
 The boards it searches charge their own price per job, plus a small start fee each, in your Apify account. Platform usage may apply.
-Open on ApifyListing and fields checked 27 December 2026.
+Open on ApifyListing and fields checked 29 December 2026.
 The ten boards behind it
 Salaries are turned into LPA so that boards can be compared, and the same job on two boards becomes one row. What a board publishes about pay and duties differs.
 Naukri
@@ -4663,7 +4664,7 @@ Six real rows, read on 22 December 2026.
 1,000 companies cost $3
 How many companies?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Check CINs from your export
 Look up companies from your export
 
@@ -4828,7 +4829,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 21 Oct 2026
 python matched 4,300 open Instahyre jobs (2,600 in Bangalore), react 1,600, data science 8,000 (title and skill-tag matching is broad), devops work-from-home 134. The default run (50 python jobs with descriptions) took 22 seconds on the Apify platform on 30 Oct 2026 and cost $0.04 plus the $0.001 start fee; 30 of the 50 were in Bangalore and 22 came from companies under 100 people.
 
@@ -4991,7 +4992,7 @@ Six real rows, read on 11 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 17 Nov 2026
 Jobgether listed 173,013 remote jobs when a broad search ran on 17 Nov 2026. A default run returned the 50 newest in 2 seconds; data engineer 200 jobs in 10 seconds; python in Germany 128 jobs; a broad search 1,000 distinct jobs in about a minute. The site serves 500 jobs per search, so wider searches are split by employment type and experience level; one uncapped run reached 9,557 jobs, 2,350 of them posted in the last 24 hours.
 
@@ -5148,7 +5149,7 @@ Six real rows, read on 22 December 2026.
 1,000 events cost $1.50
 How many events?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 3,332 events with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 19 Oct 2026, on the Apify platform
 San Francisco listed 105 upcoming events; three cities (San Francisco, New York, London) gave 100 events with full details in 36 seconds for $0.15 plus the $0.001 start fee. The default run (the 25 soonest San Francisco events with details) takes about 10 seconds and costs $0.04.
 
@@ -5307,11 +5308,11 @@ Luma website and iCal feeds. Browse; subscribe to one calendar. No cross-city ex
 Eventbrite or Meetup Actors. Other event platforms. Different events; this API reads Luma only.
 
 Close by
+TikTok profiles
 Podcast transcripts
 Reels and TikTok transcripts
 ElevenLabs text to speech
 SpyFu domain figures
-ChatGPT product feed
 
 
 ---
@@ -5339,7 +5340,7 @@ Six real rows, read on 22 December 2026.
 1,000 listings cost $1
 How many listings?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -5477,7 +5478,7 @@ Five real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 All 35 fields
@@ -5622,7 +5623,7 @@ Six real rows, read on 22 December 2026.
 1,000 filing rows cost $5
 How many filing rows?Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,000 filing rows at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Price your NSE watchlist
 
 What would my NSE watchlist cost?
@@ -6053,7 +6054,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $2
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 2,499 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -6193,7 +6194,7 @@ Six real rows, read on 13 December 2026.
 1,000 jobs cost $5
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 18 Oct 2026
 Open jobs on verified career sites: Kotak Mahindra Bank 16,521, Marriott International 13,286, JPMorgan Chase 7,262, EXL Service 2,841, Oracle 2,372, DTCC 452. On 21 Oct 2026 one run read Oracle's and Marriott's sites together and returned 80 jobs posted in the last 7 days in 15 seconds.
 
@@ -6376,7 +6377,7 @@ Six real rows, read on 22 December 2026.
 1,000 listings cost $1
 How many listings?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 22 Dec 2026
 Otodom listed 24,400 flats for rent in Poland and Imovirtual 11,300 in Portugal. One run per country returned them, each listing once: 11,316 for Portugal, 24,280 for Poland.
 
@@ -6567,7 +6568,7 @@ One real row, read on 22 December 2026.
 1,000 audio minutes cost $2.50
 How many audio minutes?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,999 audio minutes with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -6706,11 +6707,11 @@ When something else fits better
 This does not give you: YouTube or web page links (returned with a note, not charged); Instagram, TikTok or Facebook videos (use Reels Transcript).
 
 Close by
+TikTok profiles
 Reels and TikTok transcripts
 ElevenLabs text to speech
 SpyFu domain figures
 ChatGPT product feed
-Luma events
 
 
 ---
@@ -6726,7 +6727,7 @@ From start to result our daily pandas example took 8 seconds at the median; the 
 1,000 runs cost $2
 How many runs?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 2,499 runs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -6822,11 +6823,11 @@ When something else fits better
 This does not give you: jobs over 15 minutes, GPU work, code that needs the run's Apify token (withheld on purpose).
 
 Close by
+TikTok profiles
 Podcast transcripts
 Reels and TikTok transcripts
 ElevenLabs text to speech
 SpyFu domain figures
-ChatGPT product feed
 
 
 ---
@@ -6853,7 +6854,7 @@ Six real rows, read on 22 December 2026.
 1,000 auction rows cost $5
 How many auction rows?Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,000 auction rows at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -6983,7 +6984,7 @@ One real row, read on 22 December 2026.
 1,000 audio minutes cost $4
 How many audio minutes?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,249 audio minutes with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -7114,11 +7115,11 @@ When something else fits better
 This does not give you: YouTube links, private posts and stories (returned with an error, not charged); text shown on screen.
 
 Close by
+TikTok profiles
 Podcast transcripts
 ElevenLabs text to speech
 SpyFu domain figures
 ChatGPT product feed
-Luma events
 
 
 ---
@@ -7145,7 +7146,7 @@ Six real rows, read on 15 December 2026.
 1,000 tenders cost $3
 How many tenders?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,666 tenders at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Compare bidders and winning suppliers
 
 Which supplier won the tender?
@@ -7416,7 +7417,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 30 Oct 2026
 the default run (50 newest python jobs with descriptions) took 23 seconds on the Apify platform and cost $0.04 plus the $0.001 start fee. All 50 had a description, 19 showed a salary range, every posting was 1-3 days old, and the cities were Pune 18, Bangalore 17, Hyderabad 16, Chennai 7. On 26 Oct 2026, data analyst in Bangalore and Pune with 2 years of experience, posted in the last 3 days, gave 20 jobs from the first few pages (98 others were older, elsewhere or for another experience band, and were not charged).
 
@@ -7575,7 +7576,7 @@ Three real rows, read on 22 December 2026.
 1,000 domains cost $3
 How many domains?Includes one start unit (up to 1 GB). Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,666 domains with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Which domains need another look?
 A domain with no figures gets a free row. If an answer still cannot be matched to the domain after a check of its own, the scraper skips it without a fee. Three mismatches in a row stop the run. Read OUTPUT.unverifiedDomains and OUTPUT.notDeliveredItems before you retry; the list shows up to 2,000 items. Retry only the missing ones. Each run has its own start fee.
 
@@ -7710,11 +7711,11 @@ When something else fits better
 This does not give you: keyword research by keyword, backlinks, or more than five keywords or competitors per domain.
 
 Close by
+TikTok profiles
 Podcast transcripts
 Reels and TikTok transcripts
 ElevenLabs text to speech
 ChatGPT product feed
-Luma events
 
 
 ---
@@ -7735,7 +7736,7 @@ Three real rows, read on 22 December 2026.
 1,000 full profiles cost $20
 How many full profiles?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 250 full profiles at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 18 Oct 2026
 Tickertape listed 77 indices; a NIFTY 500 constituent run returns 500 rows for $1, and a full profile carries 10 years of statements plus the shareholding history. On 21 Oct 2026 five full profiles (Reliance, TCS, Infosys, HDFC Bank, ICICI Bank) took 17 seconds.
 
@@ -7924,6 +7925,169 @@ HKEX filings
 
 ---
 
+# TikTok profile API: videos, views and followers | Daemon Data
+
+Source: https://datadmon.github.io/actors/tiktok-profile-scraper/
+
+TikTok profile API
+Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20.
+Of 5,035 public videos on six large TikTok accounts read on 29 December 2026, 23% carry TikTok's ad mark. At @samsung it is 63%, at @nasa 0%.
+Every video TikTok listed for the account that day.
+Account	Public videos	Marked as ads	Median plays	
+@natgeo	1,659	3%	66,400	
+@duolingo	1,145	40%	1,000,000	
+@samsung	951	63%	69,900	
+@therock	614	under 1%	2,200,000	
+@zachking	587	4%	14,100,000	
+@nasa	79	0%	658,500	
+Profile	Video	Published	Plays	Likes	
+@zachking	a message to all AI	24 Jun 2026	68,900,000	14,000,000	
+@nasa	You’re listening to one of the sounds the Artemis…	23 Jul 2026	34,800,000	2,500,000	
+@duolingo	can you speak @MrBeast rizz	22 Jul 2026	29,600,000	4,100,000	
+@zachking	Which one is cake? 🍰	12 Jul 2026	68,100,000	3,800,000	
+@nasa	Not a sunrise. Not a sunset. An Earthset…	22 Jul 2026	21,800,000	2,800,000	
+@duolingo	are my abs distracting you from your lesson today…	13 Aug 2026	18,500,000	2,800,000	
+Six real rows, read on 29 December 2026.
+1,000 videos cost $0.20
+How many videos?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 25,000 videos at this rate.
+List price, checked 29 December 2026. The same row price on every Apify plan. What is charged
+What is in a row
+
+Field	Example from a real record	
+type	video	
+id	7665725247332601118	
+url	https://www.tiktok.com/@nasa/video/7665725247332601118	
+username	nasa	
+description	You're listening to one of the sounds the Artemis II crew heard on...	
+publishedAt	2026-07-23T14:09:41Z	
+plays	34800000	
+likes	2500000	
+comments	18600	
+shares	51800	
+
+All 54 fields
+type
+username
+id
+url
+description
+publishedAt
+plays
+likes
+comments
+shares
+saves
+reposts
+engagementRate
+durationSecs
+hashtags
+mentions
+isPinned
+isAd
+aiGeneratedLabel
+locationName
+photoCount
+language
+musicTitle
+musicAuthor
+musicId
+originalSound
+coverUrl
+authorNickname
+authorVerified
+authorFollowers
+authorTotalLikes
+authorVideoCount
+profileUrl
+profileId
+nickname
+bio
+bioLink
+verified
+privateAccount
+followers
+following
+totalLikes
+videoCount
+accountCreatedAt
+category
+sellsOnTikTokShop
+avatarUrl
+recentVideosRead
+recentAveragePlays
+recentMedianPlays
+recentEngagementRate
+lastVideoAt
+videosLast30Days
+scrapedAt
+OpenAPI definition
+
+Call it from your code or agent
+curl
+curl -X POST "https://api.apify.com/v2/actors/data_daemon~tiktok-profile-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"profiles": ["nasa"], "maxVideosPerProfile": 10, "sortBy": "newest", "output": "videos"}'
+Claude Code
+claude mcp add --transport http tiktok-profile "https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper"
+VS Code
+In .mcp.json, which Claude Code reads as well.
+{
+  "mcpServers": {
+    "tiktok-profile": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper"
+    }
+  }
+}
+Cursor
+In .cursor/mcp.json.
+{
+  "mcpServers": {
+    "tiktok-profile": {
+      "url": "https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper"
+    }
+  }
+}
+MCP address for any other agent: https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper. Your client opens Apify to sign in; a token in a header works too.
+Token, limits and long runs.
+All 6 input fields
+Field	What it does	
+profiles	One profile per line, up to 5,000 per run: a name (nasa), a handle (@nasa) or a profile link (https://www.tiktok.com/@nasa). A link to one of its videos works too and stands for the profile. Duplicates are read once. Profiles that do not exist or are private are listed in the run summary and cost nothing.	
+maxVideosPerProfile	How many videos to return for each profile. 0 returns every public video in the chosen dates.	
+sortBy	Most viewed and most liked compare every public video in the chosen dates, not only the recent ones, and return the top of that list. You pay only for the videos returned.	
+output	A video row already carries the creator's name, followers, total likes and video count. A profile row adds the bio, link, account age, average and median plays of recent videos and the date of the last video.	
+publishedAfter	Only videos from this day on (UTC): a date such as 2026-12-01, or an age such as 7 days, 2 weeks, 3 months.	
+publishedBefore	Only videos up to and including this day (UTC): a date such as 2026-12-31, or an age such as 30 days.	
+
+Price
+Rows left out by your filters are free.
+Videos	List fees	
+100	$0.02	
+1,000	$0.20	
+10,000	$2	
+100,000	$20	
+What is charged, and when
+Event	Price	Charged when	
+Video	$0.0002	One TikTok video or photo post saved to the dataset, with its counts and its creator's followers. Videos that were only compared for the most viewed list are not charged.	
+Profile	$0.0005	One profile row: followers, likes, bio, link, account age and averages of recent videos. Only when you ask for profile rows. Missing and private profiles are not charged.	
+
+When something else fits better
+
+TikTok website and app. Reading one profile by hand. No export to a table, one profile at a time.
+TikTok's own Research and Display APIs. Approved researchers, and users who log in and agree. Access has to be requested; a run here reads public profiles without a login.
+
+Close by
+Podcast transcripts
+Reels and TikTok transcripts
+ElevenLabs text to speech
+SpyFu domain figures
+ChatGPT product feed
+
+
+---
+
 # UK Gazette insolvency API: winding-up petitions | Daemon Data
 
 Source: https://datadmon.github.io/actors/uk-gazette-insolvency-notices/
@@ -7945,7 +8109,7 @@ Six real rows, read on 22 December 2026.
 1,000 notices with details cost $5
 How many notices with details?Uses the default rate. See the event table for other options. Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 1,000 notices with details at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 17 Oct 2026
 In the week of 11 to 17 Oct 2026 The Gazette published 138 winding-up petitions and 43 administration appointments; HMRC presented 56% of the 620 petitions of the prior 30 days. On 21 Oct 2026 the 48-hour corporate-insolvency example returned 100 notices with 98 structured records.
 
@@ -8133,7 +8297,7 @@ Six real rows, read on 22 December 2026.
 1,000 entries cost $1.50
 How many entries?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 3,332 entries with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 30 Oct 2026
 the default run (50 newest jobs + 50 newest internships with descriptions) took 7 seconds on the Apify platform and cost $0.15 plus the $0.001 start fee. 81 of the 100 were paid, 42 showed a salary or stipend figure, 26 were work from home and 49 were open to freshers; every listing had been posted the day before. On 26 Oct 2026, 137 jobs had been posted in the last 3 days, 47 of them in Bangalore or remote; 60 open jobs and 309 internships were work from home, 146 internships were unpaid, and 89 hackathons were offline (in person). Results come newest first.
 
@@ -8321,7 +8485,7 @@ Six real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 Measured on 30 Oct 2026
 the default run (20 python jobs with descriptions) took 5 seconds on the Apify platform and cost $0.017 including the start fee. All 20 were in France (Lyon, Toulouse, Paris, Lille among the offices), 17 full-time and 3 internships, 12 with partial remote, 18 posted in French and 2 in English; 17 listed skills and 5 disclosed a salary.
 
@@ -8480,7 +8644,7 @@ Five real rows, read on 22 December 2026.
 1,000 jobs cost $0.80
 How many jobs?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
@@ -8620,7 +8784,7 @@ Six real rows, read on 22 December 2026.
 1,000 listings cost $1
 How many listings?Includes one start unit (up to 1 GB). Check your remaining monthly allowance. Subscription fees are separate.
 Open on ApifyA full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
-List price, checked 27 December 2026. What is charged
+List price, checked 29 December 2026. What is charged
 What is in a row
 
 Field	Example from a real record	
