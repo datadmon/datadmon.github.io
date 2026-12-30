@@ -2,7 +2,7 @@
 title: "Instagram profile API for followers and shared posts | Daemon Data"
 description: "Compare public Instagram followers and up to six posts per profile. Count collaborations once across a list. 1,000 profiles cost $0.29."
 url: https://datadmon.github.io/actors/instagram-profile-scraper/
-updated: 2026-12-30
+updated: 2026-12-31
 publisher: Daemon Data
 ---
 
@@ -137,5 +137,6 @@ Rows left out by your filters are free.
 
 ## Close by
 
+- [Threads posts](https://datadmon.github.io/actors/threads-scraper/)
 - [TikTok videos and profiles](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Reels and TikTok transcripts](https://datadmon.github.io/actors/reels-transcript-api/)

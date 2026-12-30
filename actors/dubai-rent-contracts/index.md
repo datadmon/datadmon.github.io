@@ -2,7 +2,7 @@
 title: "Dubai rent contracts API: signed Ejari rents (DLD) | Daemon Data"
 description: "Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2."
 url: https://datadmon.github.io/actors/dubai-rent-contracts/
-updated: 2026-12-29
+updated: 2026-12-31
 publisher: Daemon Data
 ---
 
@@ -68,13 +68,6 @@ Curious what the register says? The free [Dubai rent checker](https://datadmon.g
 `registrationDate`, `registrationDateTime`, `startDate`, `endDate`, `contractDays`, `version`, `isNewContract`, `annualAmountAed`, `contractAmountAed`, `sizeSqm`, `annualRentPerSqmAed`, `unitsInContract`, `multiUnitContract`, `area`, `project`, `projects`, `masterProject`, `propertyType`, `propertySubType`, `usage`, `freehold`, `rooms`, `parking`, `nearestMetro`, `nearestMall`, `nearestLandmark`, `unitRows`, `propertySubTypes`, `arabic`, `source`, `scrapedAt`
 
 [OpenAPI definition](https://apify.com/data_daemon/dubai-rent-contracts/api/openapi)
-
-## Good to know
-
-- **Registered rents.** Every Ejari contract, not a sample of listings. New leases and renewals are both included and labelled.
-- **No double counting.** DLD lists a contract that covers several units (a building, a labour camp) as one row per unit, and **each row repeats the whole contract's rent**.
-- **Community names work.** DLD uses official area names ("Marsa Dubai", "Al Barsha South Fourth"); this Actor also accepts Dubai Marina, JBR, Downtown, JVC, JVT, JLT, Dubai Hills, Sports City, Motor City, Damac Hills, Discovery Gardens, Al Furjan, International City, Silicon Oasis, Arjan, Town Square, Creek Harbour and Dubai South. A name like "Al Barsha" includes its numbered sub-areas.
-- **Complete paging.** Rows come sorted by registration time; the rows of one contract always arrive together, so nothing is repeated or lost between pages. Checked against day-by-day pulls: 24,631 of 24,631 rows, 0 extra, 0 missing.
 
 ## Call it from your code or agent
 

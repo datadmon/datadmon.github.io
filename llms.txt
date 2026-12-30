@@ -1,6 +1,6 @@
 # Daemon Data
 
-> 51 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 30 December 2026; measured figures keep their own dates.
+> 52 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 30 December 2026; measured figures keep their own dates.
 
 Every page of this site has a Markdown version: add `index.md` to its address. Call a tool by HTTP (`POST https://api.apify.com/v2/actors/data_daemon~<name>/run-sync-get-dataset-items`, header `Authorization: Bearer <APIFY_TOKEN>`) or by MCP (`https://mcp.apify.com/?tools=data_daemon/<name>`). `maxTotalChargeUsd` limits what a run may cost.
 
@@ -63,6 +63,7 @@ Dubai transactions, Dubai rents, Abu Dhabi sales, US county auctions, NSE filing
 ## Social media
 
 - [Instagram profile API for followers and shared posts](https://datadmon.github.io/actors/instagram-profile-scraper/index.md): Compare public Instagram followers and up to six posts per profile. Count collaborations once across a list. 1,000 profiles cost $0.29. Name: `instagram-profile-scraper`.
+- [Threads search API and post engagement changes](https://datadmon.github.io/actors/threads-scraper/index.md): Search public Threads posts by phrase, username or URL. Compare likes, replies, quotes and reposts across two runs. 1,000 posts cost $0.29. Name: `threads-scraper`.
 - [TikTok profile API](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md): Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20. Name: `tiktok-profile-scraper`.
 - [Reels transcript API](https://datadmon.github.io/actors/reels-transcript-api/index.md): Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4. Name: `reels-transcript-api`.
 

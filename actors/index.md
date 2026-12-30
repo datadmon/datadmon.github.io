@@ -1,14 +1,14 @@
 ---
-title: "Data APIs by the row: all 51 sources and prices | Daemon Data"
-description: "All 51 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data."
+title: "Data APIs by the row: all 52 sources and prices | Daemon Data"
+description: "All 52 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data."
 url: https://datadmon.github.io/actors/
-updated: 2026-12-30
+updated: 2026-12-31
 publisher: Daemon Data
 ---
 
 # All data
 
-51 sources on Apify. You pay per row you receive; the figure on the right is what 1,000 rows cost. Click one to see real rows.
+52 sources on Apify. You pay per row you receive; the figure on the right is what 1,000 rows cost. Click one to see real rows.
 
 ## Property
 
@@ -67,6 +67,7 @@ publisher: Daemon Data
 ## Social media
 
 - [Instagram profiles Follower counts and up to six public posts per profile. Count shared posts once across a list. $0.29 per 1,000](https://datadmon.github.io/actors/instagram-profile-scraper/)
+- [Threads posts Public search results, profile posts and changes in likes, replies, reposts and quotes. $0.29 per 1,000](https://datadmon.github.io/actors/threads-scraper/)
 - [TikTok videos and profiles Public videos, follower counts and a comparison of average and median plays. Profile rows have a separate price. $0.20 per 1,000 videos](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Reels and TikTok transcripts Public Instagram, TikTok and Facebook videos as text and SRT. $4 per 1,000](https://datadmon.github.io/actors/reels-transcript-api/)
 

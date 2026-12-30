@@ -42,6 +42,7 @@ https://datadmon.github.io/actors/reels-transcript-api/
 https://datadmon.github.io/actors/saudi-etimad-tenders/
 https://datadmon.github.io/actors/shine-jobs-scraper/
 https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/
+https://datadmon.github.io/actors/threads-scraper/
 https://datadmon.github.io/actors/tickertape-stocks-scraper/
 https://datadmon.github.io/actors/tiktok-profile-scraper/
 https://datadmon.github.io/actors/uk-gazette-insolvency-notices/

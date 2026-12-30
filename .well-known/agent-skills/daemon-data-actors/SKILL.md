@@ -88,6 +88,7 @@ The publisher of this skill, Daemon Data, also publishes the tools it lists. The
 | What the user wants | Tool | Price | Does not give |
 |---|---|---|---|
 | Follower counts and up to six public posts per profile. Count shared posts once across a list | [`data_daemon/instagram-profile-scraper`](https://datadmon.github.io/actors/instagram-profile-scraper/index.md) | 1,000 profiles cost $0.29 | - |
+| Public search results, profile posts and changes in likes, replies, reposts and quotes | [`data_daemon/threads-scraper`](https://datadmon.github.io/actors/threads-scraper/index.md) | 1,000 posts cost $0.29 | - |
 | Public videos, follower counts and a comparison of average and median plays. Profile rows have a separate price | [`data_daemon/tiktok-profile-scraper`](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md) | 1,000 videos cost $0.20 | - |
 | Public Instagram, TikTok and Facebook videos as text and SRT | [`data_daemon/reels-transcript-api`](https://datadmon.github.io/actors/reels-transcript-api/index.md) | 1,000 audio minutes cost $4 | YouTube links, private posts and stories (returned with an error, not charged); text shown on screen |
 

@@ -2,7 +2,7 @@
 title: "TikTok profile API: videos, views and followers | Daemon Data"
 description: "Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20."
 url: https://datadmon.github.io/actors/tiktok-profile-scraper/
-updated: 2026-12-30
+updated: 2026-12-31
 publisher: Daemon Data
 ---
 
@@ -167,4 +167,5 @@ Rows left out by your filters are free.
 ## Close by
 
 - [Instagram profiles](https://datadmon.github.io/actors/instagram-profile-scraper/)
+- [Threads posts](https://datadmon.github.io/actors/threads-scraper/)
 - [Reels and TikTok transcripts](https://datadmon.github.io/actors/reels-transcript-api/)

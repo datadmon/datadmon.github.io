@@ -14,7 +14,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-29T23:33:57+09:00",
+   "updatedAt": "2026-12-31T06:35:36+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-rent-contracts",
@@ -1526,7 +1526,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2026-12-30T12:03:07+09:00",
+   "updatedAt": "2026-12-31T06:35:37+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/instagram-profile-scraper",
@@ -1555,6 +1555,42 @@
    ]
   },
   {
+   "identifier": "urn:air:datadmon.github.io:mcp:threads-scraper",
+   "displayName": "Threads search API and post engagement changes",
+   "type": "application/mcp-server-card+json",
+   "description": "Search public Threads posts by phrase, username or URL. Compare likes, replies, quotes and reposts across two runs. 1,000 posts cost $0.29.",
+   "tags": [
+    "social"
+   ],
+   "updatedAt": "2026-12-31T06:37:11+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/threads-scraper",
+    "version": "1.0.0",
+    "title": "Threads search API and post engagement changes",
+    "description": "Public search results, profile posts and changes in likes, replies, reposts and quotes.",
+    "websiteUrl": "https://datadmon.github.io/actors/threads-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/threads-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "find public Threads posts by keyword",
+    "measure changes in likes and replies on a list of Threads post links"
+   ]
+  },
+  {
    "identifier": "urn:air:datadmon.github.io:mcp:tiktok-profile-scraper",
    "displayName": "TikTok profile API",
    "type": "application/mcp-server-card+json",
@@ -1562,7 +1598,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2026-12-30T12:00:01+09:00",
+   "updatedAt": "2026-12-31T06:35:38+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/tiktok-profile-scraper",
@@ -1634,7 +1670,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2026-12-30T12:00:01+09:00",
+   "updatedAt": "2026-12-31T06:35:38+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/reels-transcript-api",

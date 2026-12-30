@@ -1,0 +1,46 @@
+/* Keep the repeat-check editor independent of the directory tables and price calculator. */
+#track-posts {scroll-margin-top:1.5rem;min-width:0}
+#track-posts h2 {margin-top:0}
+[data-threads] {--pad:clamp(.85rem,3vw,1.4rem);min-width:0;border:1px solid var(--line);border-radius:14px;background:var(--paper);margin:1.25rem 0;overflow:hidden;font-size:1rem}
+[data-threads][hidden],[data-threads] [hidden] {display:none!important}
+[data-threads] .th-head,[data-threads] .th-actions,[data-threads] .th-total,[data-threads] .th-tools {display:flex;align-items:center;gap:.4rem .9rem;flex-wrap:wrap}
+[data-threads] .th-head {padding:var(--pad) var(--pad) 0;justify-content:space-between}
+[data-threads] .th-head strong {font:650 1.16rem/1.4 var(--display)}
+[data-threads] .th-content,[data-threads] [data-th-import] {margin:0 var(--pad)}
+[data-threads] .th-content {padding-bottom:.5rem}
+[data-threads] details {border:0;min-width:0;padding:0}
+[data-threads] summary,[data-threads] button:not(.btn) {min-height:44px;font:600 1rem/1.45 var(--text);padding:.6rem 0;text-decoration:underline;text-decoration-color:var(--under);text-underline-offset:.24rem;cursor:pointer;color:var(--ink);background:none;border:0}
+[data-threads] button:disabled {cursor:default;text-decoration:none;opacity:.55}
+[data-threads] label {display:block;min-width:0;font-weight:600;line-height:1.4}
+[data-threads] textarea,[data-threads] input:not([type=checkbox]) {display:block;border:1px solid var(--soft);padding:.45rem .65rem;border-radius:7px;color:var(--ink);background:var(--paper);font:400 1rem/1.42 var(--text);min-height:44px;width:100%;max-width:100%;margin:.32rem 0 .62rem}
+[data-threads] textarea {resize:vertical;font-family:ui-monospace,monospace}
+[data-threads] .th-tools {align-items:flex-end}
+[data-threads] .th-tools label {flex:1 1 13rem}
+[data-threads] .th-tools input[type=search] {margin-bottom:0}
+[data-threads] p {margin:.45rem 0 .85rem;overflow-wrap:anywhere}
+[data-threads] p:empty {display:none}
+[data-threads] [data-th-error] {font-weight:600;border-left:4px solid var(--old);padding:.5rem .85rem;background:var(--tint)}
+[data-threads] [data-th-matches] {margin:.44rem 0}
+[data-threads] .th-list {max-height:20.5rem;overflow:auto;border-block:1px solid var(--line);overscroll-behavior:contain;container-type:inline-size}
+[data-threads] .th-list label {display:grid;grid-template-columns:1.5rem minmax(7.5rem,1fr) minmax(18rem,2.2fr);gap:.5rem;align-items:center;border-bottom:1px solid var(--hair);padding:.72rem .4rem;cursor:pointer}
+[data-threads] .th-list label:last-child {border-bottom:none}
+[data-threads] .th-list label:hover,[data-threads] .th-list label:focus-within {background:var(--tint)}
+[data-threads] .th-list input {width:1.22rem;height:1.22rem;margin:0;accent-color:var(--button);cursor:pointer}
+[data-threads] .th-post,[data-threads] .th-metric {display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+[data-threads] .th-post span,[data-threads] .th-metric span {color:var(--soft);font-weight:400;font-size:.94rem}
+[data-threads] .th-stats {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem;align-items:start;font-variant-numeric:tabular-nums}
+[data-threads] .th-metric {text-align:right}
+[data-threads] .th-metric em {font-style:normal;align-self:flex-end;background:var(--tint);color:var(--ink);border-bottom:2px solid var(--cyan-line);border-radius:3px;padding:0 .25rem}
+[data-threads] .th-total {background:var(--tint);border-radius:8px;justify-content:space-between;padding:.8rem 1rem;margin:1rem 0 .6rem;font:600 1.05rem/1.4 var(--display);font-variant-numeric:tabular-nums}
+[data-threads] .th-actions {margin-top:1rem}
+[data-threads] .th-actions a {font-weight:600}
+[data-threads] :focus-visible {outline:3px solid var(--new);outline-offset:2px}
+@container (max-width:31rem) {
+    [data-threads] .th-list label {grid-template-columns:1.5rem minmax(0,1fr)}
+    [data-threads] .th-stats {grid-column:1/-1}
+    [data-threads] .th-metric {text-align:left}
+    [data-threads] .th-metric em {align-self:flex-start}
+}
+@container (max-width:19rem) {
+    [data-threads] .th-stats {grid-template-columns:repeat(2,minmax(0,1fr))}
+}

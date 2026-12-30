@@ -1,6 +1,6 @@
 # Daemon Data
 
-> 51 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 30 December 2026; measured figures keep their own dates.
+> 52 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 30 December 2026; measured figures keep their own dates.
 
 Every page of this site has a Markdown version: add `index.md` to its address. Call a tool by HTTP (`POST https://api.apify.com/v2/actors/data_daemon~<name>/run-sync-get-dataset-items`, header `Authorization: Bearer <APIFY_TOKEN>`) or by MCP (`https://mcp.apify.com/?tools=data_daemon/<name>`). `maxTotalChargeUsd` limits what a run may cost.
 
@@ -63,6 +63,7 @@ Dubai transactions, Dubai rents, Abu Dhabi sales, US county auctions, NSE filing
 ## Social media
 
 - [Instagram profile API for followers and shared posts](https://datadmon.github.io/actors/instagram-profile-scraper/index.md): Compare public Instagram followers and up to six posts per profile. Count collaborations once across a list. 1,000 profiles cost $0.29. Name: `instagram-profile-scraper`.
+- [Threads search API and post engagement changes](https://datadmon.github.io/actors/threads-scraper/index.md): Search public Threads posts by phrase, username or URL. Compare likes, replies, quotes and reposts across two runs. 1,000 posts cost $0.29. Name: `threads-scraper`.
 - [TikTok profile API](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md): Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20. Name: `tiktok-profile-scraper`.
 - [Reels transcript API](https://datadmon.github.io/actors/reels-transcript-api/index.md): Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4. Name: `reels-transcript-api`.
 
@@ -1879,12 +1880,6 @@ arabic
 source
 scrapedAt
 OpenAPI definition
-
-Good to know
-Registered rents. Every Ejari contract, not a sample of listings. New leases and renewals are both included and labelled.
-No double counting. DLD lists a contract that covers several units (a building, a labour camp) as one row per unit, and each row repeats the whole contract's rent.
-Community names work. DLD uses official area names ("Marsa Dubai", "Al Barsha South Fourth"); this Actor also accepts Dubai Marina, JBR, Downtown, JVC, JVT, JLT, Dubai Hills, Sports City, Motor City, Damac Hills, Discovery Gardens, Al Furjan, International City, Silicon Oasis, Arjan, Town Square, Creek Harbour and Dubai South. A name like "Al Barsha" includes its numbered sub-areas.
-Complete paging. Rows come sorted by registration time; the rows of one contract always arrive together, so nothing is repeated or lost between pages. Checked against day-by-day pulls: 24,631 of 24,631 rows, 0 extra, 0 missing.
 
 Call it from your code or agent
 curl
@@ -4933,6 +4928,7 @@ Public Instagram profiles. View individual posts and captions. Matching the same
 Your Instagram account insights. Metrics for accounts you manage. Access depends on your relationship to the account.
 
 Close by
+Threads posts
 TikTok videos and profiles
 Reels and TikTok transcripts
 
@@ -7247,6 +7243,7 @@ This does not give you: YouTube links, private posts and stories (returned with 
 
 Close by
 Instagram profiles
+Threads posts
 TikTok videos and profiles
 
 
@@ -7848,6 +7845,162 @@ Python and SQL runner
 
 ---
 
+# Threads search API and post engagement changes | Daemon Data
+
+Source: https://datadmon.github.io/actors/threads-scraper/
+
+Threads search API and post engagement changes
+Search public Threads posts by phrase, username or URL. Compare likes, replies, quotes and reposts across two runs. 1,000 posts cost $0.29.
+On 29 December 2026, the first public results for 8 English and Japanese searches returned 157 appearances of 152 distinct Threads posts. Each post was counted once, in 38.7 seconds.
+Results are ranked and can include older posts. Repeats appeared earlier in this run.
+Query	Cards	Repeats	
+NASA	20	0	
+NASA Artemis	20	1	
+Artemis	19	4	
+OpenAI	19	0	
+ChatGPT	20	0	
+Nintendo Switch 2	19	0	
+任天堂	20	0	
+抹茶ラテ	20	0	
+Profile	Published	Likes	Replies	Reposts	Quotes	
+@nasa	28 Dec 2026	4,891	83	299	27	
+@nasa	25 Dec 2026	7,679	220	359	49	
+@nasa	24 Dec 2026	4,097	95	260	35	
+@nasa	23 Dec 2026	5,700	131	353	45	
+@netflix	27 Dec 2026	7,674	146	174	16	
+@netflix	28 Dec 2026	276	6	2	0	
+Six real rows, read on 29 December 2026.
+1,000 posts cost $0.29
+How many posts?One run accepts up to 100 sources and returns up to 2,000 posts. Count only posts returned. Check your remaining monthly allowance. Subscription fees are separate.
+Open on ApifyA full $5 Apify credit covers up to 17,241 posts at this rate.
+List price, checked 30 December 2026. The same row price on every Apify plan. What is charged
+Build a repeat check from your export
+
+Check the same Threads posts again
+
+Posts can drop out of a search. Save their direct links and the counts you already bought.
+On 29 December 2026 we checked eight links from NASA and Netflix a second time.
+Four posts had changed, so the second check cost $0.00116 at this rate.
+If none qualify, the check costs $0.
+
+Try the eight sample posts
+
+Use my own JSON export
+
+Download the full dataset as JSON from Threads Scraper. Load one file or paste its array below.
+Your entries stay in this tab. The tool keeps the latest observation per post, including any hidden counts as null.
+Use a complete export to include unchanged posts. A changes-only file contains just the returned rows.
+
+Choose a JSON file, up to 12 MB
+Or paste the rows
+
+Find by account or post code
+
+Select up to 100 links. A post costs one result if a visible count changes or a new count appears.
+Missing counts stay unknown.
+
+Open on Apify
+
+Review the input
+
+Choose posts from the sample or your own JSON export. Paste the new input into the Actor’s JSON editor and run it.
+Check the coverage report for unavailable pages.
+For later checks, use the latest NEXT-INPUT from Output. It carries the newest counts forward.
+
+To choose posts here, enable JavaScript. You can also copy the complete NEXT-INPUT in Apify to repeat an existing check.
+
+What is in a row
+
+All 24 fields
+code
+url
+username
+profileUrl
+verified
+followers
+text
+postedAt
+observedAt
+likesHidden
+likes
+replies
+reposts
+quotes
+isReply
+paidPartnership
+sourceType
+source
+previousObservedAt
+likesDelta
+repliesDelta
+repostsDelta
+quotesDelta
+change
+OpenAPI definition
+
+Call it from your code or agent
+curl
+curl -X POST "https://api.apify.com/v2/actors/data_daemon~threads-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"profiles": ["nasa", "netflix"], "maxPosts": 8}'
+Claude Code
+claude mcp add --transport http threads "https://mcp.apify.com/?tools=data_daemon/threads-scraper"
+VS Code
+In .mcp.json, which Claude Code reads as well.
+{
+  "mcpServers": {
+    "threads": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/threads-scraper"
+    }
+  }
+}
+Cursor
+In .cursor/mcp.json.
+{
+  "mcpServers": {
+    "threads": {
+      "url": "https://mcp.apify.com/?tools=data_daemon/threads-scraper"
+    }
+  }
+}
+MCP address for any other agent: https://mcp.apify.com/?tools=data_daemon/threads-scraper. Your client opens Apify to sign in; a token in a header works too.
+Token, limits and long runs.
+All 8 input fields
+Field	What it does	
+queries	One query per line, up to 120 characters each. Try Nintendo Switch or NASA Artemis. Up to 20 main posts from the first public page. Results can be months old.	
+profiles	One username, @handle or Threads profile URL per line. Returns up to four visible posts per profile, which may include older posts. For example, nasa.	
+postUrls	One full public Threads post link per line, with the handle and post code. Use these links to revisit a specific campaign. Links are checked first.	
+maxPosts	Total across all sources after filters. The default is 2,000. The run stops early when it reaches this number or the run's maximum charge.	
+since	Optional YYYY-MM-DD, for example 2026-12-01. Filters the public sample by posting date. Older results are skipped and the search is not extended.	
+requireAllWords	For search results only. Match each space-separated term as a case-insensitive substring, including punctuation. Off by default.	
+comparison	The default is changes. With no previous data, all three modes start with a first sample. Supply the previous run's NEXT-INPUT for comparisons.	
+previous	Optional. Copy the previous object from NEXT-INPUT, or use that entire file as your next run input. It contains up to 5,000 purchased post codes with times and four counts.	
+
+Price
+Rows left out by your filters are free.
+Posts	List fees	
+1	$0.00029	
+8	$0.00232	
+100	$0.029	
+1,000	$0.29	
+What is charged, and when
+Event	Price	Charged when	
+Post	$0.00029	One unique public post saved. Includes any changes from your supplied history. No charge for filtered posts or repeats within the run.	
+
+When something else fits better
+
+Public Threads search. Browse ranked posts by topic. To track changes over multiple visits you need to keep your own record of each count.
+
+Close by
+Instagram profiles
+TikTok videos and profiles
+Reels and TikTok transcripts
+
+
+---
+
 # Tickertape API: NSE and BSE stock fundamentals | Daemon Data
 
 Source: https://datadmon.github.io/actors/tickertape-stocks-scraper/
@@ -8239,6 +8392,7 @@ TikTok's own Research and Display APIs. Approved researchers, and users who log 
 
 Close by
 Instagram profiles
+Threads posts
 Reels and TikTok transcripts
 
 

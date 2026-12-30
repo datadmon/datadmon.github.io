@@ -2,7 +2,7 @@
 title: "Reels transcript API: Instagram, TikTok, Facebook | Daemon Data"
 description: "Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4."
 url: https://datadmon.github.io/actors/reels-transcript-api/
-updated: 2026-12-30
+updated: 2026-12-31
 publisher: Daemon Data
 ---
 
@@ -181,4 +181,5 @@ This does not give you: YouTube links, private posts and stories (returned with 
 ## Close by
 
 - [Instagram profiles](https://datadmon.github.io/actors/instagram-profile-scraper/)
+- [Threads posts](https://datadmon.github.io/actors/threads-scraper/)
 - [TikTok videos and profiles](https://datadmon.github.io/actors/tiktok-profile-scraper/)
