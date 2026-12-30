@@ -2,13 +2,15 @@
 title: "Free data tools: Dubai rents, IPO premium, samples | Daemon Data"
 description: "Free and without an account: compare a Dubai rent with registered contracts, see how well the IPO grey market premium predicts, download CSV samples."
 url: https://datadmon.github.io/tools/
-updated: 2026-12-27
+updated: 2026-12-30
 publisher: Daemon Data
 ---
 
 # Free tools
 
-No account, no form. They run on the same data we sell.
+Work with real examples in your browser. No account needed.
+
+[Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs)
 
 ## Dubai rent checker
 

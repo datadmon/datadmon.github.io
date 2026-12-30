@@ -2,7 +2,7 @@
 title: "MCA company data API: CIN lookup and directors | Daemon Data"
 description: "Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3."
 url: https://datadmon.github.io/actors/india-company-data/
-updated: 2026-12-28
+updated: 2026-12-30
 publisher: Daemon Data
 ---
 
@@ -28,13 +28,13 @@ Three real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
 
-List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 Check a list before you run
 
 ## Check a company list before you run it
 
-Use one list at a time. For names only, clear **CINs** first. The Actor reads CINs before names under a row limit. With no entries it runs a paid three-company sample.
+When reusing a saved input, remove old entries before pasting a new list. For names only, clear **CINs** first. The Actor reads CINs before names under a row limit. With no entries it runs a paid three-company sample.
 
 Have a [new company registrations](https://datadmon.github.io/actors/india-new-company-registrations/) export? Use its `cin` column for an exact lookup. This is a separate paid run. Recent companies can have missing fields or no match.
 
@@ -119,8 +119,8 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/india
 
 | Field | What it does |
 |---|---|
-| `cins` | Corporate Identification Numbers to look up, for example `L17110MH1973PLC019786`. Pasted lines and URLs that contain a CIN work too. In **Bulk edit**, press **Set** after pasting: a list you close without Set is not used. This is the exact way in: one CIN gives one company. Leave both lists empty to see three sample companies. |
-| `companyNames` | Registered company names to resolve to a CIN, for example `Tata Consultancy Services Limited`. The register is searched from the start of the name; the first words are enough, and Pvt, Ltd, M/s, & and `and` may be written either way. Each row says how it matched: `exact`, `name` (same name, legal form or spelling aside) or `partial` (starts with your text; check it). |
+| `cins` | Corporate Identification Numbers to look up, for example `L17110MH1973PLC019786`. Enter one CIN per line. Pasted lines and URLs that contain a CIN work too. In **Bulk edit**, press **Set** after pasting. Clear any previous CINs for a names-only search. CINs take priority over names under a row cap. Leaving both lists empty runs a paid three-company example. |
+| `companyNames` | Registered company names to resolve to a CIN, for example `Tata Consultancy Services Limited`. Clear **CINs** to look up names alone. In **Bulk edit**, press **Set** and confirm the list before you start. The register is searched from the start of the name. The first words are enough, and Pvt, Ltd, M/s, & and `and` may be written either way. Each row says how it matched: `exact`, `name` (same name, legal form or spelling aside) or `partial` (starts with your text; check it). |
 | `matchesPerName` | How many companies to return for each name (1 = the best match only). Use 3-6 when you search a group name such as `Zomato` and want its companies. |
 | `includeDirectors` | Adds the current board (name, DIN, designation, appointment date, number of directorships, disqualification flags) and the signatories (company secretary, CFO and other signing officers). Public-record governance data only: no phone numbers, no personal email. One extra page per company at no extra charge. |
 | `includeRelatedCompanies` | Adds `relatedCompanies`: other companies with at least one common director (name, status, state, number of common directors). Useful for due diligence; makes rows of large groups long. |

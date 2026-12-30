@@ -2,7 +2,7 @@
 title: "Hirist API: IT and tech jobs in India | Daemon Data"
 description: "Hirist vacancies: skills, experience, full description, applicants, employer rating. Read live at each run. 1,000 jobs cost $5."
 url: https://datadmon.github.io/actors/hirist-jobs-scraper/
-updated: 2026-12-27
+updated: 2026-12-30
 publisher: Daemon Data
 ---
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
 
-List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 
@@ -171,7 +171,6 @@ Rows left out by your filters or by only-new mode are free.
 - [DevOps engineer jobs in India, last 3 days (Hirist)](https://apify.com/data_daemon/hirist-jobs-scraper/examples/devops-engineer-jobs-last-3-days)
 - [Hirist tech jobs feed, up to 600 from the last 3 days](https://apify.com/data_daemon/hirist-jobs-scraper/examples/all-hirist-tech-jobs-full-board-feed)
 - [Data engineer jobs in India posted this week (Hirist)](https://apify.com/data_daemon/hirist-jobs-scraper/examples/data-engineer-jobs-india-this-week)
-- [AI, machine learning and GenAI engineer jobs in India this week](https://apify.com/data_daemon/hirist-jobs-scraper/examples/ai-ml-engineer-jobs-india-this-week-hirist)
 - [Hirist daily feed: only new Python developer jobs (schedule it)](https://apify.com/data_daemon/hirist-jobs-scraper/examples/hirist-jobs-api-daily-feed-new-python-developer-jobs)
 
 ## Questions

@@ -31,7 +31,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 5,000 product rows at this rate.
 
-List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 11 Nov 2026
 
@@ -178,8 +178,8 @@ This does not give you: uploading the feed (the user uploads the file); Shopify 
 
 ## Close by
 
-- [TikTok profiles](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Podcast transcripts](https://datadmon.github.io/actors/podcast-transcript-api/)
-- [Reels and TikTok transcripts](https://datadmon.github.io/actors/reels-transcript-api/)
 - [ElevenLabs text to speech](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)
 - [SpyFu domain figures](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/)
+- [Luma events](https://datadmon.github.io/actors/luma-events-scraper/)
+- [Python and SQL runner](https://datadmon.github.io/actors/python-code-runner/)

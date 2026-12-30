@@ -1,18 +1,18 @@
 ---
 title: "About the publisher and its data sources | Daemon Data"
-description: "Who runs these 50 data tools, which public sources they read, what is left out of the rows, what you pay, and how to report a bug or ask for a source."
+description: "Who runs these 51 data tools, which public sources they read, what is left out of the rows, what you pay, and how to report a bug or ask for a source."
 url: https://datadmon.github.io/about/
-updated: 2026-12-29
+updated: 2026-12-30
 publisher: Daemon Data
 ---
 
 # About Daemon Data
 
-We run 50 data tools on [Apify Store](https://apify.com/data_daemon) under the name `data_daemon`. Each one reads a public source, such as a land register, a stock exchange or a job board, and turns it into rows you can sort: real dates, real numbers, an id that stays the same.
+We run 51 data tools on [Apify Store](https://apify.com/data_daemon) under the name `data_daemon`. Each one reads a public source, such as a land register, a stock exchange or a job board, and turns it into rows you can sort: real dates, real numbers, an id that stays the same.
 
 ## What you pay
 
-48 tools charge by the row you receive. 2 have no fee of their own, because they search job boards that charge theirs. The [list of all data](https://datadmon.github.io/actors/) shows today’s price for each, read from Apify. Apify bills you, not us.
+49 tools charge by the row you receive. 2 have no fee of their own, because they search job boards that charge theirs. The [list of all data](https://datadmon.github.io/actors/) shows today’s price for each, read from Apify. Apify bills you, not us.
 
 ## What we leave out
 

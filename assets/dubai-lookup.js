@@ -4,6 +4,9 @@
   const MONTHS = 'January February March April May June July August September October November December'.split(' ');
   const STAGES = ['sales', 'ready', 'offplan'];
   const TIERS = ['free', 'starter', 'scale', 'business'];
+  // Match the one-run sales planner. The last dollar of headroom lets the
+  // export finish delivering rows after the chargeable part.
+  const salesLimitCents = 19900;
   const ALIASES = new Map([['jumeirah village circle', 'jvc'], ['jumeirah village triangle', 'jvt'],
     ['jumeirah lakes towers', 'jlt'], ['dubai production city', 'impz']]);
   const int = v => v.toLocaleString('en-US');
@@ -82,9 +85,11 @@
     const selected = row => month ? row[month - 1] : sum(row);
     const matches = selected(values), billable = selected(index.city.map(m => m[col]));
     if (matches > billable || !Number.isSafeInteger(rate * billable)) invalid();
-    // The public Actor charges for every city row. Never send search terms or file names to the planner.
+    // The citywide selection determines the fee before any local filtering.
+    const capped = rate * billable > (salesLimitCents - 100) * 10000;
+    const cents = capped ? salesLimitCents : Math.ceil(rate * billable / 10000);
     const plan = matches ? '/dubai-property-data/?sales=' + [stage, first, end, tier].join('~') + '#sales-planner' : '';
-    return {place, values, matches, billable, cents: Math.ceil(rate * billable / 10000), rate,
+    return {place, values, matches, billable, cents, capped, rate,
       first, end, stage, tier, plan, partial: end === index.end && index.partial};
   }
 
@@ -184,9 +189,11 @@
       const maximum = Math.max(1, ...values);
       get('matches').textContent = int(matches);
       get('city').textContent = int(billable);
-      get('cost').textContent = usd(cents);
+      get('cost').textContent = current.capped ? 'at most $199' : usd(cents);
       get('fee').textContent = first + ' to ' + end + '. Estimated at $' + (rate / 1000).toFixed(2)
-        + ' per 1,000 citywide rows, rounded up to cents. Filter by place after download. '
+        + ' per 1,000 paid citywide rows. '
+        + (current.capped ? 'One run costs at most $199. Each separate run has its own limit. ' : 'Rounded up to cents. ')
+        + 'Filter by place after download. '
         + 'Counts can change. The quote may include extra days.' + (partial ? ' The last day is partial.' : '');
       const warning = get('warning');
       const warn = matches ? '' : 'No matching sales in this selection. Try another month, area or stage before ordering.';

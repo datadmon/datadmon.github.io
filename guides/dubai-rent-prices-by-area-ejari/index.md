@@ -2,7 +2,7 @@
 title: "Dubai rent prices by area, November 2026 (Ejari) | Daemon Data"
 description: "Median rents of new and renewed flat leases in the 20 busiest areas of Dubai, by flat size, from 50,689 Ejari contracts registered in November 2026."
 url: https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/
-updated: 2026-12-24
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -130,7 +130,7 @@ rows = api.get(f"https://api.apify.com/v2/datasets/{run['defaultDatasetId']}/ite
 print(len(rows), statistics.median(r["annualAmountAed"] for r in rows))
 ```
 
-1,000 rent rows cost $2. One area for one month is usually 500 to 4,000 rows, $1 to $8; all of November, every type, about 100,000 rows or $200. Take one calendar month per run. A job that cannot finish within its time or limit is refused before it saves or charges anything, and tells you what to set.
+1,000 rent rows cost $2. One area for one month is usually 500 to 4,000 rows, $1 to $8. All of November, every type, is about 100,000 rows or $200. One run costs at most $299 even for a whole year, though DLD’s server can time out on a full year of rents through 31 December 2026.
 
 ## Questions and answers
 

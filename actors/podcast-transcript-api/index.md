@@ -26,7 +26,7 @@ One real row, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,999 audio minutes with one start unit at this rate.
 
-List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 
@@ -191,8 +191,8 @@ This does not give you: YouTube or web page links (returned with a note, not cha
 
 ## Close by
 
-- [TikTok profiles](https://datadmon.github.io/actors/tiktok-profile-scraper/)
-- [Reels and TikTok transcripts](https://datadmon.github.io/actors/reels-transcript-api/)
 - [ElevenLabs text to speech](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)
 - [SpyFu domain figures](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/)
 - [ChatGPT product feed](https://datadmon.github.io/actors/chatgpt-product-feed-generator/)
+- [Luma events](https://datadmon.github.io/actors/luma-events-scraper/)
+- [Python and SQL runner](https://datadmon.github.io/actors/python-code-runner/)

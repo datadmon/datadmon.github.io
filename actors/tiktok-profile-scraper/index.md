@@ -1,14 +1,14 @@
 ---
 title: "TikTok profile API: videos, views and followers | Daemon Data"
-description: "Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20."
+description: "Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20."
 url: https://datadmon.github.io/actors/tiktok-profile-scraper/
-updated: 2026-12-29
+updated: 2026-12-30
 publisher: Daemon Data
 ---
 
 # TikTok profile API
 
-Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20.
+Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20.
 
 Of 5,035 public videos on six large TikTok accounts read on 29 December 2026, **23% carry TikTok's ad mark**. At @samsung it is 63%, at @nasa 0%.
 
@@ -40,7 +40,19 @@ Six real rows, read on 29 December 2026.
 
 A full $5 Apify credit covers up to 25,000 videos at this rate.
 
-List price, checked 29 December 2026. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 30 December 2026. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+
+Compare recent plays · [Calculate the last 10 posts](https://datadmon.github.io/tools/tiktok-average-views/)
+
+## Which TikTok accounts get the most views?
+
+Among these 12 brands, @adidas had the most followers and @gymshark had the highest average plays. By median plays, **@thenorthface came first with 243,400**. The median is the middle of the distribution, so a single hit has less influence.
+
+Snapshot from 29 December 2026. Each account contributed 13 to 15 recent posts. Pinned posts are excluded. Paid and organic views can both count. Plays can include repeat views.
+
+[Download the original 12-brand CSV](https://datadmon.github.io/data/tiktok/brand-plays-2026-12-29.csv) or [run the same list on Apify](https://apify.com/data_daemon/tiktok-profile-scraper/examples/tiktok-follower-count-average-views-list-of-profiles-json-csv).
+
+Profile mode costs $0.50 per 1,000 returned profiles. Running the same list again costs $0.006 if all 12 profiles are returned. Video rows have a separate rate.
 
 ## What is in a row
 
@@ -142,6 +154,11 @@ Rows left out by your filters are free.
 | Video | $0.0002 | One TikTok video or photo post saved to the dataset, with its counts and its creator's followers. Videos that were only compared for the most viewed list are not charged. |
 | Profile | $0.0005 | One profile row: followers, likes, bio, link, account age and averages of recent videos. Only when you ask for profile rows. Missing and private profiles are not charged. |
 
+## Ready-made examples
+
+- [Most viewed TikTok videos by profile since January 2026](https://apify.com/data_daemon/tiktok-profile-scraper/examples/most-viewed-tiktok-videos-of-a-profile-2026-json-csv)
+- [TikTok follower count and average views for a list of profiles](https://apify.com/data_daemon/tiktok-profile-scraper/examples/tiktok-follower-count-average-views-list-of-profiles-json-csv)
+
 ## When something else fits better
 
 - **TikTok website and app.** Reading one profile by hand. No export to a table, one profile at a time.
@@ -149,8 +166,5 @@ Rows left out by your filters are free.
 
 ## Close by
 
-- [Podcast transcripts](https://datadmon.github.io/actors/podcast-transcript-api/)
+- [Instagram profiles](https://datadmon.github.io/actors/instagram-profile-scraper/)
 - [Reels and TikTok transcripts](https://datadmon.github.io/actors/reels-transcript-api/)
-- [ElevenLabs text to speech](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)
-- [SpyFu domain figures](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/)
-- [ChatGPT product feed](https://datadmon.github.io/actors/chatgpt-product-feed-generator/)

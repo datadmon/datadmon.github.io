@@ -1,0 +1,45 @@
+/* Instagram joint-post comparison. The chart always uses one shared zero baseline. */
+#collabs {min-width:0;scroll-margin-top:1.5rem}
+#collabs h2 {margin-top:0}
+[data-collabs] {border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper);margin:1.35rem 0;min-width:0;--gap:clamp(.9rem,3vw,1.55rem)}
+[data-collabs][hidden],[data-collabs] [hidden] {display:none!important}
+[data-collabs] .ig-picker {display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.55rem .9rem;margin:var(--gap) var(--gap) 0}
+[data-collabs] label {font-weight:600}
+[data-collabs] select,[data-collabs] textarea {min-width:0;min-height:44px;border:1px solid var(--soft);border-radius:7px;color:var(--ink);background:var(--paper);font:500 1rem/1.45 var(--text);padding:.45rem .75rem;max-width:100%}
+[data-collabs] textarea {width:calc(100% - 2 * var(--gap));margin:.85rem var(--gap) 0;resize:vertical;height:8rem;font:1rem/1.55 ui-monospace,monospace}
+[data-collabs] select {flex:auto;max-width:19rem}
+[data-collabs] details {padding:.1rem 0;border:0;min-width:0;color:var(--ink);margin:0 var(--gap)}
+[data-collabs] details>summary {min-height:44px;cursor:pointer;font:600 1rem/1.5 var(--text);padding:.7rem 0;text-decoration:underline;text-underline-offset:.24rem;text-decoration-color:var(--under)}
+[data-collabs] .ig-choices {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.8rem),1fr));gap:.05rem .85rem}
+[data-collabs] .ig-choices label {display:flex;align-items:center;gap:.45rem;min-height:40px;font-weight:400;cursor:pointer;font-size:1rem;overflow-wrap:anywhere}
+[data-collabs] input {flex:none;width:1.1rem;height:1.1rem;margin:0;accent-color:var(--button)}
+[data-collabs] button {min-height:44px;max-width:100%;white-space:normal;cursor:pointer}
+[data-collabs] button:not(.btn) {background:transparent;border:0;color:var(--ink);padding:.15rem 0;font:600 1.05rem var(--text);text-decoration:underline;text-underline-offset:.25rem;text-decoration-color:var(--under)}
+[data-collabs] button:disabled {opacity:.44;cursor:default}
+[data-collabs] :focus-visible {outline:3px solid var(--new);outline-offset:2px}
+[data-collabs] .ig-result {background:var(--tint);padding:var(--gap);border-block:1px solid var(--line)}
+[data-collabs] .ig-result p {margin:0}
+[data-collabs] .ig-counts {font-size:1rem;color:var(--soft);font-weight:500}
+[data-collabs] .ig-bar {display:flex;flex-wrap:wrap;gap:.48rem 1rem;justify-content:space-between;align-items:baseline;margin:1.15rem 0;font-size:1.08rem;line-height:1.3}
+[data-collabs] .ig-bar strong {font:650 clamp(1.25rem,3vw,1.56rem)/1.2 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+[data-collabs] .ig-bar>div {width:100%;height:14px;border-radius:3px;background:var(--line)}
+[data-collabs] .ig-bar i {display:block;height:100%;border-radius:3px;background:var(--soft)}
+[data-collabs] .ig-bar+.ig-bar i {background:var(--new)}
+[data-collabs] .ig-summary {font-size:1.14rem;line-height:1.36;font-weight:600}
+[data-collabs] .ig-result .ig-coverage:not(:empty) {margin-top:.44rem}
+[data-collabs] .ig-examples ol {padding-left:1.25rem;font-size:1rem;margin:.3rem 0;max-height:17rem;overflow:auto;overflow-wrap:anywhere}
+[data-collabs] .ig-examples li {margin-bottom:.6rem}
+[data-collabs] .ig-actions {display:flex;align-items:center;flex-wrap:wrap;gap:.35rem 1rem;margin:.85rem var(--gap)}
+[data-collabs] .ig-message {margin:.3rem var(--gap)}
+[data-collabs] .ig-message:empty {display:none}
+[data-collabs] .ig-buy {font-size:1.04rem;line-height:1.45;margin:.85rem var(--gap) var(--gap)}
+[data-collabs] .ig-buy a {display:block;width:fit-content;font-weight:600;margin-bottom:.25rem}
+@media(max-width:440px) {
+  [data-collabs] select {max-width:none;width:100%}
+  [data-collabs] .ig-choices label {min-height:44px}
+  [data-collabs] .ig-bar {display:grid;grid-template-columns:1fr;gap:.3rem;font-size:1rem}
+  [data-collabs] .ig-actions button {width:100%}
+}
+@media(forced-colors:active) {
+  [data-collabs] .ig-bar i {border:7px solid CanvasText}
+}

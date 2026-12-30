@@ -14,7 +14,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T22:39:39+09:00",
+   "updatedAt": "2026-12-29T23:33:57+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-rent-contracts",
@@ -50,7 +50,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-28T00:59:03+09:00",
+   "updatedAt": "2026-12-29T23:33:57+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-property-transactions",
@@ -482,7 +482,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2026-12-28T01:20:56+09:00",
+   "updatedAt": "2026-12-30T12:03:07+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/india-company-data",
@@ -698,7 +698,7 @@
    "tags": [
     "jobs"
    ],
-   "updatedAt": "2026-12-27T09:26:46+09:00",
+   "updatedAt": "2026-12-30T11:59:59+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/hirist-jobs-scraper",
@@ -878,7 +878,7 @@
    "tags": [
     "jobs"
    ],
-   "updatedAt": "2026-12-27T09:26:45+09:00",
+   "updatedAt": "2026-12-30T11:59:59+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/foundit-jobs-scraper",
@@ -1519,20 +1519,56 @@
    ]
   },
   {
+   "identifier": "urn:air:datadmon.github.io:mcp:instagram-profile-scraper",
+   "displayName": "Instagram profile API for followers and shared posts",
+   "type": "application/mcp-server-card+json",
+   "description": "Compare public Instagram followers and up to six posts per profile. Count collaborations once across a list. 1,000 profiles cost $0.29.",
+   "tags": [
+    "social"
+   ],
+   "updatedAt": "2026-12-30T12:03:07+09:00",
+   "data": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "io.github.datadmon/instagram-profile-scraper",
+    "version": "1.0.0",
+    "title": "Instagram profile API for followers and shared posts",
+    "description": "Follower counts and up to six public posts per profile. Count shared posts once across a list.",
+    "websiteUrl": "https://datadmon.github.io/actors/instagram-profile-scraper/",
+    "remotes": [
+     {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=data_daemon/instagram-profile-scraper",
+      "headers": [
+       {
+        "name": "Authorization",
+        "isRequired": false,
+        "isSecret": true,
+        "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Not needed when the client signs in to Apify in the browser."
+       }
+      ]
+     }
+    ]
+   },
+   "representativeQueries": [
+    "count a shared Instagram post once across several profiles",
+    "export Instagram followers and recent post engagement by username"
+   ]
+  },
+  {
    "identifier": "urn:air:datadmon.github.io:mcp:tiktok-profile-scraper",
    "displayName": "TikTok profile API",
    "type": "application/mcp-server-card+json",
-   "description": "Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20.",
+   "description": "Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20.",
    "tags": [
-    "more"
+    "social"
    ],
-   "updatedAt": "2026-12-29T21:25:18+09:00",
+   "updatedAt": "2026-12-30T12:00:01+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/tiktok-profile-scraper",
     "version": "1.0.0",
     "title": "TikTok profile API",
-    "description": "Every public video of a profile with plays, likes, comments and date, plus exact followers.",
+    "description": "Public videos, follower counts and a comparison of average and median plays. Profile rows have a sep",
     "websiteUrl": "https://datadmon.github.io/actors/tiktok-profile-scraper/",
     "remotes": [
      {
@@ -1550,7 +1586,7 @@
     ]
    },
    "representativeQueries": [
-    "most viewed TikTok videos of a profile this year",
+    "most viewed TikTok videos of a profile since January 2026",
     "follower counts and average views for a list of TikTok creators"
    ]
   },
@@ -1562,7 +1598,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T21:23:31+09:00",
+   "updatedAt": "2026-12-29T23:28:02+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/podcast-transcript-api",
@@ -1596,9 +1632,9 @@
    "type": "application/mcp-server-card+json",
    "description": "Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4.",
    "tags": [
-    "more"
+    "social"
    ],
-   "updatedAt": "2026-12-29T21:23:31+09:00",
+   "updatedAt": "2026-12-30T12:00:01+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/reels-transcript-api",
@@ -1634,7 +1670,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T21:23:29+09:00",
+   "updatedAt": "2026-12-29T23:27:54+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/elevenlabs-text-to-speech-api",
@@ -1670,7 +1706,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T21:23:31+09:00",
+   "updatedAt": "2026-12-29T23:28:03+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/spyfu-seo-ppc-scraper",
@@ -1706,7 +1742,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T21:23:29+09:00",
+   "updatedAt": "2026-12-29T23:27:54+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/chatgpt-product-feed-generator",
@@ -1742,7 +1778,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T21:23:30+09:00",
+   "updatedAt": "2026-12-29T23:28:00+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/luma-events-scraper",
@@ -1778,7 +1814,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T21:23:31+09:00",
+   "updatedAt": "2026-12-29T23:28:02+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/python-code-runner",

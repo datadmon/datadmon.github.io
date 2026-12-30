@@ -314,3 +314,7 @@ body{font-size:1.09rem}
 @media (prefers-reduced-motion:no-preference){.ghost{animation:peek .9s cubic-bezier(.2,.9,.25,1.15) both .15s}
 @keyframes peek{from{transform:translateY(-52%)}to{transform:translateY(-87.700%)}}}
 @media print{.top,.foot,.buy,.side,.finder{display:none}}
+
+/* The links only appear when the corresponding public tool exists. */
+.hero .say p.social-tools{font-size:clamp(1rem,.94rem + .22vw,1.12rem);margin-top:1.15rem;color:#fff;font-weight:600}
+.social-tools a{display:inline-block;line-height:1.65}

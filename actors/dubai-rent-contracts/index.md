@@ -2,7 +2,7 @@
 title: "Dubai rent contracts API: signed Ejari rents (DLD) | Daemon Data"
 description: "Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2."
 url: https://datadmon.github.io/actors/dubai-rent-contracts/
-updated: 2026-12-27
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -38,7 +38,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 2,500 rent rows at this rate.
 
-List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 8 Nov 2026
 
@@ -139,17 +139,19 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/dubai
 | `freehold` | Freehold areas are where foreigners can own property (Dubai Marina, Downtown, JVC...). |
 | `areas` | Official DLD area names, e.g. `Business Bay`, `Al Barsha South Fourth`, `Marsa Dubai` (Dubai Marina), `Burj Khalifa` (Downtown). Each area is fetched with its own query. Leave empty for all of Dubai. Unknown names are skipped with a suggestion in the run status. |
 | `propertySubTypes` | Keep only these sub-types, e.g. `Flat`, `Villa`, `Office`, `Shop`, `Warehouse`, `Labor Camps`, `Hotel apartments`. Leave empty for all. Filtered-out rows are not charged. |
-| `oneRowPerContract` | DLD lists a contract that covers several units (a building, a labour camp) as one row per unit, and every row repeats the whole contract's amount. The register also prints a lease once for every project on the same plot, for example 12 rows for one Creek Beach lease; only the project name differs. On: a contract with several units is merged into one row with `unitsInContract`, the total `sizeSqm` and the sub-types, so rent totals are not inflated and you pay per saved row, not per unit. The copies of a single-unit lease are merged too: you pay once, and `projects` lists the names. (Nov 1-6 2026: about 24,500 rows, about 17,800 with this on.) Not merged by project: a contract with several units on a plot with several projects, which can still be more than one row. Off (default): every row as DLD publishes it. |
+| `oneRowPerContract` | DLD prints a contract for several units (a building, a labour camp) as one row per unit, each with the whole contract's amount, and one lease once per project on its plot. On: such rows become one, with `unitsInContract`, total `sizeSqm` and `projects`; you pay per saved row and rent totals are not inflated (1-6 Nov 2026: about 24,500 rows became 17,800). A contract with several units on a plot with several projects can still be several rows. Off (default): every row as DLD prints it. |
 | `sort` | Order by registration time. With **Max items** set, `newestFirst` returns the latest contracts. |
 | `includeArabic` | Add an `arabic` object with the Arabic area, project, property type and landmark names. |
-| `maxItems` | Maximum rows to save (0 = everything in range). Each saved row is one charged event; 200 is used when the field is left out, which keeps a first try cheap. For a large pull set **Maximum cost per run** in the run options: Apify lowers a run's maximum to what is left of your account's monthly usage limit (Billing > Limits), and with 0 here and **Only new contracts** off, a run whose maximum pays for fewer rows than the range holds (not checked with **One row per contract** or **Property sub-types**), or whose timeout is too short for the range, is refused before its first row (nothing saved or charged). **Free quote only** below counts the rows and their cost first, for free. |
-| `estimateOnly` | Free quote. Counts the rows of this job in the live register or our 2026 copy and their cost at your plan's price, then stops: 0 rows are saved to the dataset and $0 is charged. In JSON the field name is case-sensitive, `estimateOnly`, and the value must be the boolean `true`: a misspelt name is ignored and the run is a normal, charged export. With **One row per contract** or **Property sub-types** set, the figure is an upper bound ("at most"): the gateway counts unit rows before contracts are merged and before other sub-types are dropped, so the run saves and charges at most that many. Costs are rounded up to the cent, and the quote gives the maximum cost per run to set (the cost plus a small margin). A range of more than 31 days is counted one calendar month at a time, with a ready input per month, because the gateway does not answer year-wide ranges. The quote is in the run's status message, in the `ESTIMATE` record of the run's key-value store and in the **Daily feed and back-fill** tab of Output, with the same input ready to run. The counts are the gateway's at that moment, so a run made later can return a different number of rows. Turn it off to run the job. Check the quote for uncovered dates. In 2027 this build can read our saved 2026 records from 1 January to 22 December. |
+| `maxItems` | Most rows to save, 0 = all in the range, 200 by default. At $0.002 per row, rows after 149,000 are free. Lower prices buy more paid rows. With 0 here and **Only new contracts** off, a run below the quoted cost or below $299 for a capped range (not checked with **One row per contract** or **Property sub-types**), or whose timeout is too short, is refused before its first row (nothing saved or charged). Check Billing > Limits. |
+| `estimateOnly` | Counts rows and cost at your plan's price. Nothing is saved or charged. The count is an upper bound before contract merging and sub-type filters. Registration dates before 1 January of the current year are not available and are left out. One run costs at most $299. For a capped job set Maximum cost per run to $299. Separate runs are capped separately. |
 | `onlyNew` | For scheduled runs: skip (and do not charge) rows that an earlier only-new run with the same **State name** and filters already delivered. The memory holds rows registered in the last 120 days: a registration-date range that starts earlier is refused before its first row (nothing saved or charged), so export older dates with this off. |
 | `stateName` | Name of the only-new memory. Use a different name for each independent feed. |
 
 ## Price
 
 Rows left out by your filters or by only-new mode are free.
+
+One run costs at most **$299**. The Actor stops charging before the next row would take the fee above $298. Later rows in that run are free. For an export with free rows, set Maximum cost per run to $299 to leave room for delivery. Each separate run has its own limit.
 
 | Rent rows | List fees |
 |---|---|

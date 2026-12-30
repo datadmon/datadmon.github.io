@@ -36,7 +36,7 @@ Six real rows, read on 17 December 2026.
 
 A full $5 Apify credit covers up to 2,500 sales at this rate.
 
-List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 12 Nov 2026
 

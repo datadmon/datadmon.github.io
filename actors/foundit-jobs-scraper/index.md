@@ -2,7 +2,7 @@
 title: "foundit API: Monster India jobs as JSON | Daemon Data"
 description: "foundit.in vacancies: employer, city, experience, skills, salary when shown, full description. Read live at each run. 1,000 jobs cost $0.80."
 url: https://datadmon.github.io/actors/foundit-jobs-scraper/
-updated: 2026-12-27
+updated: 2026-12-30
 publisher: Daemon Data
 ---
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 6,248 jobs with one start unit at this rate.
 
-List price, checked 29 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 
@@ -165,7 +165,6 @@ Rows left out by your filters or by only-new mode are free.
 - [Sales jobs in Mumbai posted today (foundit.in)](https://apify.com/data_daemon/foundit-jobs-scraper/examples/sales-jobs-mumbai-today)
 - [foundit.in jobs posted today in Mumbai: export to JSON or CSV](https://apify.com/data_daemon/foundit-jobs-scraper/examples/foundit-jobs-posted-today-mumbai-export)
 - [Every new foundit job today: full-board feed (sample of 200)](https://apify.com/data_daemon/foundit-jobs-scraper/examples/all-foundit-jobs-full-board-feed)
-- [Work From Home Jobs in India on foundit.in (Last 7 Days)](https://apify.com/data_daemon/foundit-jobs-scraper/examples/foundit-work-from-home-remote-jobs-india-7d)
 
 ## Questions
 

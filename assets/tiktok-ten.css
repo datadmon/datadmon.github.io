@@ -1,0 +1,88 @@
+/* TikTok worksheet. The site supplies the fonts, color scheme and button styles. */
+.ten{margin-block:1.8rem 3rem;font-variant-numeric:tabular-nums}
+.ten section{scroll-margin-top:1.25rem}
+.ten section+section,.ten-method{margin-top:clamp(3rem,6vw,5rem)}
+.ten h2{margin:0 0 .75rem}
+.ten h2+p,.ten .ten-scroll+p,.ten div+p.small{max-width:76ch}
+.ten p:last-child,.ten p:empty{margin:0}
+.ten .small{margin:.45rem 0 .85rem}
+.ten :is(button,input,select,textarea){accent-color:var(--button)}
+.ten :is(input[type=text],textarea,select){font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--soft);border-radius:.55rem;padding:.55rem .75rem}
+.ten textarea{display:block;width:100%;resize:vertical;min-height:4em}
+.ten textarea[aria-invalid=true],.ten input[aria-invalid=true]{border-color:var(--old)}
+.ten :is(input,textarea)::placeholder{color:var(--soft);opacity:1}
+.ten input[type=file]{font:inherit;width:auto;max-width:100%;min-width:0;color:var(--soft);border:0;height:auto;padding:0}
+.ten select{width:auto;height:auto}
+.ten .ten-file{gap:.5rem 1.5rem}
+.ten .ten-file+p.small{max-width:none}
+.ten [data-check]:not(:empty){margin-top:.5rem}
+.ten input::file-selector-button{font:inherit;color:var(--button-ink);padding:.45rem .75rem;border:0;background:var(--button);border-radius:.5rem;cursor:pointer}
+.ten button:disabled{opacity:.55;cursor:default}
+.ten label{font-weight:650}
+.ten-link{background:none;border:0;border-bottom:2px solid var(--under);font:inherit;font-weight:600;line-height:1.25;color:var(--ink);padding:0;cursor:pointer}
+.ten-link:hover{border-color:var(--ink)}
+.ten-flex,.ten-file,.ten-filters,.ten dl{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1rem}
+.ten-flex,.ten dl{justify-content:space-between}
+.ten-small{font-size:1rem}
+.ten-flex p{margin:0}
+.ten-panel,.ten-order{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;border-radius:1.25rem;border:1px solid var(--line);background:var(--paper);box-shadow:0 6px 0 -2px var(--tint)}
+.ten-panel>div,.ten-order>div{padding:clamp(1.15rem,3vw,2.25rem);min-width:0;border-radius:1.2rem}
+.ten-output,.ten-order>div:first-child{background:var(--tint)}
+.ten-output{display:flex;flex-direction:column;justify-content:center}
+.ten-output .small{margin:0 0 .8rem;overflow-wrap:anywhere}
+.ten-read{display:flex;align-items:end;justify-content:space-between;gap:1rem}
+.ten-read strong{display:block;line-height:1.2;font:700 clamp(1.8rem,3.6vw,2.7rem)/1.24 var(--display);letter-spacing:-.04em;overflow-wrap:anywhere}
+.ten-read>div:first-child{min-width:0}
+.ten [data-bars]{height:4.75rem;border-bottom:1px solid var(--soft);width:42%;display:flex;gap:clamp(2px,.4vw,5px);align-items:end;flex-shrink:0}
+.ten [data-bars] span{flex:1;max-width:2rem;border-radius:3px 3px 0 0;background:var(--new)}
+.ten [data-bars] .peak{background:var(--ink)}
+.ten dl{margin:1.2rem 0 0;border-top:1px solid var(--line);padding-top:.8rem}
+.ten dl div{min-width:42%;overflow-wrap:anywhere}
+.ten dt{color:var(--soft);font-size:1rem}
+.ten dd{font-weight:650;font-size:1.26rem;margin:0}
+.ten .ten-file{padding-top:.5rem}
+.ten-filters{margin:1.3rem 0;padding:1.15rem;border-radius:1rem;background:var(--tint);font-size:1.02rem}
+.ten-filters label{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;font-weight:550}
+.ten-filters input[type=checkbox]{width:1.1rem;height:1.1rem;margin:0}
+.ten #ten-min{width:8.25rem;height:auto;padding:.25rem .6rem}
+.ten-scroll{overflow:auto;margin:1rem 0}
+.ten-scroll table{border-collapse:collapse;width:100%;font-size:1.08rem}
+.ten-scroll th,.ten-scroll td{padding:.85rem;border-bottom:1px solid var(--hair);text-align:right;white-space:nowrap}
+.ten-scroll th:first-child{text-align:left;white-space:normal;overflow-wrap:anywhere;max-width:16rem}
+.ten-scroll :is(th,td):first-child{padding-left:0}
+.ten-scroll :is(th,td):last-child{padding-right:0}
+.ten-scroll thead th{color:var(--soft);border-bottom:2px solid var(--ink)}
+.ten-scroll .ten-avg{font-weight:700;background:var(--tint)}
+.ten-scroll small{display:block;color:var(--soft);font-size:.9rem;font-weight:400;margin-top:4px}
+.ten-scroll caption{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.ten [data-more]{margin:.4rem 0}
+.ten-order ol{padding-left:1.15em}
+.ten-order li+li{margin:.55rem 0}
+.ten-order label[for=ten-limit]{margin-top:1rem;display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+.ten-order [data-price]{margin-top:1rem;font-weight:600}
+.ten-method{margin-bottom:4rem}
+@media(max-width:900px){
+  .ten-panel,.ten-order{grid-template-columns:1fr}
+  .ten-read strong{font-size:clamp(1.7rem,5.6vw,2.6rem)}
+  .ten-scroll table,.ten-scroll tbody{display:block}
+  .ten-scroll thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+  .ten-scroll tr{display:grid;gap:.55rem 1rem;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;padding:1rem 0;border-top:1px solid var(--line)}
+  .ten-scroll tr th:first-child{grid-column:1/-1;display:flex;gap:.25rem .85rem;flex-wrap:wrap;align-items:center;max-width:none}
+  .ten-scroll small{margin-top:0}
+  .ten-scroll :is(th,td){border:0;padding:0;text-align:left;white-space:normal;overflow-wrap:anywhere}
+  .ten-scroll td::before{display:block;font-size:.94rem;color:var(--soft);font-weight:500}
+  .ten-scroll .ten-avg{background:none}
+  .ten-scroll td:nth-child(2)::before{content:"Followers"}
+  .ten-scroll td:nth-child(3)::before{content:"Average"}
+  .ten-scroll td:nth-child(4)::before{content:"Median"}
+  .ten-scroll td:nth-child(5)::before{content:"Best post"}
+  .ten-scroll td:nth-child(6)::before{content:"Engagement"}
+  .ten-scroll td:nth-child(7)::before{content:"Sample";min-width:0}
+}
+@media(max-width:520px){
+  .ten-read{display:grid;grid-template-columns:minmax(0,1fr)}
+  .ten #ten-views{min-height:7.8em}
+  .ten [data-bars]{width:100%;height:3.5rem}
+  .ten-scroll tr{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ten input[type=file]{font-size:.95rem}
+}

@@ -1,14 +1,14 @@
 ---
-title: "Data APIs by the row: all 50 sources and prices | Daemon Data"
-description: "All 50 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data."
+title: "Data APIs by the row: all 51 sources and prices | Daemon Data"
+description: "All 51 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data."
 url: https://datadmon.github.io/actors/
-updated: 2026-12-29
+updated: 2026-12-30
 publisher: Daemon Data
 ---
 
 # All data
 
-50 sources on Apify. You pay per row you receive; the figure on the right is what 1,000 rows cost. Click one to see real rows.
+51 sources on Apify. You pay per row you receive; the figure on the right is what 1,000 rows cost. Click one to see real rows.
 
 ## Property
 
@@ -64,11 +64,15 @@ publisher: Daemon Data
 - [HKEX filings Hong Kong announcements, director dealings and CCASS holdings. $3 per 1,000](https://datadmon.github.io/actors/hkex-news-filings/)
 - [Indian stocks Index members, a ratio screener and full company profiles from Tickertape. $20 per 1,000](https://datadmon.github.io/actors/tickertape-stocks-scraper/)
 
+## Social media
+
+- [Instagram profiles Follower counts and up to six public posts per profile. Count shared posts once across a list. $0.29 per 1,000](https://datadmon.github.io/actors/instagram-profile-scraper/)
+- [TikTok videos and profiles Public videos, follower counts and a comparison of average and median plays. Profile rows have a separate price. $0.20 per 1,000 videos](https://datadmon.github.io/actors/tiktok-profile-scraper/)
+- [Reels and TikTok transcripts Public Instagram, TikTok and Facebook videos as text and SRT. $4 per 1,000](https://datadmon.github.io/actors/reels-transcript-api/)
+
 ## Text, search and events
 
-- [TikTok profiles Every public video of a profile with plays, likes, comments and date, plus exact followers. $0.20 per 1,000](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Podcast transcripts A show name or an audio link in, text with timestamps out. $2.50 per 1,000](https://datadmon.github.io/actors/podcast-transcript-api/)
-- [Reels and TikTok transcripts Public Instagram, TikTok and Facebook videos as text and SRT. $4 per 1,000](https://datadmon.github.io/actors/reels-transcript-api/)
 - [ElevenLabs text to speech Text or whole datasets to MP3 with your own ElevenLabs key. $2 per 1,000](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)
 - [SpyFu domain figures Search keywords, clicks and Google Ads estimates for a list of domains. $3 per 1,000](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/)
 - [ChatGPT product feed Your Google Merchant or WooCommerce catalogue in OpenAI's format. $1 per 1,000](https://datadmon.github.io/actors/chatgpt-product-feed-generator/)

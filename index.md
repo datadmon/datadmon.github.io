@@ -1,14 +1,16 @@
 ---
 title: "Data APIs for property, jobs and filings | Daemon Data"
-description: "50 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools."
+description: "51 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools."
 url: https://datadmon.github.io/
-updated: 2026-12-29
+updated: 2026-12-30
 publisher: Daemon Data
 ---
 
 # Dubai rents, Brazilian flats, Indian jobs. In a spreadsheet.
 
-We read public registers and listing sites and hand you the rows. 1,000 rows of Dubai rents cost $2.
+Get rows from public registers, listings and social profiles. 1,000 rows of Dubai rents cost $2.
+
+[Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs)
 
 Dubai rent contracts, read on 22 December 2026
 
@@ -102,14 +104,14 @@ New companies in India, read on 22 December 2026
 
 ## Need the whole register?
 
-Take Dubai sales and rents one month at a time. Ask for a quote first: it counts the rows, tells you the price and costs nothing. Then set your limit and run it.
+One order of Dubai sales costs at most $199 and one order of Dubai rents costs at most $299, even for a whole year. Get a free quote first to check the row count and price. Then set your limit and run it.
 
 | What you take | Rows | Costs |
 |---|---|---|
-| [All Dubai rents registered in 2026 1 January to 8 December, one row per unit](https://datadmon.github.io/actors/dubai-rent-contracts/) | 1,080,729 | $1,513.03 on Business |
-| [New home leases in Dubai, 2026 Same dates, renewals left out](https://datadmon.github.io/actors/dubai-rent-contracts/) | 359,843 | $611.74 on Scale |
+| [All Dubai rents registered in 2026 1 January to 8 December, one row per unit](https://datadmon.github.io/actors/dubai-rent-contracts/) | 1,080,729 | at most $299 on Scale |
+| [New home leases in Dubai, 2026 Same dates, renewals left out](https://datadmon.github.io/actors/dubai-rent-contracts/) | 359,843 | at most $299 on Scale |
 | [One month of Dubai rents November 2026](https://datadmon.github.io/actors/dubai-rent-contracts/) | 100,166 | $170.29 on Scale |
-| [Dubai property sales, 2026 1 January to 8 December](https://datadmon.github.io/actors/dubai-property-transactions/) | up to 147,673 | up to $251.05 on Scale |
+| [Dubai property sales, 2026 1 January to 8 December](https://datadmon.github.io/actors/dubai-property-transactions/) | up to 147,673 | at most $199 on Scale |
 | [Abu Dhabi property sales, 2026 Same dates, history back to 2019](https://datadmon.github.io/actors/abu-dhabi-property-transactions/) | 29,758 | $59.52 on Starter |
 | [Every IIMJobs listing of the last 30 days Counted on 26 October 2026](https://datadmon.github.io/actors/iimjobs-jobs-scraper/) | 4,602 | $23.01 on Starter |
 
@@ -148,7 +150,7 @@ Dubai flats, January 2026 = 100. Contracts to 21 December 2026.
 
 ## Everything we read
 
-50 sources. 48 charge by the row, and you only pay for rows you receive.
+51 sources. 49 charge by the row, and you only pay for rows you receive.
 
 ### Property
 
@@ -204,11 +206,15 @@ Dubai flats, January 2026 = 100. Contracts to 21 December 2026.
 - [HKEX filings $3 per 1,000](https://datadmon.github.io/actors/hkex-news-filings/)
 - [Indian stocks $20 per 1,000](https://datadmon.github.io/actors/tickertape-stocks-scraper/)
 
+### Social media
+
+- [Instagram profiles $0.29 per 1,000](https://datadmon.github.io/actors/instagram-profile-scraper/)
+- [TikTok videos and profiles $0.20 per 1,000 videos](https://datadmon.github.io/actors/tiktok-profile-scraper/)
+- [Reels and TikTok transcripts $4 per 1,000](https://datadmon.github.io/actors/reels-transcript-api/)
+
 ### Text, search and events
 
-- [TikTok profiles $0.20 per 1,000](https://datadmon.github.io/actors/tiktok-profile-scraper/)
 - [Podcast transcripts $2.50 per 1,000](https://datadmon.github.io/actors/podcast-transcript-api/)
-- [Reels and TikTok transcripts $4 per 1,000](https://datadmon.github.io/actors/reels-transcript-api/)
 - [ElevenLabs text to speech $2 per 1,000](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/)
 - [SpyFu domain figures $3 per 1,000](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/)
 - [ChatGPT product feed $1 per 1,000](https://datadmon.github.io/actors/chatgpt-product-feed-generator/)

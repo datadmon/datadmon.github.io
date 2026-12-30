@@ -2,7 +2,7 @@
 title: "Dubai Land Department API for sales in JSON or CSV | Daemon Data"
 description: "Check Dubai sales by area and project before you export. See the citywide price, filter your own JSON file locally or set up a daily DLD feed."
 url: https://datadmon.github.io/guides/dubai-land-department-transactions-json/
-updated: 2026-12-28
+updated: 2026-12-29
 publisher: Daemon Data
 ---
 
@@ -63,7 +63,7 @@ curl -fsS -X POST "https://api.apify.com/v2/acts/data_daemon~dubai-property-tran
   -d '{"daysBack": 7, "transactionGroup": "sales", "usage": "residential", "propertyType": "unit", "maxItems": 10}'
 ```
 
-For a past month use `fromDate` and `toDate`. The current sales API ignores `areas`. Use the [monthly planner](https://datadmon.github.io/dubai-property-data/#sales-planner) to get the quote input for your dates, select a spending limit and review your quote before paying. Use one calendar month per paid run. Keep the saved run if a download fails.
+For a past month use `fromDate` and `toDate`. The current sales API ignores `areas`. Use the [sales planner](https://datadmon.github.io/dubai-property-data/#sales-planner) to get the quote input for your dates, select a spending limit and review your quote before paying. One run costs at most $199 even for a whole year, so separate monthly runs can cost more. Keep the saved run if a download fails.
 
 ## A daily feed
 

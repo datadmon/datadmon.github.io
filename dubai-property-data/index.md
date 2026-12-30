@@ -1,14 +1,14 @@
 ---
 title: "Dubai property data API: DLD sales, Ejari rents | Daemon Data"
-description: "Plan a Dubai property export by month. Check DLD sales and Ejari quotes, download 500-row samples and see project fees. CSV or JSON."
+description: "Get a free quote for a month or a year of Dubai sales or Ejari rents. Check the price per run, download 500-row samples and see project fees."
 url: https://datadmon.github.io/dubai-property-data/
 updated: 2026-12-29
 publisher: Daemon Data
 ---
 
-# Dubai property data, by the row
+# Dubai property data
 
-Registered sales, signed rents and building projects from the Dubai Land Department as CSV or JSON. Check the cost of one month or plan a longer export.
+Download registered sales, signed rents and building projects from the Dubai Land Department as CSV or JSON. Get a free quote for a month or a year of sales or rents.
 
 What a full export costs
 
@@ -59,7 +59,11 @@ Dubai building projects, read on 22 December 2026
 
 ## What a full export costs
 
-You can get a free quote for transactions and rents. For building projects, [check the price and limit the number of rows](https://datadmon.github.io/actors/dubai-real-estate-projects/) before you run the export. The projects tool has no free quote mode.
+Even for a whole year, one run costs **at most $199 for sales or $299 for rents**. Set **Maximum cost per run** to that amount and check you have that much left under **Billing, Limits**. Below the cap, you pay by the row.
+
+Until 31 December 2026, DLD’s server can time out on a whole year of rents in one run, and from 1 January 2027 (Dubai time) we read 2026 from our stored copy.
+
+For building projects, [check the price and limit the number of rows](https://datadmon.github.io/actors/dubai-real-estate-projects/) before you run the export. The projects tool has no free quote mode.
 
 Looking for one building or community? [Check how many sales match your area or project](https://datadmon.github.io/guides/dubai-land-department-transactions-json/#check-an-area-or-project) and filter your saved file there. Sales exports cover the city, so a narrow search can cost more per useful row.
 
@@ -67,7 +71,7 @@ Looking for one building or community? [Check how many sales match your area or 
 
 The planner counts transactions from 1 January to 24 December 2026. Choose a different last day to request a fresh count. The Actor build checked on 27 December stores 1 January to 22 December 2026. The live gateway serves dates in the current Dubai year. Check coverage in a fresh quote.
 
-For exports that need more than 30 minutes, use one calendar month per run. Copying `readyInput` from a quote leaves Apify’s timeout and maximum cost unchanged. Compare both with the quote in `ESTIMATE` before paying. A run that stopped after saving rows may have charged for them. Check that run before ordering the same dates again.
+The default timeout is 120 minutes. Saved tasks keep their own timeout. Copying `readyInput` from a quote leaves Apify’s timeout and maximum cost unchanged. Compare both with the quote in `ESTIMATE` before paying. A run that stopped after saving rows may have charged for them. Check that run before ordering the same dates again.
 
 ### Examples from 8 December 2026
 
@@ -76,14 +80,14 @@ Use the quote input under each example for a current count. Rent estimates count
 | Export | Rows | Costs |
 |---|---|---|
 | Rents |  |  |
-| All rents of 2026 | 1,080,729 | $1,513.03 on Business |
-| New home leases of 2026 | 359,843 | $611.74 on Scale |
-| Commercial rents of 2026 | 241,809 | $411.08 on Scale |
+| All rents of 2026 | 1,080,729 | at most $299 on Scale |
+| New home leases of 2026 | 359,843 | at most $299 on Scale |
+| Commercial rents of 2026 | 241,809 | at most $299 on Scale |
 | All rents of November 2026 | 100,166 | $170.29 on Scale |
 | Business Bay rents of 2026 | 51,298 | $87.21 on Scale |
 | Sales |  |  |
-| Sales, mortgages and gifts of 2026 | up to 201,603 | up to $342.73 on Scale |
-| Sales of 2026 | up to 147,673 | up to $251.05 on Scale |
+| Sales, mortgages and gifts of 2026 | up to 201,603 | at most $199 on Scale |
+| Sales of 2026 | up to 147,673 | at most $199 on Scale |
 | Off-plan sales of 2026 | up to 98,466 | up to $167.40 on Scale |
 | Ready sales of 2026 | up to 49,207 | up to $98.42 on Starter |
 | Mortgages of 2026 | up to 44,767 | up to $89.54 on Starter |
@@ -95,14 +99,14 @@ Quotes of 8 December 2026, rounded up to cents on the smallest Apify plan that c
 
 In this table “2026” runs from 1 January to 8 December. Rent counts are unit rows before merging contracts. A sales quote can include extra days, so the exported file may be smaller.
 
-The Dubai register itself answers for the current year only. Our two Dubai tools keep 2026 after New Year, from a copy we store. Check the dates shown in the quote before ordering the final days of December. Abu Dhabi has sales back to January 2019.
+The Dubai register itself answers for the current year only. Check the dates shown in the quote before ordering the final days of December. Abu Dhabi has sales back to January 2019.
 
 ## From sample to full file
 
 1. **Open a sample.** The files below are real output, 500 rows each.
 2. **Quote sales or rents.** Enter your dates and filters. Set `"maxItems": 0` for the full range and `"estimateOnly": true` for a free quote. Check the spelling and the boolean value. A misspelt field can start a paid export.
-3. **Check each month.** For a long range, use the monthly figures in the run’s `ESTIMATE` record. Set **Maximum cost per run** for that month and check the balance under **Billing, Limits**. The lower limit applies.
-4. **Export one month.** Set the dates for that month, check the filters and change `estimateOnly` to `false` only when ready to pay. Some oversized jobs are refused up front. A run that stops after saving rows can still charge for those rows.
+3. **Check the quote.** Set **Maximum cost per run** to the amount suggested in the run’s `ESTIMATE` record. Check the timeout and your balance under **Billing, Limits**. The lower spending limit applies.
+4. **Export the full range.** Check your dates and filters. Change `estimateOnly` to `false` only when ready to pay. Separate runs each have their own cap and can cost more. A run that stops after saving rows can still charge for those rows.
 5. **Check delivery.** Read the saved count and any “Stopped early” message before starting another run. Starting a new export for the same dates can charge for the same rows again.
 
 ## Free sample files
@@ -169,7 +173,7 @@ The same input works for rents; call that feed `ejari-daily`. Building projects 
 
 Counted on 9 November 2026. A feed looks at today and the two days before it (UTC). Start it first, then end your older export one day before its window, so you do not pay for the overlap. Keep the same filters and name on every run. It remembers rows for 120 days, project records for 400.
 
-For several months at once, the [Python archive script](https://datadmon.github.io/data/dubai/dubai_2026_archive.py) previews the dates, filters and spending limits offline with `--plan`. Use `--sales` for sales only or `--group` with `mortgages`, `gifts`, `offplan` or `ready`. Without a filter, it orders all groups. Keep the manifest. To recover an existing download, use `--collect` in the original folder. Check any partial month on Apify before ordering again.
+The [Python archive script](https://datadmon.github.io/data/dubai/dubai_2026_archive.py) orders each month separately, which can cost more than one run. Preview dates, filters and spending limits offline with `--plan`. Use `--sales` for sales only or `--group` with `mortgages`, `gifts`, `offplan` or `ready`. Without a filter, it orders all groups. Keep the manifest. To recover an existing download, use `--collect` in the original folder. Check any partial month on Apify before ordering again.
 
 ## What to watch for in the rows
 
@@ -197,7 +201,7 @@ Sales and rents go back to 1 January 2026, and we store a copy of that year. On 
 
 ### How much is a full month, and how much is a year?
 
-At the list price, 17,562 transaction rows for October 2026 cost about $35.124. The 11,902 sales alone cost about $23.804. The example table covers 1 January to 8 December 2026. Check the dates in the planner for a longer range.
+At the list price, 17,562 transaction rows for October 2026 cost about $35.124. The 11,902 sales alone cost about $23.804. For a year, use the single-run prices above. Splitting the year into monthly orders can cost more.
 
 ### Why can one Ejari contract appear as many rows?
 
@@ -215,4 +219,4 @@ Apify bills your account and issues the invoice; we never see card details. Ask 
 
 A feed into your own database, several registers in one go, sales and rents joined by community: [describe the job](https://docs.google.com/forms/d/e/1FAIpQLSe6-DIlUBUuXLnb0Wc9U93EiqzFqrXE1RZLo2lzhBN0atbrMQ/viewform) and the volume, and we will say what it costs and when it can run.
 
-Written 9 November 2026, checked 28 December 2026. Costs use the list prices of today; the other counts keep the dates beside them.
+Written 9 November 2026, checked 29 December 2026. Costs use the list prices of today; the other counts keep the dates beside them.

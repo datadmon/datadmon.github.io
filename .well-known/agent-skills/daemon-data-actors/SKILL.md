@@ -5,7 +5,7 @@ description: "Get rows from public sources with the data_daemon tools on Apify: 
 
 # Daemon Data tools on Apify
 
-The publisher of this skill, Daemon Data, also publishes the tools it lists. They run on Apify in the user's own account, and Apify bills that account by the row. Prices were read from Apify on 29 December 2026.
+The publisher of this skill, Daemon Data, also publishes the tools it lists. They run on Apify in the user's own account, and Apify bills that account by the row. Prices were read from Apify on 30 December 2026.
 
 ## How a tool is called
 
@@ -83,13 +83,19 @@ The publisher of this skill, Daemon Data, also publishes the tools it lists. The
 | Hong Kong announcements, director dealings and CCASS holdings | [`data_daemon/hkex-news-filings`](https://datadmon.github.io/actors/hkex-news-filings/index.md) | 1,000 announcements cost $3 | Prices and turnover; document text; CCASS history older than 12 months |
 | Index members, a ratio screener and full company profiles from Tickertape | [`data_daemon/tickertape-stocks-scraper`](https://datadmon.github.io/actors/tickertape-stocks-scraper/index.md) | 1,000 full profiles cost $20 | Intraday tick data, derivatives, mutual fund NAVs |
 
+### Social media
+
+| What the user wants | Tool | Price | Does not give |
+|---|---|---|---|
+| Follower counts and up to six public posts per profile. Count shared posts once across a list | [`data_daemon/instagram-profile-scraper`](https://datadmon.github.io/actors/instagram-profile-scraper/index.md) | 1,000 profiles cost $0.29 | - |
+| Public videos, follower counts and a comparison of average and median plays. Profile rows have a separate price | [`data_daemon/tiktok-profile-scraper`](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md) | 1,000 videos cost $0.20 | - |
+| Public Instagram, TikTok and Facebook videos as text and SRT | [`data_daemon/reels-transcript-api`](https://datadmon.github.io/actors/reels-transcript-api/index.md) | 1,000 audio minutes cost $4 | YouTube links, private posts and stories (returned with an error, not charged); text shown on screen |
+
 ### Text, search and events
 
 | What the user wants | Tool | Price | Does not give |
 |---|---|---|---|
-| Every public video of a profile with plays, likes, comments and date, plus exact followers | [`data_daemon/tiktok-profile-scraper`](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md) | 1,000 videos cost $0.20 | - |
 | A show name or an audio link in, text with timestamps out | [`data_daemon/podcast-transcript-api`](https://datadmon.github.io/actors/podcast-transcript-api/index.md) | 1,000 audio minutes cost $2.50 | YouTube or web page links (returned with a note, not charged); Instagram, TikTok or Facebook videos (use Reels Transcript) |
-| Public Instagram, TikTok and Facebook videos as text and SRT | [`data_daemon/reels-transcript-api`](https://datadmon.github.io/actors/reels-transcript-api/index.md) | 1,000 audio minutes cost $4 | YouTube links, private posts and stories (returned with an error, not charged); text shown on screen |
 | Text or whole datasets to MP3 with your own ElevenLabs key | [`data_daemon/elevenlabs-text-to-speech-api`](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/index.md) | 1 million characters cost $2 | Speech without an ElevenLabs key (only the voice search works without one); speech to text (use the transcript Actors) |
 | Search keywords, clicks and Google Ads estimates for a list of domains | [`data_daemon/spyfu-seo-ppc-scraper`](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/index.md) | 1,000 domains cost $3 | Keyword research by keyword, backlinks, or more than five keywords or competitors per domain |
 | Your Google Merchant or WooCommerce catalogue in OpenAI's format | [`data_daemon/chatgpt-product-feed-generator`](https://datadmon.github.io/actors/chatgpt-product-feed-generator/index.md) | 1,000 product rows cost $1 | Uploading the feed (the user uploads the file); Shopify storefront JSON (pass the store's Google Shopping feed or sitemap) |

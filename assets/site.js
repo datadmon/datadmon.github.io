@@ -11,11 +11,16 @@
     const count = Math.ceil(rows / rates.block);
     for (const [name, tier, limit] of plans) {
       if (selected && selected !== name) continue;
-      const fees = count * rates.unit[tier] + rates.start[tier];
+      // Dubai charges whole events only up to one dollar below the advertised
+      // maximum. Use the full limit for a run that delivers any free rows.
+      const runLimit = rates.maxRunUsd * 1000000;
+      const paid = rates.maxRunUsd ? Math.min(count, Math.floor((runLimit - 1000000) / rates.unit[tier])) : count;
+      const fees = paid * rates.unit[tier] + rates.start[tier];
       if (!Number.isSafeInteger(fees)) return null;
-      const over = fees > limit * 1000000;
+      const cap = paid < count ? runLimit : Math.ceil(fees / 10000) * 10000;
+      const over = cap > limit * 1000000;
       if (selected || !over || name === 'Business') {
-        return {name, fees, cap: Math.ceil(fees / 10000) * 10000, over};
+        return {name, fees, cap, over, freeRows: count - paid};
       }
     }
     return null;
@@ -117,7 +122,9 @@
       if (!result) { out.textContent = 'Enter a whole number of zero or more within range.'; return; }
       const sum = document.createElement('b'); sum.textContent = dollars(result.fees);
       out.append(sum, ' in event fees on ', result.name, '.');
+      if (result.freeRows) out.append(' ', result.freeRows.toLocaleString('en-US'), ' rows are free in this run.');
       if (result.over) out.append(' Above this plan’s monthly ceiling.');
+      else if (result.freeRows) out.append(' Set Maximum cost per run to $', String(rates.maxRunUsd), '.');
       else if (result.cap !== result.fees) out.append(' Allow ', dollars(result.cap), ' for these events.');
     };
     box.hidden = false; field.addEventListener('input', update); plan.addEventListener('change', update); update();
