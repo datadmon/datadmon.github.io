@@ -1,6 +1,6 @@
 # Daemon Data
 
-> 50 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 29 December 2026; measured figures keep their own dates.
+> 51 hosted data tools on Apify Store (https://apify.com/data_daemon). Each reads a public source and returns rows as JSON, CSV or Excel. Prices are list prices read from Apify on 30 December 2026; measured figures keep their own dates.
 
 Every page of this site has a Markdown version: add `index.md` to its address. Call a tool by HTTP (`POST https://api.apify.com/v2/actors/data_daemon~<name>/run-sync-get-dataset-items`, header `Authorization: Bearer <APIFY_TOKEN>`) or by MCP (`https://mcp.apify.com/?tools=data_daemon/<name>`). `maxTotalChargeUsd` limits what a run may cost.
 
@@ -60,11 +60,15 @@ Dubai transactions, Dubai rents, Abu Dhabi sales, US county auctions, NSE filing
 - [HKEX news API](https://datadmon.github.io/actors/hkex-news-filings/index.md): Hong Kong filings as rows: announcements, director dealings, CCASS holdings by participant. Read live. 1,000 announcements cost $3. Name: `hkex-news-filings`.
 - [Tickertape API](https://datadmon.github.io/actors/tickertape-stocks-scraper/index.md): Indian stock profiles: ten years of financials, ratios, shareholding, peers. Read live at each run. 1,000 full profiles cost $20. Name: `tickertape-stocks-scraper`.
 
+## Social media
+
+- [Instagram profile API for followers and shared posts](https://datadmon.github.io/actors/instagram-profile-scraper/index.md): Compare public Instagram followers and up to six posts per profile. Count collaborations once across a list. 1,000 profiles cost $0.29. Name: `instagram-profile-scraper`.
+- [TikTok profile API](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md): Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20. Name: `tiktok-profile-scraper`.
+- [Reels transcript API](https://datadmon.github.io/actors/reels-transcript-api/index.md): Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4. Name: `reels-transcript-api`.
+
 ## Text, search and events
 
-- [TikTok profile API](https://datadmon.github.io/actors/tiktok-profile-scraper/index.md): Every public video of a TikTok profile with plays, likes and date, plus exact followers. Read live at each run. 1,000 videos cost $0.20. Name: `tiktok-profile-scraper`.
 - [Podcast transcript API](https://datadmon.github.io/actors/podcast-transcript-api/index.md): A show name, RSS feed or audio link in, text with timestamps and SRT out. Made when you ask, no API key. 1,000 audio minutes cost $2.50. Name: `podcast-transcript-api`.
-- [Reels transcript API](https://datadmon.github.io/actors/reels-transcript-api/index.md): Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4. Name: `reels-transcript-api`.
 - [ElevenLabs text to speech API](https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/index.md): Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2. Name: `elevenlabs-text-to-speech-api`.
 - [SpyFu data API](https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/index.md): Search keywords, clicks, estimated ad budget and competitors for a list of domains, latest month. Read live at each run. 1,000 domains cost $3. Name: `spyfu-seo-ppc-scraper`.
 - [ChatGPT product feed API](https://datadmon.github.io/actors/chatgpt-product-feed-generator/index.md): Your Google Merchant or WooCommerce catalogue as the file OpenAI asks for, every row checked. Made on demand. 1,000 product rows cost $1. Name: `chatgpt-product-feed-generator`.
@@ -73,9 +77,10 @@ Dubai transactions, Dubai rents, Abu Dhabi sales, US county auctions, NSE filing
 
 ## Dubai exports, tools and guides
 
-- [Dubai Property Data API](https://datadmon.github.io/dubai-property-data/index.md): Plan a Dubai property export by month. Check DLD sales and Ejari quotes, download 500-row samples and see project fees. CSV or JSON.
+- [Dubai Property Data API](https://datadmon.github.io/dubai-property-data/index.md): Get a free quote for a month or a year of Dubai sales or Ejari rents. Check the price per run, download 500-row samples and see project fees.
 - [Dubai rent checker](https://datadmon.github.io/tools/dubai-rent-checker/index.md): Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up.
 - [IPO premium explorer](https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/index.md): How accurate is IPO GMP? Explore 303 Indian listings in 2026: last GMP vs actual listing gain, accuracy by band, filters and free CSV/JSON.
+- [TikTok average views calculator](https://datadmon.github.io/tools/tiktok-average-views/index.md): Paste view counts or open a TikTok JSON export. Compare average views, median, top post and engagement by views. Export a CSV shortlist for free.
 - [How to get Dubai Land Department transactions as JSON or CSV](https://datadmon.github.io/guides/dubai-land-department-transactions-json/index.md): Check Dubai sales by area and project before you export. See the citywide price, filter your own JSON file locally or set up a daily DLD feed.
 - [Dubai rent prices by area, November 2026: what 50,689 Ejari flat contracts show](https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/index.md): Median rents of new and renewed flat leases in the 20 busiest areas of Dubai, by flat size, from 50,689 Ejari contracts registered in November 2026.
 - [Asking prices per m² in Madrid, Valencia and Seville, by neighbourhood (December 2026)](https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/index.md): Median asking price per m² in 250 neighbourhoods, from 30,234 homes on Idealista in Madrid, Valencia and Seville on 22 December 2026. Free CSV.

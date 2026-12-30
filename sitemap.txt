@@ -25,6 +25,7 @@ https://datadmon.github.io/actors/india-ipo-tracker/
 https://datadmon.github.io/actors/india-jobs-feed/
 https://datadmon.github.io/actors/india-jobs-mcp/
 https://datadmon.github.io/actors/india-new-company-registrations/
+https://datadmon.github.io/actors/instagram-profile-scraper/
 https://datadmon.github.io/actors/instahyre-jobs-scraper/
 https://datadmon.github.io/actors/jobgether-jobs-scraper/
 https://datadmon.github.io/actors/luma-events-scraper/
@@ -64,5 +65,6 @@ https://datadmon.github.io/guides/
 https://datadmon.github.io/docs/
 https://datadmon.github.io/about/
 https://datadmon.github.io/tools/
+https://datadmon.github.io/tools/tiktok-average-views/
 https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/
 https://datadmon.github.io/tools/dubai-rent-checker/
