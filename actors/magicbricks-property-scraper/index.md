@@ -2,7 +2,7 @@
 title: "Magicbricks listings API: Indian property prices | Daemon Data"
 description: "Homes in India: price, price per sq ft, carpet area, locality, project, possession date. Read live at each run. 1,000 listings cost $1."
 url: https://datadmon.github.io/actors/magicbricks-property-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -29,7 +29,7 @@ Asking prices, 14 checks. 41 of our 41 checks from 4 November to 24 December 202
 | 5 BHK apartment | Piramal Aranya | Byculla | Mumbai | 2,850 sq ft | ₹15.99 Cr |
 | 3 BHK apartment | Lodha World Crest | Lower Parel | Mumbai | 1,500 sq ft | ₹12.75 Cr |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/magicbricks-property-scraper-preview.csv) · Display columns only.
 
 1,000 listings cost $1
 
@@ -37,7 +37,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 

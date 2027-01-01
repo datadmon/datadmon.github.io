@@ -2,7 +2,7 @@
 title: "Otodom, Storia and Imovirtual API: home listings | Daemon Data"
 description: "Homes in Poland, Romania and Portugal: price, price per m², size, rooms and address. Read live at each run. 1,000 listings cost $1."
 url: https://datadmon.github.io/actors/otodom-storia-imovirtual-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -28,7 +28,7 @@ From 24,260 flats in Poland and 11,303 in Portugal, asking rents without extra c
 | Kawalerka 35,36 m2 w Nałęczowie woj.… | Nałęczów | 35 m² | PLN 8,201 | PLN 290,000 | 22 Dec 2026 |
 | Mieszkanie 55 m2 I piętro Radom ul… | Radom | 55 m² | PLN 7,545 | PLN 415,000 | 22 Dec 2026 |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/otodom-storia-imovirtual-scraper-preview.csv) · Display columns only.
 
 1,000 listings cost $1
 
@@ -36,7 +36,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 

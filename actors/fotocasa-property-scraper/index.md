@@ -2,7 +2,7 @@
 title: "Fotocasa listings API: homes across Spain | Daemon Data"
 description: "Homes in Spain from Fotocasa: price, price cuts, size, rooms, coordinates, full description. Read live at each run. 1,000 listings cost $1."
 url: https://datadmon.github.io/actors/fotocasa-property-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -28,7 +28,7 @@ Asking rents of flats and houses that state one.
 | Detached house | Calera y Chozas | Toledo | 292 m² | € 38,400 |  |
 | Flat | Murcia | Murcia | 116 m² | € 153,500 |  |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/fotocasa-property-scraper-preview.csv) · Display columns only.
 
 1,000 listings cost $1
 
@@ -36,7 +36,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 

@@ -2,7 +2,7 @@
 title: "ChatGPT product feed API: Google Merchant to CSV | Daemon Data"
 description: "Your Google Merchant or WooCommerce catalogue as the file OpenAI asks for, every row checked. Made on demand. 1,000 product rows cost $1."
 url: https://datadmon.github.io/actors/chatgpt-product-feed-generator/
-updated: 2026-12-29
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -23,7 +23,7 @@ We keep a free test catalogue of 24 products with mistakes put in on purpose. On
 | JR-BOOT-TRAIL-10 | Ridgeline waterproof trail boot, size 10 | 189.00 USD | in stock | Valid |
 | JR-BOOT-TRAIL-11 | Ridgeline waterproof trail boot, size 11 | 189.00 USD | backorder | Valid |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/chatgpt-product-feed-generator-preview.csv) · Display columns only.
 
 1,000 product rows cost $1
 
@@ -31,7 +31,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 5,000 product rows at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 11 Nov 2026
 

@@ -2,13 +2,15 @@
 title: "Instagram profile API for followers and shared posts | Daemon Data"
 description: "Compare public Instagram followers and up to six posts per profile. Count collaborations once across a list. 1,000 profiles cost $0.29."
 url: https://datadmon.github.io/actors/instagram-profile-scraper/
-updated: 2026-12-31
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # Instagram profile API for followers and shared posts
 
 Compare public Instagram followers and up to six posts per profile. Count collaborations once across a list. 1,000 profiles cost $0.29.
+
+[Prepare a profile list](https://datadmon.github.io/tools/social-profile-list/)Check shared postsAPI input
 
 On 29 December 2026, 12 film and TV profiles showed 72 appearances of **54 distinct Instagram posts**. Adding their likes and comments by profile would count 5,941,294 extra interactions.
 
@@ -30,7 +32,7 @@ A selected sample of public accounts. Shared posts appear on at least two profil
 | @mclarenf1 | 16,461,842 | 9,729 | 6 | 0 |
 | @redbullracing | 16,083,395 | 18,183 | 6 | 0 |
 
-Six real rows, read on 29 December 2026.
+Six real rows, read on 29 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/instagram-profile-scraper-preview.csv) · Display columns only.
 
 1,000 profiles cost $0.29
 
@@ -38,7 +40,9 @@ Six real rows, read on 29 December 2026.
 
 A full $5 Apify credit covers up to 17,241 profiles at this rate.
 
-List price, checked 30 December 2026. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+
+[Clean a profile list, price it and copy the input](https://datadmon.github.io/tools/social-profile-list/)
 
 Try the free shared-post comparison
 

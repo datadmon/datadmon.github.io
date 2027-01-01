@@ -2,7 +2,7 @@
 title: "IIMJobs API: management, MBA and finance jobs | Daemon Data"
 description: "IIMJobs vacancies: full description, experience, salary when shown, skills, applicant count. Read live at each run. 1,000 jobs cost $5."
 url: https://datadmon.github.io/actors/iimjobs-jobs-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -27,7 +27,7 @@ One search, 14 checks. 41 of our 41 checks from 4 November to 24 December 2026 r
 | Credit Analyst - Credit Risk & Trade Credit… | Stellaspire | Bangalore | 10 to 15 years | 7 | 22 Dec 2026 |
 | Manager - SAP Finance & Data Analytics | ARIN CONSULTANCY | Mumbai | 7 to 10 years | 10 | 21 Dec 2026 |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/iimjobs-jobs-scraper-preview.csv) · Display columns only.
 
 1,000 jobs cost $5
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 

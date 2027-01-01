@@ -2,7 +2,7 @@
 title: "ImmoScout24 listings API: homes in Germany | Daemon Data"
 description: "Homes, land and offices in Germany: price or cold rent, size, rooms, address, dates. Read live at each run. 1,000 listings cost $1."
 url: https://datadmon.github.io/actors/immobilienscout24-property-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -28,7 +28,7 @@ Asking rents, not signed leases.
 | Helle 2-Zimmer-Wohnung mit Balkon und… | Berlin | 2 | 65 m² | € 1,000 a month | 22 Dec 2026 |
 | Gemütliche 1 Zimmer Altbauwohnung im… | Berlin | 1 | 32 m² | € 315 a month | 22 Dec 2026 |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/immobilienscout24-property-scraper-preview.csv) · Display columns only.
 
 1,000 listings cost $1
 
@@ -36,7 +36,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 

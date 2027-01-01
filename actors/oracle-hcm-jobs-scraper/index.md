@@ -2,7 +2,7 @@
 title: "Oracle Recruiting Cloud API: career site jobs | Daemon Data"
 description: "Every open job on an employer's Oracle career site: title, places, date, full description. Read live at each run. 1,000 jobs cost $5."
 url: https://datadmon.github.io/actors/oracle-hcm-jobs-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -27,7 +27,7 @@ Of 533 vacancies on Oracle's own career site read from 8 to 24 December 2026, **
 | Executive Sous Chef-Expat | Marriott International | Cairo, Egypt, Egypt | Culinary | 13 Dec 2026 |
 | IT-Coordinator | Marriott International | Egypt, Egypt | Information Systems &… | 13 Dec 2026 |
 
-Six real rows, read on 13 December 2026.
+Six real rows, read on 13 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/oracle-hcm-jobs-scraper-preview.csv) · Display columns only.
 
 1,000 jobs cost $5
 
@@ -35,7 +35,7 @@ Six real rows, read on 13 December 2026.
 
 A full $5 Apify credit covers up to 999 jobs with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 

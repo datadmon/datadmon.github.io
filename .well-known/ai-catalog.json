@@ -10,11 +10,11 @@
    "identifier": "urn:air:datadmon.github.io:mcp:dubai-rent-contracts",
    "displayName": "Dubai rent contracts API",
    "type": "application/mcp-server-card+json",
-   "description": "Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.",
+   "description": "Get Dubai Ejari rent rows by area, size and lease type. Quote our 2026 archive or live 2027 records for free. 1,000 rent rows cost $2.",
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-31T06:35:36+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-rent-contracts",
@@ -46,11 +46,11 @@
    "identifier": "urn:air:datadmon.github.io:mcp:dubai-property-transactions",
    "displayName": "Dubai property transactions API",
    "type": "application/mcp-server-card+json",
-   "description": "Registered Dubai sales, mortgages and gifts: price, price per sqm, area, project. The register grows every working day. 1,000 transactions cost $2.",
+   "description": "Export DLD sale prices, mortgages and gifts by date. Get a free quote for the 2026 archive or live 2027 data. 1,000 transactions cost $2.",
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-29T23:33:57+09:00",
+   "updatedAt": "2027-01-01T13:08:09+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-property-transactions",
@@ -82,11 +82,11 @@
    "identifier": "urn:air:datadmon.github.io:mcp:zap-imoveis-vivareal-scraper",
    "displayName": "ZAP Imóveis and VivaReal API",
    "type": "application/mcp-server-card+json",
-   "description": "Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates. Read live at each run. 1,000 listings cost $1.",
+   "description": "Export homes for sale or rent in Brazil by city and bairro. Compare price, condo fee, IPTU and area in CSV or JSON. 1,000 listings cost $1.",
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T09:26:46+09:00",
+   "updatedAt": "2027-01-01T13:08:12+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/zap-imoveis-vivareal-scraper",
@@ -122,7 +122,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T09:22:05+09:00",
+   "updatedAt": "2027-01-01T13:08:09+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/abu-dhabi-property-transactions",
@@ -158,7 +158,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T06:17:44+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/dubai-real-estate-projects",
@@ -194,7 +194,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T09:26:46+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/idealista-scraper",
@@ -230,7 +230,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T09:26:46+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/immobilienscout24-property-scraper",
@@ -266,7 +266,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T09:22:06+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/fotocasa-property-scraper",
@@ -302,7 +302,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T14:41:20+09:00",
+   "updatedAt": "2027-01-01T13:08:09+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/bienici-scraper",
@@ -338,7 +338,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T06:17:46+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/otodom-storia-imovirtual-scraper",
@@ -374,7 +374,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T06:17:45+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/magicbricks-property-scraper",
@@ -410,7 +410,7 @@
    "tags": [
     "property"
    ],
-   "updatedAt": "2026-12-27T06:17:46+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/realforeclose-realtaxdeed-auctions",
@@ -446,7 +446,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2026-12-28T01:17:15+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/india-new-company-registrations",
@@ -482,7 +482,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2026-12-30T12:03:07+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/india-company-data",
@@ -518,7 +518,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2026-12-27T09:22:06+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/uk-gazette-insolvency-notices",
@@ -554,7 +554,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2026-12-28T02:24:19+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/saudi-etimad-tenders",
@@ -590,7 +590,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2026-12-27T09:26:46+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/importyeti-scraper",
@@ -626,7 +626,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2026-12-27T09:22:05+09:00",
+   "updatedAt": "2027-01-01T13:08:09+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/company-domain-finder",
@@ -662,7 +662,7 @@
    "tags": [
     "jobs"
    ],
-   "updatedAt": "2026-12-27T09:26:46+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/iimjobs-jobs-scraper",
@@ -734,7 +734,7 @@
    "tags": [
     "jobs"
    ],
-   "updatedAt": "2026-12-27T09:22:06+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/oracle-hcm-jobs-scraper",
@@ -1346,7 +1346,7 @@
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-28T00:34:06+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/india-ipo-tracker",
@@ -1382,7 +1382,7 @@
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-29T00:04:31+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/nse-corporate-announcements",
@@ -1418,7 +1418,7 @@
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-29T00:04:30+09:00",
+   "updatedAt": "2027-01-01T13:08:09+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/bse-corporate-announcements",
@@ -1454,7 +1454,7 @@
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-27T06:17:45+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/hkex-news-filings",
@@ -1490,7 +1490,7 @@
    "tags": [
     "markets"
    ],
-   "updatedAt": "2026-12-27T06:17:46+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/tickertape-stocks-scraper",
@@ -1526,7 +1526,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2026-12-31T06:35:37+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/instagram-profile-scraper",
@@ -1562,7 +1562,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2026-12-31T06:37:11+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/threads-scraper",
@@ -1598,7 +1598,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2026-12-31T06:35:38+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/tiktok-profile-scraper",
@@ -1634,7 +1634,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T23:28:02+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/podcast-transcript-api",
@@ -1670,7 +1670,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2026-12-31T06:35:38+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/reels-transcript-api",
@@ -1706,7 +1706,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T23:27:54+09:00",
+   "updatedAt": "2027-01-01T13:08:10+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/elevenlabs-text-to-speech-api",
@@ -1742,7 +1742,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T23:28:03+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/spyfu-seo-ppc-scraper",
@@ -1778,7 +1778,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T23:27:54+09:00",
+   "updatedAt": "2027-01-01T13:08:09+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/chatgpt-product-feed-generator",
@@ -1814,7 +1814,7 @@
    "tags": [
     "more"
    ],
-   "updatedAt": "2026-12-29T23:28:00+09:00",
+   "updatedAt": "2027-01-01T13:08:11+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/luma-events-scraper",

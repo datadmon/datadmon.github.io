@@ -318,3 +318,7 @@ body{font-size:1.09rem}
 /* The links only appear when the corresponding public tool exists. */
 .hero .say p.social-tools{font-size:clamp(1rem,.94rem + .22vw,1.12rem);margin-top:1.15rem;color:#fff;font-weight:600}
 .social-tools a{display:inline-block;line-height:1.65}
+
+.reset-search{border:0;padding:0;background:transparent;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit}
+.head p.source-paths{font-size:1.04rem;display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px}
+.sheet figcaption a[download]{display:inline-block;margin-left:.25em}

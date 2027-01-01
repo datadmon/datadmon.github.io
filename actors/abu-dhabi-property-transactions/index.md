@@ -2,7 +2,7 @@
 title: "Abu Dhabi property transactions API: ADREC sales | Daemon Data"
 description: "Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. 1,000 sales cost $2. You pay for the rows you receive."
 url: https://datadmon.github.io/actors/abu-dhabi-property-transactions/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -28,7 +28,7 @@ Counted in our copy of the ADREC table; sales without a rate are left out of the
 | 16 Dec 2026 | Jumeirah Residences Al Maryah… | Al Maryah Island | 2 beds | 176 sqm | AED 10,023,448 |
 | 16 Dec 2026 | Saadiyat Reserve - The Dunes | Al Saadiyat Island | 4 beds | 629 sqm | AED 9,469,000 |
 
-Six real rows, read on 17 December 2026.
+Six real rows, read on 17 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/abu-dhabi-property-transactions-preview.csv) · Display columns only.
 
 1,000 sales cost $2
 
@@ -36,7 +36,7 @@ Six real rows, read on 17 December 2026.
 
 A full $5 Apify credit covers up to 2,500 sales at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 12 Nov 2026
 

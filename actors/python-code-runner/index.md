@@ -20,7 +20,7 @@ From start to result our daily pandas example took **8 seconds** at the median; 
 
 A full $5 Apify credit covers up to 2,499 runs with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 

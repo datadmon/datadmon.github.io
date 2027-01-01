@@ -2,7 +2,7 @@
 title: "Podcast transcript API: episodes to text and SRT | Daemon Data"
 description: "A show name, RSS feed or audio link in, text with timestamps and SRT out. Made when you ask, no API key. 1,000 audio minutes cost $2.50."
 url: https://datadmon.github.io/actors/podcast-transcript-api/
-updated: 2026-12-29
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -18,7 +18,7 @@ One new episode a day. 24 of our 24 checks from 26 November to 24 December 2026 
 |---|---|---|---|---|
 | Trump Lame-Duck President, Senate Wraps Up The… | Up First from NPR | 21 Dec 2026 | 3 minutes | 478 |
 
-One real row, read on 22 December 2026.
+One real row, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/podcast-transcript-api-preview.csv) · Display columns only.
 
 1,000 audio minutes cost $2.50
 
@@ -26,7 +26,7 @@ One real row, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,999 audio minutes with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 

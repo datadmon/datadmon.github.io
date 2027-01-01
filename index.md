@@ -1,8 +1,8 @@
 ---
-title: "Data APIs for property, jobs and filings | Daemon Data"
-description: "52 data tools on Apify for property registers, home listings, jobs, company filings and tenders. Real sample rows, a price for each, and free tools."
+title: "Property, social media, jobs and filings APIs | Daemon Data"
+description: "Explore 52 Apify tools for Dubai real estate, property listings, social profiles, jobs and filings. Try free CSV previews and estimate the price of a run."
 url: https://datadmon.github.io/
-updated: 2026-12-31
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 Get rows from public registers, listings and social profiles. 1,000 rows of Dubai rents cost $2.
 
-[Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs)
+[Clean a profile list](https://datadmon.github.io/tools/social-profile-list/) · [Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs) · [Track Threads posts](https://datadmon.github.io/actors/threads-scraper/#track-posts)
 
 Dubai rent contracts, read on 22 December 2026
 
@@ -102,30 +102,31 @@ New companies in India, read on 22 December 2026
 
 [See New companies](https://datadmon.github.io/actors/india-new-company-registrations/)
 
-## Need the whole register?
+## Dubai property data for 2026
+
+[Download free sales and rent tables](https://datadmon.github.io/data/dubai-2026/) or check a district by month. The last day covers registrations through 23:16 for sales and 23:50 for rents, Dubai time.
 
 One order of Dubai sales costs at most $199 and one order of Dubai rents costs at most $299, even for a whole year. Get a free quote first to check the row count and price. Then set your limit and run it.
 
 | What you take | Rows | Costs |
 |---|---|---|
-| [All Dubai rents registered in 2026 1 January to 8 December, one row per unit](https://datadmon.github.io/actors/dubai-rent-contracts/) | 1,080,729 | at most $299 on Scale |
-| [New home leases in Dubai, 2026 Same dates, renewals left out](https://datadmon.github.io/actors/dubai-rent-contracts/) | 359,843 | at most $299 on Scale |
-| [One month of Dubai rents November 2026](https://datadmon.github.io/actors/dubai-rent-contracts/) | 100,166 | $170.29 on Scale |
-| [Dubai property sales, 2026 1 January to 8 December](https://datadmon.github.io/actors/dubai-property-transactions/) | up to 147,673 | at most $199 on Scale |
-| [Abu Dhabi property sales, 2026 Same dates, history back to 2019](https://datadmon.github.io/actors/abu-dhabi-property-transactions/) | 29,758 | $59.52 on Starter |
-| [Every IIMJobs listing of the last 30 days Counted on 26 October 2026](https://datadmon.github.io/actors/iimjobs-jobs-scraper/) | 4,602 | $23.01 on Starter |
+| [All Dubai rent registrations One row per unit](https://datadmon.github.io/actors/dubai-rent-contracts/) | 1,160,707 | at most $299 on Scale |
+| [Dubai Marina rents Marsa Dubai in Ejari](https://datadmon.github.io/actors/dubai-rent-contracts/) | 23,285 | $46.57 on Starter |
+| [Business Bay rents All property types](https://datadmon.github.io/actors/dubai-rent-contracts/) | 55,438 | $94.25 on Scale |
+| [Dubai property sales Ready and off-plan](https://datadmon.github.io/actors/dubai-property-transactions/) | 159,193 | at most $199 on Scale |
+| [All DLD transactions Also mortgages and gifts](https://datadmon.github.io/actors/dubai-property-transactions/) | 217,208 | at most $199 on Scale |
 
-Row counts from free quotes run on 8 December 2026, unless the line says otherwise. Costs rounded up to cents on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. [Apify’s prices](https://apify.com/pricing), read 24 December 2026.
+Row counts from free quotes run on 1 January 2027, unless the line says otherwise. Costs rounded up to cents on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. [Apify’s prices](https://apify.com/pricing), read 1 January 2027.
 
-[Dubai exports, step by step](https://datadmon.github.io/dubai-property-data/)
+[Quote a Dubai export](https://datadmon.github.io/dubai-property-data/#quote-menu)
 
 ## What did your neighbours in Dubai sign for?
 
-Not asking prices. The rents in 512,568 contracts registered in 2026, by area and size.
+Compare registered rents from 526,437 estimated flat leases in 2026 by area and size.
 
 ## Rents on new leases fell. Renewals did not.
 
-Same area, same size: a new lease signed in December 2026 cost 10.6% less than in January 2026, a renewal 2.8% more.
+Same area, same size: a new lease signed in December 2026 cost 10.8% less than in January 2026, a renewal 2.3% more.
 
 [See the change in your area](https://datadmon.github.io/tools/dubai-rent-checker/#areas)
 
@@ -134,19 +135,19 @@ Same area, same size: a new lease signed in December 2026 cost 10.6% less than i
 | Month | New leases | Renewals |
 |---|---|---|
 | Jan | 100.0 | 100.0 |
-| Feb | 101.3 | 101.2 |
-| Mar | 99.7 | 101.3 |
-| Apr | 93.7 | 100.6 |
-| May | 90.8 | 101.4 |
-| Jun | 88.9 | 101.3 |
-| Jul | 88.9 | 101.4 |
-| Aug | 88.6 | 102.1 |
-| Sep | 89.6 | 102.3 |
-| Oct | 90.1 | 102.0 |
-| Nov | 89.9 | 102.0 |
-| Dec | 89.4 | 102.8 |
+| Feb | 101.4 | 101.2 |
+| Mar | 99.5 | 101.3 |
+| Apr | 93.4 | 100.6 |
+| May | 90.7 | 101.5 |
+| Jun | 88.7 | 101.4 |
+| Jul | 88.8 | 101.4 |
+| Aug | 88.5 | 102.1 |
+| Sep | 89.5 | 102.3 |
+| Oct | 90.0 | 102.0 |
+| Nov | 90.0 | 102.0 |
+| Dec | 89.2 | 102.3 |
 
-Dubai flats, January 2026 = 100. Contracts to 21 December 2026.
+Dubai flats, January 2026 = 100. Contracts to 31 December 2026.
 
 ## Everything we read
 
@@ -251,7 +252,7 @@ https://mcp.apify.com/?tools=data_daemon/dubai-rent-contracts
 
 ## What the data says
 
-- [11,902 property sales registered in Dubai in October 2026 Get the sales register as a file](https://datadmon.github.io/guides/dubai-land-department-transactions-json/)
+- [11,865 property sales registered in Dubai in October 2026 Get the sales register as a file](https://datadmon.github.io/guides/dubai-land-department-transactions-json/)
 - [AED 65,000 middle rent of a new flat lease in Dubai, November 2026 Rents in the 20 busiest areas](https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/)
 - [€6,053 middle asking price per m² in Madrid, 22 December 2026 250 neighbourhoods in three Spanish cities](https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/)
 - [1,199 jobs posted on IIMJobs in one week of October 2026 Export the whole board, then keep it fresh](https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/)

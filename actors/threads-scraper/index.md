@@ -2,13 +2,15 @@
 title: "Threads search API and post engagement changes | Daemon Data"
 description: "Search public Threads posts by phrase, username or URL. Compare likes, replies, quotes and reposts across two runs. 1,000 posts cost $0.29."
 url: https://datadmon.github.io/actors/threads-scraper/
-updated: 2026-12-31
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # Threads search API and post engagement changes
 
 Search public Threads posts by phrase, username or URL. Compare likes, replies, quotes and reposts across two runs. 1,000 posts cost $0.29.
+
+[Prepare a profile list](https://datadmon.github.io/tools/social-profile-list/)Check posts againAPI input
 
 On 29 December 2026, the first public results for 8 English and Japanese searches returned 157 appearances of **152 distinct Threads posts**. Each post was counted once, in 38.7 seconds.
 
@@ -34,7 +36,7 @@ Results are ranked and can include older posts. Repeats appeared earlier in this
 | @netflix | 27 Dec 2026 | 7,674 | 146 | 174 | 16 |
 | @netflix | 28 Dec 2026 | 276 | 6 | 2 | 0 |
 
-Six real rows, read on 29 December 2026.
+Six real rows, read on 29 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/threads-scraper-preview.csv) · Display columns only.
 
 1,000 posts cost $0.29
 
@@ -42,7 +44,9 @@ Six real rows, read on 29 December 2026.
 
 A full $5 Apify credit covers up to 17,241 posts at this rate.
 
-List price, checked 30 December 2026. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+
+[Clean a profile list, price it and copy the input](https://datadmon.github.io/tools/social-profile-list/)
 
 Build a repeat check from your export
 

@@ -2,13 +2,15 @@
 title: "NSE announcements API: filings, results, deals | Daemon Data"
 description: "NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5."
 url: https://datadmon.github.io/actors/nse-corporate-announcements/
-updated: 2026-12-29
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # NSE announcements API
 
 NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5.
+
+Check a watchlistAPI input
 
 The 700 NSE announcements read from 8 to 24 December 2026 came from **495 companies**. The middle PDF weighs 532 KB.
 
@@ -27,7 +29,7 @@ The newest 50 at each of 14 checks. 37 of our 37 checks from 11 November to 24 D
 | 22 Dec 2026 | STUDDS | Studds Accessories Limited | General Updates | 6.74 MB |
 | 22 Dec 2026 | TALBROAUTO | Talbros Automotive Components… | Outcome of Board Meeting | 1.71 MB |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/nse-corporate-announcements-preview.csv) · Display columns only.
 
 1,000 filing rows cost $5
 
@@ -35,7 +37,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,000 filing rows at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 Price your NSE watchlist
 

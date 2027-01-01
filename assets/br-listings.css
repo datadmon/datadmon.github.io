@@ -1,0 +1,8 @@
+.br-search{border-top:1px solid var(--line);padding:32px 0 8px}
+.br-search h2{margin-top:0}
+.br-search #br-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;background:var(--tint);padding:20px;border-radius:14px}
+#br-form label{display:grid;gap:6px;font-size:1rem;font-weight:600;margin:0;min-width:0;align-content:end}
+#br-form :is(input,select){font:400 1.05rem var(--text);width:100%;min-width:0;color:var(--ink);background:var(--paper);border:1px solid var(--soft);border-radius:8px;padding:12px}
+#br-est{font-weight:600;margin:18px 0 8px}
+#br-order .btn{color:var(--button-ink);text-decoration:none}
+@media(max-width:560px){.br-search #br-form{grid-template-columns:minmax(0,1fr);padding:16px}}

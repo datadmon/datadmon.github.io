@@ -2,7 +2,7 @@
 title: "Company name to website API: domains, LinkedIn | Daemon Data"
 description: "Company names in, official websites out, with a confidence score and social links. Checked live at each run. 1,000 companies found cost $0.60."
 url: https://datadmon.github.io/actors/company-domain-finder/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -25,7 +25,7 @@ Company names in, official websites out, with a confidence score and social link
 | Hetzner | hetzner.com | Dedicated Servers, Cloud & Hosting from… | 100% |
 | Brompton Bicycle | brompton.com | Brompton - The Foldable City Bike \| Brompton… | 100% |
 
-Four real rows, read on 22 December 2026.
+Four real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/company-domain-finder-preview.csv) · Display columns only.
 
 1,000 companies found cost $0.60
 
@@ -33,7 +33,7 @@ Four real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 8,331 companies found with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 

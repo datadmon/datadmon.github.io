@@ -31,7 +31,7 @@ The boards it searches charge their own price per job, plus a small start fee ea
 
 [Open on Apify](https://apify.com/data_daemon/india-jobs-mcp)
 
-Listing and fields checked 30 December 2026.
+Listing and fields checked 1 January 2027.
 
 ## The ten boards behind it
 

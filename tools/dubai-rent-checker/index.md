@@ -2,87 +2,89 @@
 title: "Dubai rent checker 2026: signed rents by area and size | Daemon Data"
 description: "Compare your rent with Dubai contracts registered from October to December 2026: middle value and range by area and flat size. Free, no sign-up."
 url: https://datadmon.github.io/tools/dubai-rent-checker/
-updated: 2026-12-25
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # Dubai rent checker: what tenants really signed for
 
-Asking rents are what landlords hope for. These are the rents in contracts registered from October to 21 December 2026.
+Compare your flat with leases registered from October to 31 December 2026. Our final read ended at 23:50 Dubai time.
+
+[Check district coverage and download free 2026 CSVs](https://datadmon.github.io/data/dubai-2026/#district)
 
 ## Rents on new leases fell. Renewals did not.
 
-For flats in the same area and size band, a new lease was **10.6% cheaper** in December 2026 than in January 2026. Renewals were **2.8% higher**. The gap between the two has narrowed from about 18% to about 7%.
+For flats in the same area and size band, a new lease was **10.8% cheaper** in December 2026 than in January 2026. Renewals were **2.3% higher**. The gap between the two has narrowed from about 18% to about 7%.
 
 ### Show the numbers
 
 | Month | New leases | Renewals |
 |---|---|---|
 | Jan | 100.0 | 100.0 |
-| Feb | 101.3 | 101.2 |
-| Mar | 99.7 | 101.3 |
-| Apr | 93.7 | 100.6 |
-| May | 90.8 | 101.4 |
-| Jun | 88.9 | 101.3 |
-| Jul | 88.9 | 101.4 |
-| Aug | 88.6 | 102.1 |
-| Sep | 89.6 | 102.3 |
-| Oct | 90.1 | 102.0 |
-| Nov | 89.9 | 102.0 |
-| Dec | 89.4 | 102.8 |
+| Feb | 101.4 | 101.2 |
+| Mar | 99.5 | 101.3 |
+| Apr | 93.4 | 100.6 |
+| May | 90.7 | 101.5 |
+| Jun | 88.7 | 101.4 |
+| Jul | 88.8 | 101.4 |
+| Aug | 88.5 | 102.1 |
+| Sep | 89.5 | 102.3 |
+| Oct | 90.0 | 102.0 |
+| Nov | 90.0 | 102.0 |
+| Dec | 89.2 | 102.3 |
 
-January 2026 = 100. Median rent by area and size band, weighted by contracts; only bands with at least 10 contracts in every month (143,438 new leases, 267,015 renewals). December runs to 21 December 2026.
+January 2026 = 100. Median rent by area and size band, weighted by contracts; only bands with at least 10 contracts in every month (149,784 new leases, 277,884 renewals). Registrations on December 31 stop at 23:50 Dubai time.
 
 ## Where rents moved
 
-The fall was largest in the newer high-rise areas: Dubai Creek Harbour −17%, Business Bay −17%, Dubai Hills Estate −16%, Dubai Marina −15%, JVC −15%, Downtown Dubai −14%. International City went the other way, +4%.
+The fall was largest in the newer high-rise areas: Dubai Creek Harbour −18%, Dubai Hills Estate −18%, Business Bay −17%, Dubai Marina −16%, JVC −15%, Downtown Dubai −14%. International City went the other way, +5%.
 
-The 40 areas with the most flat contracts, October to 21 December 2026
+The 40 areas with the most flat contracts, October to 31 December 2026
 
 | Area | Contracts | New leases | Renewals | Renewal against new |
 |---|---|---|---|---|
-| Jumeirah Village Circle (JVC) Al Barsha South Fourth | 7,170 | −15% | 0% | −6% |
-| International City Al Warsan First | 6,222 | +4% | +6% | −8% |
-| Al Furjan, Discovery Gardens Jabal Ali First | 5,781 | −8% | +6% | −7% |
-| Business Bay | 4,882 | −17% | +1% | −6% |
-| Dubai Marina, JBR Marsa Dubai | 4,875 | −15% | −1% | −1% |
-| Dubai Silicon Oasis Nadd Hessa | 3,584 | −7% | +3% | −10% |
-| Arjan Al Barshaa South Third | 3,319 | −14% | +4% | −9% |
-| Sobha Hartland, MBR City Al Merkadh | 3,248 | −17% | −2% | +5% |
-| Al Nahda Second | 3,060 | −1% | +3% | −11% |
-| Deira, Al Murar Al Mararr | 2,642 | −14% | 0% | +8% |
-| Al Barsha First | 2,638 | −7% | +3% | −1% |
-| Downtown Dubai Burj Khalifa | 2,560 | −14% | −9% | −1% |
-| Al Karama | 2,492 | −9% | +1% | −7% |
-| Al Nahda First | 2,413 | −10% | +6% | −9% |
-| Al Jaddaf Al Jadaf | 2,388 | −7% | −1% | −10% |
-| Warsan Fourth | 2,354 | −13% | +1% | −13% |
-| Deira, Al Muraqqabat Al Murqabat | 2,323 | +6% | +4% | −1% |
-| Muhaisanah Fourth | 2,264 | +7% | 0% | −24% |
-| Mankhool | 2,250 | −7% | +3% | −4% |
-| Al Qusais | 2,212 | −8% | +2% | −11% |
-| Dubai Sports City Al Hebiah Fourth | 2,160 | −11% | +1% | −4% |
-| Jumeirah Lakes Towers (JLT) Al Thanyah Fifth | 2,106 | −12% | −2% | 0% |
-| Al Warqa First | 2,060 | −3% | +1% | −13% |
-| Dubailand Residence Complex Wadi Al Safa 5 | 1,873 | −9% | +4% | −8% |
-| Dubai Production City (IMPZ) Me'Aisem First | 1,868 | −8% | −3% | −12% |
-| Al Qusais Industrial Fifth | 1,735 | 0% | −1% | −12% |
-| Al Raffa | 1,719 | −12% | +3% | −4% |
-| Dubai Creek Harbour Al Khairan First | 1,702 | −17% | +1% | +2% |
-| Al Goze Industrial Second | 1,694 | +7% | +1% | −9% |
-| Dubai Hills Estate Hadaeq Sheikh Mohammed Bin Rashid | 1,637 | −16% | +8% | −1% |
-| Dubai South Madinat Al Mataar | 1,509 | −12% | −3% | +2% |
-| Barsha Heights (Tecom) Al Thanyah First | 1,381 | −8% | +4% | −7% |
-| Mirdif | 1,334 | 0% | +3% | −13% |
-| Al Suq Al Kabeer | 1,297 | −13% | −2% | −1% |
-| Al Satwa | 1,210 | −10% | −5% | −13% |
-| Naif | 1,160 | +1% | +3% | +7% |
-| Jumeirah Village Triangle (JVT) Al Barsha South Fifth | 1,114 | −14% | +4% | −4% |
-| Hor Al Anz | 1,078 | +8% | −5% | +7% |
-| Al Muteena | 1,076 | −2% | 0% | −6% |
-| Liwan Wadi Al Safa 2 | 1,036 | −8% | +7% | −6% |
+| Jumeirah Village Circle (JVC) Al Barsha South Fourth | 7,899 | −15% | +1% | −6% |
+| International City Al Warsan First | 6,991 | +5% | +6% | −8% |
+| Al Furjan, Discovery Gardens Jabal Ali First | 6,454 | −8% | +5% | −7% |
+| Business Bay | 5,358 | −17% | −1% | −6% |
+| Dubai Marina, JBR Marsa Dubai | 5,245 | −16% | −1% | −1% |
+| Dubai Silicon Oasis Nadd Hessa | 4,011 | −8% | +3% | −8% |
+| Arjan Al Barshaa South Third | 3,634 | −15% | +5% | −9% |
+| Sobha Hartland, MBR City Al Merkadh | 3,548 | −17% | −2% | +5% |
+| Al Nahda Second | 3,505 | −1% | +3% | −11% |
+| Deira, Al Murar Al Mararr | 3,270 | −14% | 0% | +9% |
+| Al Karama | 2,952 | −9% | +2% | −8% |
+| Al Barsha First | 2,943 | −7% | +4% | −2% |
+| Muhaisanah Fourth | 2,776 | +7% | −7% | −29% |
+| Downtown Dubai Burj Khalifa | 2,747 | −14% | −9% | −1% |
+| Al Nahda First | 2,700 | −9% | +6% | −10% |
+| Al Jaddaf Al Jadaf | 2,637 | −8% | −1% | −9% |
+| Deira, Al Muraqqabat Al Murqabat | 2,604 | +5% | +3% | −2% |
+| Warsan Fourth | 2,604 | −12% | +1% | −13% |
+| Mankhool | 2,523 | −7% | +2% | −3% |
+| Al Qusais | 2,473 | −7% | +3% | −12% |
+| Dubai Sports City Al Hebiah Fourth | 2,375 | −11% | +1% | −3% |
+| Al Warqa First | 2,368 | −2% | 0% | −14% |
+| Jumeirah Lakes Towers (JLT) Al Thanyah Fifth | 2,316 | −12% | −2% | +1% |
+| Dubailand Residence Complex Wadi Al Safa 5 | 2,093 | −9% | +4% | −8% |
+| Dubai Production City (IMPZ) Me'Aisem First | 2,052 | −8% | −3% | −12% |
+| Al Qusais Industrial Fifth | 2,023 | +1% | −1% | −12% |
+| Al Raffa | 1,910 | −12% | +3% | −4% |
+| Al Goze Industrial Second | 1,890 | +7% | +1% | −9% |
+| Dubai Creek Harbour Al Khairan First | 1,827 | −18% | +1% | +2% |
+| Dubai Hills Estate Hadaeq Sheikh Mohammed Bin Rashid | 1,785 | −18% | +7% | −1% |
+| Dubai South Madinat Al Mataar | 1,679 | −12% | −1% | +3% |
+| Barsha Heights (Tecom) Al Thanyah First | 1,525 | −8% | +4% | −7% |
+| Al Suq Al Kabeer | 1,512 | −11% | −2% | −3% |
+| Mirdif | 1,485 | +1% | +3% | −11% |
+| Al Satwa | 1,413 | −11% | −6% | −12% |
+| Naif | 1,381 | +1% | +3% | +4% |
+| Al Muteena | 1,239 | −1% | +2% | −6% |
+| Hor Al Anz | 1,210 | +4% | 0% | +7% |
+| Jumeirah Village Triangle (JVT) Al Barsha South Fifth | 1,208 | −14% | +9% | −3% |
+| Liwan Wadi Al Safa 2 | 1,165 | −8% | +7% | −6% |
 
-The 40 areas with the most flat contracts from October to 21 December 2026. New leases and renewals: November and December against January and February, same size bands. Renewal against new: −5% means a renewed contract was 5% cheaper than a new one of the same size, October to December. n/a: too few contracts to compare.
+The 40 areas with the most flat contracts from October to 31 December 2026. New leases and renewals: November and December against January and February, same size bands. Renewal against new: −5% means a renewed contract was 5% cheaper than a new one of the same size, October to December. n/a: too few contracts to compare.
 
 ## Dubai rents from 2012 to 2026
 
@@ -172,7 +174,7 @@ All of it as files, free to use with a link to this page: [rents by area, bedroo
 
 ### Did rents in Dubai fall in 2026?
 
-Rents on new leases did. Comparing flats in the same area and size band, a new lease was 10.6% cheaper in December (to 21 December 2026) than in January 2026. Most of the fall came between March and June; since July the level has moved by about two points. Renewed contracts were 2.8% higher than in January. The register service has no 2025 figures, so a seasonal part cannot be ruled out.
+Rents on new leases did. Comparing flats in the same area and size band, a new lease was 10.8% cheaper in December (to 31 December 2026) than in January 2026. Most of the decline came between March and June. December 31 ends at 23:50 Dubai time. Renewed contracts were 2.3% higher than in January. This comparison does not adjust for seasonal changes.
 
 ### How much have rents in Dubai risen since 2021?
 
@@ -192,24 +194,24 @@ The checker compares by area and size only. Age, floor, view, furniture, parking
 
 ### How is this calculated?
 
-- Source: the rent contracts that the Dubai Land Department publishes from Ejari, read with our [Dubai rent contracts tool](https://datadmon.github.io/actors/dubai-rent-contracts/) for every registration day from 1 January to 21 December 2026: 1,126,914 rows of all property types.
-- Used here: 512,568 contracts for one flat and about one year (200,681 new, 311,887 renewed), with a stated area, a size of 15 to 600 sqm and a rent of AED 10,000 to 2,000,000 a year. Contracts for several units are left out because the register repeats the whole amount for each unit.
-- The register prints a lease once for every project on the same plot, up to 12 times (Creek Beach). It counts once here. **Corrected on 24 December 2026:** before, the copies were counted too, which showed a fall of 12.6% instead of 10.6% and too many contracts in Downtown Dubai and Dubai Creek Harbour. The official file with contract numbers now confirms the rule: for leases that start from April to September 2026 the two counts are 0.9% apart.
+- Source: the rent contracts that the Dubai Land Department publishes from Ejari, read with our [Dubai rent contracts tool](https://datadmon.github.io/actors/dubai-rent-contracts/) for every registration day from 1 January to 31 December 2026: 1,160,707 rows of all property types.
+- Used here: 526,437 estimated leases for one flat and about one year (206,235 new, 320,202 renewed), with a stated area, a size of 15 to 600 sqm and a rent of AED 10,000 to 2,000,000 a year. Contracts for several units are left out because the register repeats the whole amount for each unit.
+- A single lease can appear under several project names. We count repeated names using the [statistical grouping rule](https://datadmon.github.io/data/dubai-2026/README.md). These estimates can differ from the grouped export, especially in Remraam. We removed project copies on 24 December. The January 1 update also accounts for repeated names.
 - The middle value is the median. A size band needs at least 15 contracts to be shown. Sizes are grouped in 9 bands.
 - Areas are the Land Department's official ones; the everyday names were matched by the projects in the contracts. An official area can hold more than one community.
 - These are past contracts, not a valuation or legal advice. The checker runs in your browser and sends nothing.
 
-## Free tables: 102 areas, every month of 2026
+## Free tables for 103 Dubai rent areas
 
-Rents on new flat leases fell by about 11% between January and December 2026, while renewals rose by about 3%. The files behind that, free to use with a link to this page:
+Compare monthly counts for one area or download the [2026 rent and sale tables](https://datadmon.github.io/data/dubai-2026/). Each file contains groups of registrations.
 
-- [Rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (CSV, 8,049 rows from 453,532 contracts, new and renewed leases apart)
+- [Rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) (CSV, 8,167 rows from 467,026 estimated leases)
 - [Rent index by month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-index.csv) (CSV, January = 100)
-- [Sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (CSV, 1,512 rows from 125,405 sales, price per square metre included)
-- [Area names in the two registers](https://datadmon.github.io/data/dubai-2026/dubai-area-names-sales-and-rents.csv) (CSV, 110 areas: Dubai Marina is Marsa Dubai in the rent register, JVC is Al Barsha South Fourth)
+- [Sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) (CSV, 1,514 rows from 130,827 sales, price per square metre included)
+- [Area names in the two registers](https://datadmon.github.io/data/dubai-2026/dubai-area-names-sales-and-rents.csv) (CSV, 111 area pairs. Dubai Marina is Marsa Dubai in the rent register, JVC is Al Barsha South Fourth)
 
-[How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md). They hold medians, no single contract. December runs to the 21st (rents) and the 22nd (sales). All tables, with the years since 2012, are also [one dataset on Hugging Face](https://huggingface.co/datasets/daemondata/dubai-ejari-rents-and-property-prices), under the CC BY 4.0 licence.
+[How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md). December 31 is partial. The last sales read ended at 23:16 and rents at 23:50, Dubai time. All tables, with the years since 2012, are also [one dataset on Hugging Face](https://huggingface.co/datasets/daemondata/dubai-ejari-rents-and-property-prices), under the CC BY 4.0 licence.
 
-## Take the contracts home
+## Get individual rent rows
 
-1,000 rent rows cost $2. [Export the ones behind this page](https://apify.com/data_daemon/dubai-rent-contracts?utm_source=daemon-site&utm_medium=tool&utm_campaign=rent-checker), open the [free sample file](https://datadmon.github.io/dubai-property-data/#free-sample-files), or read [rents by area in November 2026](https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/).
+1,000 rent rows cost $2. [See the paid rent export](https://apify.com/data_daemon/dubai-rent-contracts?utm_source=daemon-site&utm_medium=tool&utm_campaign=rent-checker), open the [free sample file](https://datadmon.github.io/dubai-property-data/#free-sample-files), or read [rents by area in November 2026](https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/).

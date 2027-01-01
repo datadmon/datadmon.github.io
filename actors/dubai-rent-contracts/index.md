@@ -1,25 +1,27 @@
 ---
 title: "Dubai rent contracts API: signed Ejari rents (DLD) | Daemon Data"
-description: "Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2."
+description: "Get Dubai Ejari rent rows by area, size and lease type. Quote our 2026 archive or live 2027 records for free. 1,000 rent rows cost $2."
 url: https://datadmon.github.io/actors/dubai-rent-contracts/
-updated: 2026-12-31
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # Dubai rent contracts API
 
-Signed Dubai leases from Ejari: yearly rent, size, area, new or renewed. The register grows every working day. 1,000 rent rows cost $2.
+Get Dubai Ejari rent rows by area, size and lease type. Quote our 2026 archive or live 2027 records for free. 1,000 rent rows cost $2.
 
-From 1 January to 22 December 2026 our Ejari copy contains **1,131,084 register rows**. Grouping them with **oneRowPerContract** gives **892,333 rows**. The register marks 43% of those as new.
+[Explore districts](https://datadmon.github.io/data/dubai-2026/#district)[Get a free quote](https://datadmon.github.io/dubai-property-data/#quote-menu)[500-row samples](https://datadmon.github.io/dubai-property-data/#free-sample-files)
 
-The register has no public contract ID. Grouping combines matching units on a lease and repeated project records. The count is an estimate. The medians use single-unit flats with annual rent from AED 10,000 to AED 2 million. 40 of our 40 checks from 8 November to 24 December 2026 returned rows.
+From 1 January to 31 December 2026 our Ejari copy contains **1,160,707 register rows**. Grouping them with **oneRowPerContract** gives **916,071 rows**. The register marks 43% of those as new.
+
+The register has no public contract ID. Grouping combines matching units on a lease and repeated project records. The count is an estimate. The medians use single-unit flats with annual rent from AED 10,000 to AED 2 million. The last read ended at 23:50 Dubai time on 31 December. Later registrations are missing. 43 of our 43 checks from 8 November to 28 December 2026 returned rows.
 
 | Flat, median rent a year | New lease | Renewal |
 |---|---|---|
 | Jan to Mar | AED 69,000 | AED 57,330 |
 | Apr to Jun | AED 65,000 | AED 58,000 |
 | Jul to Sep | AED 66,000 | AED 60,000 |
-| 1 Oct to 22 Dec | AED 65,000 | AED 60,000 |
+| 1 Oct to 31 Dec | AED 65,000 | AED 59,972 |
 
 | Registered | Area | Type | Lease | Size | Rent a year |
 |---|---|---|---|---|---|
@@ -30,7 +32,7 @@ The register has no public contract ID. Grouping combines matching units on a le
 | 15 Dec 2026 | Muhaisanah Fourth | Flat | Renewed | 105 sqm | AED 45,999 |
 | 15 Dec 2026 | Al Mamzer | Flat | New | 69 sqm | AED 53,000 |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/dubai-rent-contracts-preview.csv) · Display columns only.
 
 1,000 rent rows cost $2
 
@@ -38,7 +40,11 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 2,500 rent rows at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+
+[Check rent rows by district](https://datadmon.github.io/data/dubai-2026/#district)
+
+[Copy a free quote input](https://datadmon.github.io/dubai-property-data/#quote-menu) · [Free CSVs](https://datadmon.github.io/data/dubai-2026/)
 
 ## Measured on 8 Nov 2026
 
@@ -123,7 +129,7 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/dubai
 
 | Field | What it does |
 |---|---|
-| `fromDate` | Start of the range (included), `YYYY-MM-DD` (DD/MM/YYYY also accepted), matched against the date chosen in **Date type** (registration date by default). Leave empty to use **Days back** instead, so a scheduled run never needs a date edit. |
+| `fromDate` | Start of the range (included), `YYYY-MM-DD` (DD/MM/YYYY also accepted), matched against the date chosen in **Date type** (registration date by default). Leave empty to use **Days back** instead, so a scheduled run never needs a date edit. Registration dates start on 1 January 2026: contracts registered in 2026 come from our copy of the official register, those of 2027 are read live from DLD. |
 | `toDate` | End of the range (included), `YYYY-MM-DD`. Defaults to today (UTC). |
 | `daysBack` | Used when **From date** is empty: the last N days up to **To date** (or today), both ends included, so N=1 covers yesterday and today. Dubai registers about 5,000 rent contract rows per working day (about 25,000-30,000 a week, Nov 2026). For a daily scheduled feed use 2 with **Only new contracts** on. |
 | `dateType` | Which contract date the range applies to. `registrationDate` (default) gives a clean daily feed of newly registered contracts; `startDate` finds leases starting in the range; `endDate` finds leases expiring in the range (renewal and churn prospecting). |
@@ -136,8 +142,8 @@ MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/dubai
 | `sort` | Order by registration time. With **Max items** set, `newestFirst` returns the latest contracts. |
 | `includeArabic` | Add an `arabic` object with the Arabic area, project, property type and landmark names. |
 | `maxItems` | Most rows to save, 0 = all in the range, 200 by default. At $0.002 per row, rows after 149,000 are free. Lower prices buy more paid rows. With 0 here and **Only new contracts** off, a run below the quoted cost or below $299 for a capped range (not checked with **One row per contract** or **Property sub-types**), or whose timeout is too short, is refused before its first row (nothing saved or charged). Check Billing > Limits. |
-| `estimateOnly` | Counts rows and cost at your plan's price. Nothing is saved or charged. The count is an upper bound before contract merging and sub-type filters. Registration dates before 1 January of the current year are not available and are left out. One run costs at most $299. For a capped job set Maximum cost per run to $299. Separate runs are capped separately. |
-| `onlyNew` | For scheduled runs: skip (and do not charge) rows that an earlier only-new run with the same **State name** and filters already delivered. The memory holds rows registered in the last 120 days: a registration-date range that starts earlier is refused before its first row (nothing saved or charged), so export older dates with this off. |
+| `estimateOnly` | Counts rows and cost at your plan's price, using our copy for 2026 and the DLD gateway for 2027. Nothing is saved or charged. The count is an upper bound before contract merging and sub-type filters. Registration dates before 1 January 2026 are not available and are left out. One run costs at most $299. For a capped job set Maximum cost per run to $299. Separate runs are capped separately. |
+| `onlyNew` | For scheduled runs: skip (and do not charge) rows that an earlier only-new run with the same **State name** and filters already delivered. The memory holds rows registered in the last 120 days: a registration-date range that starts earlier is refused before its first row (nothing saved or charged), so export older dates with this off. In a feed by lease start or lease end a row stays remembered until 120 days after the feed last met it. |
 | `stateName` | Name of the only-new memory. Use a different name for each independent feed. |
 
 ## Price

@@ -1,0 +1,40 @@
+.districts [hidden]{display:none!important}
+.districts{margin-top:clamp(1.6rem,4vw,3.6rem);padding-bottom:2rem}
+.districts h1{font-size:clamp(2.1rem,4.4vw,3.45rem);max-width:17ch;margin-bottom:18px}
+.districts h2{margin-bottom:16px}
+.districts h3{margin-bottom:14px}
+.districts p{max-width:43em}
+.dd-start,.dd-report,.dd-orders{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start;gap:clamp(24px,5.6vw,78px)}
+.dd-start>section{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--cyan-line);border-radius:15px;padding:22px clamp(16px,3vw,30px) 8px;box-shadow:0 16px 40px -26px var(--shade)}
+.dd-start h2{font-size:1.42rem}
+.dd-start>section a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 0;border-top:1px solid var(--line);text-decoration:none}
+.dd-start>section a:hover strong,.dd-start>section a:focus-visible strong{text-decoration:underline;text-decoration-color:var(--cyan-line);text-underline-offset:3px}
+.dd-start small,.dd-count{display:block;font-size:1rem;line-height:1.35;color:var(--soft)}
+.dd-count{text-align:right;white-space:nowrap}
+.dd-count b{display:block;color:var(--ink)}
+.districts>section{margin-top:clamp(2.4rem,5vw,4.6rem);border-top:1px solid var(--line);padding-top:clamp(2rem,4vw,3.3rem)}
+.dd-pickers{display:flex;align-items:end;gap:12px 24px;flex-wrap:wrap;margin-bottom:26px}
+.dd-pickers>a{align-self:flex-end;padding-bottom:8px}
+.districts label{display:grid;gap:6px;max-width:100%;font-weight:600;margin-bottom:0}
+.districts select{max-width:100%;min-width:0;width:100%;padding:11px 30px 11px 12px;font:400 1.06rem var(--text);border:1px solid var(--soft);border-radius:8px;background:var(--paper);color:var(--ink)}
+#dd-heading{font:600 1.22rem/1.4 var(--display)}
+.dd-totals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 24px;padding:20px;border-radius:12px;background:var(--tint);font-size:1.04rem;line-height:1.3}
+.dd-totals strong{display:block;font:650 clamp(1.5rem,2.9vw,2.2rem) var(--display);padding-bottom:4px}
+.dd-report .small:has(+ #dd-aliases){margin-bottom:4px}
+#dd-aliases{font-size:1rem}
+.dd-months table{border-collapse:collapse;width:100%;line-height:1.3;font-size:1.03rem}
+.dd-months caption{text-align:left;font-weight:600;margin-bottom:12px}
+.dd-months td,.dd-months th{border-bottom:1px solid var(--line);padding:5px 10px;text-align:left}
+.dd-months .num{text-align:right}
+.dd-months tbody th{font-weight:400}
+.dd-months thead{background:var(--tint)}
+.dd-orders{margin-top:24px}
+.dd-orders>section{padding:clamp(16px,3vw,28px);background:var(--tint);border-radius:15px;min-width:0}
+.dd-orders p{margin-block:1rem}
+.dd-orders p:last-child{margin-bottom:0}
+.dd-orders details{margin-top:12px}
+.dd-orders summary{cursor:pointer;font-weight:600}
+.dd-orders pre{margin-top:8px;background:var(--paper)}
+.dd-orders p+h3{margin-top:2rem}
+.districts>.prose h2{margin-top:0}
+@media(max-width:800px){.dd-start,.dd-report,.dd-orders{grid-template-columns:minmax(0,1fr);gap:24px}.dd-start h1{max-width:none}.dd-pickers label{width:100%}.dd-start>section a{padding-block:11px}.dd-totals{padding:16px}.dd-totals strong{font-size:1.6rem}.dd-months td,.dd-months th{padding-block:7px}.dd-orders .btn{width:100%;text-align:center}}

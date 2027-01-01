@@ -2,13 +2,15 @@
 title: "MCA company data API: CIN lookup and directors | Daemon Data"
 description: "Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3."
 url: https://datadmon.github.io/actors/india-company-data/
-updated: 2026-12-30
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # MCA company data API
 
 Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3.
+
+Check a list of CINsAPI input
 
 Three companies by CIN took **7 seconds** at the median in our checks to 24 December 2026, for all three together.
 
@@ -20,7 +22,7 @@ Three companies by CIN took **7 seconds** at the median in our checks to 24 Dece
 | Infosys Limited | L85110KA1981PLC013115 | Active | Karnataka | 2 Jul 1981 | ₹2,029.1 crore |
 | Reliance Industries Limited | L17110MH1973PLC019786 | Active | Maharashtra | 8 May 1973 | ₹13,532.5 crore |
 
-Three real rows, read on 22 December 2026.
+Three real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/india-company-data-preview.csv) · Display columns only.
 
 1,000 companies cost $3
 
@@ -28,7 +30,7 @@ Three real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 Check a list before you run
 

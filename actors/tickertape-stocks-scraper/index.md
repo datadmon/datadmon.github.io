@@ -2,7 +2,7 @@
 title: "Tickertape API: NSE and BSE stock fundamentals | Daemon Data"
 description: "Indian stock profiles: ten years of financials, ratios, shareholding, peers. Read live at each run. 1,000 full profiles cost $20."
 url: https://datadmon.github.io/actors/tickertape-stocks-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -20,7 +20,7 @@ Reliance, TCS and HDFC Bank; weekends included. For an intraday P/E, divide the 
 | RELIANCE | Reliance Industries Limited | Oil & Gas - Refining &… | ₹1,227.7 | 20.4 | 0.5% |
 | HDFCBANK | HDFC Bank Limited | Private Banks | ₹863.3 | 16.7 | 1.8% |
 
-Three real rows, read on 22 December 2026.
+Three real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/tickertape-stocks-scraper-preview.csv) · Display columns only.
 
 1,000 full profiles cost $20
 
@@ -28,7 +28,7 @@ Three real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 250 full profiles at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 18 Oct 2026
 

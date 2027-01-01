@@ -1,14 +1,14 @@
 ---
-title: "Dubai property data API: DLD sales, Ejari rents | Daemon Data"
-description: "Get a free quote for a month or a year of Dubai sales or Ejari rents. Check the price per run, download 500-row samples and see project fees."
+title: "Dubai property data API for DLD sales and Ejari rents | Daemon Data"
+description: "Download DLD sales and Ejari rents from our 2026 archive or the live 2027 register. Compare free CSVs, sample rows and quotes for a paid export."
 url: https://datadmon.github.io/dubai-property-data/
-updated: 2026-12-29
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # Dubai property data
 
-Download registered sales, signed rents and building projects from the Dubai Land Department as CSV or JSON. Get a free quote for a month or a year of sales or rents.
+Check a free sample, then quote a district or a whole year. Sales and rents are available from our 2026 copy and the live 2027 DLD register.
 
 What a full export costs
 
@@ -59,9 +59,11 @@ Dubai building projects, read on 22 December 2026
 
 ## What a full export costs
 
-Even for a whole year, one run costs **at most $199 for sales or $299 for rents**. Set **Maximum cost per run** to that amount and check you have that much left under **Billing, Limits**. Below the cap, you pay by the row.
+One run costs **at most $199 for sales or $299 for rents**, even for a year. For smaller orders, use the lower amount in your quote. Check **Maximum cost per run** and your remaining allowance under **Billing, Limits** before exporting.
 
-Until 31 December 2026, DLD’s server can time out on a whole year of rents in one run, and from 1 January 2027 (Dubai time) we read 2026 from our stored copy.
+**Which file do you need?** [Download free district tables](https://datadmon.github.io/data/dubai-2026/) for typical prices. For individual registrations, open the free quote inputs or inspect 500 sample rows first.
+
+Our 2026 copy contains **217,208 transactions** and **1,160,707 rent unit rows**. The last reads on December 31 ended at 23:16 for sales and 23:50 for rents, Dubai time. Later registrations and corrections can be missing. [Read the snapshot notes](https://datadmon.github.io/data/dubai-2026/README.md).
 
 For building projects, [check the price and limit the number of rows](https://datadmon.github.io/actors/dubai-real-estate-projects/) before you run the export. The projects tool has no free quote mode.
 
@@ -69,37 +71,35 @@ Looking for one building or community? [Check how many sales match your area or 
 
 ### Plan a 2026 Dubai transaction export
 
-The planner counts transactions from 1 January to 24 December 2026. Choose a different last day to request a fresh count. The Actor build checked on 27 December stores 1 January to 22 December 2026. The live gateway serves dates in the current Dubai year. Check coverage in a fresh quote.
+The planner counts transactions from 1 January to 31 December 2026. Choose a different last day to request a fresh count. **31 December is partial.** The last read finished at 23:16:29 Dubai time. Transactions registered later that day are missing. Check the dates in your quote.
 
 The default timeout is 120 minutes. Saved tasks keep their own timeout. Copying `readyInput` from a quote leaves Apify’s timeout and maximum cost unchanged. Compare both with the quote in `ESTIMATE` before paying. A run that stopped after saving rows may have charged for them. Check that run before ordering the same dates again.
 
-### Examples from 8 December 2026
+## Free quotes for 2026 exports
 
 Use the quote input under each example for a current count. Rent estimates count unit rows. Turn on `oneRowPerContract` to merge units and project copies of a lease when you export.
 
 | Export | Rows | Costs |
 |---|---|---|
-| Rents |  |  |
-| All rents of 2026 | 1,080,729 | at most $299 on Scale |
-| New home leases of 2026 | 359,843 | at most $299 on Scale |
-| Commercial rents of 2026 | 241,809 | at most $299 on Scale |
-| All rents of November 2026 | 100,166 | $170.29 on Scale |
-| Business Bay rents of 2026 | 51,298 | $87.21 on Scale |
-| Sales |  |  |
-| Sales, mortgages and gifts of 2026 | up to 201,603 | at most $199 on Scale |
-| Sales of 2026 | up to 147,673 | at most $199 on Scale |
-| Off-plan sales of 2026 | up to 98,466 | up to $167.40 on Scale |
-| Ready sales of 2026 | up to 49,207 | up to $98.42 on Starter |
-| Mortgages of 2026 | up to 44,767 | up to $89.54 on Starter |
-| Sales, mortgages and gifts of November 2026 | up to 21,313 | up to $42.63 on Starter |
-| Abu Dhabi |  |  |
-| Abu Dhabi sales of 2026 | 29,758 | $59.52 on Starter |
+| Ejari rent rows |  |  |
+| All Ejari unit rows | 1,160,707 | at most $299 on Scale |
+| New residential leases | 384,480 | at most $299 on Scale |
+| Commercial leases | 261,078 | at most $299 on Scale |
+| November unit rows | 100,108 | $170.19 on Scale |
+| Business Bay | 55,438 | $94.25 on Scale |
+| Dubai Marina (Marsa Dubai) | 23,285 | $46.57 on Starter |
+| DLD transactions |  |  |
+| Sales, mortgages and gifts | 217,208 | at most $199 on Scale |
+| Sales only | 159,193 | at most $199 on Scale |
+| Off-plan sales | 106,898 | $181.73 on Scale |
+| Ready sales | 52,295 | $88.91 on Scale |
+| Mortgages | 48,064 | $96.13 on Starter |
 
-Quotes of 8 December 2026, rounded up to cents on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. [Apify’s prices](https://apify.com/pricing), read 24 December 2026.
+Quotes of 1 January 2027, rounded up to cents on the smallest Apify plan that can pay them. Apify bills you through a monthly plan, and each plan has a ceiling. Free stops at $5 a month. Starter is $19, all of it usable, and goes up to $100. Scale is $199, all usable, up to $1,000, and our Dubai rows cost 15% less on it. Business is $999, all usable, up to $5,000, and 30% less. The limit starts at the plan’s own amount, so raise it under Billing, Limits before a large run. [Apify’s prices](https://apify.com/pricing), read 1 January 2027.
 
-In this table “2026” runs from 1 January to 8 December. Rent counts are unit rows before merging contracts. A sales quote can include extra days, so the exported file may be smaller.
+The year ends with a partial December 31. Rents count unit rows before grouping. Each input below the export name requests a free quote. Default runs are paid.
 
-The Dubai register itself answers for the current year only. Check the dates shown in the quote before ordering the final days of December. Abu Dhabi has sales back to January 2019.
+The run status shows the count. Open the ESTIMATE record for the spending limit and timeout. The quote saves no paid rows. [Abu Dhabi sales](https://datadmon.github.io/actors/abu-dhabi-property-transactions/) use a separate register.
 
 ## From sample to full file
 
@@ -121,7 +121,7 @@ No form, no account. Read on 9 November 2026 from the Dubai Land Department’s 
 
 **Can I trace the same flat across sales?** The register has no reliable unit ID. In the [500 sale records](https://datadmon.github.io/data/dubai/dld-sales-sample-500.csv), every `propertyId` is zero and 74 give a `parcelId`. Several homes can share one plot. For comparable sales, match project, property type, bedrooms and floor area.
 
-**2026 medians through part of December.** [Flat rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) cover 453,532 Ejari contracts through 21 December. [Flat and villa sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) cover 125,405 sales through 22 December. Both files are free to use with a link. [How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md).
+**2026 medians by district.** [Flat rents by area, size and month](https://datadmon.github.io/data/dubai-2026/dubai-rents-2026-by-area-size-month.csv) cover 467,026 estimated flat leases. [Flat and villa sale prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv) cover 130,827 qualifying sales. December 31 is partial in both tables. [How the tables are made](https://datadmon.github.io/data/dubai-2026/README.md).
 
 ### The same area under two names
 
@@ -154,7 +154,7 @@ Dubai Marina is "Marsa Dubai" in the rent register, Jumeirah Village Circle is "
 | Meydan One | MEYDAN ONE | Al Merkadh |
 | Al Jaddaf waterfront | JADDAF WATERFRONT | Al Jadaf |
 
-All 110 matched areas are in [one CSV](https://datadmon.github.io/data/dubai-2026/dubai-area-names-sales-and-rents.csv), 75 of them with two names.
+Find all 111 area pairs in [one CSV](https://datadmon.github.io/data/dubai-2026/dubai-area-names-sales-and-rents.csv). In 76 pairs the names differ. [Look up a district and its monthly counts](https://datadmon.github.io/data/dubai-2026/#district).
 
 ## New rows every day
 
@@ -178,11 +178,11 @@ The [Python archive script](https://datadmon.github.io/data/dubai/dubai_2026_arc
 ## What to watch for in the rows
 
 - **One lease, many rows.** Each unit can repeat the whole rent. DLD can also list the same lease under several project names. Set `oneRowPerContract` to merge both kinds of repeats before adding up rents.
-- **Registration is not move-in.** Rents are picked by registration date. Of 5,511 rows registered for Business Bay in October 2026, 1,496 have a lease that starts in another month. Use `"dateType": "startDate"` if you need that instead.
-- **The quote can be high.** For sales it reads a few extra days around your range. The October 2026 quote allowed 23,904 rows; the export saved 17,562.
-- **A portfolio mortgage can repeat its full amount.** In our copy from 1 January through 22 December 2026, 6,804 mortgage rows belonged to 336 multi-row portfolio groups. Each group shared a `transactionNumber`, `transactionDateTime`, `procedure` and AED amount. Check those fields together before adding values. Each property row can be useful even when the amount repeats.
-- **Two sales can share a number.** The 11,902 October sales have 11,900 transaction numbers. Do not remove duplicates by number alone.
-- **Project names repeat.** Of 6,848 off-plan sales in October, 4,105 matched a project by name and 1,962 by name and area. Check the doubtful ones.
+- **Registration is not move-in.** Rents are picked by registration date. Of 5,509 rows registered for Business Bay in October 2026, 1,494 have a lease that starts in another month. Use `"dateType": "startDate"` if you need that instead.
+- **A live quote can be high.** For 2027 sales the gateway reads a few extra days around your range. An earlier live quote for October 2026 allowed 23,904 rows and delivered 17,562. Our December 31 snapshot has 17,525 for that month.
+- **A portfolio mortgage can repeat its full amount.** In our 2026 copy, 6,913 mortgage rows fall into 360 groups with repeated values. Each group shared a `transactionNumber`, `transactionDateTime`, `procedure` and AED amount. Check those fields together before adding values. Each property row can be useful even when the amount repeats.
+- **Two sales can share a number.** The 11,865 October sales have 11,863 transaction numbers. Do not remove duplicates by number alone.
+- **Project names repeat.** Our sales lookup found 20 project names used in more than one area. For instance, Capital One appears in both Motor City and Jumeirah Village Circle. Check the area as well as the name.
 - **Filters differ.** `areas` works on rents. Sales ignore it and send the whole city, so filter those by area after the download.
 
 ## Questions and answers
@@ -201,11 +201,11 @@ Sales and rents go back to 1 January 2026, and we store a copy of that year. On 
 
 ### How much is a full month, and how much is a year?
 
-At the list price, 17,562 transaction rows for October 2026 cost about $35.124. The 11,902 sales alone cost about $23.804. For a year, use the single-run prices above. Splitting the year into monthly orders can cost more.
+At the list price, the 17,525 transaction rows in our October 2026 snapshot cost $35.05. The 11,865 sales alone cost $23.73. For a year, use the single-run prices above. Splitting the year into monthly orders can cost more.
 
 ### Why can one Ejari contract appear as many rows?
 
-A contract for several units can repeat the whole rent on every row. The same lease can appear under several project names. Set `oneRowPerContract: true` to merge those rows and pay once for each merged contract.
+A contract for several units can repeat the whole rent on every row. The same lease can appear under several project names. Set `oneRowPerContract: true` to group matching rows before billing. The register has no usable contract number, so repeated project names can still raise the count.
 
 ### Is there personal data?
 
@@ -213,10 +213,10 @@ No. The registers hold no names of owners, buyers, tenants or landlords, no cont
 
 ### How do I get an invoice, and where do I ask for help?
 
-Apify bills your account and issues the invoice; we never see card details. Ask questions in the Issues tab of the tool on Apify, with the input you used. They are usually answered within a day.
+Apify bills your account and issues the invoice; we never see card details. Ask questions in the Issues tab of the tool on Apify, with the input you used. Leave out personal data and credentials.
 
 ## Need something else?
 
 A feed into your own database, several registers in one go, sales and rents joined by community: [describe the job](https://docs.google.com/forms/d/e/1FAIpQLSe6-DIlUBUuXLnb0Wc9U93EiqzFqrXE1RZLo2lzhBN0atbrMQ/viewform) and the volume, and we will say what it costs and when it can run.
 
-Written 9 November 2026, checked 29 December 2026. Costs use the list prices of today; the other counts keep the dates beside them.
+Written 9 November 2026, checked 1 January 2027. Costs use the list prices of today; the other counts keep the dates beside them.

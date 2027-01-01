@@ -26,8 +26,18 @@
     return null;
   }
   const dollars = (micros) => '$' + (micros / 1000000).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 6});
+  // Search the public labels, aliases and fields. Ignore spacing in names such as Viva Real.
+  function wordsOf(text) {
+    return text.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'')
+      .replace(/[^\p{L}\p{N}]+/gu,' ').trim().split(/ +/).filter(Boolean);
+  }
+  function searchKey(text) { return wordsOf(text).join(''); }
+  function matches(key, words) {
+    return words.every(word => key.includes(word) ||
+      (word.length>4 && word.endsWith('s') && key.includes(word.slice(0,-1))));
+  }
   if (typeof document === 'undefined') {
-    if (typeof module !== 'undefined') module.exports = {eventCost, dollars};
+    if (typeof module !== 'undefined') module.exports = {eventCost, dollars, searchKey, wordsOf, matches};
     return;
   }
   const all = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -58,12 +68,13 @@
     const field = box.querySelector('input');
     const chips = all('.chips button', box);
     const items = all('li[data-words]', box);
+    const keys = new Map(items.map(item => [item, searchKey(item.dataset.words)]));
     let chosen = 'all';
     const update = () => {
-      const words = field.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const words = wordsOf(field.value);
       let count = 0;
       for (const item of items) {
-        const fits = words.every((w) => item.dataset.words.includes(w)) && (chosen === 'all' || item.closest('section').dataset.cat === chosen);
+        const fits = matches(keys.get(item), words) && (chosen === 'all' || item.closest('section').dataset.cat === chosen);
         item.hidden = !fits;
         count += fits;
       }
@@ -73,10 +84,13 @@
     };
     const choose = (key) => { chosen = key; chips.forEach((c) => c.setAttribute('aria-pressed', c.dataset.cat === key)); update(); };
     box.querySelector('.finder').hidden = false;
+    box.querySelector('.reset-search')?.addEventListener('click', () => {
+      field.value=''; choose('all'); field.focus();
+    });
     field.addEventListener('input', update);
     chips.forEach((chip) => chip.addEventListener('click', () => choose(chip.dataset.cat)));
     const wanted = location.hash.slice(1);
-    if (chips.some((c) => c.dataset.cat === wanted)) choose(wanted);
+    choose(chips.some((c) => c.dataset.cat === wanted) ? wanted : 'all');
   }
 
   for (const chart of all('[data-chart]')) {
@@ -153,12 +167,25 @@
 
   if (navigator.clipboard) for (const pre of all('pre')) {
     if (pre.closest('.mini')) continue;
+    const pt = !!pre.closest('[lang="pt-BR"]');
+    const label = pt ? 'Copiar' : 'Copy';
     const box = document.createElement('div'); box.className = 'codebox';
-    const button = document.createElement('button'); button.type = 'button'; button.className = 'copy'; button.textContent = 'Copy';
+    const button = document.createElement('button'); button.type = 'button'; button.className = 'copy'; button.textContent = label;
     pre.replaceWith(box); box.append(pre, button);
     button.addEventListener('click', async () => {
-      await navigator.clipboard.writeText(pre.textContent);
-      button.textContent = 'Copied'; setTimeout(() => { button.textContent = 'Copy'; }, 1600);
+      const value = pre.textContent;
+      try {
+        await navigator.clipboard.writeText(value);
+        button.textContent = pre.textContent === value ? (pt ? 'Copiado' : 'Copied') : (pt ? 'Repetir' : 'Copy again');
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(pre);
+        const selected = window.getSelection();
+        selected.removeAllRanges();
+        selected.addRange(range);
+        button.textContent = pt ? 'Selecionado' : 'Selected';
+      }
+      setTimeout(() => { button.textContent = label; }, 1800);
     });
   }
 
@@ -171,6 +198,12 @@
     link.replaceWith(box); frame.focus();
   });
 
-  const open = () => { const box = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (box && box.tagName === 'DETAILS') box.open = true; };
+  const open = () => {
+    if (location.hash.length < 2) return;
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const box = document.getElementById(id);
+    if (box && box.tagName === 'DETAILS') box.open = true;
+  };
   addEventListener('hashchange', open); open();
 })();

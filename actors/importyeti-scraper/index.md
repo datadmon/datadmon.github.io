@@ -2,7 +2,7 @@
 title: "ImportYeti data API: US import records | Daemon Data"
 description: "US bills of lading: importer, supplier, country, weight, containers, cargo. The latest ones at each run. 1,000 shipments cost $2."
 url: https://datadmon.github.io/actors/importyeti-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -27,7 +27,7 @@ Our check reads one importer. 38 of our 41 checks from 4 November to 24 December
 | 12 Dec 2026 | Wal Mart | Expeditors O/B Hangzhou | China | 3,799 kg |
 | 12 Dec 2026 | Wal Mart | Expeditors O/B Hangzhou | China | 4,309 kg |
 
-Six real rows, read on 16 December 2026.
+Six real rows, read on 16 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/importyeti-scraper-preview.csv) · Display columns only.
 
 1,000 shipments cost $2
 
@@ -35,7 +35,7 @@ Six real rows, read on 16 December 2026.
 
 A full $5 Apify credit covers up to 2,499 shipments with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## How many bills will you get?
 

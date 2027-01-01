@@ -2,7 +2,7 @@
 title: "Data guides: Dubai rents, job boards, IPOs, petitions | Daemon Data"
 description: "What each source says and how to get it: Dubai rents and sales, prices per m² in Spain, Indian IPOs and job boards, UK petitions. Every figure is dated."
 url: https://datadmon.github.io/guides/
-updated: 2026-12-28
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 What each source says, how it is made and how to get it. Every number carries the date it was measured.
 
-- [11,902 property sales registered in Dubai in October 2026 How to get Dubai Land Department transactions as JSON or CSV](https://datadmon.github.io/guides/dubai-land-department-transactions-json/)
+- [11,865 property sales registered in Dubai in October 2026 How to get Dubai Land Department transactions as JSON or CSV](https://datadmon.github.io/guides/dubai-land-department-transactions-json/)
 - [AED 65,000 middle rent of a new flat lease in Dubai, November 2026 Dubai rent prices by area, November 2026: what 50,689 Ejari flat contracts show](https://datadmon.github.io/guides/dubai-rent-prices-by-area-ejari/)
 - [€6,053 middle asking price per m² in Madrid, 22 December 2026 Asking prices per m² in Madrid, Valencia and Seville, by neighbourhood (December 2026)](https://datadmon.github.io/guides/idealista-price-per-m2-madrid-valencia-seville/)
 - [1,199 jobs posted on IIMJobs in one week of October 2026 How to export IIMJobs and Hirist jobs and keep a daily feed](https://datadmon.github.io/guides/iimjobs-hirist-full-board-job-feed/)

@@ -2,13 +2,15 @@
 title: "Etimad tenders API: Saudi government tenders | Daemon Data"
 description: "Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3."
 url: https://datadmon.github.io/actors/saudi-etimad-tenders/
-updated: 2026-12-28
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # Etimad tenders API
 
 Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3.
+
+Compare suppliersAPI input
 
 From publication to deadline a public tender on Etimad gave bidders **15 days** at the median and a direct purchase 7, over 611 tenders read from 8 to 24 December 2026.
 
@@ -28,7 +30,7 @@ From publication to deadline a public tender on Etimad gave bidders **15 days** 
 | تأمين الأضرار الشاملة لمقر الهيئة في مركز… | Public tender | 14 Dec 2026 | 29 Dec 2026 | Free |
 | تحديث وتطوير نظام الناقل الهوائي الطبي لعينات… | Public tender | 14 Dec 2026 | 4 Jan 2027 | SAR 500 |
 
-Six real rows, read on 15 December 2026.
+Six real rows, read on 15 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/saudi-etimad-tenders-preview.csv) · Display columns only.
 
 1,000 tenders cost $3
 
@@ -36,7 +38,7 @@ Six real rows, read on 15 December 2026.
 
 A full $5 Apify credit covers up to 1,666 tenders at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 Compare bidders and winning suppliers
 

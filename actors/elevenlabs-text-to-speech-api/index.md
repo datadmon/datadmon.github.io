@@ -2,7 +2,7 @@
 title: "ElevenLabs text to speech API: whole datasets | Daemon Data"
 description: "Texts or whole datasets to MP3 with your own ElevenLabs key. Made when you ask; ElevenLabs bills separately. 1 million characters cost $2."
 url: https://datadmon.github.io/actors/elevenlabs-text-to-speech-api/
-updated: 2026-12-29
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -27,7 +27,7 @@ The free voice list, 14 checks. 15 of our 15 checks from 7 December to 24 Decemb
 | William - Soothing and Calm | de-DE | Calm | Narrative story |
 | Lottie - Young British Narrator | en-GB | Relaxed | Narrative story |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/elevenlabs-text-to-speech-api-preview.csv) · Display columns only.
 
 1 million characters cost $2
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 2,499,000 characters with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 

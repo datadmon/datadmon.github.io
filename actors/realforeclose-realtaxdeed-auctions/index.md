@@ -2,7 +2,7 @@
 title: "RealForeclose and RealTaxDeed API: auction rows | Daemon Data"
 description: "Foreclosure, tax deed and sheriff sales in 183 counties: case, address, opening bid, sold amount. Read live. 1,000 auction rows cost $5."
 url: https://datadmon.github.io/actors/realforeclose-realtaxdeed-auctions/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -28,7 +28,7 @@ Our check reads the default input, not all 183 sites. 13 of our 13 checks from 9
 | 15 Dec 2026 | Orange, FL | Foreclosure | Canceled | $353,502 | $239,480 |
 | 15 Dec 2026 | Orange, FL | Foreclosure | Canceled | $345,716 | $246,130 |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/realforeclose-realtaxdeed-auctions-preview.csv) · Display columns only.
 
 1,000 auction rows cost $5
 
@@ -36,7 +36,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,000 auction rows at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 

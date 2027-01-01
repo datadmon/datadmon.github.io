@@ -2,7 +2,7 @@
 title: "Dubai real estate projects API: the DLD register | Daemon Data"
 description: "Dubai developments: developer, status, percent complete, units, escrow account, dates. Read from the register at each run. 1,000 projects cost $5."
 url: https://datadmon.github.io/actors/dubai-real-estate-projects/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -27,7 +27,7 @@ Counted in the free sample file. 38 of our 38 checks from 10 November to 24 Dece
 | 4642 | The Foundry C | Binghatti Developers FZE | Al Rowaiyah First | 1,692 | AED 402m |
 | 4641 | The Foundry B | Binghatti Developers FZE | Al Rowaiyah First | 1,645 | AED 414m |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/dubai-real-estate-projects-preview.csv) · Display columns only.
 
 1,000 projects cost $5
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,000 projects at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 17 Dec 2026
 
@@ -58,7 +58,7 @@ Two records cost $0.01 at list price. Turn on **Only new or changed** before the
 
 Open **Output, Delivery and fees** or read `RUN-SUMMARY`. Check `saved`, `remaining` and `remainingRecordFeesUsd` before you raise a limit. The remaining fee is an estimate because the register can change.
 
-For an approval period, choose `adoptionDate` and set the dates; project numbers do not follow approval dates. When you match other registers, check doubtful pairs by hand: only 1,962 of 6,848 October 2026 off-plan sales had the same project name and area in the register of 9 December.
+For an approval period, choose `adoptionDate` and set the dates; project numbers do not follow approval dates. When you match other registers, check doubtful pairs by hand. In an earlier October 2026 export, only 1,962 of 6,848 off-plan sales had the same project name and area in the register of 9 December.
 
 ## What is in a row
 

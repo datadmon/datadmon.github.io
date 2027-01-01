@@ -2,7 +2,7 @@
 title: "BSE announcements API: filings, actions, deals | Daemon Data"
 description: "BSE filings as rows: announcements with PDF link, corporate actions, result dates, bulk deals. Read live. 1,000 filing rows cost $3."
 url: https://datadmon.github.io/actors/bse-corporate-announcements/
-updated: 2026-12-29
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -27,7 +27,7 @@ The newest 50 at each of 14 checks. 37 of our 37 checks from 11 November to 24 D
 | 22 Dec 2026 | 523752 | Trans India House Impex Ltd | Closure of Trading Window | 524.91 KB |
 | 22 Dec 2026 | 540492 | Starlineps Enterprises Ltd | Closure of Trading Window | 368.58 KB |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/bse-corporate-announcements-preview.csv) · Display columns only.
 
 1,000 filing rows cost $3
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,666 filing rows at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 10 Nov 2026
 

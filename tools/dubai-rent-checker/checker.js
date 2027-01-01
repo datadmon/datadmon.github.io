@@ -71,6 +71,12 @@ const RentChecker = (() => {
     const update = () => {
       const f = form.elements; const input = { area: f.area.value, size: Number(f.size.value), unit: f.unit.value, rent: Number(f.rent.value) };
       out.innerHTML = html(check(data, input), data.meta);
+      const district = document.getElementById('rc-district');
+      if (district) {
+        const covered = data.districtLinks?.includes(input.area);
+        district.href = '/data/dubai-2026/' + (covered ? '#area=' + encodeURIComponent(input.area) : '#downloads');
+        district.textContent = covered ? 'Check district coverage and download free 2026 CSVs' : 'Browse the available districts in five free CSVs';
+      }
     };
     form.addEventListener('input', update); form.addEventListener('submit', (e) => { e.preventDefault(); update(); }); update();
     window.addEventListener('hashchange', () => { if (location.hash.startsWith('#area=') && read(location.hash.slice(1))) { update(); form.scrollIntoView({ block: 'center' }); } });

@@ -2,7 +2,7 @@
 title: "UK Gazette insolvency API: winding-up petitions | Daemon Data"
 description: "UK insolvency notices: company number, petitioner, court, hearing date. Read from The Gazette at each run. 1,000 notices with details cost $5."
 url: https://datadmon.github.io/actors/uk-gazette-insolvency-notices/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -27,7 +27,7 @@ A winding-up petition appears in The Gazette **21 days before the court hearing*
 | 22 Dec 2026 | Bilton & Johnson (Building) Co Ltd | 05174595 | Appointment of Administrators | Construction of other civil… |
 | 22 Dec 2026 | Reflo Sports Ltd | 13131817 | Appointment of Administrators | Sports goods manufactutuer and… |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/uk-gazette-insolvency-notices-preview.csv) · Display columns only.
 
 1,000 notices with details cost $5
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,000 notices with details at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 17 Oct 2026
 

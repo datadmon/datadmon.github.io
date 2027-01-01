@@ -2,7 +2,7 @@
 title: "India IPO API for subscription, dates and listings | Daemon Data"
 description: "Get Indian IPO dates, QIB, NII and retail subscription and listing results. Rupee GMP was absent on 27 December. 1,000 report rows cost $5."
 url: https://datadmon.github.io/actors/india-ipo-tracker/
-updated: 2026-12-28
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -28,7 +28,7 @@ Of 303 Indian IPOs listed from 1 January to 5 November 2026, **26% opened below 
 | Supreet Chemicals | Mainboard | Closed | 22 Dec 2026 | ₹142 | 30 Dec 2026 |
 | Maharaja Polyfab | SME | Closed | 22 Dec 2026 | ₹84 | 30 Dec 2026 |
 
-Six real rows, read on 27 December 2026.
+Six real rows, read on 27 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/india-ipo-tracker-preview.csv) · Display columns only.
 
 1,000 report rows cost $5
 
@@ -36,7 +36,7 @@ Six real rows, read on 27 December 2026.
 
 A full $5 Apify credit covers up to 1,000 report rows at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 27 Dec 2026
 

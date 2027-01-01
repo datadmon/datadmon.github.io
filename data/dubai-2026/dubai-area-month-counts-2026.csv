@@ -4,23 +4,23 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-01,rents_only,Al Baraha,,,173,,5,
 2026-01,rents_only,Al Barsha First,,,1069,,14,
 2026-01,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,427,249,2,8,1
-2026-01,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,993,2380,3,18,1
+2026-01,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,993,2376,3,18,1
 2026-01,both,Al Barshaa South Second,DUBAI SCIENCE PARK,189,20,2,1,1
-2026-01,both,Al Barshaa South Third,ARJAN,303,1072,2,13,1
+2026-01,both,Al Barshaa South Third,ARJAN,303,1071,2,13,1
 2026-01,rents_only,Al Buteen,,,16,,1,
 2026-01,rents_only,Al Dhagaya,,,48,,2,
 2026-01,rents_only,Al Garhoud,,,26,,1,
 2026-01,both,Al Goze Fourth,AL KHAIL HEIGHTS,14,134,1,6,1
 2026-01,rents_only,Al Goze Industrial Second,,,696,,7,
 2026-01,rents_only,Al Hamriya,,,477,,13,
-2026-01,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,87,297,3,11,2
+2026-01,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,87,144,3,7,2
 2026-01,both,Al Hebiah First,MOTOR CITY,201,49,2,3,1
-2026-01,both,Al Hebiah Fourth,DUBAI SPORTS CITY,322,698,2,12,1
+2026-01,both,Al Hebiah Fourth,DUBAI SPORTS CITY,321,695,2,12,1
 2026-01,both,Al Hebiah Second,DUBAI STUDIO CITY,143,222,2,5,1
 2026-01,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,45,,2,,1
 2026-01,both,Al Hebiah Third,DAMAC HILLS,87,202,2,5,1
 2026-01,rents_only,Al Hudaiba,,,144,,5,
-2026-01,both,Al Jadaf,Al Jadaf | DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,137,737,5,16,3
+2026-01,both,Al Jadaf,Al Jadaf | DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,137,736,5,16,3
 2026-01,rents_only,Al Jafliya,,,17,,1,
 2026-01,rents_only,Al Karama,,,1378,,15,
 2026-01,both,Al Khairan First,DUBAI CREEK HARBOUR,133,445,2,12,1
@@ -28,12 +28,12 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-01,rents_only,Al Kifaf,,,16,,1,
 2026-01,rents_only,Al Mamzer,,,329,,7,
 2026-01,rents_only,Al Mararr,,,439,,8,
-2026-01,both,Al Merkadh,Al Merkadh | MEYDAN ONE | SOBHA HEARTLAND,221,870,5,13,3
+2026-01,both,Al Merkadh,Al Merkadh | MEYDAN ONE | SOBHA HEARTLAND,221,867,5,13,3
 2026-01,rents_only,Al Murqabat,,,1044,,16,
 2026-01,rents_only,Al Muteena,,,554,,13,
 2026-01,rents_only,Al Nahda First,,,915,,14,
-2026-01,rents_only,Al Nahda Second,,,1298,,14,
-2026-01,rents_only,AL QUSAIS,,,869,,13,
+2026-01,rents_only,Al Nahda Second,,,1297,,14,
+2026-01,rents_only,AL QUSAIS,,,868,,13,
 2026-01,rents_only,Al Qusais Industrial Fifth,,,753,,8,
 2026-01,rents_only,Al Qusais Industrial First,,,34,,2,
 2026-01,rents_only,Al Raffa,,,647,,13,
@@ -44,28 +44,28 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-01,both,Al Satwa,Al Satwa,139,463,2,12,1
 2026-01,rents_only,Al Suq Al Kabeer,,,671,,12,
 2026-01,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,36,,1,,1
-2026-01,both,Al Thanyah Fifth,JUMEIRAH HEIGHTS | JUMEIRAH LAKES TOWERS,194,719,3,15,2
+2026-01,both,Al Thanyah Fifth,JUMEIRAH HEIGHTS | JUMEIRAH LAKES TOWERS,194,718,3,15,2
 2026-01,rents_only,Al Thanyah First,,,579,,11,
 2026-01,both,Al Thanyah Third,THE GREENS,43,266,1,9,1
 2026-01,rents_only,Al Ttay,,,240,,3,
 2026-01,rents_only,AL TWAR FIFTH,,,128,,5,
 2026-01,rents_only,Al Twar First,,,54,,2,
-2026-01,rents_only,Al Warqa First,,,903,,12,
+2026-01,rents_only,Al Warqa First,,,902,,12,
 2026-01,both,Al Warsan First,INTERNATIONAL CITY PH 1,142,3522,2,12,1
-2026-01,both,Al Wasl,Al Wasl | CITY WALK,108,146,2,5,2
+2026-01,both,Al Wasl,Al Wasl | CITY WALK | DUBAI WATER CANAL,120,146,3,5,3
 2026-01,mapped_sales_only,Al Yelayiss 1,MIRA,21,,1,,1
 2026-01,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,240,243,5,6,2
 2026-01,mapped_sales_only,Al Yufrah 1,Al Yufrah 1 | THE VALLEY,93,,3,,2
 2026-01,rents_only,Al-Cornich,,,46,,2,
 2026-01,both,Burj Khalifa,BURJ KHALIFA,234,735,2,15,1
 2026-01,both,Business Bay,BUSINESS BAY | Business Bay,765,1411,3,16,1
-2026-01,rents_only,Dubai Investment Park First,,,348,,9,
+2026-01,rents_only,Dubai Investment Park First,,,347,,9,
 2026-01,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,445,184,3,5,1
 2026-01,rents_only,Eyal Nasser,,,120,,4,
-2026-01,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,323,400,4,10,2
+2026-01,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,323,397,4,10,2
 2026-01,rents_only,Hor Al Anz,,,352,,11,
 2026-01,rents_only,Hor Al Anz East,,,319,,8,
-2026-01,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,388,2715,4,14,3
+2026-01,both,Jabal Ali First,AL FURJAN | Jabal Ali First,388,2715,3,14,2
 2026-01,rents_only,Jabal Ali Industrial First,,,73,,3,
 2026-01,both,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,43,25,2,1,1
 2026-01,rents_only,Jumeirah First,,,81,,4,
@@ -73,16 +73,16 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-01,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,386,117,2,3,2
 2026-01,both,Madinat Hind 4,Madinat Hind 4,10,15,1,1,1
 2026-01,rents_only,Mankhool,,,908,,14,
-2026-01,both,Marsa Dubai,BLUEWATERS | DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,292,1492,7,16,5
-2026-01,both,Me'Aisem First,DUBAI PRODUCTION CITY,360,582,2,13,1
+2026-01,both,Marsa Dubai,BLUEWATERS | DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,292,1491,7,16,5
+2026-01,both,Me'Aisem First,DUBAI PRODUCTION CITY,360,580,2,13,1
 2026-01,both,Mirdif,Mirdif,10,407,1,6,1
-2026-01,rents_only,Muhaisanah Fourth,,,882,,12,
+2026-01,rents_only,Muhaisanah Fourth,,,881,,12,
 2026-01,rents_only,Nad Al Hamar,,,197,,4,
 2026-01,both,Nad Al Shiba First,MEYDAN AVENUE | Nad Al Shiba First,98,112,3,5,2
-2026-01,both,Nadd Hessa,SILICON OASIS,182,1434,2,16,1
+2026-01,both,Nadd Hessa,SILICON OASIS,182,1432,2,16,1
 2026-01,rents_only,Naif,,,679,,11,
 2026-01,rents_only,Oud Metha,,,345,,7,
-2026-01,both,Palm Jumeirah,PALM JUMEIRAH,103,253,2,8,1
+2026-01,both,Palm Jumeirah,PALM JUMEIRAH,103,251,2,8,1
 2026-01,rents_only,Port Saeed,,,301,,7,
 2026-01,rents_only,Ras Al Khor Industrial Third,,,394,,9,
 2026-01,rents_only,Rega Al Buteen,,,78,,3,
@@ -98,39 +98,38 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-01,both,Wadi Al Safa 5,ARABIAN RANCHES III | DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,834,601,6,11,4
 2026-01,mapped_sales_only,Wadi Al Safa 6,ARABIAN RANCHES I,14,,1,,1
 2026-01,mapped_sales_only,Wadi Al Safa 7,SERENA | Wadi Al Safa 7,48,,3,,2
-2026-01,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,91,1008,2,11,1
+2026-01,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,91,1006,2,11,1
 2026-01,both,Zaabeel Second,Zaabeel Second,12,16,1,1,1
 2026-01,unmapped_sales,,Al Khairan First,466,,1,,1
 2026-01,unmapped_sales,,Al Yelayiss 1,1080,,1,,1
 2026-01,unmapped_sales,,Bukadra,81,,1,,1
 2026-01,unmapped_sales,,BUSINESS PARK,57,,1,,1
 2026-01,unmapped_sales,,DISCOVERY GARDENS,123,,1,,1
-2026-01,unmapped_sales,,DUBAI WATER CANAL,12,,1,,1
 2026-01,unmapped_sales,,HORIZON,82,,1,,1
 2026-01,unmapped_sales,,PALM DEIRA | Palm Deira,639,,2,,1
 2026-01,unmapped_sales,,Palm Jabal Ali,82,,1,,1
 2026-01,unmapped_sales,,Ras Al Khor Industrial First,39,,1,,1
-2026-01,unmapped_sales,,SAMA AL JADAF,169,,1,,1
+2026-01,unmapped_sales,,SAMA AL JADAF,168,,1,,1
 2026-01,unmapped_sales,,TECOM SITE A,12,,1,,1
 2026-01,unmapped_sales,,Trade Center Second,25,,1,,1
-2026-01,unmapped_sales,,Wadi Al Safa 4,92,,1,,1
+2026-01,unmapped_sales,,Wadi Al Safa 4,91,,1,,1
 2026-02,rents_only,Abu Hail,,,187,,2,
 2026-02,rents_only,Al Bada,,,197,,9,
 2026-02,rents_only,Al Baraha,,,181,,6,
 2026-02,rents_only,Al Barsha First,,,934,,13,
 2026-02,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,262,164,2,5,1
-2026-02,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,1091,2088,3,16,1
+2026-02,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,1091,2082,3,16,1
 2026-02,both,Al Barshaa South Second,DUBAI SCIENCE PARK,159,30,2,2,1
-2026-02,both,Al Barshaa South Third,ARJAN,324,1000,2,13,1
+2026-02,both,Al Barshaa South Third,ARJAN,324,997,2,13,1
 2026-02,rents_only,Al Dhagaya,,,31,,2,
 2026-02,rents_only,Al Garhoud,,,80,,4,
 2026-02,both,Al Goze Fourth,AL KHAIL HEIGHTS,17,144,1,5,1
 2026-02,rents_only,Al Goze Industrial Second,,,572,,7,
 2026-02,rents_only,Al Hamriya,,,323,,9,
-2026-02,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,89,225,3,9,2
+2026-02,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,89,129,3,7,2
 2026-02,both,Al Hebiah First,MOTOR CITY,404,43,2,2,1
-2026-02,both,Al Hebiah Fourth,Al Hebiah Fourth | DUBAI SPORTS CITY,286,678,3,13,2
-2026-02,both,Al Hebiah Second,DUBAI STUDIO CITY,174,206,2,5,1
+2026-02,both,Al Hebiah Fourth,Al Hebiah Fourth | DUBAI SPORTS CITY,286,676,3,13,2
+2026-02,both,Al Hebiah Second,DUBAI STUDIO CITY,174,205,2,5,1
 2026-02,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,39,,2,,1
 2026-02,both,Al Hebiah Third,DAMAC HILLS,97,193,2,5,1
 2026-02,rents_only,Al Hudaiba,,,97,,4,
@@ -142,7 +141,7 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-02,mapped_sales_only,Al Kifaf,Al Kifaf,22,,2,,1
 2026-02,rents_only,Al Mamzer,,,272,,7,
 2026-02,rents_only,Al Mararr,,,331,,8,
-2026-02,both,Al Merkadh,MBR DISTRICT 1 | MEYDAN ONE | SOBHA HEARTLAND,256,795,4,12,3
+2026-02,both,Al Merkadh,MBR DISTRICT 1 | MEYDAN ONE | SOBHA HEARTLAND,256,792,4,12,3
 2026-02,rents_only,Al Murqabat,,,877,,17,
 2026-02,rents_only,Al Muteena,,,432,,11,
 2026-02,rents_only,Al Nahda First,,,768,,11,
@@ -157,41 +156,41 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-02,both,Al Satwa,Al Satwa,156,487,2,13,1
 2026-02,rents_only,Al Suq Al Kabeer,,,521,,11,
 2026-02,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,32,,1,,1
-2026-02,both,Al Thanyah Fifth,JUMEIRAH HEIGHTS | JUMEIRAH LAKES TOWERS,173,621,3,14,2
+2026-02,both,Al Thanyah Fifth,JUMEIRAH HEIGHTS | JUMEIRAH LAKES TOWERS,173,620,3,14,2
 2026-02,rents_only,Al Thanyah First,,,572,,12,
-2026-02,both,Al Thanyah Third,THE GREENS,49,252,1,8,1
+2026-02,both,Al Thanyah Third,THE GREENS,49,251,1,8,1
 2026-02,rents_only,Al Ttay,,,260,,4,
 2026-02,rents_only,AL TWAR FIFTH,,,148,,6,
 2026-02,rents_only,Al Warqa First,,,806,,11,
 2026-02,both,Al Warsan First,INTERNATIONAL CITY PH 1,163,2471,2,10,1
-2026-02,both,Al Wasl,Al Wasl | CITY WALK,247,63,2,3,2
+2026-02,both,Al Wasl,Al Wasl | CITY WALK | DUBAI WATER CANAL,262,63,3,3,3
 2026-02,mapped_sales_only,Al Yelayiss 1,MIRA,18,,1,,1
 2026-02,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,221,197,4,6,2
 2026-02,mapped_sales_only,Al Yufrah 1,Al Yufrah 1 | THE VALLEY,59,,3,,2
 2026-02,rents_only,Al-Cornich,,,33,,2,
-2026-02,both,Burj Khalifa,BURJ KHALIFA,213,745,2,15,1
-2026-02,both,Business Bay,BUSINESS BAY | Business Bay,544,1524,3,16,1
+2026-02,both,Burj Khalifa,BURJ KHALIFA,213,742,2,15,1
+2026-02,both,Business Bay,BUSINESS BAY | Business Bay,544,1523,3,16,1
 2026-02,rents_only,Dubai Investment Park First,,,252,,9,
 2026-02,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,219,105,3,4,1
 2026-02,rents_only,Eyal Nasser,,,64,,2,
-2026-02,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid | MBR DISTRICT 7,325,343,5,10,3
+2026-02,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid | MBR DISTRICT 7,325,342,5,10,3
 2026-02,rents_only,Hessyan First,,,18,,1,
 2026-02,rents_only,Hor Al Anz,,,213,,8,
 2026-02,rents_only,Hor Al Anz East,,,233,,8,
-2026-02,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,449,1846,4,13,3
+2026-02,both,Jabal Ali First,AL FURJAN | Jabal Ali First,449,1844,3,13,2
 2026-02,rents_only,Jabal Ali Industrial First,,,74,,2,
 2026-02,mapped_sales_only,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,29,,2,,1
 2026-02,both,Jumeirah First,LA MER,11,15,1,1,1
-2026-02,both,Madinat Al Mataar,DUBAI SOUTH | EMAAR SOUTH | Madinat Al Mataar,932,461,6,11,3
+2026-02,both,Madinat Al Mataar,DUBAI SOUTH | EMAAR SOUTH | Madinat Al Mataar,932,457,6,11,3
 2026-02,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,340,68,2,2,2
 2026-02,rents_only,Mankhool,,,746,,14,
-2026-02,both,Marsa Dubai,BLUEWATERS | DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,400,1445,6,16,5
-2026-02,both,Me'Aisem First,DUBAI PRODUCTION CITY,371,445,2,13,1
+2026-02,both,Marsa Dubai,BLUEWATERS | DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,400,1444,6,16,5
+2026-02,both,Me'Aisem First,DUBAI PRODUCTION CITY,371,444,2,13,1
 2026-02,rents_only,Mirdif,,,319,,6,
 2026-02,rents_only,Muhaisanah Fourth,,,804,,9,
 2026-02,rents_only,Nad Al Hamar,,,220,,4,
 2026-02,both,Nad Al Shiba First,Nad Al Shiba First,48,78,1,4,1
-2026-02,both,Nadd Hessa,SILICON OASIS,176,1282,2,15,1
+2026-02,both,Nadd Hessa,SILICON OASIS,176,1281,2,15,1
 2026-02,rents_only,Naif,,,420,,8,
 2026-02,rents_only,Oud Metha,,,328,,8,
 2026-02,both,Palm Jumeirah,PALM JUMEIRAH,118,185,2,6,1
@@ -204,12 +203,12 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-02,rents_only,Um Hurair First,,,35,,2,
 2026-02,both,Um Suqaim Third,Um Suqaim Third,27,17,2,1,1
 2026-02,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,97,438,3,11,2
-2026-02,both,Wadi Al Safa 3,AL BARARI | LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,679,338,8,9,5
+2026-02,both,Wadi Al Safa 3,AL BARARI | LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,679,337,8,9,5
 2026-02,mapped_sales_only,Wadi Al Safa 4,CITY OF ARABIA,63,,1,,1
-2026-02,both,Wadi Al Safa 5,ARABIAN RANCHES III | DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,889,674,6,12,4
+2026-02,both,Wadi Al Safa 5,ARABIAN RANCHES III | DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,889,673,6,12,4
 2026-02,mapped_sales_only,Wadi Al Safa 6,ARABIAN RANCHES I,14,,1,,1
 2026-02,mapped_sales_only,Wadi Al Safa 7,Wadi Al Safa 7,47,,3,,1
-2026-02,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,82,970,2,12,1
+2026-02,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,82,967,2,12,1
 2026-02,both,Zaabeel Second,Zaabeel Second,24,25,2,1,1
 2026-02,unmapped_sales,,Al Barsha First,48,,1,,1
 2026-02,unmapped_sales,,Al Hebiah First,23,,1,,1
@@ -218,7 +217,6 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-02,unmapped_sales,,Bukadra,63,,1,,1
 2026-02,unmapped_sales,,BUSINESS PARK,628,,1,,1
 2026-02,unmapped_sales,,DISCOVERY GARDENS,135,,1,,1
-2026-02,unmapped_sales,,DUBAI WATER CANAL,15,,1,,1
 2026-02,unmapped_sales,,HORIZON,131,,1,,1
 2026-02,unmapped_sales,,PALM DEIRA | Palm Deira,596,,2,,1
 2026-02,unmapped_sales,,Palm Jabal Ali,41,,1,,1
@@ -232,31 +230,31 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-03,rents_only,Al Baraha,,,159,,4,
 2026-03,rents_only,Al Barsha First,,,737,,13,
 2026-03,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,307,88,2,3,1
-2026-03,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,867,1426,3,12,1
+2026-03,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,866,1419,3,12,1
 2026-03,mapped_sales_only,Al Barshaa South Second,DUBAI SCIENCE PARK,88,,1,,1
-2026-03,both,Al Barshaa South Third,ARJAN,288,808,2,13,1
+2026-03,both,Al Barshaa South Third,ARJAN,288,806,2,13,1
 2026-03,rents_only,Al Garhoud,,,19,,1,
 2026-03,rents_only,Al Goze Fourth,,,128,,5,
 2026-03,rents_only,Al Goze Industrial Second,,,468,,7,
 2026-03,rents_only,Al Hamriya,,,277,,9,
-2026-03,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,236,161,3,6,2
+2026-03,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,236,62,3,3,2
 2026-03,both,Al Hebiah First,MOTOR CITY,287,20,2,1,1
 2026-03,both,Al Hebiah Fourth,Al Hebiah Fourth | DUBAI SPORTS CITY,208,461,3,11,2
 2026-03,both,Al Hebiah Second,DUBAI STUDIO CITY,82,88,2,3,1
 2026-03,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,11,,1,,1
 2026-03,both,Al Hebiah Third,DAMAC HILLS,68,139,2,4,1
 2026-03,rents_only,Al Hudaiba,,,67,,3,
-2026-03,both,Al Jadaf,DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,98,441,3,11,2
+2026-03,both,Al Jadaf,DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,97,441,3,11,2
 2026-03,rents_only,Al Karama,,,960,,15,
 2026-03,both,Al Khairan First,DUBAI CREEK HARBOUR,64,261,1,10,1
 2026-03,rents_only,Al Mamzer,,,176,,5,
 2026-03,rents_only,Al Mararr,,,325,,6,
-2026-03,both,Al Merkadh,MEYDAN ONE | SOBHA HEARTLAND,128,508,3,11,2
+2026-03,both,Al Merkadh,MEYDAN ONE | SOBHA HEARTLAND,128,506,3,11,2
 2026-03,rents_only,Al Murqabat,,,711,,15,
 2026-03,rents_only,Al Muteena,,,293,,8,
 2026-03,rents_only,Al Nahda First,,,851,,14,
 2026-03,rents_only,Al Nahda Second,,,991,,12,
-2026-03,rents_only,AL QUSAIS,,,715,,14,
+2026-03,rents_only,AL QUSAIS,,,714,,14,
 2026-03,rents_only,Al Qusais Industrial Fifth,,,594,,7,
 2026-03,rents_only,Al Qusais Industrial First,,,52,,3,
 2026-03,rents_only,Al Qusais Industrial Fourth,,,25,,1,
@@ -266,52 +264,52 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-03,both,Al Satwa,Al Satwa,170,301,1,7,1
 2026-03,rents_only,Al Suq Al Kabeer,,,386,,10,
 2026-03,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,35,,1,,1
-2026-03,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,108,471,2,13,1
+2026-03,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,108,469,2,13,1
 2026-03,rents_only,Al Thanyah First,,,280,,8,
 2026-03,both,Al Thanyah Third,THE GREENS,32,100,1,3,1
 2026-03,rents_only,Al Ttay,,,86,,2,
 2026-03,rents_only,AL TWAR FIFTH,,,139,,5,
 2026-03,rents_only,Al Twar First,,,18,,1,
 2026-03,rents_only,Al Warqa First,,,758,,9,
-2026-03,both,Al Warsan First,INTERNATIONAL CITY PH 1,131,1861,2,10,1
-2026-03,both,Al Wasl,Al Wasl,85,46,1,3,1
+2026-03,both,Al Warsan First,INTERNATIONAL CITY PH 1,131,1859,2,10,1
+2026-03,both,Al Wasl,Al Wasl | DUBAI WATER CANAL,113,46,2,3,2
 2026-03,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,209,133,4,4,2
 2026-03,mapped_sales_only,Al Yufrah 1,Al Yufrah 1 | THE VALLEY,41,,3,,2
 2026-03,rents_only,Al-Cornich,,,23,,1,
 2026-03,both,Burj Khalifa,BURJ KHALIFA,125,429,2,12,1
-2026-03,both,Business Bay,BUSINESS BAY | Business Bay,399,906,3,16,1
+2026-03,both,Business Bay,BUSINESS BAY | Business Bay,399,905,3,16,1
 2026-03,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,77,123,2,5,1
-2026-03,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,109,137,3,5,1
+2026-03,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,109,136,3,5,1
 2026-03,rents_only,Eyal Nasser,,,36,,1,
-2026-03,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,180,220,2,8,2
+2026-03,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,180,219,2,8,2
 2026-03,rents_only,Hor Al Anz,,,157,,6,
 2026-03,rents_only,Hor Al Anz East,,,187,,6,
-2026-03,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,378,1742,5,13,3
+2026-03,both,Jabal Ali First,AL FURJAN | Jabal Ali First,378,1742,4,13,2
 2026-03,rents_only,Jabal Ali Industrial First,,,20,,1,
 2026-03,mapped_sales_only,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,38,,2,,1
 2026-03,rents_only,Jumeirah First,,,16,,1,
 2026-03,both,Madinat Al Mataar,DUBAI SOUTH | EMAAR SOUTH | Madinat Al Mataar,981,358,5,11,3
 2026-03,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,240,57,2,2,2
 2026-03,rents_only,Mankhool,,,629,,12,
-2026-03,both,Marsa Dubai,DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,192,925,4,16,3
-2026-03,both,Me'Aisem First,DUBAI PRODUCTION CITY,365,399,2,12,1
+2026-03,both,Marsa Dubai,DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,192,926,4,16,3
+2026-03,both,Me'Aisem First,DUBAI PRODUCTION CITY,365,398,2,12,1
 2026-03,rents_only,Mirdif,,,326,,8,
 2026-03,rents_only,Muhaisanah Fourth,,,876,,10,
 2026-03,rents_only,Nad Al Hamar,,,228,,5,
-2026-03,both,Nad Al Shiba First,Nad Al Shiba First,13,50,1,3,1
-2026-03,both,Nadd Hessa,SILICON OASIS,127,963,2,13,1
+2026-03,both,Nad Al Shiba First,Nad Al Shiba First,12,50,1,3,1
+2026-03,both,Nadd Hessa,SILICON OASIS,127,962,2,13,1
 2026-03,rents_only,Naif,,,293,,6,
 2026-03,rents_only,Oud Metha,,,235,,6,
-2026-03,both,Palm Jumeirah,PALM JUMEIRAH,98,200,2,8,1
+2026-03,both,Palm Jumeirah,PALM JUMEIRAH,98,198,2,8,1
 2026-03,rents_only,Port Saeed,,,86,,4,
 2026-03,rents_only,Ras Al Khor Industrial Third,,,366,,8,
 2026-03,both,Saih Shuaib 2,DUBAI INDUSTRIAL CITY,28,16,1,1,1
 2026-03,both,Trade Center First,Trade Center First,21,165,1,5,1
 2026-03,rents_only,Trade Center Second,,,128,,4,
 2026-03,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,121,346,3,10,2
-2026-03,both,Wadi Al Safa 3,AL BARARI | LIVING LEGENDS | MAJAN | Wadi Al Safa 3,696,91,6,5,4
+2026-03,both,Wadi Al Safa 3,AL BARARI | LIVING LEGENDS | MAJAN | Wadi Al Safa 3,695,91,6,5,4
 2026-03,mapped_sales_only,Wadi Al Safa 4,CITY OF ARABIA,29,,1,,1
-2026-03,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,812,498,5,11,3
+2026-03,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,803,498,5,11,3
 2026-03,mapped_sales_only,Wadi Al Safa 7,SERENA | Wadi Al Safa 7,32,,2,,2
 2026-03,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,66,705,2,13,1
 2026-03,mapped_sales_only,Zaabeel Second,Zaabeel Second,187,,1,,1
@@ -321,7 +319,6 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-03,unmapped_sales,,Bukadra,283,,1,,1
 2026-03,unmapped_sales,,BUSINESS PARK,319,,1,,1
 2026-03,unmapped_sales,,DISCOVERY GARDENS,75,,1,,1
-2026-03,unmapped_sales,,DUBAI WATER CANAL,28,,1,,1
 2026-03,unmapped_sales,,HORIZON,92,,1,,1
 2026-03,unmapped_sales,,PALM DEIRA | Palm Deira,410,,2,,1
 2026-03,unmapped_sales,,Ras Al Khor Industrial First,12,,1,,1
@@ -331,31 +328,31 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-03,unmapped_sales,,Warsan First,21,,1,,1
 2026-04,rents_only,Abu Hail,,,286,,2,
 2026-04,rents_only,Al Bada,,,118,,5,
-2026-04,rents_only,Al Baraha,,,177,,7,
+2026-04,rents_only,Al Baraha,,,176,,7,
 2026-04,rents_only,Al Barsha First,,,840,,12,
 2026-04,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,277,146,2,7,1
-2026-04,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,795,1596,3,16,1
+2026-04,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,795,1593,3,16,1
 2026-04,mapped_sales_only,Al Barshaa South Second,DUBAI SCIENCE PARK,91,,2,,1
-2026-04,both,Al Barshaa South Third,ARJAN,265,910,2,13,1
+2026-04,both,Al Barshaa South Third,ARJAN,265,909,2,13,1
 2026-04,rents_only,Al Dhagaya,,,16,,1,
-2026-04,rents_only,Al Garhoud,,,70,,3,
-2026-04,rents_only,Al Goze Fourth,,,195,,9,
+2026-04,rents_only,Al Garhoud,,,69,,3,
+2026-04,rents_only,Al Goze Fourth,,,194,,9,
 2026-04,rents_only,Al Goze Industrial Second,,,457,,9,
 2026-04,rents_only,Al Hamriya,,,266,,8,
-2026-04,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,588,233,3,8,2
+2026-04,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,588,135,3,6,2
 2026-04,both,Al Hebiah First,MOTOR CITY,172,40,2,2,1
-2026-04,both,Al Hebiah Fourth,Al Hebiah Fourth | DUBAI SPORTS CITY,218,498,3,12,2
-2026-04,both,Al Hebiah Second,DUBAI STUDIO CITY,64,161,2,7,1
+2026-04,both,Al Hebiah Fourth,Al Hebiah Fourth | DUBAI SPORTS CITY,218,497,3,12,2
+2026-04,both,Al Hebiah Second,DUBAI STUDIO CITY,64,160,2,7,1
 2026-04,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,19,,1,,1
 2026-04,both,Al Hebiah Third,DAMAC HILLS,89,104,2,3,1
 2026-04,rents_only,Al Hudaiba,,,70,,3,
-2026-04,both,Al Jadaf,DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,43,613,3,13,2
+2026-04,both,Al Jadaf,DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,43,611,3,13,2
 2026-04,rents_only,Al Karama,,,933,,14,
-2026-04,both,Al Khairan First,DUBAI CREEK HARBOUR,86,225,2,10,1
+2026-04,both,Al Khairan First,DUBAI CREEK HARBOUR,86,223,2,10,1
 2026-04,mapped_sales_only,Al Kifaf,Al Kifaf,37,,2,,1
 2026-04,rents_only,Al Mamzer,,,240,,6,
 2026-04,rents_only,Al Mararr,,,325,,6,
-2026-04,both,Al Merkadh,Al Merkadh | MEYDAN ONE | SOBHA HEARTLAND,138,612,5,13,3
+2026-04,both,Al Merkadh,Al Merkadh | MEYDAN ONE | SOBHA HEARTLAND,138,609,5,13,3
 2026-04,rents_only,Al Murqabat,,,881,,16,
 2026-04,rents_only,Al Muteena,,,341,,8,
 2026-04,rents_only,Al Nahda First,,,981,,13,
@@ -376,52 +373,52 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-04,rents_only,Al Thanyah First,,,375,,9,
 2026-04,both,Al Thanyah Third,THE GREENS,22,186,1,7,1
 2026-04,rents_only,AL TWAR FIFTH,,,157,,5,
-2026-04,rents_only,Al Warqa First,,,756,,10,
+2026-04,rents_only,Al Warqa First,,,755,,10,
 2026-04,both,Al Warsan First,INTERNATIONAL CITY PH 1,162,1946,2,10,1
-2026-04,both,Al Wasl,Al Wasl | CITY WALK,156,24,2,1,2
+2026-04,both,Al Wasl,Al Wasl | CITY WALK | DUBAI WATER CANAL,171,24,3,1,3
 2026-04,mapped_sales_only,Al Yelayiss 1,MIRA,16,,1,,1
 2026-04,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,143,130,3,4,2
 2026-04,mapped_sales_only,Al Yufrah 1,Al Yufrah 1 | THE VALLEY,39,,3,,2
 2026-04,rents_only,Al-Cornich,,,37,,2,
-2026-04,both,Burj Khalifa,BURJ KHALIFA,124,459,2,12,1
+2026-04,both,Burj Khalifa,BURJ KHALIFA,124,457,2,12,1
 2026-04,both,Business Bay,BUSINESS BAY | Business Bay,349,893,3,15,1
 2026-04,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,313,230,3,8,1
 2026-04,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,97,215,3,6,1
 2026-04,rents_only,Eyal Nasser,,,57,,2,
-2026-04,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,134,201,3,8,2
+2026-04,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,134,200,3,8,2
 2026-04,rents_only,Hor Al Anz,,,192,,7,
 2026-04,rents_only,Hor Al Anz East,,,229,,8,
-2026-04,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,674,1641,4,13,3
+2026-04,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,674,1639,4,13,3
 2026-04,rents_only,Jabal Ali Industrial First,,,21,,1,
 2026-04,mapped_sales_only,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,16,,1,,1
 2026-04,rents_only,Jumeirah First,,,16,,1,
 2026-04,both,Madinat Al Mataar,DUBAI SOUTH | EMAAR SOUTH | Madinat Al Mataar,1116,402,5,12,3
 2026-04,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,234,68,2,2,2
 2026-04,rents_only,Mankhool,,,768,,12,
-2026-04,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,229,1120,6,16,4
+2026-04,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,229,1118,6,16,4
 2026-04,both,Me'Aisem First,DUBAI PRODUCTION CITY,241,450,2,13,1
-2026-04,rents_only,Mirdif,,,455,,10,
+2026-04,rents_only,Mirdif,,,454,,10,
 2026-04,rents_only,Muhaisanah Fourth,,,1144,,11,
 2026-04,rents_only,Nad Al Hamar,,,226,,5,
 2026-04,both,Nad Al Shiba First,MEYDAN AVENUE | NAD AL SHEBA GARDENS | Nad Al Shiba First,93,55,3,3,3
-2026-04,both,Nadd Hessa,SILICON OASIS,131,1247,2,15,1
+2026-04,both,Nadd Hessa,SILICON OASIS,131,1246,2,15,1
 2026-04,rents_only,Naif,,,370,,8,
 2026-04,rents_only,Oud Metha,,,234,,6,
 2026-04,both,Palm Jumeirah,PALM JUMEIRAH,67,230,2,8,1
 2026-04,rents_only,Port Saeed,,,68,,3,
 2026-04,rents_only,Ras Al Khor Industrial Third,,,218,,5,
 2026-04,rents_only,Rega Al Buteen,,,23,,1,
-2026-04,both,Saih Shuaib 2,DUBAI INDUSTRIAL CITY,45,104,1,5,1
+2026-04,both,Saih Shuaib 2,DUBAI INDUSTRIAL CITY,45,103,1,5,1
 2026-04,rents_only,Trade Center First,,,292,,8,
 2026-04,rents_only,Trade Center Second,,,103,,4,
 2026-04,rents_only,Um Hurair First,,,39,,2,
-2026-04,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,97,281,3,7,2
+2026-04,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,97,280,3,7,2
 2026-04,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,355,209,6,9,4
 2026-04,mapped_sales_only,Wadi Al Safa 4,CITY OF ARABIA,31,,1,,1
 2026-04,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,747,509,5,10,3
 2026-04,mapped_sales_only,Wadi Al Safa 6,ARABIAN RANCHES I,10,,1,,1
 2026-04,mapped_sales_only,Wadi Al Safa 7,Wadi Al Safa 7,14,,1,,1
-2026-04,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,128,812,2,12,1
+2026-04,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,128,811,2,12,1
 2026-04,mapped_sales_only,Zaabeel First,Zaabeel First,11,,1,,1
 2026-04,mapped_sales_only,Zaabeel Second,Zaabeel Second,195,,1,,1
 2026-04,unmapped_sales,,Al Hebiah First,33,,1,,1
@@ -431,7 +428,6 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-04,unmapped_sales,,Bukadra,150,,1,,1
 2026-04,unmapped_sales,,BUSINESS PARK,163,,1,,1
 2026-04,unmapped_sales,,DISCOVERY GARDENS,123,,1,,1
-2026-04,unmapped_sales,,DUBAI WATER CANAL,15,,1,,1
 2026-04,unmapped_sales,,HORIZON,111,,1,,1
 2026-04,unmapped_sales,,PALM DEIRA | Palm Deira,692,,2,,1
 2026-04,unmapped_sales,,Ras Al Khor Industrial First,30,,1,,1
@@ -443,16 +439,16 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-05,rents_only,Al Bada,,,93,,5,
 2026-05,rents_only,Al Baraha,,,148,,6,
 2026-05,rents_only,Al Barsha First,,,834,,14,
-2026-05,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,160,117,2,6,1
-2026-05,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,506,1690,2,14,1
+2026-05,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,160,101,2,5,1
+2026-05,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,506,1688,2,14,1
 2026-05,mapped_sales_only,Al Barshaa South Second,DUBAI SCIENCE PARK,72,,2,,1
-2026-05,both,Al Barshaa South Third,ARJAN,194,846,2,13,1
+2026-05,both,Al Barshaa South Third,ARJAN,194,845,2,13,1
 2026-05,rents_only,Al Garhoud,,,88,,4,
 2026-05,rents_only,Al Goze Fourth,,,108,,6,
 2026-05,rents_only,Al Goze Industrial Second,,,495,,10,
 2026-05,rents_only,Al Hamriya,,,154,,6,
-2026-05,both,Al Hebiah Fifth,Al Hebiah Fifth,189,233,2,10,1
-2026-05,both,Al Hebiah First,MOTOR CITY,116,42,2,2,1
+2026-05,both,Al Hebiah Fifth,Al Hebiah Fifth,189,108,2,6,1
+2026-05,both,Al Hebiah First,MOTOR CITY,116,41,2,2,1
 2026-05,both,Al Hebiah Fourth,DUBAI SPORTS CITY,122,484,2,11,1
 2026-05,both,Al Hebiah Second,DUBAI STUDIO CITY,71,59,2,3,1
 2026-05,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,10,,1,,1
@@ -464,7 +460,7 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-05,both,Al Kifaf,Al Kifaf,21,15,1,1,1
 2026-05,rents_only,Al Mamzer,,,201,,5,
 2026-05,rents_only,Al Mararr,,,222,,4,
-2026-05,both,Al Merkadh,Al Merkadh | MBR DISTRICT 1 | MEYDAN ONE | SOBHA HEARTLAND,228,603,5,13,4
+2026-05,both,Al Merkadh,Al Merkadh | MBR DISTRICT 1 | MEYDAN ONE | SOBHA HEARTLAND,228,601,5,13,4
 2026-05,rents_only,Al Murqabat,,,650,,13,
 2026-05,rents_only,Al Muteena,,,255,,8,
 2026-05,rents_only,Al Nahda First,,,687,,11,
@@ -478,38 +474,38 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-05,both,Al Satwa,Al Satwa,137,169,1,6,1
 2026-05,rents_only,Al Suq Al Kabeer,,,304,,9,
 2026-05,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,17,,1,,1
-2026-05,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,84,534,2,14,1
+2026-05,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,84,519,2,13,1
 2026-05,rents_only,Al Thanyah First,,,268,,8,
 2026-05,both,Al Thanyah Third,THE GREENS,17,181,1,7,1
 2026-05,rents_only,AL TWAR FIFTH,,,107,,4,
 2026-05,rents_only,Al Twar First,,,19,,1,
 2026-05,rents_only,Al Warqa First,,,552,,10,
 2026-05,both,Al Warsan First,INTERNATIONAL CITY PH 1,104,1733,2,11,1
-2026-05,both,Al Wasl,Al Wasl,42,23,1,1,1
+2026-05,both,Al Wasl,Al Wasl | DUBAI WATER CANAL,53,23,2,1,2
 2026-05,mapped_sales_only,Al Yelayiss 1,MIRA,11,,1,,1
 2026-05,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,70,198,3,7,2
 2026-05,mapped_sales_only,Al Yufrah 1,Al Yufrah 1,26,,2,,1
 2026-05,rents_only,Al-Cornich,,,36,,2,
-2026-05,both,Burj Khalifa,BURJ KHALIFA,109,485,2,13,1
+2026-05,both,Burj Khalifa,BURJ KHALIFA,109,484,2,13,1
 2026-05,both,Business Bay,BUSINESS BAY,212,916,2,16,1
 2026-05,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,411,228,2,8,1
 2026-05,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,50,140,2,5,1
 2026-05,rents_only,Eyal Nasser,,,35,,1,
-2026-05,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,68,216,3,8,2
+2026-05,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,68,215,3,8,2
 2026-05,rents_only,Hor Al Anz,,,162,,6,
 2026-05,rents_only,Hor Al Anz East,,,204,,6,
-2026-05,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,330,1625,4,13,3
+2026-05,both,Jabal Ali First,AL FURJAN | Jabal Ali First,330,1623,3,13,2
 2026-05,mapped_sales_only,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,45,,1,,1
-2026-05,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,1313,361,4,12,2
+2026-05,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,1312,359,4,12,2
 2026-05,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,85,78,2,3,2
 2026-05,rents_only,Mankhool,,,535,,12,
-2026-05,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,148,1028,4,15,4
+2026-05,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,148,1024,4,15,4
 2026-05,both,Me'Aisem First,DUBAI PRODUCTION CITY,129,377,2,11,1
 2026-05,rents_only,Mirdif,,,444,,8,
 2026-05,rents_only,Muhaisanah Fourth,,,846,,11,
 2026-05,rents_only,Nad Al Hamar,,,181,,5,
 2026-05,both,Nad Al Shiba First,Nad Al Shiba First,10,78,1,4,1
-2026-05,both,Nadd Hessa,SILICON OASIS,77,1063,2,14,1
+2026-05,both,Nadd Hessa,SILICON OASIS,76,1063,2,14,1
 2026-05,rents_only,Naif,,,263,,6,
 2026-05,rents_only,Oud Metha,,,185,,5,
 2026-05,both,Palm Jumeirah,PALM JUMEIRAH,57,234,2,8,1
@@ -520,7 +516,7 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-05,both,Trade Center First,Trade Center First,11,169,1,5,1
 2026-05,rents_only,Trade Center Second,,,69,,4,
 2026-05,mapped_sales_only,Um Suqaim Third,Um Suqaim Third,11,,1,,1
-2026-05,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,50,256,3,7,2
+2026-05,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,50,255,3,7,2
 2026-05,both,Wadi Al Safa 3,MAJAN | Wadi Al Safa 3,921,140,4,6,2
 2026-05,mapped_sales_only,Wadi Al Safa 4,CITY OF ARABIA,238,,1,,1
 2026-05,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,597,430,5,11,3
@@ -532,12 +528,10 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-05,unmapped_sales,,Al Yelayiss 1,64,,1,,1
 2026-05,unmapped_sales,,Bukadra,48,,1,,1
 2026-05,unmapped_sales,,DISCOVERY GARDENS,47,,1,,1
-2026-05,unmapped_sales,,DUBAI WATER CANAL,11,,1,,1
 2026-05,unmapped_sales,,HORIZON,151,,1,,1
 2026-05,unmapped_sales,,Jabal Ali Industrial Second,18,,1,,1
 2026-05,unmapped_sales,,PALM DEIRA | Palm Deira,347,,2,,1
-2026-05,unmapped_sales,,Ras Al Khor Industrial First,17,,1,,1
-2026-05,unmapped_sales,,Saih Shuaib 1,61,,1,,1
+2026-05,unmapped_sales,,Ras Al Khor Industrial First,16,,1,,1
 2026-05,unmapped_sales,,SAMA AL JADAF,29,,1,,1
 2026-05,unmapped_sales,,Wadi Al Safa 4,46,,1,,1
 2026-06,rents_only,Abu Hail,,,226,,2,
@@ -545,23 +539,23 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-06,rents_only,Al Baraha,,,132,,4,
 2026-06,rents_only,Al Barsha First,,,1028,,13,
 2026-06,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,192,162,2,7,1
-2026-06,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,705,2442,2,18,1
+2026-06,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,705,2440,2,18,1
 2026-06,both,Al Barshaa South Second,DUBAI SCIENCE PARK,214,18,2,1,1
 2026-06,both,Al Barshaa South Third,ARJAN,362,1215,2,13,1
 2026-06,rents_only,Al Garhoud,,,78,,3,
 2026-06,rents_only,Al Goze Fourth,,,42,,2,
 2026-06,rents_only,Al Goze Industrial Second,,,599,,8,
 2026-06,rents_only,Al Hamriya,,,231,,8,
-2026-06,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,253,329,3,11,2
-2026-06,both,Al Hebiah First,MOTOR CITY,100,112,2,6,1
-2026-06,both,Al Hebiah Fourth,DUBAI SPORTS CITY,238,723,2,12,1
+2026-06,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,253,193,3,9,2
+2026-06,both,Al Hebiah First,MOTOR CITY,100,111,2,6,1
+2026-06,both,Al Hebiah Fourth,DUBAI SPORTS CITY,238,722,2,12,1
 2026-06,both,Al Hebiah Second,DUBAI STUDIO CITY,139,147,2,6,1
 2026-06,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,37,,2,,1
 2026-06,both,Al Hebiah Third,DAMAC HILLS,62,173,2,6,1
 2026-06,rents_only,Al Hudaiba,,,74,,3,
 2026-06,both,Al Jadaf,DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,128,584,3,13,2
 2026-06,rents_only,Al Karama,,,816,,14,
-2026-06,both,Al Khairan First,DUBAI CREEK HARBOUR,123,508,1,12,1
+2026-06,both,Al Khairan First,DUBAI CREEK HARBOUR,123,506,1,12,1
 2026-06,both,Al Kifaf,Al Kifaf,11,16,1,1,1
 2026-06,rents_only,Al Mamzer,,,255,,8,
 2026-06,rents_only,Al Mararr,,,282,,7,
@@ -569,7 +563,7 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-06,rents_only,Al Murqabat,,,816,,13,
 2026-06,rents_only,Al Muteena,,,269,,7,
 2026-06,rents_only,Al Nahda First,,,934,,13,
-2026-06,rents_only,Al Nahda Second,,,1077,,11,
+2026-06,rents_only,Al Nahda Second,,,1078,,11,
 2026-06,rents_only,AL QUSAIS,,,914,,12,
 2026-06,rents_only,Al Qusais Industrial Fifth,,,459,,7,
 2026-06,rents_only,Al Qusais Industrial First,,,40,,2,
@@ -580,14 +574,14 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-06,rents_only,Al Saffa First,,,27,,1,
 2026-06,both,Al Satwa,Al Satwa,100,256,2,8,1
 2026-06,rents_only,Al Suq Al Kabeer,,,395,,10,
-2026-06,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,32,,1,,1
-2026-06,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,117,762,2,15,1
+2026-06,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,31,,1,,1
+2026-06,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,117,761,2,15,1
 2026-06,rents_only,Al Thanyah First,,,355,,9,
-2026-06,both,Al Thanyah Third,THE GREENS,34,325,1,10,1
+2026-06,both,Al Thanyah Third,THE GREENS,34,324,1,10,1
 2026-06,rents_only,Al Ttay,,,32,,2,
 2026-06,rents_only,AL TWAR FIFTH,,,122,,5,
 2026-06,rents_only,Al Warqa First,,,854,,11,
-2026-06,both,Al Warsan First,INTERNATIONAL CITY PH 1,82,2025,1,10,1
+2026-06,both,Al Warsan First,INTERNATIONAL CITY PH 1,82,2024,1,10,1
 2026-06,both,Al Wasl,Al Wasl,39,50,1,3,1
 2026-06,mapped_sales_only,Al Yelayiss 1,MIRA,10,,1,,1
 2026-06,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,91,461,4,11,2
@@ -596,28 +590,28 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-06,both,Burj Khalifa,BURJ KHALIFA,131,747,2,14,1
 2026-06,both,Business Bay,BUSINESS BAY,333,1366,2,16,1
 2026-06,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,251,177,2,6,1
-2026-06,both,Dubai Investment Park Second,Dubai Investment Park Second,56,132,2,5,1
+2026-06,both,Dubai Investment Park Second,Dubai Investment Park Second,56,131,2,5,1
 2026-06,rents_only,Eyal Nasser,,,94,,3,
 2026-06,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,118,421,5,11,2
 2026-06,rents_only,Hor Al Anz,,,194,,8,
 2026-06,rents_only,Hor Al Anz East,,,248,,8,
-2026-06,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,462,1904,4,13,3
+2026-06,both,Jabal Ali First,AL FURJAN | Jabal Ali First,462,1904,3,13,2
 2026-06,rents_only,Jabal Ali Industrial First,,,35,,2,
 2026-06,both,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,68,29,1,1,1
 2026-06,rents_only,Jumeirah First,,,60,,3,
-2026-06,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,2871,437,4,13,2
+2026-06,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,2869,437,4,13,2
 2026-06,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,94,98,2,3,2
 2026-06,rents_only,Mankhool,,,897,,14,
-2026-06,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,203,1622,4,16,4
+2026-06,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,203,1620,4,16,4
 2026-06,both,Me'Aisem First,DUBAI PRODUCTION CITY,192,544,2,14,1
-2026-06,rents_only,Mirdif,,,465,,9,
+2026-06,rents_only,Mirdif,,,462,,9,
 2026-06,rents_only,Muhaisanah Fourth,,,967,,13,
 2026-06,rents_only,Nad Al Hamar,,,272,,7,
 2026-06,rents_only,Nad Al Shiba First,,,87,,4,
-2026-06,both,Nadd Hessa,SILICON OASIS,86,1415,2,16,1
+2026-06,both,Nadd Hessa,SILICON OASIS,86,1414,2,16,1
 2026-06,rents_only,Naif,,,420,,9,
 2026-06,rents_only,Oud Metha,,,259,,6,
-2026-06,both,Palm Jumeirah,PALM JUMEIRAH,85,317,2,7,1
+2026-06,both,Palm Jumeirah,PALM JUMEIRAH,85,316,2,7,1
 2026-06,rents_only,Port Saeed,,,85,,4,
 2026-06,rents_only,Ras Al Khor Industrial Third,,,343,,7,
 2026-06,rents_only,Rega Al Buteen,,,18,,1,
@@ -627,12 +621,12 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-06,rents_only,Um Hurair First,,,21,,1,
 2026-06,rents_only,Um Hurair Second,,,16,,1,
 2026-06,rents_only,Um Suqaim Third,,,28,,1,
-2026-06,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,104,365,3,12,2
+2026-06,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,104,364,3,12,2
 2026-06,both,Wadi Al Safa 3,MAJAN | Wadi Al Safa 3,351,152,4,6,2
 2026-06,mapped_sales_only,Wadi Al Safa 4,CITY OF ARABIA,419,,1,,1
 2026-06,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,496,696,6,12,3
 2026-06,both,Wadi Al Safa 7,Wadi Al Safa 7,10,15,1,1,1
-2026-06,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,145,807,2,12,1
+2026-06,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,145,806,2,12,1
 2026-06,both,Zaabeel Second,Zaabeel Second,52,18,2,1,1
 2026-06,unmapped_sales,,Al Hebiah First,90,,1,,1
 2026-06,unmapped_sales,,Al Khairan First,55,,1,,1
@@ -645,7 +639,6 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-06,unmapped_sales,,Jabal Ali Industrial Second,33,,1,,1
 2026-06,unmapped_sales,,PALM DEIRA | Palm Deira,203,,2,,1
 2026-06,unmapped_sales,,Ras Al Khor Industrial First,26,,1,,1
-2026-06,unmapped_sales,,Saih Shuaib 1,25,,1,,1
 2026-06,unmapped_sales,,SAMA AL JADAF,92,,1,,1
 2026-06,unmapped_sales,,TECOM SITE A,12,,1,,1
 2026-06,unmapped_sales,,Wadi Al Safa 4,74,,1,,1
@@ -654,18 +647,18 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-07,rents_only,Al Baraha,,,139,,5,
 2026-07,rents_only,Al Barsha First,,,1110,,14,
 2026-07,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,124,164,2,7,1
-2026-07,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,874,2646,3,17,1
+2026-07,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,874,2643,3,17,1
 2026-07,both,Al Barshaa South Second,DUBAI SCIENCE PARK,69,18,2,1,1
-2026-07,both,Al Barshaa South Third,ARJAN,279,1300,2,13,1
+2026-07,both,Al Barshaa South Third,ARJAN,278,1300,2,13,1
 2026-07,rents_only,Al Dhagaya,,,15,,1,
 2026-07,rents_only,Al Garhoud,,,80,,4,
 2026-07,rents_only,Al Goze Fourth,,,104,,5,
 2026-07,rents_only,Al Goze Industrial Second,,,618,,8,
 2026-07,rents_only,Al Goze Third,,,112,,2,
 2026-07,rents_only,Al Hamriya,,,196,,6,
-2026-07,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,228,334,3,11,2
+2026-07,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,228,212,3,10,2
 2026-07,both,Al Hebiah First,MOTOR CITY,93,122,2,5,1
-2026-07,both,Al Hebiah Fourth,DUBAI SPORTS CITY,174,769,2,12,1
+2026-07,both,Al Hebiah Fourth,DUBAI SPORTS CITY,174,767,2,12,1
 2026-07,both,Al Hebiah Second,DUBAI STUDIO CITY,150,55,2,3,1
 2026-07,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,10,,1,,1
 2026-07,both,Al Hebiah Third,DAMAC HILLS,181,173,2,4,1
@@ -674,12 +667,12 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-07,rents_only,Al Karama,,,908,,16,
 2026-07,both,Al Khairan First,DUBAI CREEK HARBOUR,82,523,1,12,1
 2026-07,rents_only,Al Kheeran,,,20,,1,
-2026-07,both,Al Kifaf,Al Kifaf,18,33,1,2,1
+2026-07,both,Al Kifaf,Al Kifaf,18,18,1,1,1
 2026-07,rents_only,Al Mamzer,,,356,,8,
 2026-07,rents_only,Al Mararr,,,322,,6,
-2026-07,both,Al Merkadh,MEYDAN ONE | SOBHA HEARTLAND,252,1125,3,15,2
+2026-07,both,Al Merkadh,MEYDAN ONE | SOBHA HEARTLAND,252,1124,3,15,2
 2026-07,rents_only,Al Murqabat,,,1036,,15,
-2026-07,rents_only,Al Muteena,,,293,,9,
+2026-07,rents_only,Al Muteena,,,292,,9,
 2026-07,rents_only,Al Nahda First,,,988,,13,
 2026-07,rents_only,Al Nahda Second,,,1118,,13,
 2026-07,rents_only,AL QUSAIS,,,1040,,14,
@@ -693,45 +686,45 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-07,both,Al Satwa,Al Satwa,72,304,2,10,1
 2026-07,rents_only,Al Suq Al Kabeer,,,439,,13,
 2026-07,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,36,,1,,1
-2026-07,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,98,741,2,16,1
-2026-07,rents_only,Al Thanyah First,,,450,,12,
+2026-07,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,98,740,2,16,1
+2026-07,rents_only,Al Thanyah First,,,449,,12,
 2026-07,both,Al Thanyah Third,THE GREENS,35,353,1,11,1
 2026-07,rents_only,Al Ttay,,,65,,3,
 2026-07,rents_only,AL TWAR FIFTH,,,88,,3,
 2026-07,rents_only,Al Twar First,,,36,,2,
 2026-07,rents_only,Al Warqa First,,,845,,13,
-2026-07,both,Al Warsan First,INTERNATIONAL CITY PH 1,87,2193,2,11,1
-2026-07,both,Al Wasl,Al Wasl | CITY WALK,57,34,2,2,2
+2026-07,both,Al Warsan First,INTERNATIONAL CITY PH 1,87,2189,2,11,1
+2026-07,both,Al Wasl,Al Wasl | CITY WALK | DUBAI WATER CANAL,72,34,3,2,3
 2026-07,mapped_sales_only,Al Yelayiss 1,MIRA,25,,1,,1
 2026-07,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,132,334,5,9,2
 2026-07,mapped_sales_only,Al Yufrah 1,Al Yufrah 1,91,,3,,1
 2026-07,rents_only,Al-Cornich,,,85,,4,
-2026-07,both,Burj Khalifa,BURJ KHALIFA,163,797,2,15,1
-2026-07,both,Business Bay,BUSINESS BAY,287,1519,2,17,1
+2026-07,both,Burj Khalifa,BURJ KHALIFA,163,795,2,15,1
+2026-07,both,Business Bay,BUSINESS BAY,287,1517,2,17,1
 2026-07,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,260,351,3,11,1
 2026-07,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,54,216,3,7,1
 2026-07,rents_only,Eyal Nasser,,,77,,2,
 2026-07,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,136,471,4,11,2
 2026-07,rents_only,Hor Al Anz,,,364,,8,
 2026-07,rents_only,Hor Al Anz East,,,204,,7,
-2026-07,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,371,1877,5,13,3
+2026-07,both,Jabal Ali First,AL FURJAN | Jabal Ali First,371,1877,4,13,2
 2026-07,rents_only,Jabal Ali Industrial First,,,34,,1,
 2026-07,both,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,265,66,2,3,1
 2026-07,both,Jumeirah First,LA MER,11,69,1,4,1
-2026-07,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,2309,746,5,13,2
+2026-07,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,2307,746,5,13,2
 2026-07,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,82,107,2,4,2
 2026-07,rents_only,Madinat Hind 4,,,19,,1,
 2026-07,rents_only,Mankhool,,,860,,14,
-2026-07,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,274,1616,6,17,4
+2026-07,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,274,1615,6,17,4
 2026-07,both,Me'Aisem First,DUBAI PRODUCTION CITY,247,590,2,14,1
-2026-07,both,Mirdif,Mirdif,11,481,1,9,1
+2026-07,both,Mirdif,Mirdif,11,480,1,9,1
 2026-07,rents_only,Muhaisanah Fourth,,,904,,13,
 2026-07,rents_only,Nad Al Hamar,,,225,,6,
 2026-07,both,Nad Al Shiba First,MEYDAN AVENUE | Nad Al Shiba First,22,154,2,7,2
 2026-07,both,Nadd Hessa,SILICON OASIS,153,1427,2,16,1
 2026-07,rents_only,Naif,,,359,,8,
 2026-07,rents_only,Oud Metha,,,241,,8,
-2026-07,both,Palm Jumeirah,PALM JUMEIRAH,62,283,2,7,1
+2026-07,both,Palm Jumeirah,PALM JUMEIRAH,62,280,2,7,1
 2026-07,rents_only,Port Saeed,,,73,,3,
 2026-07,rents_only,Ras Al Khor Industrial Third,,,327,,6,
 2026-07,rents_only,Rega Al Buteen,,,20,,1,
@@ -743,9 +736,9 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-07,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,83,317,3,10,2
 2026-07,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,382,132,7,6,4
 2026-07,mapped_sales_only,Wadi Al Safa 4,CITY OF ARABIA,596,,1,,1
-2026-07,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,499,675,5,11,3
+2026-07,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,499,672,5,11,3
 2026-07,both,Wadi Al Safa 7,Wadi Al Safa 7,38,21,1,1,1
-2026-07,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,137,730,2,12,1
+2026-07,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,137,729,2,12,1
 2026-07,both,Zaabeel Second,Zaabeel Second,17,46,1,3,1
 2026-07,unmapped_sales,,Al Hebiah First,62,,1,,1
 2026-07,unmapped_sales,,Al Khairan First,69,,1,,1
@@ -754,14 +747,12 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-07,unmapped_sales,,Bukadra,51,,1,,1
 2026-07,unmapped_sales,,BUSINESS PARK,135,,1,,1
 2026-07,unmapped_sales,,DISCOVERY GARDENS,75,,1,,1
-2026-07,unmapped_sales,,DUBAI WATER CANAL,15,,1,,1
 2026-07,unmapped_sales,,HORIZON,143,,1,,1
 2026-07,unmapped_sales,,Jabal Ali Industrial Second,634,,1,,1
 2026-07,unmapped_sales,,Jumeirah Second,21,,1,,1
 2026-07,unmapped_sales,,PALM DEIRA | Palm Deira,166,,2,,1
 2026-07,unmapped_sales,,Palm Jabal Ali,61,,1,,1
 2026-07,unmapped_sales,,Ras Al Khor Industrial First,20,,1,,1
-2026-07,unmapped_sales,,Saih Shuaib 1,15,,1,,1
 2026-07,unmapped_sales,,SAMA AL JADAF,60,,1,,1
 2026-07,unmapped_sales,,TECOM SITE A,16,,1,,1
 2026-07,unmapped_sales,,Wadi Al Safa 4,110,,1,,1
@@ -770,7 +761,7 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-08,rents_only,Al Baraha,,,134,,5,
 2026-08,rents_only,Al Barsha First,,,1240,,15,
 2026-08,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,133,169,2,7,1
-2026-08,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,693,2921,3,18,1
+2026-08,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,692,2918,3,18,1
 2026-08,both,Al Barshaa South Second,DUBAI SCIENCE PARK,54,34,1,2,1
 2026-08,both,Al Barshaa South Third,ARJAN,203,1571,2,13,1
 2026-08,rents_only,Al Garhoud,,,73,,4,
@@ -778,20 +769,20 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-08,rents_only,Al Goze Industrial Second,,,494,,7,
 2026-08,rents_only,Al Goze Third,,,33,,2,
 2026-08,rents_only,Al Hamriya,,,265,,10,
-2026-08,both,Al Hebiah Fifth,Al Hebiah Fifth,170,191,1,8,1
+2026-08,both,Al Hebiah Fifth,Al Hebiah Fifth,170,92,1,5,1
 2026-08,both,Al Hebiah First,MOTOR CITY,84,69,2,3,1
-2026-08,both,Al Hebiah Fourth,DUBAI SPORTS CITY,126,834,2,13,1
+2026-08,both,Al Hebiah Fourth,DUBAI SPORTS CITY,126,833,2,13,1
 2026-08,both,Al Hebiah Second,DUBAI STUDIO CITY,65,151,2,7,1
 2026-08,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,40,,1,,1
 2026-08,both,Al Hebiah Third,DAMAC HILLS,132,198,2,5,1
 2026-08,rents_only,Al Hudaiba,,,103,,5,
 2026-08,both,Al Jadaf,Al Jadaf | DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,62,722,3,17,3
 2026-08,rents_only,Al Karama,,,741,,14,
-2026-08,both,Al Khairan First,DUBAI CREEK HARBOUR,79,672,2,12,1
+2026-08,both,Al Khairan First,DUBAI CREEK HARBOUR,79,671,2,12,1
 2026-08,both,Al Kifaf,Al Kifaf,13,17,1,1,1
 2026-08,rents_only,Al Mamzer,,,312,,7,
 2026-08,rents_only,Al Mararr,,,484,,7,
-2026-08,both,Al Merkadh,MBR DISTRICT 1 | MEYDAN ONE | SOBHA HEARTLAND,151,1247,3,15,3
+2026-08,both,Al Merkadh,MBR DISTRICT 1 | MEYDAN ONE | SOBHA HEARTLAND,151,1245,3,15,3
 2026-08,rents_only,Al Murqabat,,,796,,14,
 2026-08,rents_only,Al Muteena,,,295,,9,
 2026-08,rents_only,Al Nahda First,,,859,,13,
@@ -808,7 +799,7 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-08,rents_only,Al Suq Al Kabeer,,,317,,9,
 2026-08,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,28,,1,,1
 2026-08,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,81,813,2,15,1
-2026-08,both,Al Thanyah First,BARSHA HEIGHTS,11,384,1,10,1
+2026-08,both,Al Thanyah First,BARSHA HEIGHTS,11,383,1,10,1
 2026-08,both,Al Thanyah Third,THE GREENS,30,319,1,11,1
 2026-08,rents_only,AL TWAR FIFTH,,,105,,4,
 2026-08,rents_only,Al Warqa First,,,736,,12,
@@ -817,31 +808,31 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-08,both,Al Wasl,Al Wasl,34,66,1,4,1
 2026-08,mapped_sales_only,Al Yelayiss 1,MIRA,17,,1,,1
 2026-08,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,74,401,4,9,2
-2026-08,mapped_sales_only,Al Yufrah 1,Al Yufrah 1,148,,3,,1
+2026-08,mapped_sales_only,Al Yufrah 1,Al Yufrah 1,150,,3,,1
 2026-08,rents_only,Al-Cornich,,,47,,2,
-2026-08,both,Burj Khalifa,BURJ KHALIFA,139,946,2,15,1
-2026-08,both,Business Bay,BUSINESS BAY | Business Bay,302,1731,3,17,1
+2026-08,both,Burj Khalifa,BURJ KHALIFA,139,944,2,15,1
+2026-08,both,Business Bay,BUSINESS BAY | Business Bay,302,1730,3,17,1
 2026-08,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,147,262,2,10,1
 2026-08,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,31,163,2,4,1
 2026-08,rents_only,Eyal Nasser,,,76,,2,
 2026-08,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,135,571,5,12,2
 2026-08,rents_only,Hor Al Anz,,,421,,9,
 2026-08,rents_only,Hor Al Anz East,,,181,,7,
-2026-08,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,296,1878,4,14,3
+2026-08,both,Jabal Ali First,AL FURJAN | Jabal Ali First,296,1876,3,14,2
 2026-08,rents_only,Jabal Ali Industrial First,,,68,,2,
-2026-08,both,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,225,46,1,2,1
+2026-08,both,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,225,45,1,2,1
 2026-08,rents_only,Jumeirah First,,,53,,3,
 2026-08,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,1980,626,4,12,2
 2026-08,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,76,97,2,3,2
 2026-08,rents_only,Madinat Hind 4,,,19,,1,
 2026-08,rents_only,Mankhool,,,667,,11,
-2026-08,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,232,1865,4,17,4
-2026-08,both,Me'Aisem First,DUBAI PRODUCTION CITY,205,610,2,13,1
-2026-08,both,Mirdif,Mirdif,12,383,1,8,1
+2026-08,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,232,1863,4,17,4
+2026-08,both,Me'Aisem First,DUBAI PRODUCTION CITY,205,609,2,13,1
+2026-08,both,Mirdif,Mirdif,12,382,1,8,1
 2026-08,rents_only,Muhaisanah Fourth,,,865,,12,
 2026-08,rents_only,Nad Al Hamar,,,145,,5,
 2026-08,rents_only,Nad Al Shiba First,,,104,,4,
-2026-08,both,Nadd Hessa,SILICON OASIS,129,1256,2,15,1
+2026-08,both,Nadd Hessa,SILICON OASIS,129,1255,2,15,1
 2026-08,rents_only,Naif,,,320,,9,
 2026-08,rents_only,Oud Metha,,,227,,8,
 2026-08,both,Palm Jumeirah,PALM JUMEIRAH,41,288,1,8,1
@@ -858,7 +849,7 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-08,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,382,187,6,7,4
 2026-08,mapped_sales_only,Wadi Al Safa 4,CITY OF ARABIA,771,,2,,1
 2026-08,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,432,663,6,12,3
-2026-08,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,81,776,2,13,1
+2026-08,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,81,775,2,13,1
 2026-08,both,Zaabeel Second,Zaabeel Second,22,49,1,3,1
 2026-08,unmapped_sales,,Al Hebiah First,82,,1,,1
 2026-08,unmapped_sales,,Al Khairan First,125,,1,,1
@@ -873,7 +864,6 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-08,unmapped_sales,,PALM DEIRA | Palm Deira,119,,2,,1
 2026-08,unmapped_sales,,Palm Jabal Ali,117,,1,,1
 2026-08,unmapped_sales,,Ras Al Khor Industrial First,17,,1,,1
-2026-08,unmapped_sales,,Saih Shuaib 1,17,,1,,1
 2026-08,unmapped_sales,,SAMA AL JADAF,82,,1,,1
 2026-08,unmapped_sales,,TECOM SITE A,17,,1,,1
 2026-08,unmapped_sales,,Wadi Al Safa 4,98,,1,,1
@@ -881,16 +871,16 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-09,rents_only,Al Bada,,,112,,6,
 2026-09,rents_only,Al Baraha,,,169,,6,
 2026-09,rents_only,Al Barsha First,,,1121,,14,
-2026-09,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,135,240,2,7,1
-2026-09,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,775,3469,3,18,1
+2026-09,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,135,224,2,6,1
+2026-09,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,775,3464,3,18,1
 2026-09,both,Al Barshaa South Second,DUBAI SCIENCE PARK,82,118,2,5,1
-2026-09,both,Al Barshaa South Third,ARJAN,216,1625,2,13,1
+2026-09,both,Al Barshaa South Third,ARJAN,216,1623,2,13,1
 2026-09,rents_only,Al Dhagaya,,,19,,1,
 2026-09,rents_only,Al Garhoud,,,85,,4,
 2026-09,both,Al Goze Fourth,AL KHAIL HEIGHTS,13,74,1,4,1
 2026-09,rents_only,Al Goze Industrial Second,,,555,,7,
 2026-09,rents_only,Al Hamriya,,,198,,7,
-2026-09,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,293,280,3,10,2
+2026-09,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,293,161,3,8,2
 2026-09,both,Al Hebiah First,MOTOR CITY,83,140,2,7,1
 2026-09,both,Al Hebiah Fourth,DUBAI SPORTS CITY,157,967,2,13,1
 2026-09,both,Al Hebiah Second,DUBAI STUDIO CITY,65,176,2,5,1
@@ -900,7 +890,7 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-09,both,Al Jadaf,Al Jadaf | DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,53,825,3,17,3
 2026-09,rents_only,Al Karama,,,805,,16,
 2026-09,both,Al Khairan First,DUBAI CREEK HARBOUR,94,797,2,13,1
-2026-09,rents_only,Al Kheeran,,,22,,1,
+2026-09,rents_only,Al Kheeran,,,21,,1,
 2026-09,both,Al Kifaf,Al Kifaf,30,33,2,2,1
 2026-09,rents_only,Al Mamzer,,,395,,11,
 2026-09,rents_only,Al Mararr,,,585,,10,
@@ -914,52 +904,52 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-09,rents_only,Al Qusais Industrial First,,,41,,2,
 2026-09,rents_only,Al Qusais Industrial Fourth,,,34,,2,
 2026-09,rents_only,Al Qusais Industrial Second,,,17,,1,
-2026-09,rents_only,Al Raffa,,,511,,13,
+2026-09,rents_only,Al Raffa,,,510,,13,
 2026-09,rents_only,Al Rega,,,49,,3,
 2026-09,rents_only,Al Rowaiyah First,,,62,,2,
 2026-09,rents_only,Al Saffa First,,,31,,1,
 2026-09,mapped_sales_only,Al Safouh First,SUFOUH GARDENS,19,,1,,1
 2026-09,both,Al Satwa,Al Satwa,44,419,2,11,1
 2026-09,rents_only,Al Suq Al Kabeer,,,385,,11,
-2026-09,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,19,,1,,1
-2026-09,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,85,1062,2,17,1
+2026-09,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,20,,1,,1
+2026-09,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,85,1061,2,17,1
 2026-09,both,Al Thanyah First,BARSHA HEIGHTS,14,474,1,12,1
-2026-09,both,Al Thanyah Third,THE GREENS,29,395,1,12,1
+2026-09,both,Al Thanyah Third,THE GREENS,29,394,1,12,1
 2026-09,rents_only,AL TWAR FIFTH,,,99,,4,
 2026-09,rents_only,Al Twar First,,,18,,1,
 2026-09,rents_only,Al Warqa First,,,838,,13,
-2026-09,both,Al Warsan First,INTERNATIONAL CITY PH 1,112,2115,2,10,1
+2026-09,both,Al Warsan First,INTERNATIONAL CITY PH 1,112,2114,2,10,1
 2026-09,rents_only,Al Warsan Third,,,23,,1,
 2026-09,both,Al Wasl,Al Wasl | CITY WALK,51,192,2,8,2
-2026-09,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,95,360,4,8,2
+2026-09,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,95,359,4,8,2
 2026-09,mapped_sales_only,Al Yufrah 1,Al Yufrah 1,115,,3,,1
 2026-09,rents_only,Al-Cornich,,,59,,3,
-2026-09,both,Burj Khalifa,BURJ KHALIFA,144,1181,2,15,1
-2026-09,both,Business Bay,BUSINESS BAY,309,2357,2,17,1
+2026-09,both,Burj Khalifa,BURJ KHALIFA,144,1179,2,15,1
+2026-09,both,Business Bay,BUSINESS BAY,309,2352,2,17,1
 2026-09,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,324,286,2,9,1
 2026-09,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,50,231,3,6,1
 2026-09,rents_only,Eyal Nasser,,,100,,3,
-2026-09,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,147,713,4,13,2
+2026-09,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,147,714,4,13,2
 2026-09,rents_only,Hor Al Anz,,,547,,10,
 2026-09,rents_only,Hor Al Anz East,,,272,,8,
-2026-09,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,389,2163,5,14,3
+2026-09,both,Jabal Ali First,AL FURJAN | Jabal Ali First,389,2162,4,14,2
 2026-09,rents_only,Jabal Ali Industrial First,,,63,,2,
 2026-09,both,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,140,81,2,4,1
 2026-09,rents_only,Jumeirah First,,,83,,4,
-2026-09,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,794,569,4,12,2
-2026-09,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,111,107,2,3,2
+2026-09,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,794,568,4,12,2
+2026-09,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,110,107,2,3,2
 2026-09,rents_only,Madinat Hind 4,,,39,,2,
-2026-09,rents_only,Mankhool,,,744,,14,
-2026-09,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE,190,2448,4,17,3
+2026-09,rents_only,Mankhool,,,743,,14,
+2026-09,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE,190,2446,4,17,3
 2026-09,both,Me'Aisem First,DUBAI PRODUCTION CITY,203,764,2,14,1
-2026-09,rents_only,Mirdif,,,512,,11,
+2026-09,rents_only,Mirdif,,,508,,11,
 2026-09,rents_only,Muhaisanah Fourth,,,844,,12,
 2026-09,rents_only,Nad Al Hamar,,,252,,6,
-2026-09,both,Nad Al Shiba First,Nad Al Shiba First,13,186,1,8,1
+2026-09,both,Nad Al Shiba First,Nad Al Shiba First,13,185,1,8,1
 2026-09,both,Nadd Hessa,SILICON OASIS,107,1435,2,16,1
 2026-09,rents_only,Naif,,,366,,9,
 2026-09,rents_only,Oud Metha,,,227,,7,
-2026-09,both,Palm Jumeirah,PALM JUMEIRAH,60,424,2,8,1
+2026-09,both,Palm Jumeirah,PALM JUMEIRAH,60,423,2,8,1
 2026-09,rents_only,Port Saeed,,,137,,7,
 2026-09,rents_only,Ras Al Khor Industrial Third,,,351,,9,
 2026-09,rents_only,Rega Al Buteen,,,17,,1,
@@ -971,10 +961,10 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-09,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,82,386,3,10,2
 2026-09,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,604,381,6,12,4
 2026-09,mapped_sales_only,Wadi Al Safa 4,CITY OF ARABIA,297,,1,,1
-2026-09,both,Wadi Al Safa 5,ARABIAN RANCHES III | DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,436,727,7,13,4
+2026-09,both,Wadi Al Safa 5,ARABIAN RANCHES III | DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,436,726,7,13,4
 2026-09,mapped_sales_only,Wadi Al Safa 6,ARABIAN RANCHES I,14,,1,,1
 2026-09,mapped_sales_only,Wadi Al Safa 7,SERENA | Wadi Al Safa 7,31,,2,,2
-2026-09,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,112,814,2,13,1
+2026-09,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,112,813,2,13,1
 2026-09,mapped_sales_only,Zaabeel First,Zaabeel First,17,,1,,1
 2026-09,both,Zaabeel Second,Zaabeel Second,30,110,2,4,1
 2026-09,unmapped_sales,,Al Hebiah First,252,,1,,1
@@ -990,47 +980,46 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-09,unmapped_sales,,PALM DEIRA | Palm Deira,123,,2,,1
 2026-09,unmapped_sales,,Palm Jabal Ali,19,,1,,1
 2026-09,unmapped_sales,,Ras Al Khor Industrial First,30,,1,,1
-2026-09,unmapped_sales,,Saih Shuaib 1,13,,1,,1
 2026-09,unmapped_sales,,SAMA AL JADAF,100,,1,,1
 2026-09,unmapped_sales,,Wadi Al Safa 4,53,,1,,1
 2026-09,unmapped_sales,,Warsan First,30,,1,,1
 2026-10,rents_only,Al Bada,,,172,,8,
 2026-10,rents_only,Al Baraha,,,118,,3,
 2026-10,rents_only,Al Barsha First,,,1070,,14,
-2026-10,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,205,283,2,7,1
-2026-10,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,815,3073,3,18,1
+2026-10,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,205,282,2,7,1
+2026-10,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,816,3066,3,18,1
 2026-10,both,Al Barshaa South Second,DUBAI SCIENCE PARK,97,165,2,5,1
-2026-10,both,Al Barshaa South Third,ARJAN,239,1437,2,13,1
+2026-10,both,Al Barshaa South Third,ARJAN,239,1436,2,13,1
 2026-10,rents_only,Al Dhagaya,,,26,,1,
 2026-10,rents_only,Al Garhoud,,,101,,5,
 2026-10,rents_only,Al Goze Fourth,,,108,,4,
 2026-10,rents_only,Al Goze Industrial Second,,,612,,7,
 2026-10,rents_only,Al Goze Third,,,25,,1,
 2026-10,rents_only,Al Hamriya,,,262,,8,
-2026-10,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,297,257,3,9,2
+2026-10,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,296,125,3,6,2
 2026-10,both,Al Hebiah First,MOTOR CITY,79,80,2,4,1
-2026-10,both,Al Hebiah Fourth,DUBAI SPORTS CITY,157,930,2,13,1
+2026-10,both,Al Hebiah Fourth,DUBAI SPORTS CITY,157,925,2,13,1
 2026-10,both,Al Hebiah Second,DUBAI STUDIO CITY,36,194,2,5,1
 2026-10,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,39,,1,,1
 2026-10,both,Al Hebiah Third,DAMAC HILLS,123,275,2,6,1
 2026-10,rents_only,Al Hudaiba,,,83,,4,
-2026-10,both,Al Jadaf,Al Jadaf | DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,64,888,4,16,3
+2026-10,both,Al Jadaf,Al Jadaf | DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,64,887,4,16,3
 2026-10,rents_only,Al Karama,,,931,,15,
-2026-10,both,Al Khairan First,DUBAI CREEK HARBOUR,101,716,2,13,1
+2026-10,both,Al Khairan First,DUBAI CREEK HARBOUR,101,713,2,13,1
 2026-10,rents_only,Al Kheeran,,,17,,1,
 2026-10,mapped_sales_only,Al Kifaf,Al Kifaf,80,,1,,1
 2026-10,rents_only,Al Mamzer,,,392,,9,
 2026-10,rents_only,Al Mararr,,,1156,,9,
-2026-10,both,Al Merkadh,Al Merkadh | MEYDAN ONE | SOBHA HEARTLAND,210,1500,4,15,3
+2026-10,both,Al Merkadh,Al Merkadh | MEYDAN ONE | SOBHA HEARTLAND,209,1498,4,15,3
 2026-10,rents_only,Al Murqabat,,,947,,17,
 2026-10,rents_only,Al Muteena,,,361,,11,
-2026-10,rents_only,Al Nahda First,,,965,,13,
-2026-10,rents_only,Al Nahda Second,,,1143,,12,
+2026-10,rents_only,Al Nahda First,,,963,,13,
+2026-10,rents_only,Al Nahda Second,,,1142,,12,
 2026-10,rents_only,AL QUSAIS,,,898,,14,
 2026-10,rents_only,Al Qusais Industrial Fifth,,,564,,7,
 2026-10,rents_only,Al Qusais Industrial First,,,36,,2,
 2026-10,rents_only,Al Qusais Industrial Fourth,,,34,,2,
-2026-10,rents_only,Al Raffa,,,699,,16,
+2026-10,rents_only,Al Raffa,,,700,,16,
 2026-10,rents_only,Al Rashidiya,,,27,,1,
 2026-10,rents_only,Al Rega,,,73,,4,
 2026-10,rents_only,Al Rowaiyah First,,,42,,2,
@@ -1038,60 +1027,60 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-10,both,Al Satwa,Al Satwa,25,353,1,11,1
 2026-10,rents_only,Al Suq Al Kabeer,,,461,,11,
 2026-10,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,22,,1,,1
-2026-10,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,102,878,2,15,1
-2026-10,rents_only,Al Thanyah First,,,606,,12,
-2026-10,both,Al Thanyah Third,THE GREENS,36,346,1,9,1
+2026-10,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,102,876,2,15,1
+2026-10,rents_only,Al Thanyah First,,,605,,12,
+2026-10,both,Al Thanyah Third,THE GREENS,36,345,1,9,1
 2026-10,rents_only,AL TWAR FIFTH,,,154,,5,
 2026-10,rents_only,Al Warqa First,,,744,,12,
-2026-10,both,Al Warsan First,INTERNATIONAL CITY PH 1,144,2303,2,10,1
+2026-10,both,Al Warsan First,INTERNATIONAL CITY PH 1,144,2298,2,10,1
 2026-10,both,Al Wasl,Al Wasl | CITY WALK,47,149,2,6,2
 2026-10,mapped_sales_only,Al Yelayiss 1,MIRA,19,,1,,1
 2026-10,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,101,355,3,12,2
 2026-10,mapped_sales_only,Al Yufrah 1,Al Yufrah 1,225,,3,,1
 2026-10,rents_only,Al-Cornich,,,90,,4,
-2026-10,both,Burj Khalifa,BURJ KHALIFA,146,1098,2,16,1
-2026-10,both,Business Bay,BUSINESS BAY,326,2233,2,17,1
-2026-10,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,226,300,2,9,1
+2026-10,both,Burj Khalifa,BURJ KHALIFA,146,1091,2,16,1
+2026-10,both,Business Bay,BUSINESS BAY,326,2232,2,17,1
+2026-10,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,227,300,2,9,1
 2026-10,both,Dubai Investment Park Second,Dubai Investment Park Second,35,200,2,7,1
 2026-10,rents_only,Eyal Nasser,,,115,,3,
 2026-10,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,148,685,4,12,2
 2026-10,rents_only,Hor Al Anz,,,609,,11,
 2026-10,rents_only,Hor Al Anz East,,,238,,8,
-2026-10,both,Jabal Ali First,AL FURJAN | DMCC-EZ2 | Jabal Ali First,303,2336,4,14,3
+2026-10,both,Jabal Ali First,AL FURJAN | Jabal Ali First,303,2333,3,14,2
 2026-10,rents_only,Jabal Ali Industrial First,,,50,,2,
 2026-10,both,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,81,68,1,3,1
-2026-10,rents_only,Jumeirah First,,,109,,5,
-2026-10,both,Madinat Al Mataar,DUBAI SOUTH | EMAAR SOUTH | Madinat Al Mataar,787,616,5,12,3
+2026-10,rents_only,Jumeirah First,,,108,,5,
+2026-10,both,Madinat Al Mataar,DUBAI SOUTH | EMAAR SOUTH | Madinat Al Mataar,787,612,5,12,3
 2026-10,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,215,107,2,4,2
 2026-10,rents_only,Madinat Hind 4,,,21,,1,
 2026-10,rents_only,Mankhool,,,861,,15,
-2026-10,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,218,2234,6,17,4
-2026-10,both,Me'Aisem First,DUBAI PRODUCTION CITY,169,736,2,14,1
-2026-10,rents_only,Mirdif,,,516,,10,
+2026-10,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,218,2228,6,17,4
+2026-10,both,Me'Aisem First,DUBAI PRODUCTION CITY,169,735,2,14,1
+2026-10,rents_only,Mirdif,,,515,,10,
 2026-10,rents_only,Muhaisanah Fourth,,,931,,12,
 2026-10,rents_only,Nad Al Hamar,,,261,,9,
-2026-10,both,Nad Al Shiba First,Nad Al Shiba First,13,175,1,8,1
-2026-10,both,Nadd Hessa,SILICON OASIS,101,1556,2,16,1
-2026-10,rents_only,Naif,,,360,,9,
+2026-10,both,Nad Al Shiba First,Nad Al Shiba First,13,159,1,7,1
+2026-10,both,Nadd Hessa,SILICON OASIS,101,1552,2,16,1
+2026-10,rents_only,Naif,,,359,,9,
 2026-10,rents_only,Oud Metha,,,201,,7,
-2026-10,both,Palm Jumeirah,PALM JUMEIRAH,85,336,2,7,1
-2026-10,rents_only,Port Saeed,,,79,,3,
+2026-10,both,Palm Jumeirah,PALM JUMEIRAH,85,334,2,7,1
+2026-10,rents_only,Port Saeed,,,75,,3,
 2026-10,rents_only,Ras Al Khor Industrial Third,,,391,,8,
 2026-10,rents_only,Rega Al Buteen,,,38,,2,
-2026-10,both,Saih Shuaib 2,DUBAI INDUSTRIAL CITY,61,65,1,3,1
-2026-10,rents_only,Trade Center First,,,352,,9,
+2026-10,both,Saih Shuaib 2,DUBAI INDUSTRIAL CITY,61,64,1,3,1
+2026-10,rents_only,Trade Center First,,,350,,9,
 2026-10,rents_only,Trade Center Second,,,110,,4,
 2026-10,rents_only,Um Hurair First,,,23,,1,
 2026-10,rents_only,Um Hurair Second,,,38,,2,
 2026-10,both,Um Suqaim Third,Um Suqaim Third,13,43,1,2,1
-2026-10,both,Wadi Al Safa 2,LIWAN,200,366,2,9,1
-2026-10,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,517,229,7,8,4
+2026-10,both,Wadi Al Safa 2,LIWAN,200,365,2,9,1
+2026-10,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,517,228,7,8,4
 2026-10,mapped_sales_only,Wadi Al Safa 4,CITY OF ARABIA,197,,2,,1
-2026-10,both,Wadi Al Safa 5,ARABIAN RANCHES III | DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,469,710,7,12,4
+2026-10,both,Wadi Al Safa 5,ARABIAN RANCHES III | DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,469,709,7,12,4
 2026-10,mapped_sales_only,Wadi Al Safa 6,ARABIAN RANCHES I,15,,1,,1
-2026-10,both,Wadi Al Safa 7,Wadi Al Safa 7,21,16,2,1,1
-2026-10,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,128,892,2,14,1
-2026-10,both,Zaabeel Second,Zaabeel Second,24,68,2,3,1
+2026-10,mapped_sales_only,Wadi Al Safa 7,Wadi Al Safa 7,21,,2,,1
+2026-10,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,128,891,2,14,1
+2026-10,both,Zaabeel Second,Zaabeel Second,24,67,2,3,1
 2026-10,unmapped_sales,,Al Hebiah First,208,,1,,1
 2026-10,unmapped_sales,,Al Khairan First,133,,1,,1
 2026-10,unmapped_sales,,Al Rowaiyah First,101,,1,,1
@@ -1105,7 +1094,6 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-10,unmapped_sales,,Palm Deira,142,,2,,1
 2026-10,unmapped_sales,,Palm Jabal Ali,13,,1,,1
 2026-10,unmapped_sales,,Ras Al Khor Industrial First,21,,1,,1
-2026-10,unmapped_sales,,Saih Shuaib 1,36,,1,,1
 2026-10,unmapped_sales,,SAMA AL JADAF,112,,1,,1
 2026-10,unmapped_sales,,TECOM SITE A,10,,1,,1
 2026-10,unmapped_sales,,Wadi Al Safa 4,13,,1,,1
@@ -1115,28 +1103,28 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-11,rents_only,Al Baraha,,,141,,4,
 2026-11,rents_only,Al Barsha First,,,919,,13,
 2026-11,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,217,465,2,9,1
-2026-11,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,730,2557,3,16,1
+2026-11,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,730,2550,3,16,1
 2026-11,both,Al Barshaa South Second,DUBAI SCIENCE PARK,102,182,2,6,1
-2026-11,both,Al Barshaa South Third,ARJAN,190,1113,2,13,1
+2026-11,both,Al Barshaa South Third,ARJAN,190,1112,2,13,1
 2026-11,rents_only,Al Dhagaya,,,18,,1,
 2026-11,rents_only,Al Garhoud,,,37,,2,
 2026-11,rents_only,Al Goze Fourth,,,178,,7,
 2026-11,rents_only,Al Goze Industrial Second,,,574,,7,
 2026-11,rents_only,Al Hamriya,,,269,,10,
-2026-11,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,303,230,3,8,2
+2026-11,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,303,148,3,8,2
 2026-11,both,Al Hebiah First,MOTOR CITY,76,60,2,3,1
-2026-11,both,Al Hebiah Fourth,DUBAI SPORTS CITY,152,720,2,13,1
+2026-11,both,Al Hebiah Fourth,DUBAI SPORTS CITY,152,719,2,13,1
 2026-11,both,Al Hebiah Second,DUBAI STUDIO CITY,41,156,2,6,1
 2026-11,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,38,,1,,1
 2026-11,both,Al Hebiah Third,DAMAC HILLS,89,241,2,6,1
 2026-11,rents_only,Al Hudaiba,,,55,,3,
 2026-11,both,Al Jadaf,Al Jadaf | DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,135,792,4,14,3
 2026-11,rents_only,Al Karama,,,832,,16,
-2026-11,both,Al Khairan First,DUBAI CREEK HARBOUR,97,608,2,12,1
+2026-11,both,Al Khairan First,DUBAI CREEK HARBOUR,97,607,2,12,1
 2026-11,both,Al Kifaf,Al Kifaf,91,18,1,1,1
 2026-11,rents_only,Al Mamzer,,,252,,7,
 2026-11,rents_only,Al Mararr,,,1022,,10,
-2026-11,both,Al Merkadh,Al Merkadh | MBR DISTRICT 1 | MEYDAN ONE | SOBHA HEARTLAND,206,1102,5,15,4
+2026-11,both,Al Merkadh,Al Merkadh | MBR DISTRICT 1 | MEYDAN ONE | SOBHA HEARTLAND,206,1099,5,15,4
 2026-11,rents_only,Al Murqabat,,,823,,16,
 2026-11,rents_only,Al Muteena,,,331,,10,
 2026-11,rents_only,Al Nahda First,,,769,,12,
@@ -1151,42 +1139,42 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-11,rents_only,Al Rowaiyah First,,,69,,1,
 2026-11,rents_only,Al Saffa First,,,21,,1,
 2026-11,mapped_sales_only,Al Safouh First,SUFOUH GARDENS,11,,1,,1
-2026-11,both,Al Satwa,Al Satwa,44,415,1,11,1
+2026-11,both,Al Satwa,Al Satwa,44,413,1,11,1
 2026-11,rents_only,Al Suq Al Kabeer,,,373,,9,
 2026-11,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,21,,1,,1
-2026-11,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,106,700,2,14,1
+2026-11,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,106,699,2,14,1
 2026-11,both,Al Thanyah First,BARSHA HEIGHTS,10,407,1,11,1
-2026-11,both,Al Thanyah Third,THE GREENS | THE LAKES,47,259,2,7,2
+2026-11,both,Al Thanyah Third,THE GREENS | THE LAKES,47,258,2,7,2
 2026-11,rents_only,AL TWAR FIFTH,,,147,,5,
 2026-11,rents_only,Al Warqa First,,,699,,12,
-2026-11,both,Al Warsan First,INTERNATIONAL CITY PH 1,104,2299,1,11,1
+2026-11,both,Al Warsan First,INTERNATIONAL CITY PH 1,104,2296,1,11,1
 2026-11,both,Al Wasl,Al Wasl | CITY WALK,48,120,3,7,2
 2026-11,mapped_sales_only,Al Yelayiss 1,MIRA,17,,1,,1
-2026-11,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,132,279,6,7,2
+2026-11,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,132,277,6,7,2
 2026-11,mapped_sales_only,Al Yufrah 1,Al Yufrah 1,119,,3,,1
 2026-11,rents_only,Al-Cornich,,,48,,2,
-2026-11,both,Burj Khalifa,BURJ KHALIFA,171,917,2,15,1
-2026-11,both,Business Bay,BUSINESS BAY,369,1668,2,17,1
+2026-11,both,Burj Khalifa,BURJ KHALIFA,171,915,2,15,1
+2026-11,both,Business Bay,BUSINESS BAY,369,1666,2,17,1
 2026-11,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,169,281,2,9,1
-2026-11,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,31,193,2,5,1
+2026-11,both,Dubai Investment Park Second,DUBAI INVESTMENT PARK SECOND | Dubai Investment Park Second,31,192,2,5,1
 2026-11,rents_only,Eyal Nasser,,,100,,3,
-2026-11,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,126,557,4,12,2
+2026-11,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,126,556,4,12,2
 2026-11,rents_only,Hor Al Anz,,,209,,8,
 2026-11,rents_only,Hor Al Anz East,,,244,,7,
-2026-11,both,Jabal Ali First,AL FURJAN | Jabal Ali First,222,1933,3,14,2
+2026-11,both,Jabal Ali First,AL FURJAN | Jabal Ali First,222,1928,3,14,2
 2026-11,rents_only,Jabal Ali Industrial First,,,42,,2,
 2026-11,both,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,146,20,2,1,1
 2026-11,rents_only,Jumeirah First,,,61,,3,
 2026-11,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,481,454,4,11,2
 2026-11,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,273,67,2,3,2
 2026-11,rents_only,Mankhool,,,708,,14,
-2026-11,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,222,1599,5,15,4
+2026-11,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,222,1596,5,15,4
 2026-11,both,Me'Aisem First,DUBAI PRODUCTION CITY | JUMEIRAH GOLF,207,646,3,13,2
-2026-11,both,Mirdif,Mirdif,11,438,1,9,1
+2026-11,both,Mirdif,Mirdif,11,422,1,8,1
 2026-11,rents_only,Muhaisanah Fourth,,,722,,11,
-2026-11,rents_only,Nad Al Hamar,,,241,,7,
+2026-11,rents_only,Nad Al Hamar,,,240,,7,
 2026-11,both,Nad Al Shiba First,Nad Al Shiba First,14,105,1,5,1
-2026-11,both,Nadd Hessa,SILICON OASIS,82,1203,2,16,1
+2026-11,both,Nadd Hessa,SILICON OASIS,82,1200,2,16,1
 2026-11,rents_only,Naif,,,355,,8,
 2026-11,rents_only,Oud Metha,,,214,,8,
 2026-11,both,Palm Jumeirah,PALM JUMEIRAH,51,291,2,8,1
@@ -1194,13 +1182,13 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-11,rents_only,Ras Al Khor Industrial Third,,,231,,6,
 2026-11,rents_only,Rega Al Buteen,,,23,,1,
 2026-11,both,Saih Shuaib 2,DUBAI INDUSTRIAL CITY,51,20,1,1,1
-2026-11,rents_only,Trade Center First,,,267,,9,
+2026-11,rents_only,Trade Center First,,,266,,9,
 2026-11,rents_only,Trade Center Second,,,124,,3,
 2026-11,rents_only,Um Hurair First,,,50,,3,
 2026-11,rents_only,Um Hurair Second,,,18,,1,
 2026-11,both,Um Suqaim Third,Um Suqaim Third,20,27,1,1,1
 2026-11,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,44,312,2,10,2
-2026-11,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,331,311,6,10,4
+2026-11,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,331,309,6,10,4
 2026-11,both,Wadi Al Safa 4,CITY OF ARABIA,65,53,1,2,1
 2026-11,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | VILLANOVA | Wadi Al Safa 5,445,690,6,11,3
 2026-11,both,Wadi Al Safa 7,Wadi Al Safa 7,10,31,1,2,1
@@ -1219,107 +1207,120 @@ month,coverage,rent_area,sales_labels,sales,rent_contracts,sale_groups,rent_grou
 2026-11,unmapped_sales,,Jabal Ali Industrial Second,24,,1,,1
 2026-11,unmapped_sales,,PALM DEIRA | Palm Deira,105,,3,,1
 2026-11,unmapped_sales,,Ras Al Khor Industrial First,13,,1,,1
-2026-11,unmapped_sales,,Saih Shuaib 1,153,,2,,1
+2026-11,unmapped_sales,,Saih Shuaib 1,53,,1,,1
 2026-11,unmapped_sales,,SAMA AL JADAF,241,,1,,1
 2026-11,unmapped_sales,,Wadi Al Safa 4,19,,1,,1
 2026-11,unmapped_sales,,Warsan First,29,,1,,1
 2026-12,rents_only,Abu Hail,,,308,,4,
-2026-12,rents_only,Al Bada,,,85,,4,
-2026-12,rents_only,Al Baraha,,,92,,3,
-2026-12,rents_only,Al Barsha First,,,534,,11,
-2026-12,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,138,196,2,7,1
-2026-12,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,468,1485,3,14,1
-2026-12,both,Al Barshaa South Second,DUBAI SCIENCE PARK,41,91,2,3,1
-2026-12,both,Al Barshaa South Third,ARJAN,104,677,2,14,1
-2026-12,rents_only,Al Dhagaya,,,22,,1,
-2026-12,rents_only,Al Goze Fourth,,,49,,2,
-2026-12,rents_only,Al Goze Industrial Second,,,370,,6,
+2026-12,rents_only,Al Bada,,,155,,5,
+2026-12,rents_only,Al Baraha,,,132,,3,
+2026-12,rents_only,Al Barsha First,,,837,,12,
+2026-12,both,Al Barsha South Fifth,JUMEIRAH VILLAGE TRIANGLE,268,278,2,7,1
+2026-12,both,Al Barsha South Fourth,JUMEIRAH VILLAGE CIRCLE,671,2240,3,16,1
+2026-12,both,Al Barshaa South Second,DUBAI SCIENCE PARK,64,133,2,3,1
+2026-12,both,Al Barshaa South Third,ARJAN,155,987,2,14,1
+2026-12,rents_only,Al Dhagaya,,,32,,1,
+2026-12,rents_only,Al Goze Fourth,,,122,,5,
+2026-12,rents_only,Al Goze Industrial Second,,,567,,7,
 2026-12,rents_only,Al Goze Third,,,18,,1,
-2026-12,rents_only,Al Hamriya,,,183,,7,
-2026-12,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,123,80,2,4,2
-2026-12,both,Al Hebiah First,MOTOR CITY,32,32,2,2,1
-2026-12,both,Al Hebiah Fourth,DUBAI SPORTS CITY,71,442,2,11,1
-2026-12,mapped_sales_only,Al Hebiah Second,DUBAI STUDIO CITY,41,,2,,1
-2026-12,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,26,,1,,1
-2026-12,both,Al Hebiah Third,DAMAC HILLS,44,111,2,3,1
-2026-12,rents_only,Al Hudaiba,,,115,,5,
-2026-12,both,Al Jadaf,Al Jadaf | DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,355,616,3,15,3
-2026-12,rents_only,Al Karama,,,648,,13,
-2026-12,both,Al Khairan First,DUBAI CREEK HARBOUR,53,304,1,9,1
-2026-12,mapped_sales_only,Al Kifaf,Al Kifaf,11,,1,,1
-2026-12,rents_only,Al Mamzer,,,193,,7,
-2026-12,rents_only,Al Mararr,,,344,,7,
-2026-12,both,Al Merkadh,MEYDAN ONE | SOBHA HEARTLAND,101,597,3,14,2
-2026-12,rents_only,Al Murqabat,,,467,,11,
-2026-12,rents_only,Al Muteena,,,190,,7,
-2026-12,rents_only,Al Nahda First,,,502,,10,
-2026-12,rents_only,Al Nahda Second,,,705,,10,
-2026-12,rents_only,AL QUSAIS,,,459,,10,
-2026-12,rents_only,Al Qusais Industrial Fifth,,,457,,5,
-2026-12,rents_only,Al Qusais Industrial First,,,16,,1,
-2026-12,rents_only,Al Raffa,,,288,,8,
-2026-12,rents_only,Al Rega,,,58,,3,
-2026-12,rents_only,Al Saffa First,,,23,,1,
-2026-12,both,Al Satwa,Al Satwa,63,279,2,11,1
-2026-12,rents_only,Al Suq Al Kabeer,,,290,,10,
-2026-12,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,17,,1,,1
-2026-12,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,57,418,2,12,1
-2026-12,rents_only,Al Thanyah First,,,237,,9,
-2026-12,both,Al Thanyah Third,THE GREENS,19,149,1,5,1
-2026-12,rents_only,AL TWAR FIFTH,,,98,,4,
-2026-12,rents_only,Al Warqa First,,,498,,9,
-2026-12,both,Al Warsan First,INTERNATIONAL CITY PH 1,61,1495,2,11,1
-2026-12,rents_only,Al Wasl,,,38,,2,
-2026-12,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,82,169,3,5,2
-2026-12,mapped_sales_only,Al Yufrah 1,Al Yufrah 1,105,,3,,1
-2026-12,rents_only,Al-Cornich,,,28,,1,
-2026-12,both,Burj Khalifa,BURJ KHALIFA,84,511,2,13,1
-2026-12,both,Business Bay,BUSINESS BAY,197,947,2,16,1
-2026-12,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,67,116,2,6,1
-2026-12,rents_only,Dubai Investment Park Second,,,91,,3,
-2026-12,rents_only,Eyal Nasser,,,38,,2,
-2026-12,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,58,323,3,11,2
-2026-12,rents_only,Hor Al Anz,,,73,,3,
-2026-12,rents_only,Hor Al Anz East,,,137,,5,
-2026-12,both,Jabal Ali First,AL FURJAN | Jabal Ali First,137,1448,3,13,2
-2026-12,mapped_sales_only,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,79,,1,,1
-2026-12,rents_only,Jumeirah First,,,16,,1,
-2026-12,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,232,283,4,11,2
-2026-12,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,165,50,2,2,2
-2026-12,rents_only,Mankhool,,,562,,13,
-2026-12,both,Marsa Dubai,DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,144,988,5,15,4
-2026-12,both,Me'Aisem First,DUBAI PRODUCTION CITY,89,409,2,11,1
-2026-12,rents_only,Mirdif,,,203,,6,
-2026-12,rents_only,Muhaisanah Fourth,,,478,,9,
-2026-12,rents_only,Nad Al Hamar,,,177,,7,
-2026-12,rents_only,Nad Al Shiba First,,,51,,3,
-2026-12,both,Nadd Hessa,SILICON OASIS,65,745,2,11,1
-2026-12,rents_only,Naif,,,284,,8,
-2026-12,rents_only,Oud Metha,,,134,,5,
-2026-12,both,Palm Jumeirah,PALM JUMEIRAH,45,165,1,6,1
-2026-12,rents_only,Port Saeed,,,40,,2,
-2026-12,rents_only,Ras Al Khor Industrial Third,,,213,,6,
-2026-12,rents_only,Rega Al Buteen,,,32,,2,
-2026-12,mapped_sales_only,Saih Shuaib 2,DUBAI INDUSTRIAL CITY,40,,1,,1
-2026-12,rents_only,Trade Center First,,,192,,7,
-2026-12,rents_only,Trade Center Second,,,54,,3,
-2026-12,rents_only,Um Suqaim Third,,,16,,1,
-2026-12,both,Wadi Al Safa 2,LIWAN,28,231,1,9,1
-2026-12,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,214,155,7,7,4
-2026-12,both,Wadi Al Safa 4,CITY OF ARABIA,17,15,1,1,1
-2026-12,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | Wadi Al Safa 5,318,323,5,9,2
-2026-12,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,191,495,2,10,1
-2026-12,rents_only,Zaabeel Second,,,15,,1,
-2026-12,unmapped_sales,,Al Hebiah First,116,,1,,1
-2026-12,unmapped_sales,,Al Khairan First,22,,1,,1
-2026-12,unmapped_sales,,Al Rowaiyah First,814,,2,,1
+2026-12,rents_only,Al Hamriya,,,317,,9,
+2026-12,both,Al Hebiah Fifth,Al Hebiah Fifth | REMRAAM,197,80,3,4,2
+2026-12,both,Al Hebiah First,MOTOR CITY,49,62,2,3,1
+2026-12,both,Al Hebiah Fourth,DUBAI SPORTS CITY,109,676,2,13,1
+2026-12,both,Al Hebiah Second,DUBAI STUDIO CITY,56,95,2,5,1
+2026-12,mapped_sales_only,Al Hebiah Sixth,Al Hebiah Sixth,38,,1,,1
+2026-12,both,Al Hebiah Third,DAMAC HILLS,58,184,2,5,1
+2026-12,rents_only,Al Hudaiba,,,193,,5,
+2026-12,both,Al Jadaf,Al Jadaf | DUBAI HEALTHCARE CITY - PHASE 2 | JADDAF WATERFRONT,606,872,5,16,3
+2026-12,rents_only,Al Jafliya,,,19,,1,
+2026-12,rents_only,Al Karama,,,1117,,15,
+2026-12,both,Al Khairan First,DUBAI CREEK HARBOUR,74,464,1,12,1
+2026-12,mapped_sales_only,Al Kifaf,Al Kifaf,26,,1,,1
+2026-12,rents_only,Al Mamzer,,,310,,9,
+2026-12,rents_only,Al Mararr,,,974,,9,
+2026-12,both,Al Merkadh,Al Merkadh | MEYDAN ONE | SOBHA HEARTLAND,156,896,4,14,3
+2026-12,rents_only,Al Murqabat,,,783,,15,
+2026-12,rents_only,Al Muteena,,,396,,12,
+2026-12,rents_only,Al Nahda First,,,808,,13,
+2026-12,rents_only,Al Nahda Second,,,1187,,14,
+2026-12,rents_only,AL QUSAIS,,,744,,13,
+2026-12,rents_only,Al Qusais Industrial Fifth,,,763,,8,
+2026-12,rents_only,Al Qusais Industrial First,,,38,,2,
+2026-12,rents_only,Al Qusais Industrial Fourth,,,34,,2,
+2026-12,rents_only,Al Raffa,,,515,,13,
+2026-12,rents_only,Al Ras,,,15,,1,
+2026-12,rents_only,Al Rashidiya,,,26,,1,
+2026-12,rents_only,Al Rega,,,87,,3,
+2026-12,rents_only,Al Saffa First,,,34,,1,
+2026-12,both,Al Satwa,Al Satwa,93,494,2,14,1
+2026-12,rents_only,Al Suq Al Kabeer,,,511,,12,
+2026-12,mapped_sales_only,Al Thanayah Fourth,EMIRATE LIVING,21,,1,,1
+2026-12,both,Al Thanyah Fifth,JUMEIRAH LAKES TOWERS,87,643,2,14,1
+2026-12,rents_only,Al Thanyah First,,,373,,10,
+2026-12,both,Al Thanyah Third,THE GREENS,27,249,1,8,1
+2026-12,rents_only,AL TWAR FIFTH,,,152,,5,
+2026-12,rents_only,Al Twar First,,,15,,1,
+2026-12,rents_only,Al Warqa First,,,815,,12,
+2026-12,both,Al Warsan First,INTERNATIONAL CITY PH 1,91,2251,2,11,1
+2026-12,both,Al Wasl,Al Wasl,22,75,2,3,1
+2026-12,both,Al Yelayiss 2,Al Yelayiss 2 | TOWN SQUARE,111,240,3,6,2
+2026-12,mapped_sales_only,Al Yufrah 1,Al Yufrah 1,123,,3,,1
+2026-12,rents_only,Al-Cornich,,,44,,1,
+2026-12,both,Burj Khalifa,BURJ KHALIFA,118,728,2,15,1
+2026-12,both,Business Bay,BUSINESS BAY,288,1423,2,16,1
+2026-12,both,Dubai Investment Park First,DUBAI INVESTMENT PARK FIRST | Dubai Investment Park First,82,265,2,9,1
+2026-12,both,Dubai Investment Park Second,Dubai Investment Park Second,35,196,2,5,1
+2026-12,rents_only,Eyal Nasser,,,59,,2,
+2026-12,both,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS | Hadaeq Sheikh Mohammed Bin Rashid,113,459,4,11,2
+2026-12,rents_only,Hor Al Anz,,,247,,9,
+2026-12,rents_only,Hor Al Anz East,,,260,,6,
+2026-12,both,Jabal Ali First,AL FURJAN | Jabal Ali First,176,2122,3,13,2
+2026-12,rents_only,Jabal Ali Industrial First,,,33,,2,
+2026-12,both,Jabal Ali Industrial Second,DOWN TOWN JABAL ALI,116,22,1,1,1
+2026-12,rents_only,Jumeirah First,,,88,,5,
+2026-12,both,Madinat Al Mataar,DUBAI SOUTH | Madinat Al Mataar,395,456,4,12,2
+2026-12,both,Madinat Dubai Almelaheyah,DUBAI MARITIME CITY | Madinat Dubai Almelaheyah,218,88,2,3,2
+2026-12,rents_only,Madinat Hind 4,,,17,,1,
+2026-12,rents_only,Mankhool,,,829,,14,
+2026-12,both,Marsa Dubai,BLUEWATERS | DUBAI HARBOUR | DUBAI MARINA | JUMEIRAH BEACH RESIDENCE | Marsa Dubai,212,1379,7,16,5
+2026-12,both,Me'Aisem First,DUBAI PRODUCTION CITY,131,599,2,12,1
+2026-12,rents_only,Mirdif,,,390,,9,
+2026-12,rents_only,Muhaisanah Fourth,,,989,,11,
+2026-12,rents_only,Nad Al Hamar,,,276,,9,
+2026-12,both,Nad Al Shiba First,MEYDAN AVENUE,12,90,1,4,1
+2026-12,both,Nadd Hessa,SILICON OASIS,90,1219,2,15,1
+2026-12,rents_only,Naif,,,522,,11,
+2026-12,rents_only,Oud Metha,,,222,,6,
+2026-12,both,Palm Jumeirah,PALM JUMEIRAH,54,246,1,7,1
+2026-12,rents_only,Port Saeed,,,111,,5,
+2026-12,rents_only,Ras Al Khor Industrial Third,,,334,,7,
+2026-12,rents_only,Rega Al Buteen,,,68,,3,
+2026-12,rents_only,Saih Shuaib 1,,,50,,2,
+2026-12,both,Saih Shuaib 2,DUBAI INDUSTRIAL CITY,55,47,1,3,1
+2026-12,rents_only,Trade Center First,,,277,,9,
+2026-12,rents_only,Trade Center Second,,,117,,5,
+2026-12,rents_only,Um Hurair First,,,35,,2,
+2026-12,rents_only,Um Hurair Second,,,18,,1,
+2026-12,both,Um Suqaim Third,Um Suqaim Third,11,20,1,1,1
+2026-12,both,Wadi Al Safa 2,FALCON CITY OF WONDERS | LIWAN,51,364,2,10,2
+2026-12,both,Wadi Al Safa 3,LIVING LEGENDS | MAJAN | THE FIELD | Wadi Al Safa 3,449,260,8,9,4
+2026-12,both,Wadi Al Safa 4,CITY OF ARABIA,20,39,1,2,1
+2026-12,both,Wadi Al Safa 5,DUBAI LAND RESIDENCE COMPLEX | Wadi Al Safa 5,411,567,5,12,2
+2026-12,mapped_sales_only,Wadi Al Safa 6,ARABIAN RANCHES I,11,,1,,1
+2026-12,both,Warsan Fourth,INTERNATIONAL CITY PH 2 & 3,227,764,2,12,1
+2026-12,rents_only,Zaabeel Second,,,23,,1,
+2026-12,unmapped_sales,,Al Hebiah First,278,,1,,1
+2026-12,unmapped_sales,,Al Khairan First,44,,1,,1
+2026-12,unmapped_sales,,Al Rowaiyah First,3502,,2,,1
 2026-12,unmapped_sales,,Al Thanyah Fifth,11,,1,,1
-2026-12,unmapped_sales,,Al Yelayiss 1,21,,1,,1
-2026-12,unmapped_sales,,Bukadra,38,,1,,1
-2026-12,unmapped_sales,,BUSINESS PARK,131,,1,,1
-2026-12,unmapped_sales,,DISCOVERY GARDENS,83,,1,,1
-2026-12,unmapped_sales,,HORIZON,50,,1,,1
-2026-12,unmapped_sales,,Palm Deira,63,,1,,1
-2026-12,unmapped_sales,,Ras Al Khor Industrial First,20,,1,,1
-2026-12,unmapped_sales,,Saih Shuaib 1,10,,1,,1
-2026-12,unmapped_sales,,SAMA AL JADAF,455,,1,,1
+2026-12,unmapped_sales,,Al Yelayiss 1,37,,1,,1
+2026-12,unmapped_sales,,Bukadra,45,,1,,1
+2026-12,unmapped_sales,,BUSINESS PARK,310,,1,,1
+2026-12,unmapped_sales,,DISCOVERY GARDENS,98,,1,,1
+2026-12,unmapped_sales,,HORIZON,56,,1,,1
+2026-12,unmapped_sales,,Palm Deira,87,,1,,1
+2026-12,unmapped_sales,,Ras Al Khor Industrial First,25,,1,,1
+2026-12,unmapped_sales,,Saih Shuaib 1,18,,1,,1
+2026-12,unmapped_sales,,SAMA AL JADAF,804,,1,,1
+2026-12,unmapped_sales,,Wadi Al Safa 4,24,,1,,1
+2026-12,unmapped_sales,,Warsan First,13,,1,,1

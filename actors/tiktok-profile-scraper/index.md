@@ -2,13 +2,15 @@
 title: "TikTok profile API: videos, views and followers | Daemon Data"
 description: "Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20."
 url: https://datadmon.github.io/actors/tiktok-profile-scraper/
-updated: 2026-12-31
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # TikTok profile API
 
 Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20.
+
+[Prepare a profile list](https://datadmon.github.io/tools/social-profile-list/)[Compare 10 videos](https://datadmon.github.io/tools/tiktok-average-views/)API input
 
 Of 5,035 public videos on six large TikTok accounts read on 29 December 2026, **23% carry TikTok's ad mark**. At @samsung it is 63%, at @nasa 0%.
 
@@ -32,7 +34,7 @@ Every video TikTok listed for the account that day.
 | @nasa | Not a sunrise. Not a sunset. An Earthset… | 22 Jul 2026 | 21,800,000 | 2,800,000 |
 | @duolingo | are my abs distracting you from your lesson today… | 13 Aug 2026 | 18,500,000 | 2,800,000 |
 
-Six real rows, read on 29 December 2026.
+Six real rows, read on 29 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/tiktok-profile-scraper-preview.csv) · Display columns only.
 
 1,000 videos cost $0.20
 
@@ -40,7 +42,9 @@ Six real rows, read on 29 December 2026.
 
 A full $5 Apify credit covers up to 25,000 videos at this rate.
 
-List price, checked 30 December 2026. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+
+[Clean a profile list, price it and copy the input](https://datadmon.github.io/tools/social-profile-list/)
 
 Compare recent plays · [Calculate the last 10 posts](https://datadmon.github.io/tools/tiktok-average-views/)
 

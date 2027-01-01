@@ -2,23 +2,25 @@
 title: "Dubai Land Department API for sales in JSON or CSV | Daemon Data"
 description: "Check Dubai sales by area and project before you export. See the citywide price, filter your own JSON file locally or set up a daily DLD feed."
 url: https://datadmon.github.io/guides/dubai-land-department-transactions-json/
-updated: 2026-12-29
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # How to get Dubai Land Department transactions as JSON or CSV
 
-Written 21 October 2026, checked 28 December 2026. Every number carries the date it was measured.
+Written 21 October 2026, checked 1 January 2027. Every number carries the date it was measured.
 
 To scrape Dubai Land Department (DLD) transactions, choose **sales** for registered sale prices. The same register also includes mortgages and gifts. Use the [official DLD page](https://dubailand.gov.ae/en/open-data/real-estate-data/) for a one-time CSV or the [hosted API](https://datadmon.github.io/actors/dubai-property-transactions/) for JSON and repeat exports.
 
+**Looking for the 2026 file?** The [free district tables](https://datadmon.github.io/data/dubai-2026/) cover prices and monthly counts. For individual rows, [quote the 159,193 sales or all 217,208 transactions](https://datadmon.github.io/dubai-property-data/#quote-menu) before you pay. Our December 31 snapshot stops at 23:16 Dubai time.
+
 ## Check an area or project
 
-Business Bay had **458 of Dubai’s 11,902 sales** in October 2026. At the standard rate, these rows cost $23.804. The lookup rounds the estimate up to the next cent. The API charges for the citywide file, even if you keep just the Business Bay rows.
+Business Bay had **458 of Dubai’s 11,865 sales** in October 2026. At the standard rate, these rows cost $23.73. The lookup rounds the estimate up to the next cent. The API charges for the citywide file, even if you keep just the Business Bay rows.
 
-Our 2026 copy contains **153,356 sales** from 1 January through 22 December, across 249 areas. 12,028 rows have no project name. Area totals include them.
+Our 2026 copy contains **159,193 sales** from 1 January through 31 December, across 249 areas. 12,228 rows have no project name. Area totals include them. The final day is partial. Later registrations are missing.
 
-The lookup groups rows by area and project after matching case and spaces. In the copy through 22 December, 21 project names occur in multiple areas. For example, Capital One appears in both Motor City and Jumeirah Village Circle. A name match alone cannot establish building identity.
+The lookup groups rows by area and project after matching case and spaces. In the copy through 31 December, 20 project names occur in multiple areas. For example, Capital One appears in both Motor City and Jumeirah Village Circle. A name match alone cannot establish building identity.
 
 If you only need typical prices, use the [free table of flat and villa prices by area and month](https://datadmon.github.io/data/dubai-2026/dubai-sales-2026-by-area-month.csv). It omits small groups. To verify a registration number, exact time or procedure, use individual rows like the ones below.
 
@@ -37,12 +39,12 @@ Six real rows, read on 22 December 2026.
 
 | Group | Rows | What the count includes |
 |---|---|---|
-| Sales | 11,902 | Ready and off-plan |
+| Sales | 11,865 | Ready and off-plan |
 | Mortgages | 4,629 | See `procedure` for the type |
 | Gifts | 1,031 | Registered transfers |
-| **All** | **17,562** | Full export by transaction date |
+| **All** | **17,525** | Full export by transaction date |
 
-The 11,902 sales had 11,900 different transaction numbers. If you remove duplicates by number alone, you lose real records.
+Our December 31 snapshot contains 37 fewer October sales than the earlier 11,902-row export. These 11,865 sales had 11,863 different transaction numbers. If you remove duplicates by number alone, you lose real records.
 
 ## What a row holds
 
@@ -81,7 +83,7 @@ Set your maximum cost, change `estimateOnly` to `false` and run it. When the fir
 
 ## What it costs
 
-1,000 transactions cost $2. October sales come to about $23.804. All three groups come to about $35.124. The [Dubai page](https://datadmon.github.io/dubai-property-data/#free-sample-quote-your-slice-set-the-cap-export) lists bigger exports with row counts.
+1,000 transactions cost $2. October sales come to about $23.73. All three groups come to about $35.05. The [Dubai page](https://datadmon.github.io/dubai-property-data/#free-sample-quote-your-slice-set-the-cap-export) lists bigger exports with row counts.
 
 A quote is free. Spell `"estimateOnly": true` exactly. A misspelt option can start a paid run. The live gateway reads extra days around the requested dates, so its quote can be high. Only saved rows incur transaction fees.
 
@@ -105,7 +107,7 @@ No. The API provides no owner names or contact details.
 
 ### How far back can I go?
 
-To 1 January 2026. The DLD gateway serves the current calendar year. On 30 November 2026 it returned nothing for 2025 dates. The Actor version checked on 27 December holds a copy from 1 January through 22 December 2026. Use a fresh quote to verify the last date available for your order.
+To 1 January 2026. The DLD gateway serves the current calendar year. On 30 November 2026 it returned nothing for 2025 dates. The Actor keeps a 2026 copy through 23:16 Dubai time on 31 December. It reads 2027 from the live register. Late changes can be missing. Use a fresh quote to verify the last date available for your order.
 
 ## Get these rows
 

@@ -2,7 +2,7 @@
 title: "SpyFu data API: SEO and ad figures by domain | Daemon Data"
 description: "Search keywords, clicks, estimated ad budget and competitors for a list of domains, latest month. Read live at each run. 1,000 domains cost $3."
 url: https://datadmon.github.io/actors/spyfu-seo-ppc-scraper/
-updated: 2026-12-29
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -20,7 +20,7 @@ The figures stand still inside a month: at all 14 checks from 8 to 24 December 2
 | hubspot.com | 669,200 | 909,700 | $1,784,000 | mailchimp.com |
 | apify.com | 91,600 | 98,340 | $67,820 | soliddirectory.com |
 
-Three real rows, read on 22 December 2026.
+Three real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/spyfu-seo-ppc-scraper-preview.csv) · Display columns only.
 
 1,000 domains cost $3
 
@@ -28,7 +28,7 @@ Three real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,666 domains with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Which domains need another look?
 

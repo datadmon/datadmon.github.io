@@ -1,8 +1,8 @@
 ---
 title: "Free data tools: Dubai rents, IPO premium, samples | Daemon Data"
-description: "Free and without an account: compare a Dubai rent with registered contracts, see how well the IPO grey market premium predicts, download CSV samples."
+description: "Clean social profile links, check Dubai rents, download CSVs and compare IPO premiums with listing gains. Free to use in your browser, without an account."
 url: https://datadmon.github.io/tools/
-updated: 2026-12-30
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -10,11 +10,11 @@ publisher: Daemon Data
 
 Work with real examples in your browser. No account needed.
 
-[Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs)
+[Clean a profile list](https://datadmon.github.io/tools/social-profile-list/) · [Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs) · [Track Threads posts](https://datadmon.github.io/actors/threads-scraper/#track-posts)
 
 ## Dubai rent checker
 
-Type your area, flat size and rent. See what new tenants and renewers signed for, from 512,568 registered contracts of 2026. [Medians for every area and month](https://datadmon.github.io/tools/dubai-rent-checker/#tables) are there as free CSV files.
+Type your area, flat size and rent. See what new tenants and renewers signed for, from 526,437 estimated flat leases in 2026. [Download 2026 CSVs and check district coverage](https://datadmon.github.io/data/dubai-2026/) for sales and rents.
 
 [Check a rent](https://datadmon.github.io/tools/dubai-rent-checker/)
 

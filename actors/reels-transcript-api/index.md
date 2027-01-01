@@ -2,7 +2,7 @@
 title: "Reels transcript API: Instagram, TikTok, Facebook | Daemon Data"
 description: "Public Reels, TikToks and Facebook videos as text with timestamps and SRT captions. Made when you ask. 1,000 audio minutes cost $4."
 url: https://datadmon.github.io/actors/reels-transcript-api/
-updated: 2026-12-31
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -18,7 +18,7 @@ Our test reel of 60 seconds becomes 168 words of text in **16 seconds** at the m
 |---|---|---|---|
 | Instagram, @natgeo | By the time autumn blows in, the four and a half month old… | 28 Nov 2026 | 168 |
 
-One real row, read on 22 December 2026.
+One real row, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/reels-transcript-api-preview.csv) · Display columns only.
 
 1,000 audio minutes cost $4
 
@@ -26,7 +26,7 @@ One real row, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,249 audio minutes with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## What is in a row
 

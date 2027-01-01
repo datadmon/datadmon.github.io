@@ -1,14 +1,14 @@
 ---
 title: "Data APIs by the row: all 52 sources and prices | Daemon Data"
-description: "All 52 data sources with what a row holds and what 1,000 rows cost: Dubai registers, home listings, job boards, stock exchange filings, company data."
+description: "Search 52 Apify tools by site, country or field. Preview social profiles, property listings, job boards and company filings. Check pricing by the row."
 url: https://datadmon.github.io/actors/
-updated: 2026-12-31
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # All data
 
-52 sources on Apify. You pay per row you receive; the figure on the right is what 1,000 rows cost. Click one to see real rows.
+52 sources on Apify. Search by source, location or field. Prices show the rate per 1,000 units. Open a source for sample rows, fees and API inputs.
 
 ## Property
 

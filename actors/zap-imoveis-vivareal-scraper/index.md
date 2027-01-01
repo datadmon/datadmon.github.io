@@ -1,14 +1,16 @@
 ---
 title: "ZAP Imóveis and VivaReal API: Brazil listings | Daemon Data"
-description: "Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates. Read live at each run. 1,000 listings cost $1."
+description: "Export homes for sale or rent in Brazil by city and bairro. Compare price, condo fee, IPTU and area in CSV or JSON. 1,000 listings cost $1."
 url: https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
 # ZAP Imóveis and VivaReal API
 
-Homes for sale and rent in Brazil: price, condo fee, IPTU, size and coordinates. Read live at each run. 1,000 listings cost $1.
+Export homes for sale or rent in Brazil by city and bairro. Compare price, condo fee, IPTU and area in CSV or JSON. 1,000 listings cost $1.
+
+Montar busca em portuguêsAPI input
 
 New flats for sale on ZAP in the last days of October 2026 asked **R$ 11,209 per m²** in São Paulo and **R$ 6,475** in Rio de Janeiro at the median.
 
@@ -28,7 +30,7 @@ Listings created from 28 to 31 October 2026, asking prices. 41 of our 41 checks 
 | Apartamento com 2 Quartos à venda, 105m² | Pinheiros | São Paulo | 105 m² | R$ 2,000 | R$ 2,000,000 |
 | Apartamento com 3 Quartos à venda, 126m² | Perdizes | São Paulo | 126 m² | R$ 2,030 | R$ 1,600,000 |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/zap-imoveis-vivareal-scraper-preview.csv) · Display columns only.
 
 1,000 listings cost $1
 
@@ -36,7 +38,36 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 4,999 listings with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+
+## Como exportar anúncios do ZAP Imóveis e do VivaReal
+
+Monte uma busca por cidade ou bairro e leve os anúncios para Excel, CSV ou JSON. Compare preço anunciado, área útil, condomínio e IPTU quando disponíveis. O valor anunciado pode mudar até o fechamento do negócio.
+
+Estimativa para uma execução com até 1 GB de memória, sem a assinatura da Apify. Confira o saldo e o limite de gastos da sua conta. A busca pode retornar menos anúncios.
+
+```
+{
+  "locations": [
+    "São Paulo, SP"
+  ],
+  "business": "sale",
+  "portals": [
+    "zap"
+  ],
+  "maxResults": 50
+}
+```
+
+Copie o JSON e substitua toda a entrada no modo JSON. Confira os filtros e o custo máximo. Abrir o formulário é grátis. Iniciar a busca gera cobrança.
+
+[Abrir formulário na Apify ↗](https://console.apify.com/actors/RBeudBKQMko3wcD0p?addFromActorId=RBeudBKQMko3wcD0p)
+
+### Preciso consultar os dois portais?
+
+Em quatro bairros, 1.610 dos 1.612 códigos de anúncio da nossa amostra de outubro de 2026 apareceram em ambos. Ao escolher os dois portais, cada código sai uma vez por execução. Imóveis anunciados sob códigos diferentes ainda podem se repetir.
+
+Para comparar aluguel por bairro, filtre por tipo de imóvel e use `priceBrl` e `usableAreaSqm` apenas quando a área for positiva. O condomínio mensal fica em `monthlyCondoFeeBrl` e o IPTU anual em `yearlyIptuBrl`. Um campo vazio indica uma informação ausente.
 
 ## What is in a row
 

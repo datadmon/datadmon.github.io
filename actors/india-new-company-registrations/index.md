@@ -2,7 +2,7 @@
 title: "Newly registered companies in India API: MCA data | Daemon Data"
 description: "New Indian companies: name, CIN, type, state, activity, capital, registered office. New names every working day. 1,000 companies cost $3."
 url: https://datadmon.github.io/actors/india-new-company-registrations/
-updated: 2026-12-28
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -27,7 +27,7 @@ Counted in all companies dated 1 to 29 October 2026, read on 30 October. 40 of o
 | 21 Dec 2026 | Aadhiyogi Steel (Opc) Private Limited | Wholesale trade, except of motor… | Maharashtra | ₹100,000 |
 | 21 Dec 2026 | Aaditva Engicorp Private Limited | Manufacture of fabricated metal… | Maharashtra | ₹100,000 |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/india-new-company-registrations-preview.csv) · Display columns only.
 
 1,000 companies cost $3
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 1,666 companies with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 [Check CINs from your export](https://datadmon.github.io/actors/india-company-data/#company-files)
 

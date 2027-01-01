@@ -2,7 +2,7 @@
 title: "Luma events API: lu.ma events, hosts, tickets | Daemon Data"
 description: "Public Luma events: dates, venue, coordinates, ticket price, guest count, hosts. Read live at each run. 1,000 events cost $1.50."
 url: https://datadmon.github.io/actors/luma-events-scraper/
-updated: 2026-12-29
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -27,7 +27,7 @@ Of 135 San Francisco events on Luma read from 8 to 24 December 2026, **86% were 
 | In the Mix | 8 Jan 2027 | San Francisco | Free | 82 |
 | Mission Control Hackathon | 9 Jan 2027 | San Francisco | Free | 61 |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/luma-events-scraper-preview.csv) · Display columns only.
 
 1,000 events cost $1.50
 
@@ -35,7 +35,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 3,332 events with one start unit at this rate.
 
-List price, checked 30 December 2026. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 19 Oct 2026, on the Apify platform
 

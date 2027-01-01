@@ -2,7 +2,7 @@
 title: "Idealista listings API: Spain, Italy and Portugal | Daemon Data"
 description: "Idealista homes for sale and rent: price, price cuts, size, floor, coordinates. Whole cities, read live at each run. 1,000 listings cost $0.50."
 url: https://datadmon.github.io/actors/idealista-scraper/
-updated: 2026-12-27
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -29,7 +29,7 @@ Every home our runs found in the three cities that evening.
 | Flat | Ariosto - Magenta | Milano | 200 m² | € 42 | € 8,500 a month |
 | Studio | Navigli - Porta Genova | Milano | 35 m² | € 23 | € 800 a month |
 
-Six real rows, read on 22 December 2026.
+Six real rows, read on 22 December 2026. [Download this preview as CSV](https://datadmon.github.io/data/samples/idealista-scraper-preview.csv) · Display columns only.
 
 1,000 listings cost $0.50
 
@@ -37,7 +37,7 @@ Six real rows, read on 22 December 2026.
 
 A full $5 Apify credit covers up to 9,998 listings with one start unit at this rate.
 
-List price, checked 30 December 2026. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
+List price, checked 1 January 2027. The same row price on every Apify plan. [What is charged](https://datadmon.github.io/docs/#what-you-pay-for)
 
 ## Measured on 22 Dec 2026
 
