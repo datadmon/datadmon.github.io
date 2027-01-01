@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok, Instagram and Threads profile list to CSV | Daemon Data</title>
+<meta name="description" content="Clean a list of TikTok, Instagram and Threads links, remove duplicates and download a CSV. See the price of fetching public profile data before you order.">
+<link rel="canonical" href="https://datadmon.github.io/tools/social-profile-list/">
+<meta property="og:title" content="TikTok, Instagram and Threads profile list to CSV | Daemon Data">
+<meta property="og:description" content="Clean a list of TikTok, Instagram and Threads links, remove duplicates and download a CSV. See the price of fetching public profile data before you order.">
+<meta property="og:url" content="https://datadmon.github.io/tools/social-profile-list/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daemon Data">
+<meta property="og:image" content="https://datadmon.github.io/assets/img/share/tools-social-profile-list.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1e1749">
+<link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/social-profile-list/index.md" title="This page as Markdown">
+<link rel="alternate" type="application/atom+xml" href="https://datadmon.github.io/feed.xml" title="Changed pages">
+<link rel="alternate" type="text/plain" href="https://datadmon.github.io/llms.txt" title="llms.txt">
+<link rel="ai-catalog" href="https://datadmon.github.io/.well-known/ai-catalog.json">
+<link rel="ard" href="https://datadmon.github.io/.well-known/ard.json">
+<link rel="icon" href="/assets/ghost.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=73d50861e7">
+<link rel="stylesheet" href="/assets/social-list.css?v=2bdcdadf2d">
+<script defer src="/assets/social-list.js?v=ce6d04b1ee"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://datadmon.github.io/#org", "name": "Daemon Data", "alternateName": "data_daemon", "url": "https://datadmon.github.io", "sameAs": ["https://apify.com/data_daemon", "https://github.com/datadmon", "https://github.com/datadmon/apify-data-actors-examples"], "description": "Publisher of hosted data APIs and agent tools for job boards, employer career sites, IPOs, stocks, property, trade, company and insolvency registers, and events."}, {"@type": "WebSite", "@id": "https://datadmon.github.io/#website", "url": "https://datadmon.github.io", "name": "Daemon Data", "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "WebPage", "@id": "https://datadmon.github.io/tools/social-profile-list/", "url": "https://datadmon.github.io/tools/social-profile-list/", "name": "TikTok, Instagram and Threads profile list to CSV", "description": "Clean a list of TikTok, Instagram and Threads links, remove duplicates and download a CSV. See the price of fetching public profile data before you order.", "dateModified": "2027-01-01", "isPartOf": {"@id": "https://datadmon.github.io/#website"}, "publisher": {"@id": "https://datadmon.github.io/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datadmon.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://datadmon.github.io/tools/"}, {"@type": "ListItem", "position": 3, "name": "Profile list"}]}]}</script>
+<script defer src="/assets/site.js?v=3f75bdd075"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/assets/ghost.svg" width="34" height="34" alt="">Daemon Data</a>
+<nav aria-label="Main"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property</a><a href="/tools/" aria-current="true">Free tools</a><a href="/guides/">Guides</a><a href="/docs/">How to use it</a></nav>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property</a><a href="/tools/">Free tools</a><a href="/guides/">Guides</a><a href="/docs/">How to use it</a></nav></details></div></header>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="You are here"><a href="/">Home</a><a href="/tools/">Free tools</a><span aria-current="page">Profile list</span></nav>
+<article class="sl" id="profile-list" data-prices="{&quot;tiktok&quot;: 200, &quot;instagram&quot;: 290, &quot;threads&quot;: 290}">
+<header><h1>Turn social profile links into a clean CSV</h1>
+<p class="lede">Paste TikTok, Instagram and Threads profiles together. Get one row per account and see what it would cost to check public posts and followers.</p></header>
+<noscript><p>Enable JavaScript to organise your list. You can still see the example costs and sample rows below.</p></noscript>
+<div class="sl-grid" data-sl-ready hidden>
+<section class="sl-form">
+<h2>Profile links</h2><p>One per line. Use the full profile link for each network. For plain usernames, choose a network below.</p>
+<div class="sl-actions sl-first"><label for="sl-input">Your list</label><button type="button" id="sl-example">Try an example</button><button type="button" id="sl-clear">Clear</button></div>
+<textarea id="sl-input" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" rows="7" aria-describedby="sl-privacy" placeholder="tiktok.com/@nasa&#10;instagram.com/nasa/&#10;threads.com/@nasa"></textarea>
+<label for="sl-default">Treat names without a link as</label>
+<select id="sl-default"><option value="">Ask me to choose</option><option value="instagram">Instagram</option><option value="threads">Threads</option><option value="tiktok">TikTok</option></select>
+
+<p class="small" id="sl-privacy">Free and local to this tab. The list stays on your device. This tool checks format only. It cannot tell if an account is public or active.</p>
+</section>
+<div class="sl-side">
+<section class="sl-summary"><h2>Your CSV</h2>
+<p id="sl-summary" role="status" aria-live="polite"></p>
+<div id="sl-ready" hidden><p id="sl-total"></p><a class="btn" id="sl-csv" download="social-profiles.csv">Download CSV</a>
+<p class="small">Includes network, username and clean link. Getting live counts is a separate paid step.</p></div>
+</section>
+<div id="sl-export" hidden><h2>Get live data on Apify</h2>
+<p>Copy one input. In the matching Apify form, replace the full JSON and check the spending limit. Starting a run can incur charges. Each batch needs its own run.</p>
+<section data-list-card="tiktok" hidden>
+<div class="sl-line"><img class="logo" src="/assets/img/icons/tiktok-profile-scraper.webp" width="38" height="38" alt="" decoding="async"><h3>TikTok</h3><b data-sl-fee></b></div>
+<p data-sl-info></p><p class="small">Up to ten recent posts per profile with views and creator follower counts.</p>
+<label hidden>Input for one run<select data-sl-batch></select></label>
+<details><summary>Review the JSON</summary><textarea readonly rows="5" spellcheck="false" aria-label="TikTok JSON"></textarea></details>
+<div class="sl-actions"><button type="button" class="btn" data-sl-copy>Copy TikTok input</button>
+<a href="https://console.apify.com/actors/8dwkdjAHdWoBHPCTm?addFromActorId=8dwkdjAHdWoBHPCTm" target="_blank" rel="noopener noreferrer">Open TikTok form ↗</a></div>
+<span data-sl-status role="status"></span>
+<p class="small"><a href="/actors/tiktok-profile-scraper/">See fields and sample rows</a> · <a href="/tools/tiktok-average-views/">Compare TikTok views</a></p></section><section data-list-card="instagram" hidden>
+<div class="sl-line"><img class="logo" src="/assets/img/icons/instagram-profile-scraper.webp" width="38" height="38" alt="" decoding="async"><h3>Instagram</h3><b data-sl-fee></b></div>
+<p data-sl-info></p><p class="small">One row per available public profile with followers and up to six visible posts.</p>
+<label hidden>Input for one run<select data-sl-batch></select></label>
+<details><summary>Review the JSON</summary><textarea readonly rows="5" spellcheck="false" aria-label="Instagram JSON"></textarea></details>
+<div class="sl-actions"><button type="button" class="btn" data-sl-copy>Copy Instagram input</button>
+<a href="https://console.apify.com/actors/cKf55R5Yak0I0Knm9?addFromActorId=cKf55R5Yak0I0Knm9" target="_blank" rel="noopener noreferrer">Open Instagram form ↗</a></div>
+<span data-sl-status role="status"></span>
+<p class="small"><a href="/actors/instagram-profile-scraper/">See fields and sample rows</a> · <a href="/actors/instagram-profile-scraper/#collabs">Count shared Instagram posts once</a></p></section><section data-list-card="threads" hidden>
+<div class="sl-line"><img class="logo" src="/assets/img/icons/threads-scraper.webp" width="38" height="38" alt="" decoding="async"><h3>Threads</h3><b data-sl-fee></b></div>
+<p data-sl-info></p><p class="small">Up to four visible posts per profile. Results can include older posts. Use the saved links to check later changes.</p>
+<label hidden>Input for one run<select data-sl-batch></select></label>
+<details><summary>Review the JSON</summary><textarea readonly rows="5" spellcheck="false" aria-label="Threads JSON"></textarea></details>
+<div class="sl-actions"><button type="button" class="btn" data-sl-copy>Copy Threads input</button>
+<a href="https://console.apify.com/actors/Tora6iB6130dsOau3?addFromActorId=Tora6iB6130dsOau3" target="_blank" rel="noopener noreferrer">Open Threads form ↗</a></div>
+<span data-sl-status role="status"></span>
+<p class="small"><a href="/actors/threads-scraper/">See fields and sample rows</a> · <a href="/actors/threads-scraper/#track-posts">Compare two Threads exports</a></p></section></div></div></div>
+<section class="sl-method"><div><h2>What counts as a duplicate?</h2>
+<p>Two links to the same profile on one platform count once, even if their capitalisation or tracking parameters differ. The same handle on two networks stays separate. The accounts may belong to different people.</p>
+<p>Use profile links only. Remove post links and shortened links. To replace a mixed list with the example, clear the field first.</p></div>
+<div><h2>What would 100 accounts cost?</h2>
+<p>These are the maximum row fees for 100 available profiles on each network with the settings above. Missing rows cost nothing. Apify subscription fees are separate.</p>
+<table><thead><tr><th scope="col">Network</th><th scope="col">Up to</th><th class="num" scope="col">USD</th></tr></thead><tbody><tr><th scope="row"><a href="/actors/tiktok-profile-scraper/">TikTok</a></th><td>1,000 videos</td><td class="num">$0.20</td></tr><tr><th scope="row"><a href="/actors/instagram-profile-scraper/">Instagram</a></th><td>100 profiles</td><td class="num">$0.029</td></tr><tr><th scope="row"><a href="/actors/threads-scraper/">Threads</a></th><td>400 posts</td><td class="num">$0.116</td></tr></tbody></table>
+<p class="small">TikTok video rows include follower counts. Instagram charges per profile. Threads charges for posts saved.</p></div></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap"><div class="cols"><p class="who"><img src="/assets/ghost.svg" width="44" height="44" alt=""><span>Daemon Data runs hosted data tools on <a href="https://apify.com/data_daemon">Apify Store</a> under the name data_daemon. We are not affiliated with the sites the data comes from.</span></p>
+<nav aria-label="More pages"><a href="/actors/">All data</a><a href="/dubai-property-data/">Dubai property data</a><a href="/data/dubai-2026/">Free Dubai CSVs</a><a href="/tools/dubai-rent-checker/">Dubai rent checker</a><a href="/tools/ipo-gmp-vs-listing-gain/">IPO premium explorer</a></nav>
+<nav aria-label="Help"><a href="/docs/">How to use it</a><a href="/guides/">Guides</a><a href="https://github.com/datadmon/apify-data-actors-examples">Code on GitHub</a><a href="/about/">About and contact</a></nav></div>
+<p class="small">Prices checked 1 January 2027. This page last changed 1 January 2027. Older measurements keep their own dates. <a href="https://datadmon.github.io/tools/social-profile-list/index.md">This page as Markdown</a>, <a href="/feed.xml">feed of changes</a>, <a href="/llms.txt">site list for AI assistants</a>.</p></div></footer>
+</body>
+</html>

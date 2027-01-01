@@ -66,6 +66,8 @@ https://datadmon.github.io/guides/
 https://datadmon.github.io/docs/
 https://datadmon.github.io/about/
 https://datadmon.github.io/tools/
+https://datadmon.github.io/data/dubai-2026/
+https://datadmon.github.io/tools/social-profile-list/
 https://datadmon.github.io/tools/tiktok-average-views/
 https://datadmon.github.io/tools/ipo-gmp-vs-listing-gain/
 https://datadmon.github.io/tools/dubai-rent-checker/
