@@ -1,6 +1,6 @@
 ---
-title: "Free data tools: Dubai rents, IPO premium, samples | Daemon Data"
-description: "Clean social profile links, check Dubai rents, download CSVs and compare IPO premiums with listing gains. Free to use in your browser, without an account."
+title: "Free social analytics, Dubai property and IPO tools | Daemon Data"
+description: "Compare TikTok, Instagram and Threads exports, check Dubai rents, download CSVs and compare IPO premiums with listing gains. Free in your browser."
 url: https://datadmon.github.io/tools/
 updated: 2027-01-01
 publisher: Daemon Data
@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 Work with real examples in your browser. No account needed.
 
-[Clean a profile list](https://datadmon.github.io/tools/social-profile-list/) · [Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs) · [Track Threads posts](https://datadmon.github.io/actors/threads-scraper/#track-posts)
+[Clean a profile list](https://datadmon.github.io/tools/social-profile-list/) · [Compare two reports](https://datadmon.github.io/tools/social-media-growth-tracker/) · [Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs) · [Track Threads posts](https://datadmon.github.io/actors/threads-scraper/#track-posts)
 
 ## Dubai rent checker
 

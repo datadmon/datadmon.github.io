@@ -10,11 +10,11 @@ publisher: Daemon Data
 
 Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3.
 
-Check a list of CINsAPI input
+[Check a list of CINs](https://datadmon.github.io/actors/india-company-data/#company-list) · [API input](https://datadmon.github.io/actors/india-company-data/#call)
 
 Three companies by CIN took **7 seconds** at the median in our checks to 24 December 2026, for all three together.
 
-36 of our 36 checks from 12 November to 24 December 2026 returned rows.
+36 of our 36 checks from 12 November to 24 December 2026 returned rows. Long lists can run much more slowly. Check the time and saved rows on a small first run.
 
 | Company | CIN | Status | State | Incorporated | Paid-up capital |
 |---|---|---|---|---|---|
@@ -39,6 +39,14 @@ Check a list before you run
 When reusing a saved input, remove old entries before pasting a new list. For names only, clear **CINs** first. The Actor reads CINs before names under a row limit. With no entries it runs a paid three-company sample.
 
 Have a [new company registrations](https://datadmon.github.io/actors/india-new-company-registrations/) export? Use its `cin` column for an exact lookup. This is a separate paid run. Recent companies can have missing fields or no match.
+
+### How long can a bulk lookup take?
+
+Large runs can fall below 25 companies per minute and can exceed the default one-hour timeout. Output updates in groups of up to 50 saved companies. The count can stay flat between saves.
+
+### Resume a list of CINs after a run stops
+
+Wait for a final run status. Export all saved rows and exclude their `cin` values from your original list before ordering again. Results can arrive out of order, so skipping the first rows of your input can cause duplicate charges.
 
 In Apify, replace the **entire JSON input** with your list. If you use **Bulk edit**, press **Set** after pasting. Check both lists and the maximum charge before starting. For a long run, save the run ID so you can retrieve the dataset without ordering it twice.
 

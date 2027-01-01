@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20.
 
-[Prepare a profile list](https://datadmon.github.io/tools/social-profile-list/)[Compare 10 videos](https://datadmon.github.io/tools/tiktok-average-views/)API input
+[Prepare a profile list](https://datadmon.github.io/tools/social-profile-list/) · [Compare 10 videos](https://datadmon.github.io/tools/tiktok-average-views/) · [API input](https://datadmon.github.io/actors/tiktok-profile-scraper/#call)
 
 Of 5,035 public videos on six large TikTok accounts read on 29 December 2026, **23% carry TikTok's ad mark**. At @samsung it is 63%, at @nasa 0%.
 
@@ -46,6 +46,8 @@ List price, checked 1 January 2027. The same row price on every Apify plan. [Wha
 
 [Clean a profile list, price it and copy the input](https://datadmon.github.io/tools/social-profile-list/)
 
+[Compare two exports and download changes by ID](https://datadmon.github.io/tools/social-media-growth-tracker/#sample-tiktok)
+
 Compare recent plays · [Calculate the last 10 posts](https://datadmon.github.io/tools/tiktok-average-views/)
 
 ## Which TikTok accounts get the most views?
@@ -80,6 +82,8 @@ Profile mode costs $0.50 per 1,000 returned profiles. Running the same list agai
 [OpenAPI definition](https://apify.com/data_daemon/tiktok-profile-scraper/api/openapi)
 
 ## Call it from your code or agent
+
+To run without code, [open the Apify form ↗](https://console.apify.com/actors/8dwkdjAHdWoBHPCTm?addFromActorId=8dwkdjAHdWoBHPCTm). Paste the input in the JSON tab and check the spending limit before starting. Opening the form is free. A run can incur charges.
 
 ### curl
 
@@ -127,7 +131,7 @@ In `.cursor/mcp.json`.
 
 MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper`. Your client opens Apify to sign in; a token in a header works too.
 
-[Token, limits and long runs](https://datadmon.github.io/docs/#one-http-call-synchronous).
+[Token, limits and long runs](https://datadmon.github.io/docs/#one-http-call-synchronous). As a file: [Python](https://github.com/datadmon/apify-data-actors-examples/blob/main/python/tiktok-profile-scraper.py), [Node.js](https://github.com/datadmon/apify-data-actors-examples/blob/main/node/tiktok-profile-scraper.mjs), [n8n](https://github.com/datadmon/apify-data-actors-examples/blob/main/n8n/tiktok-profile-scraper.json).
 
 ### All 6 input fields
 
@@ -164,6 +168,8 @@ Rows left out by your filters are free.
 - [TikTok follower count and average views for a list of profiles](https://apify.com/data_daemon/tiktok-profile-scraper/examples/tiktok-follower-count-average-views-list-of-profiles-json-csv)
 
 ## When something else fits better
+
+This does not give you: private accounts, comment text or follower lists.
 
 - **TikTok website and app.** Reading one profile by hand. No export to a table, one profile at a time.
 - **TikTok's own Research and Display APIs.** Approved researchers, and users who log in and agree. Access has to be requested; a run here reads public profiles without a login.

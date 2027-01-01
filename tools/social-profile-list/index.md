@@ -10,6 +10,8 @@ publisher: Daemon Data
 
 Paste TikTok, Instagram and Threads profiles together. Get one row per account and see what it would cost to check public posts and followers.
 
+Already have two exports? [See what changed for the same posts or profiles.](https://datadmon.github.io/tools/social-media-growth-tracker/)
+
 ## What counts as a duplicate?
 
 Two links to the same profile on one platform count once, even if their capitalisation or tracking parameters differ. The same handle on two networks stays separate. The accounts may belong to different people.

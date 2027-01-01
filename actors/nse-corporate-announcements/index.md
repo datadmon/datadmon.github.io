@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 NSE filings as rows: announcements, corporate actions, results, shareholding, insider trades. Read live. 1,000 filing rows cost $5.
 
-Check a watchlistAPI input
+[Check a watchlist](https://datadmon.github.io/actors/nse-corporate-announcements/#watchlist) · [API input](https://datadmon.github.io/actors/nse-corporate-announcements/#call)
 
 The 700 NSE announcements read from 8 to 24 December 2026 came from **495 companies**. The middle PDF weighs 532 KB.
 

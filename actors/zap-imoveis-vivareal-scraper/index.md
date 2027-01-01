@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 Export homes for sale or rent in Brazil by city and bairro. Compare price, condo fee, IPTU and area in CSV or JSON. 1,000 listings cost $1.
 
-Montar busca em portuguêsAPI input
+[Montar busca em português](https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/#imoveis) · [API input](https://datadmon.github.io/actors/zap-imoveis-vivareal-scraper/#call)
 
 New flats for sale on ZAP in the last days of October 2026 asked **R$ 11,209 per m²** in São Paulo and **R$ 6,475** in Rio de Janeiro at the median.
 

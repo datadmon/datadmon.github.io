@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 Get rows from public registers, listings and social profiles. 1,000 rows of Dubai rents cost $2.
 
-[Clean a profile list](https://datadmon.github.io/tools/social-profile-list/) · [Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs) · [Track Threads posts](https://datadmon.github.io/actors/threads-scraper/#track-posts)
+[Clean a profile list](https://datadmon.github.io/tools/social-profile-list/) · [Compare two reports](https://datadmon.github.io/tools/social-media-growth-tracker/) · [Calculate TikTok views](https://datadmon.github.io/tools/tiktok-average-views/) · [Check Instagram collabs](https://datadmon.github.io/actors/instagram-profile-scraper/#collabs) · [Track Threads posts](https://datadmon.github.io/actors/threads-scraper/#track-posts)
 
 Dubai rent contracts, read on 22 December 2026
 

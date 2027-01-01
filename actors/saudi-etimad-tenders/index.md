@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 Saudi public tenders: agency, type, activity, region, deadlines, document fee and status. Read live at each run. 1,000 tenders cost $3.
 
-Compare suppliersAPI input
+[Compare suppliers](https://datadmon.github.io/actors/saudi-etimad-tenders/#award-check) · [API input](https://datadmon.github.io/actors/saudi-etimad-tenders/#call)
 
 From publication to deadline a public tender on Etimad gave bidders **15 days** at the median and a direct purchase 7, over 611 tenders read from 8 to 24 December 2026.
 

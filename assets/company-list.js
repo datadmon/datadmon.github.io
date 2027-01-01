@@ -316,11 +316,10 @@
       (many ? ' Splitting adds ' + money(pricing.start - selected.start) + ' in start fees.' : '');
     get('limit').textContent = pricing.over ? 'Above this plan’s monthly ceiling. Check your plan and available credit before placing an order.' :
       'Unmatched entries have no result fee. Check your remaining allowance before starting.';
-    get('timing').textContent = 'The default timeout is one hour. ' +
-      (names ? 'Name searches can be slow. Try 100 per run. Different names can match the same company in separate runs.' :
-        'A previous test took 8 minutes for 204 companies. Times vary.' +
-        (count > 500 ? ' Try 500 CINs per run.' : '')) +
-      ' Check the first run before continuing. Each run has its own start fee.';
+    get('timing').textContent = 'A large list can exceed the default one-hour timeout. ' +
+      (names ? 'Different names can match the same company in separate runs. ' :
+        'For a retry, exclude the CINs already saved in any earlier attempt. ') +
+      'Check the first run before continuing. Each run has its own start fee.';
     parts.hidden = !many;
     prev.disabled = !index;
     next.disabled = index + 1 >= part.parts;

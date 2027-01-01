@@ -2,7 +2,7 @@
 title: "TikTok average views calculator for the last 10 posts | Daemon Data"
 description: "Paste view counts or open a TikTok JSON export. Compare average views, median, top post and engagement by views. Export a CSV shortlist for free."
 url: https://datadmon.github.io/tools/tiktok-average-views/
-updated: 2026-12-30
+updated: 2027-01-01
 publisher: Daemon Data
 ---
 
@@ -24,6 +24,8 @@ The engagement percentage is the sum of likes, comments, shares and saves across
 
 ### Where to get the post data
 
-To collect a new list on [TikTok Profile Scraper](https://apify.com/data_daemon/tiktok-profile-scraper), choose videos, newest first and 10 posts per account. Set 20 if you plan to exclude ads or photos. A fresh lookup costs **$0.20 for 1,000 video or photo rows** with no start fee. Open the dataset and export all columns as JSON. Reading your file here is free.
+To collect a new list on [TikTok Profile Scraper](https://apify.com/data_daemon/tiktok-profile-scraper), choose videos, newest first and 10 posts per account. Set 20 if you plan to exclude ads or photos. A fresh lookup costs **$0.20 for 1,000 video or photo rows** with no start fee. [Review the Apify input ↗](https://console.apify.com/actors/8dwkdjAHdWoBHPCTm?addFromActorId=8dwkdjAHdWoBHPCTm) and set your spending limit before starting. Then export all columns as JSON. Reading your file here is free.
+
+Have two exports? [Compare changes in plays, likes and saves](https://datadmon.github.io/tools/social-media-growth-tracker/#sample-tiktok) for the same videos even when their ranking changes.
 
 Only need a quick profile check? [Compare followers and a variable sample of recent plays](https://datadmon.github.io/actors/tiktok-profile-scraper/#tiktok-views) using one profile row per account.

@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 Search public Threads posts by phrase, username or URL. Compare likes, replies, quotes and reposts across two runs. 1,000 posts cost $0.29.
 
-[Prepare a profile list](https://datadmon.github.io/tools/social-profile-list/)Check posts againAPI input
+[Prepare a profile list](https://datadmon.github.io/tools/social-profile-list/) · [Check posts again](https://datadmon.github.io/actors/threads-scraper/#track-posts) · [API input](https://datadmon.github.io/actors/threads-scraper/#call)
 
 On 29 December 2026, the first public results for 8 English and Japanese searches returned 157 appearances of **152 distinct Threads posts**. Each post was counted once, in 38.7 seconds.
 
@@ -48,6 +48,8 @@ List price, checked 1 January 2027. The same row price on every Apify plan. [Wha
 
 [Clean a profile list, price it and copy the input](https://datadmon.github.io/tools/social-profile-list/)
 
+[Compare two exports and download changes by ID](https://datadmon.github.io/tools/social-media-growth-tracker/#sample-threads)
+
 Build a repeat check from your export
 
 ## Check the same Threads posts again
@@ -65,6 +67,8 @@ Choose posts from the sample or your own JSON export. Paste the new input into t
 [OpenAPI definition](https://apify.com/data_daemon/threads-scraper/api/openapi)
 
 ## Call it from your code or agent
+
+To run without code, [open the Apify form ↗](https://console.apify.com/actors/Tora6iB6130dsOau3?addFromActorId=Tora6iB6130dsOau3). Paste the input in the JSON tab and check the spending limit before starting. Opening the form is free. A run can incur charges.
 
 ### curl
 
@@ -112,7 +116,7 @@ In `.cursor/mcp.json`.
 
 MCP address for any other agent: `https://mcp.apify.com/?tools=data_daemon/threads-scraper`. Your client opens Apify to sign in; a token in a header works too.
 
-[Token, limits and long runs](https://datadmon.github.io/docs/#one-http-call-synchronous).
+[Token, limits and long runs](https://datadmon.github.io/docs/#one-http-call-synchronous). As a file: [Python](https://github.com/datadmon/apify-data-actors-examples/blob/main/python/threads-scraper.py), [Node.js](https://github.com/datadmon/apify-data-actors-examples/blob/main/node/threads-scraper.mjs), [n8n](https://github.com/datadmon/apify-data-actors-examples/blob/main/n8n/threads-scraper.json).
 
 ### All 8 input fields
 
@@ -145,6 +149,8 @@ Rows left out by your filters are free.
 | Post | $0.00029 | One unique public post saved. Includes any changes from your supplied history. No charge for filtered posts or repeats within the run. |
 
 ## When something else fits better
+
+This does not give you: private posts, a complete history or the contents of every reply.
 
 - **Public Threads search.** Browse ranked posts by topic. To track changes over multiple visits you need to keep your own record of each count.
 

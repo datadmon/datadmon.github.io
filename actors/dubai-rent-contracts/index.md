@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 Get Dubai Ejari rent rows by area, size and lease type. Quote our 2026 archive or live 2027 records for free. 1,000 rent rows cost $2.
 
-[Explore districts](https://datadmon.github.io/data/dubai-2026/#district)[Get a free quote](https://datadmon.github.io/dubai-property-data/#quote-menu)[500-row samples](https://datadmon.github.io/dubai-property-data/#free-sample-files)
+[Explore districts](https://datadmon.github.io/data/dubai-2026/#district) · [Get a free quote](https://datadmon.github.io/dubai-property-data/#quote-menu) · [500-row samples](https://datadmon.github.io/dubai-property-data/#free-sample-files)
 
 From 1 January to 31 December 2026 our Ejari copy contains **1,160,707 register rows**. Grouping them with **oneRowPerContract** gives **916,071 rows**. The register marks 43% of those as new.
 

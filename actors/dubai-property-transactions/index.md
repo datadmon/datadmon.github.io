@@ -10,7 +10,7 @@ publisher: Daemon Data
 
 Export DLD sale prices, mortgages and gifts by date. Get a free quote for the 2026 archive or live 2027 data. 1,000 transactions cost $2.
 
-[Look up a project](https://datadmon.github.io/guides/dubai-land-department-transactions-json/#check-an-area-or-project)[Get a free quote](https://datadmon.github.io/dubai-property-data/#quote-menu)[500-row samples](https://datadmon.github.io/dubai-property-data/#free-sample-files)
+[Look up a project](https://datadmon.github.io/guides/dubai-land-department-transactions-json/#check-an-area-or-project) · [Get a free quote](https://datadmon.github.io/dubai-property-data/#quote-menu) · [500-row samples](https://datadmon.github.io/dubai-property-data/#free-sample-files)
 
 From 1 January to 31 December 2026 the register took in **159,193 sales**, 67% of them off-plan, plus 48,064 mortgages and 9,951 gifts.
 

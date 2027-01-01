@@ -6,8 +6,88 @@
   <link rel="self" type="application/atom+xml" href="https://datadmon.github.io/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-  <updated>2027-01-01T13:11:35+09:00</updated>
+  <updated>2027-01-02T00:14:57+09:00</updated>
   <author><name>Daemon Data</name><uri>https://datadmon.github.io/</uri></author>
+  <entry>
+    <title>Shine.com API: India jobs with salary range</title>
+    <id>https://datadmon.github.io/actors/shine-jobs-scraper/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/shine-jobs-scraper/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/shine-jobs-scraper/index.md"/>
+    <updated>2027-01-02T00:14:57+09:00</updated>
+    <summary>Shine refused our search on 2 January 2027. Wait before retrying. A start fee applies even if no jobs are returned. 1,000 jobs cost $0.80.</summary>
+  </entry>
+  <entry>
+    <title>MCA company data API: CIN lookup and directors</title>
+    <id>https://datadmon.github.io/actors/india-company-data/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-company-data/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-company-data/index.md"/>
+    <updated>2027-01-01T14:59:55+09:00</updated>
+    <summary>Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3.</summary>
+  </entry>
+  <entry>
+    <title>TikTok average views calculator for the last 10 posts</title>
+    <id>https://datadmon.github.io/tools/tiktok-average-views/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/tiktok-average-views/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/tiktok-average-views/index.md"/>
+    <updated>2027-01-01T14:55:32+09:00</updated>
+    <summary>Paste view counts or open a TikTok JSON export. Compare average views, median, top post and engagement by views. Export a CSV shortlist for free.</summary>
+  </entry>
+  <entry>
+    <title>TikTok profile API: videos, views and followers</title>
+    <id>https://datadmon.github.io/actors/tiktok-profile-scraper/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/tiktok-profile-scraper/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/tiktok-profile-scraper/index.md"/>
+    <updated>2027-01-01T14:53:49+09:00</updated>
+    <summary>Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20.</summary>
+  </entry>
+  <entry>
+    <title>Threads search API and post engagement changes</title>
+    <id>https://datadmon.github.io/actors/threads-scraper/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/threads-scraper/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/threads-scraper/index.md"/>
+    <updated>2027-01-01T14:53:49+09:00</updated>
+    <summary>Search public Threads posts by phrase, username or URL. Compare likes, replies, quotes and reposts across two runs. 1,000 posts cost $0.29.</summary>
+  </entry>
+  <entry>
+    <title>Instagram profile API for followers and shared posts</title>
+    <id>https://datadmon.github.io/actors/instagram-profile-scraper/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/instagram-profile-scraper/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/instagram-profile-scraper/index.md"/>
+    <updated>2027-01-01T14:53:48+09:00</updated>
+    <summary>Compare public Instagram followers and up to six posts per profile. Count collaborations once across a list. 1,000 profiles cost $0.29.</summary>
+  </entry>
+  <entry>
+    <title>TikTok, Instagram and Threads growth tracker</title>
+    <id>https://datadmon.github.io/tools/social-media-growth-tracker/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/social-media-growth-tracker/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/social-media-growth-tracker/index.md"/>
+    <updated>2027-01-01T14:38:33+09:00</updated>
+    <summary>Compare two CSV or JSON exports by post or profile ID. See changes in views, likes and followers, and download a spreadsheet. Your files stay in your browser.</summary>
+  </entry>
+  <entry>
+    <title>TikTok, Instagram and Threads profile list to CSV</title>
+    <id>https://datadmon.github.io/tools/social-profile-list/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/social-profile-list/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/social-profile-list/index.md"/>
+    <updated>2027-01-01T14:21:51+09:00</updated>
+    <summary>Clean a list of TikTok, Instagram and Threads links, remove duplicates and download a CSV. See the price of fetching public profile data before you order.</summary>
+  </entry>
+  <entry>
+    <title>Free social analytics, Dubai property and IPO tools</title>
+    <id>https://datadmon.github.io/tools/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/index.md"/>
+    <updated>2027-01-01T14:21:51+09:00</updated>
+    <summary>Compare TikTok, Instagram and Threads exports, check Dubai rents, download CSVs and compare IPO premiums with listing gains. Free in your browser.</summary>
+  </entry>
+  <entry>
+    <title>Property, social media, jobs and filings APIs</title>
+    <id>https://datadmon.github.io/</id>
+    <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
+    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/index.md"/>
+    <updated>2027-01-01T14:21:50+09:00</updated>
+    <summary>Explore 52 Apify tools for Dubai real estate, property listings, social profiles, jobs and filings. Try free CSV previews and estimate the price of a run.</summary>
+  </entry>
   <entry>
     <title>Data APIs by the row: all 52 sources and prices</title>
     <id>https://datadmon.github.io/actors/</id>
@@ -15,22 +95,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/index.md"/>
     <updated>2027-01-01T13:11:35+09:00</updated>
     <summary>Search 52 Apify tools by site, country or field. Preview social profiles, property listings, job boards and company filings. Check pricing by the row.</summary>
-  </entry>
-  <entry>
-    <title>TikTok, Instagram and Threads profile list to CSV</title>
-    <id>https://datadmon.github.io/tools/social-profile-list/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/social-profile-list/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/social-profile-list/index.md"/>
-    <updated>2027-01-01T13:08:14+09:00</updated>
-    <summary>Clean a list of TikTok, Instagram and Threads links, remove duplicates and download a CSV. See the price of fetching public profile data before you order.</summary>
-  </entry>
-  <entry>
-    <title>Property, social media, jobs and filings APIs</title>
-    <id>https://datadmon.github.io/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/index.md"/>
-    <updated>2027-01-01T13:08:13+09:00</updated>
-    <summary>Explore 52 Apify tools for Dubai real estate, property listings, social profiles, jobs and filings. Try free CSV previews and estimate the price of a run.</summary>
   </entry>
   <entry>
     <title>ZAP Imóveis and VivaReal API: Brazil listings</title>
@@ -49,28 +113,12 @@
     <summary>UK insolvency notices: company number, petitioner, court, hearing date. Read from The Gazette at each run. 1,000 notices with details cost $5.</summary>
   </entry>
   <entry>
-    <title>TikTok profile API: videos, views and followers</title>
-    <id>https://datadmon.github.io/actors/tiktok-profile-scraper/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/tiktok-profile-scraper/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/tiktok-profile-scraper/index.md"/>
-    <updated>2027-01-01T13:08:11+09:00</updated>
-    <summary>Get current TikTok videos, plays and follower counts. Compare average and median plays using a free 12-brand sample. 1,000 videos cost $0.20.</summary>
-  </entry>
-  <entry>
     <title>Tickertape API: NSE and BSE stock fundamentals</title>
     <id>https://datadmon.github.io/actors/tickertape-stocks-scraper/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/tickertape-stocks-scraper/"/>
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/tickertape-stocks-scraper/index.md"/>
     <updated>2027-01-01T13:08:11+09:00</updated>
     <summary>Indian stock profiles: ten years of financials, ratios, shareholding, peers. Read live at each run. 1,000 full profiles cost $20.</summary>
-  </entry>
-  <entry>
-    <title>Threads search API and post engagement changes</title>
-    <id>https://datadmon.github.io/actors/threads-scraper/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/threads-scraper/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/threads-scraper/index.md"/>
-    <updated>2027-01-01T13:08:11+09:00</updated>
-    <summary>Search public Threads posts by phrase, username or URL. Compare likes, replies, quotes and reposts across two runs. 1,000 posts cost $0.29.</summary>
   </entry>
   <entry>
     <title>SpyFu data API: SEO and ad figures by domain</title>
@@ -153,14 +201,6 @@
     <summary>Public Luma events: dates, venue, coordinates, ticket price, guest count, hosts. Read live at each run. 1,000 events cost $1.50.</summary>
   </entry>
   <entry>
-    <title>Instagram profile API for followers and shared posts</title>
-    <id>https://datadmon.github.io/actors/instagram-profile-scraper/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/instagram-profile-scraper/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/instagram-profile-scraper/index.md"/>
-    <updated>2027-01-01T13:08:10+09:00</updated>
-    <summary>Compare public Instagram followers and up to six posts per profile. Count collaborations once across a list. 1,000 profiles cost $0.29.</summary>
-  </entry>
-  <entry>
     <title>Newly registered companies in India API: MCA data</title>
     <id>https://datadmon.github.io/actors/india-new-company-registrations/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-new-company-registrations/"/>
@@ -175,14 +215,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-ipo-tracker/index.md"/>
     <updated>2027-01-01T13:08:10+09:00</updated>
     <summary>Get Indian IPO dates, QIB, NII and retail subscription and listing results. Rupee GMP was absent on 27 December. 1,000 report rows cost $5.</summary>
-  </entry>
-  <entry>
-    <title>MCA company data API: CIN lookup and directors</title>
-    <id>https://datadmon.github.io/actors/india-company-data/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/india-company-data/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/india-company-data/index.md"/>
-    <updated>2027-01-01T13:08:10+09:00</updated>
-    <summary>Look up Indian companies by CIN or name: status, capital, registered office, e-mail, directors. Read when you ask. 1,000 companies cost $3.</summary>
   </entry>
   <entry>
     <title>ImportYeti data API: US import records</title>
@@ -305,14 +337,6 @@
     <summary>Registered Abu Dhabi sales since 2019: price, price per sqm, district, bedrooms. 1,000 sales cost $2. You pay for the rows you receive.</summary>
   </entry>
   <entry>
-    <title>Free data tools: Dubai rents, IPO premium, samples</title>
-    <id>https://datadmon.github.io/tools/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/index.md"/>
-    <updated>2027-01-01T13:01:52+09:00</updated>
-    <summary>Clean social profile links, check Dubai rents, download CSVs and compare IPO premiums with listing gains. Free to use in your browser, without an account.</summary>
-  </entry>
-  <entry>
     <title>Dubai property data 2026 · DLD sales &amp; Ejari rent CSVs</title>
     <id>https://datadmon.github.io/data/dubai-2026/</id>
     <link rel="alternate" type="text/html" href="https://datadmon.github.io/data/dubai-2026/"/>
@@ -383,14 +407,6 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/foundit-jobs-scraper/index.md"/>
     <updated>2026-12-30T11:59:59+09:00</updated>
     <summary>foundit.in vacancies: employer, city, experience, skills, salary when shown, full description. Read live at each run. 1,000 jobs cost $0.80.</summary>
-  </entry>
-  <entry>
-    <title>TikTok average views calculator for the last 10 posts</title>
-    <id>https://datadmon.github.io/tools/tiktok-average-views/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/tools/tiktok-average-views/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/tools/tiktok-average-views/index.md"/>
-    <updated>2026-12-30T01:05:32+09:00</updated>
-    <summary>Paste view counts or open a TikTok JSON export. Compare average views, median, top post and engagement by views. Export a CSV shortlist for free.</summary>
   </entry>
   <entry>
     <title>Python code runner API: pandas and SQL on rows</title>
@@ -471,21 +487,5 @@
     <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/unstop-scraper/index.md"/>
     <updated>2026-12-27T06:17:46+09:00</updated>
     <summary>Internships, jobs, hackathons and quizzes: stipend or prize, deadline, eligibility. Read live at each run. 1,000 entries cost $1.50.</summary>
-  </entry>
-  <entry>
-    <title>Shine.com API: India jobs with salary range</title>
-    <id>https://datadmon.github.io/actors/shine-jobs-scraper/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/shine-jobs-scraper/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/shine-jobs-scraper/index.md"/>
-    <updated>2026-12-27T06:17:46+09:00</updated>
-    <summary>Shine.com vacancies: salary range, experience, skills, industry, expiry date, description. Read live at each run. 1,000 jobs cost $0.80.</summary>
-  </entry>
-  <entry>
-    <title>OnlineJobs.ph API: remote and VA jobs with wages</title>
-    <id>https://datadmon.github.io/actors/onlinejobs-ph-scraper/</id>
-    <link rel="alternate" type="text/html" href="https://datadmon.github.io/actors/onlinejobs-ph-scraper/"/>
-    <link rel="alternate" type="text/markdown" href="https://datadmon.github.io/actors/onlinejobs-ph-scraper/index.md"/>
-    <updated>2026-12-27T06:17:46+09:00</updated>
-    <summary>Remote jobs in the Philippines: wage range, pay period, hours, skills, full description. Read live at each run. 1,000 jobs cost $2.</summary>
   </entry>
 </feed>

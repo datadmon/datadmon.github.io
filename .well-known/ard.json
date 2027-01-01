@@ -482,7 +482,7 @@
    "tags": [
     "companies"
    ],
-   "updatedAt": "2027-01-01T13:08:10+09:00",
+   "updatedAt": "2027-01-01T14:59:55+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/india-company-data",
@@ -1018,11 +1018,11 @@
    "identifier": "urn:air:datadmon.github.io:mcp:shine-jobs-scraper",
    "displayName": "Shine.com API",
    "type": "application/mcp-server-card+json",
-   "description": "Shine.com vacancies: salary range, experience, skills, industry, expiry date, description. Read live at each run. 1,000 jobs cost $0.80.",
+   "description": "Shine refused our search on 2 January 2027. Wait before retrying. A start fee applies even if no jobs are returned. 1,000 jobs cost $0.80.",
    "tags": [
     "jobs"
    ],
-   "updatedAt": "2026-12-27T06:17:46+09:00",
+   "updatedAt": "2027-01-02T00:14:57+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/shine-jobs-scraper",
@@ -1526,7 +1526,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2027-01-01T13:08:10+09:00",
+   "updatedAt": "2027-01-01T14:53:48+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/instagram-profile-scraper",
@@ -1562,7 +1562,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2027-01-01T13:08:11+09:00",
+   "updatedAt": "2027-01-01T14:53:49+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/threads-scraper",
@@ -1598,7 +1598,7 @@
    "tags": [
     "social"
    ],
-   "updatedAt": "2027-01-01T13:08:11+09:00",
+   "updatedAt": "2027-01-01T14:53:49+09:00",
    "data": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     "name": "io.github.datadmon/tiktok-profile-scraper",

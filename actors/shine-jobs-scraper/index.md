@@ -1,18 +1,18 @@
 ---
 title: "Shine.com API: India jobs with salary range | Daemon Data"
-description: "Shine.com vacancies: salary range, experience, skills, industry, expiry date, description. Read live at each run. 1,000 jobs cost $0.80."
+description: "Shine refused our search on 2 January 2027. Wait before retrying. A start fee applies even if no jobs are returned. 1,000 jobs cost $0.80."
 url: https://datadmon.github.io/actors/shine-jobs-scraper/
-updated: 2026-12-27
+updated: 2027-01-02
 publisher: Daemon Data
 ---
 
 # Shine.com API
 
-Shine.com vacancies: salary range, experience, skills, industry, expiry date, description. Read live at each run. 1,000 jobs cost $0.80.
+Shine refused our search on 2 January 2027. Wait before retrying. A start fee applies even if no jobs are returned. 1,000 jobs cost $0.80.
 
 **12% of 612 Python vacancies** on Shine read from 8 to 24 December 2026 showed a salary; the middle upper limit was ₹16 lakh a year.
 
-One search, 13 checks. 40 of our 41 checks from 4 November to 24 December 2026 returned rows. Last check without rows: 21 December 2026.
+One search, 13 checks. 40 of our 41 checks from 4 November to 24 December 2026 returned rows.
 
 | Experience asked | 0 or 1 year | 2 to 4 | 5 to 7 | 8 or more |
 |---|---|---|---|---|
@@ -28,6 +28,8 @@ One search, 13 checks. 40 of our 41 checks from 4 November to 24 December 2026 r
 | Payment Analyst - Transactions | Bask HR Consulting Pvt. Ltd. | All India | 4 to 9 years | 21 Dec 2026 |
 
 Six real rows, read on 22 December 2026.
+
+**Pause retries.** Our Python jobs search returned HTTP 403. Each start costs $0.001 at list price for up to 1 GB, even if the search fails. Check the log and saved rows before starting again.
 
 1,000 jobs cost $0.80
 
